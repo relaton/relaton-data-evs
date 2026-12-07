@@ -1,0 +1,39 @@
+= relaton-data-evs
+
+Relaton data repository for EVS (Eesti Standardimis- ja Akrediteerimiskeskus —
+the Estonian Centre for Standardisation and Accreditation) publications:
+EVS standards and the Estonian adoptions of EN, ISO, IEC, ETSI and 3GPP
+documents.
+
+Crawled from https://www.evs.ee by link:https://github.com/relaton/relaton-data-evs::EvsFetcher[EvsFetcher]
+and published as a machine index on GitHub Pages (manifest + per-query shards,
+the relaton#206 contract). Consumed by link:https://github.com/relaton/relaton[relaton]
+through its EVS flavor (`lib/relaton/evs/`).
+
+== Contents
+
+* `data/*.yaml` — one Relaton YAML record per catalogue product page, parsed
+  by `Relaton::Evs::Scraper.parse_doc` off the page itself.
+* `index-v1.yaml` / `index-v1.zip` — flat string docid index.
+* `index-v2.yaml` / `index-v2.zip` — structured `Pubid::Evs` index.
+
+== How the catalogue is enumerated
+
+evs.ee renders its search client-side and has no listing markup, but it
+publishes a sitemap index whose seven shards list every product page with a
+`lastmod` per URL. `EvsFetcher::Catalog` reads that sitemap, takes the English
+page of each publication (the `<loc>` is the Estonian one; the English page
+rides an `xhtml:link` alternate), and keeps one entry per URL with the newest
+`lastmod` — about 34,000 publications.
+
+== How a crawl resumes
+
+A page is re-fetched only when its sitemap `lastmod` is newer than the
+`fetched:` date of the record on disk, so a crawl resumes where it stopped and
+the daily run fetches only what changed. The first crawl of the full catalogue
+runs per sitemap shard (`--shard N`), each within one workflow job.
+
+== Development
+
+    bundle install
+    bundle exec rspec
