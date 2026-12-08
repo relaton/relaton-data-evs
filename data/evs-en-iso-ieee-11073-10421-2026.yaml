@@ -1,0 +1,107 @@
+---
+id: EVSENISOIEEE11073104212026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10421: Personal health device communication -- Device specialization
+    -- Peak expiratory flow monitor (peak flow) (ISO/IEEE 11073-10421:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 10421: Personal health
+    device communication -- Device specialization -- Peak expiratory flow monitor
+    (peak flow) (ISO/IEEE 11073-10421:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-ieee-11073-10421-2026
+docidentifier:
+- content: EVS-EN ISO/IEEE 11073-10421:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes a normative definition of communication between
+    personal telehealth peak flow monitoring devices (agents) and managers (e.g.,
+    cell phones, personal computers, personal health appliances, and set top boxes)
+    in a manner that enables plug-and-play interoperability. It leverages work done
+    in other ISO/IEEE 11073 standards including existing terminology, information
+    profiles, application profile standards. It specifies the use of specific term
+    codes, formats, and behaviors in telehealth environments restricting optionality
+    in base frameworks in favor of interoperability. This document defines a common
+    core of functionality of a peak-flow monitoring device. The use case is restricted
+    to personal respiratory monitoring and therefore does not include hospital-based
+    spirometry. Continuous and high-acuity monitoring (e.g., for emergency response)
+    are outside the scope of the use case. In the context of personal health devices,
+    a peak flow meter is a device is used to measure the respiratory function of those
+    managing respiratory conditions such as asthma and chronic obstructive pulmonary
+    disease. The ability to identify declining respiratory status prior to the need
+    for acute intervention improves the quality of life for the individual while reducing
+    the overall costs of care. Respiratory status data are collected by a personal
+    respiratory monitoring device and forwarded to a central data repository for review
+    and action by a health care provider. The data are episodic in nature and are
+    forwarded at designated intervals or when the person is symptomatic.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEEE 11073-10421:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10421:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '10421'

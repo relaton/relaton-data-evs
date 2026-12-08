@@ -1,0 +1,101 @@
+---
+id: EVSENISO191432012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Filter encoding (ISO 19143:2010)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Filter encoding (ISO 19143:2010)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19143-2012
+docidentifier:
+- content: EVS-EN ISO 19143:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard describes an XML and KVP encoding of a system
+    neutral syntax for expressing projections, selection and sorting clauses collectively
+    called a query expression. These components are modular and intended to be used
+    together or individually by other standards which reference this International
+    Standard. EXAMPLE 1 ISO 19142 makes use of some or all of these components. This
+    International Standard defines an abstract component, named AbstractQueryExpression,
+    from which other specifications can subclass concrete query elements to implement
+    query operations. This International Standard also defines an additional abstract
+    query component, named AbstractAdhocQueryExpresison, which is derived from AbstractQueryExpression
+    and from which other specifications can subclass concrete query elements which
+    follow the following query pattern: An abstract query element from which service
+    specifications can subclass a concrete query element that implements a query operation
+    that allows a client to specify a list of resource types, an optional projection
+    clause, an optional selection clause, and an optional sorting clause to query
+    a subset of resources that satisfy the selection clause. This pattern is referred
+    to as an ad hoc query pattern since the server is not aware of the query until
+    it is submitted for processing. This is in contrast to a stored query expression,
+    which is stored and can be invoked by name or identifier. This International Standard
+    also describes an XML and KVP encoding of a system-neutral representation of a
+    select clause. The XML representation is easily validated, parsed and transformed
+    into a server-specific language required to retrieve or modify object instances
+    stored in some persistent object store.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19143:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19143:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19143'

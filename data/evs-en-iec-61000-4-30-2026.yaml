@@ -1,0 +1,105 @@
+---
+id: EVSENIEC610004302026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-30: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Power quality measurement methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement
+    techniques - Power quality measurement methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-4-30-2026
+docidentifier:
+- content: EVS-EN IEC 61000-4-30:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000-4 defines the methods for measurement and interpretation
+    of results forpower quality parameters in AC power supply systems with a declared
+    fundamental frequency of50 Hz or 60 Hz.Measurement methods are described for each
+    relevant parameter in terms that give reliable andrepeatable results, regardless
+    of the method's implementation. This document addressesmeasurement methods for
+    in-situ measurements.This document covers two classes of measurement methods (Class
+    A and Class S). The classesof measurement are specified in Clause 4.NOTE 1 In
+    this document, "A" stands for "advanced" and "S" stands for "surveys".Measurement
+    of parameters covered by this document is limited to conducted phenomena in powersystems.
+    The power quality parameters considered in this document are power frequency,magnitude
+    of the supply voltage, flicker, supply voltage dips and swells, voltage interruptions,transient
+    voltages, supply voltage unbalance, voltage harmonics and interharmonics, rapid
+    voltagechanges, mains communicating system (MCS) voltages, magnitude of current,
+    harmonic currents,interharmonic currents and current unbalance.Emissions in the
+    2 kHz to 150 kHz range are considered in Annex C and Annex D.Depending on the
+    purpose of the measurement, all or a subset of the phenomena on this list canbe
+    measured.NOTE 2 Test methods for verifying compliance with this document can be
+    found in IEC 62586-2.NOTE 3 The effects of transducers inserted between the power
+    system and the instrument are acknowledged but notaddressed in detail in this
+    document. Guidance about effects of transducers can be found IEC TR 61869-103.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-30:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-30:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.99
+    text: Other aspects related to EMC
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '4'

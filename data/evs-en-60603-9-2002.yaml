@@ -1,0 +1,86 @@
+---
+id: EVSEN6060392002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for frequencies below 3 MHz for use with printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Two-part connectors for printed boards, backpanels and cable connectors,
+    basic grid of 2,54 mm (0,1 in)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards - Part
+    9: Two-part connectors for printed boards, backpanels and cable connectors, basic
+    grid of 2,54 mm (0,1 in)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60603-9-2002
+docidentifier:
+- content: EVS-EN 60603-9:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard covers a group of related two-part connectors for printed
+    boards and cable connectors associated with printed backpanels. The group covers
+    high-density connectors having up to 96 miniature contacts for low-voltage applications,
+    connectors having up to 6 high current contacts, combined with up to 42 signal
+    contacts and a range of 4, 10, 20, and 64 way female cable connectors and associated
+    male parts for making connection to the backpanel or to the printed board.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60603-9:1990
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60603-9:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60603'
+    partnumber: '9'

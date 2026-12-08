@@ -1,0 +1,90 @@
+---
+id: EVSEN49052023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Passive UHF RFID for airborne use
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series - Passive UHF RFID for airborne use
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4905-2023
+docidentifier:
+- content: EVS-EN 4905:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is applicable to new manufactured tags after publication
+    of this document.This document aims to:-  provide specification for RFID tag manufacturers
+    to design and manufacture passive UHF RFID tags for the aeronautical industry;-  identify
+    required performances for UHF RFID tags in order to be read/written during ground
+    operations only, while being subject to the global flight environment;-  identify
+    functional and environmental validation tests to be performed on passive UHF RFID
+    tags with associated pass/fail criteria as well as associated test methods;-  check
+    functionalities and resistance to environment for airborne passive UHF RFID tags.This
+    document does not apply to:-  the reader (interrogator – readers). It will be
+    addressed appropriately by individual applicants;-  active RFID devices or battery
+    assisted passive (BAP) RFID devices;-  RFID tags designed to operate outside the
+    860 MHz to 960 MHz frequency range.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4905:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '49.035'
+    text: Components for aerospace construction
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4905'

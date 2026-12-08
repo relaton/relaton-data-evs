@@ -1,0 +1,93 @@
+---
+id: EVSENIEC6044462021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of quartz crystal unit parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Measurement of drive level dependence (DLD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of quartz crystal unit parameters - Part 6: Measurement of
+    drive level dependence (DLD)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60444-6-2021
+docidentifier:
+- content: EVS-EN IEC 60444-6:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60444 applies to the measurements of drive level dependence
+    (DLD) of quartz crystal units. Two test methods (A and C) and one referential
+    method (B) are described. "Method A", based on the π-network according to IEC
+    60444-5, can be used in the complete frequency range covered by this part of IEC
+    60444. “Reference Method B”, based on the π-network or reflection method according
+    to IEC 60444-5 or IEC 60444-8 can be used in the complete frequency range covered
+    by this part of IEC 60444. “Method C”, an oscillator method, is suitable for measurements
+    of fundamental mode crystal units in larger quantities with fixed conditions.NOTE
+    The measurement methods specified in this document are not only applicable to
+    AT-cut, but also to other crystal cuts and vibration modes, such as doubly rotated
+    cuts (IT,SC) and to tuning fork crystal units (by using a high impedance test
+    fixture).
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60444-6:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60444-6:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60444'
+    partnumber: '6'

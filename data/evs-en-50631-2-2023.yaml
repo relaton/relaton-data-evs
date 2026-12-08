@@ -1,0 +1,87 @@
+---
+id: EVSENIEC6351022026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household appliances network and grid connectivity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Product specific mappings, details, requirements and deviations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household appliances network and grid connectivity - Part 2: Product specific
+    mappings, details, requirements and deviations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50631-2-2023
+docidentifier:
+- content: EVS-EN IEC 63510-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document maps the generic use cases, use case functions, and generic
+    data definitions to categories of appliances (e.g. washer, dishwasher, water heater,
+    HVAC devices) as well as any necessary appliance-specific details and deviations.This
+    document is part of the EN 50631 series, which defines the information exchange
+    between Smart Appliances and management systems in homes and buildings including
+    energy management.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50631-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63510-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63510'
+    partnumber: '2'

@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6308222024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent device management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Requirements and recommendations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent device management - Part 2: Requirements and recommendations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63082-2-2024
+docidentifier:
+- content: EVS-EN IEC 63082-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63082-2:2024 specifies requirements and recommendations for establishing
+    and maintaining intelligent device management (IDM) as outlined in IEC TR 63082-1
+    in an enterprise having one or more facilities.The following topics are included
+    in the scope of this document:- optimizing functionality and performance of intelligent
+    devices for their use;- managing information related to IDM;- integrating intelligent
+    devices into industrial automation and control systems (IACS) in facilities;-
+    exchanging information between stakeholders that achieve and sustain IDM;- coordinating
+    multiple asynchronous IDM life cycles.The following topics are outside the scope
+    of this document:- defining and determining the function and performance of intelligent
+    devices;- defining and specifying technologies and tools that provide, preserve
+    and manage information related to IDM such as FDT, FDI, portable on-line and off-line
+    tools, configuration tools, historians, and maintenance planning tools;- defining
+    and specifying technologies and tools that are used to design intelligent devices;-
+    defining and specifying communication network architecture, communication technologies,
+    cybersecurity requirements, and network management requirements.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63082-2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63082-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63082'
+    partnumber: '2'

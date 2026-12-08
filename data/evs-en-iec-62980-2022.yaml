@@ -1,0 +1,93 @@
+---
+id: EVSENIEC629802022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Parasitic communication protocol for radio-frequency wireless power transmission
+  type: title-main
+- language: en
+  script: Latn
+  content: Parasitic communication protocol for radio-frequency wireless power transmission
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62980-2022
+docidentifier:
+- content: EVS-EN IEC 62980:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard defines procedures for transferring power to non-powered
+    IoT devices using the existing ISM band communication infrastructure and RF WPT
+    and a protocol for a two-way, long-distance wireless network in which IoT devices
+    and APs communicate using backscatter modulation of ISM-band signals. Three components
+    are required for two-way, long-distance wireless communication using backscatter
+    modulation of ISM-band signals: an STA that transmits wireless power and data
+    packets to SSNs by forming ISM-band signal channels between HIE-APs, a batteryless
+    SSN that changes the sensitivity of the channel signals received from the STA
+    using backscatter modulation, and an HIE-AP that practically decodes the channel
+    signals whose sensitivity was changed by the SSN. In this standard, the procedures
+    for CW-type RF WPT using communication among these three components are specified
+    based on application of the CSI or RSSI detection method of ISM-band communication.This
+    standard proposes a convergence communication protocol than can deploy sensors,
+    which can operate at low power (dozens of microwatts or less) without batteries,
+    collect energy, and perform communication, to transmit power to SSNs using RF
+    WPT based on parasitic communication. This method can be applied to application
+    service areas such as domestic IoT, the micro-sensor industry, and industries
+    related to environmental monitoring in the future'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62980:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62980:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62980'

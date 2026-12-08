@@ -1,0 +1,99 @@
+---
+id: EVSENIEC61788152026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Superconductivity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Electronic characteristic measurements -- Intrinsic surface impedance
+    of superconductor films at microwave frequencies'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Superconductivity - Part 15: Electronic characteristic measurements --
+    Intrinsic surface impedance of superconductor films at microwave frequencies'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61788-15-2026
+docidentifier:
+- content: EVS-EN IEC 61788-15:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61788-15:2026 describes measurements of the intrinsic surface impedance
+    (Zs) of HTS films at microwave frequencies by a modified two-resonance mode dielectric
+    resonator method. The object of measurement is to obtain the temperature dependence
+    of the intrinsic Zs at the resonant frequency f0.The frequency and thickness range
+    and the measurement resolution for the Zs of HTS films are as follows:- frequency:
+    up to 40 GHz;- film thickness: greater than 50 nm;- measurement resolution: 0,01
+    mΩ at 10 GHz.It is crucial that the Zs data at the measured frequency, and that
+    scaled to 10 GHz be reported for comparison, assuming the f2 rule for the intrinsic
+    surface resistance, Rs (f < 40 GHz), and the f rule for the intrinsic surface
+    reactance, Xs. This second edition cancels and replaces the first edition published
+    in 2011. This edition constitutes a technical revision.This edition includes the
+    following significant technical changes with respect to the previous edition:-
+    informative Annex B, combined relative standard uncertainty in the intrinsic surface
+    impedance is added;- the terms, ‘precision and accuracy’, are replaced with uncertainty;-
+    results from a round robin test are added.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61788-15:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61788-15:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.050'
+    text: Superconductivity and conducting materials
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61788'
+    partnumber: '15'

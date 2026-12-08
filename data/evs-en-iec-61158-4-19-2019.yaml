@@ -1,0 +1,96 @@
+---
+id: EVSENIEC611584192019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4 -19: Data-link layer protocol specification -- Type 19 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4 -19:
+    Data-link layer protocol specification -- Type 19 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61158-4-19-2019
+docidentifier:
+- content: EVS-EN IEC 61158-4-19:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The data-link layer provides basic time-critical messaging communications
+    between devices in an automation environment.This protocol provides communication
+    opportunities to all participating data-link entitiesa) in a synchronously-starting
+    cyclic manner, according to a pre-established schedule, andb) in a cyclic or acyclic
+    asynchronous manner, as requested each cycle by each of those data-link entities.Thus
+    this protocol can be characterized as one which provides cyclic and acyclic access
+    asynchronously but with a synchronous restart of each cycle.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-4-19:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-19:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: '4'

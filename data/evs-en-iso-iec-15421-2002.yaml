@@ -1,0 +1,84 @@
+---
+id: EVSENISOIEC154212002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic  identification and data capture  techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar code master test  specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Automatic  identification and data capture  techniques
+    - Bar code master test  specifications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-15421-2002
+docidentifier:
+- content: EVS-EN ISO/IEC 15421:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard defines the physical and related attributes of a bar code
+    master and the quality criteria by which its conformity with this standard is
+    to be assessed, and contains guidelines to assist in its use.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15421:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15421:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15421'

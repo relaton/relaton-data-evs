@@ -1,0 +1,80 @@
+---
+id: EVSEN623822013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control systems in the process industry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical and instrumentation loop check (IEC 62382:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Control systems in the process industry - Electrical and instrumentation
+    loop check (IEC 62382:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62382-2013
+docidentifier:
+- content: EVS-EN 62382:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes the steps recommended to complete
+    a loop check, which comprises the activities between the completion of the loop
+    construction (including installation and point-to-point checks) and the start-up
+    of cold commissioning. This standard is applicable for the construction of new
+    plants and for expansion/retrofits (i.e. revamping) of E&I installations in existing
+    plants (including PLC, BAS, DCS, panel-mounted and field instrumentation). It
+    does not include a detailed checkout of power distribution systems, except as
+    they relate to the loops being checked (i.e. a motor starter or a power supply
+    to a four-wire transmitter). For application in the pharmaceutical or other highly
+    specialized industries, additional guidelines (for example, Good Automated Manufacturing
+    Practice (GAMP)), definitions and stipulations should apply in accordance with
+    existing standards, for example, for GMP Compliance 21 CFR (FDA) and the Standard
+    Operating Procedure of the European Medicines Agency (SOP/INSP/2003).
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62382:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62382:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62382'

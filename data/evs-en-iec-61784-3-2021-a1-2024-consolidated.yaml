@@ -1,0 +1,127 @@
+---
+id: EVSENIEC6178432021A12024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functional safety fieldbuses -- General rules and profile definitions
+    (IEC 61784-3:2021 + IEC 61784-3:2021/AMD1:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3: Functional safety
+    fieldbuses -- General rules and profile definitions (IEC 61784-3:2021 + IEC 61784-3:2021/AMD1:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61784-3-2021-a1-2024-consolidated
+docidentifier:
+- content: EVS-EN IEC 61784-3:2021+A1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61784 3 series explains some common principles that
+    can be used in the transmission of safety-relevant messages among participants
+    within a distributed network which use fieldbus technology in accordance with
+    the requirements of IEC 61508 (all parts)  for functional safety. These principles
+    are based on the black channel approach. They can be used in various industrial
+    applications such as process control, manufacturing automation and machinery.This
+    part and the IEC 61784-3-x parts specify several functional safety communication
+    profiles based on the communication profiles and protocol layers of the fieldbus
+    technologies in IEC 61784-1, IEC 61784-2 and IEC 61158 (all parts). These functional
+    safety communication profiles use the black channel approach, as defined in IEC
+    61508. These functional safety communication profiles are intended for implementation
+    in safety devices exclusively.NOTE 1 Other safety-related communication systems
+    meeting the requirements of IEC 61508 (all parts) can exist that are not included
+    in IEC 61784-3 (all parts).NOTE 2 It does not cover electrical safety and intrinsic
+    safety aspects. Electrical safety relates to hazards such as electrical shock.
+    Intrinsic safety relates to hazards associated with potentially explosive atmospheres.All
+    systems are exposed to unauthorized access at some point of their life cycle.
+    Additional measures need to be considered in any safety-related application to
+    protect fieldbus systems against unauthorized access. IEC 62443 (all parts) will
+    address many of these issues; the relationship with IEC 62443 (all parts) is detailed
+    in a dedicated subclause of this document.NOTE 3 Implementation of a functional
+    safety communication profile according to this document in a device is not sufficient
+    to qualify it as a safety device, as defined in IEC 61508 (all parts).NOTE 4 The
+    resulting SIL claim of a system depends on the implementation of the selected
+    functional safety communication profile within this system.NOTE 5  Annex C explains
+    the numbering scheme used for the technology-specific parts (IEC 61784-3-x) as
+    well as their common general structure.NOTE 6 Annex D provides a guideline for
+    the assessment and test of safety communication profiles as well as safety-related
+    devices using these profiles.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3:2021/AMD1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-3:2021/A1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: '3'

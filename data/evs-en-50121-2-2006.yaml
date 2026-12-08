@@ -1,0 +1,82 @@
+---
+id: EVSEN5012122006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility Part 2: Emission of the whole railway system
+    to the outside world'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility Part 2: Emission
+    of the whole railway system to the outside world'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50121-2-2006
+docidentifier:
+- content: EVS-EN 50121-2:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard sets the emission limits from the whole railway
+    system including urban vehicles for use in city streets. It describes the measurement
+    method to verify the emissions, and gives the cartography values of the fields
+    most frequently encountered.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-2:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50121'
+    partnumber: '2'

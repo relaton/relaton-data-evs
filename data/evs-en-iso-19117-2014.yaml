@@ -1,0 +1,85 @@
+---
+id: EVSENISO191172014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portrayal (ISO 19117:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Portrayal (ISO 19117:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19117-2014
+docidentifier:
+- content: EVS-EN ISO 19117:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 19117:2012 specifies a conceptual schema for describing symbols, portrayal
+    functions that map geospatial features to symbols, and the collection of symbols
+    and portrayal functions into portrayal catalogues. This conceptual schema can
+    be used in the design of portrayal systems. It allows feature data to be separate
+    from portrayal data, permitting data to be portrayed in a dataset independent
+    manner.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19117:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19117:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19117'

@@ -1,0 +1,99 @@
+---
+id: EVSENIEC60947432024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor controllers and semiconductor contactors for non-motor loads
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 4-3: Contactors and motor-starters
+    - Semiconductor controllers and semiconductor contactors for non-motor loads'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-4-3-2024
+docidentifier:
+- content: EVS-EN IEC 60947-4-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60947-4-3:2020(E) applies to semiconductor controllers and semiconductor
+    contactors for non-motor load intended to be connected to circuits, the rated
+    voltage of which does not exceed 1 000 V AC.It covers their use:– for operations
+    of changing the state of AC electric circuits between the ON-state and the OFF-state;–
+    with or without bypass switching devices;– as controller, for reducing the amplitude
+    of the RMS AC voltage.This third edition cancels and replaces the second edition
+    published in 2014. This edition constitutes a technical revision.This edition
+    includes the following significant technical changes with respect to the previous
+    edition:a) scope exclusions;b) editorial correction of notes and hanging paragraphs;c)
+    safety aspects related to:- general aspects;- limited energy circuits;- electronic
+    circuits;d) mention of dedicated wiring accessories;e) power consumption measurement;f)
+    alignment to IEC 60947-1:2020;g) alignment with IEC 60947-4-2 when appropriate.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-4-3:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '4'

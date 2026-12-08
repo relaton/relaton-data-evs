@@ -1,0 +1,120 @@
+---
+id: EVSEN629202017A11A12021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic power generating systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements and test methods for power conversion equipment (IEC 62920:2017
+    + IEC 62920:2017/A1:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic power generating systems - EMC requirements and test methods
+    for power conversion equipment (IEC 62920:2017 + IEC 62920:2017/A1:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62920-2017-a11-a1-2021-consolidated
+docidentifier:
+- content: EVS-EN 62920:2017+A11+A1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies electromagnetic compatibility (EMC) requirements
+    for powerconversion equipment (PCE) (e.g. DC to DC, DC to AC and AC to DC) for
+    use in photovoltaic(PV) power systems with or without DC-coupled electrical energy
+    storage devices.The PCE covered by this document can be grid-interactive, which
+    is termed as a grid connectedpower converter (GCPC), or stand-alone. It can be
+    supplied by single or multiple photovoltaicmodules grouped in various array configurations,
+    and can be intended for use in conjunctionwith batteries or other forms of energy
+    storage.NOTE A micro inverter is an example of a GCPC supplied by a single photovoltaic
+    module.This document covers not only PCE connected to a public low voltage AC
+    mains network orother low voltage AC mains installation, but also PCE connected
+    to a medium or high voltageAC network with or without step-down power transformers.
+    Requirements for the PCEconnected to a medium or high voltage AC network are specified
+    in this document. However,some requirements relevant to gr id interconnection
+    are addressed with other standardsspecifying power quality or their own grid codes
+    in some countries.NOTE DC/DC converters used for PV systems are not yet covered
+    in this document. They can causeelectromagnetic interference due to conducted
+    disturbances at DC ports.PCE is assessed with EMC requirements as a type test
+    at a test site. This document providestest methods and test conditions for PCE
+    as well as emission and immunity requirements, butnot for photovoltaic modules
+    and other balance of system components.When compliance with EMC requirements at
+    the test site cannot be shown due to technicalreasons of the test site, PCE can
+    be assessed in situ, such as at the manufacturer’s premisesor in the field where
+    the PCE is assembled into a PV power system. However, only highfrequency emission
+    requirements for in situ assessment are specified in CISPR 11.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62920:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62920:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62920:2017/A11:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62920:2017/A1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62920:2017/A1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62920'

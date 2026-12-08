@@ -1,0 +1,80 @@
+---
+id: EVSENISO141182018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Prevention of unexpected start-up (ISO 14118:2017)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Prevention of unexpected start-up (ISO 14118:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14118-2018
+docidentifier:
+- content: EVS-EN ISO 14118:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 14118 specifies requirements for designed-in means aimed at preventing unexpected machine start-up to allow safe human interventions in danger zones. Keeping a machine in a stopped condition while people are present in danger zones is one of the most important conditions for the safe use of machinery and hence, one of the major aims of the machine designer and machine user.\r\nISO 14118 applies to unexpected start-up from all types of energy sources:\r\n— power supply, electrical, hydraulic or pneumatic,— stored energy due to gravity, compressed springs,— external influences from the wind.\r\nIt does not specify performance levels or safety integrity levels for safety-related parts of control systems. While available means to prevent unexpected start-up are identified, ISO 14118 does not specify the means for the prevention of unexpected machine start-up for specific machines.\r\nThe text of ISO 14118:2017 has been approved in Europe as EN ISO 14118:2018 without any changes."
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14118:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14118:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14118'

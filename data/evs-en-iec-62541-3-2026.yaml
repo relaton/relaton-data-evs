@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6254132026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Address space model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 3: Address space model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-3-2026
+docidentifier:
+- content: EVS-EN IEC 62541-3:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62541-3: 2025 describes the OPC Unified Architecture (OPC UA) AddressSpace
+    and its Objects. This specification is the OPC UA meta model on which OPC UA information
+    models are based. This fourth edition cancels and replaces the third edition published
+    in 2020. This edition constitutes a technical revision.This edition includes the
+    following significant technical changes with respect to the previous edition:a)
+    addition of the concept and modelling elements for Interfaces and AddIns;b) addition
+    of Currency;c) addition of Method Meta Data to define additional attributes for
+    Method Arguments;d) addition of ApplyRestrictionToBrowse bit to AccessRestrictionType;e)
+    addition of a Non-Volatile Storage bit to AccessLevelExType;f) addition of a Constant
+    bit and ConfigurationConstant bit to AccessLevelExType;g) the View NodeClass has
+    been changed to define the EventNotifier as an EventNotifierType in the same way
+    the Object NodeClass defines it;h) correctition of HasNotifier, HasEventSource,
+    and Organizes, to include ObjectType as valid source node;i) NamingRules have
+    become deprecated;j) addition of AssociatedWith ReferenceType.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-3:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-3:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '3'

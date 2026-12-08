@@ -1,0 +1,90 @@
+---
+id: EVSENISOIEC277012021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-intro
+- language: en
+  script: Latn
+  content: Extension to ISO/IEC 27001 and ISO/IEC 27002 for privacy information management
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and guidelines (ISO/IEC 27701:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Security techniques - Extension to ISO/IEC 27001 and ISO/IEC 27002 for
+    privacy information management - Requirements and guidelines (ISO/IEC 27701:2019)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27701-2021
+docidentifier:
+- content: EVS-EN ISO/IEC 27701:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements and provides guidance for establishing,
+    implementing, maintaining and continually improving a Privacy Information Management
+    System (PIMS) in the form of an extension to ISO/IEC 27001 and ISO/IEC 27002 for
+    privacy management within the context of the organization.This document specifies
+    PIMS-related requirements and provides guidance for PII controllers and PII processors
+    holding responsibility and accountability for PII processing.This document is
+    applicable to all types and sizes of organizations, including public and private
+    companies, government entities and not-for-profit organizations, which are PII
+    controllers and/or PII processors processing PII within an ISMS.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27701:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27701:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27701'

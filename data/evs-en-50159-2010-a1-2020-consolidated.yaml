@@ -1,0 +1,115 @@
+---
+id: EVSEN501592010A12020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication, signalling and processing systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety-related communication in transmission systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Communication, signalling and processing systems
+    - Safety-related communication in transmission systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50159-2010-a1-2020-consolidated
+docidentifier:
+- content: EVS-EN 50159:2010+A1:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is applicable to safety-related electronic systems
+    using for digital communicationpurposes a transmission system which was not necessarily
+    designed for safety-related applications andwhich is– under the control of the
+    designer and fixed during the lifetime, or– partly unknown or not fixed, however
+    unauthorised access can be excluded, or– not under the control of the designer,
+    and also unauthorised access has to be considered.Both safety-related equipment
+    and non safety-related equipment can be connected to the transmissionsystem.This
+    standard gives the basic requirements needed to achieve safety-related communication
+    betweensafety-related equipment connected to the transmission system.This European
+    Standard is applicable to the safety requirement specification of the safety-relatedequipment
+    connected to the transmission system, in order to obtain the allocated safety
+    integrityrequirements.Safety requirements are generally implemented in the safety-related
+    equipment, designed according toEN 50129. In certain cases these requirements
+    may be implemented in other equipment of thetransmission system, as long as there
+    is control by safety measures to meet the allocated safety integrityrequirements.The
+    safety requirement specification is a precondition of the safety case of a safety-related
+    electronicsystem for which the required evidence is defined in EN 50129. Evidence
+    of safety management andquality management has to be taken from EN 50129. The
+    communication-related requirements forevidence of functional and technical safety
+    are the subject of this standard.This European Standard is not applicable to existing
+    systems, which had already been accepted prior tothe release of this standard.This
+    European Standard does not specify– the transmission system,– equipment connected
+    to the transmission system,– solutions (e.g. for interoperability),– which kind
+    of data are safety-related and which are not.A safety-related equipment connected
+    through an open transmission system can be subjected to manydifferent IT security
+    threats, against which an overall program has to be defined, encompassingmanagement,
+    technical and operational aspects.In this European Standard however, as far as
+    IT security is concerned, only intentional attacks by meansof messages to safety-related
+    applications are considered.This European Standard does not cover general IT security
+    issues and in particular it does not cover ITsecurity issues concerning– ensuring
+    confidentiality of safety-related information,– preventing overloading of the
+    transmission system.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50159:2010/A1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50159'

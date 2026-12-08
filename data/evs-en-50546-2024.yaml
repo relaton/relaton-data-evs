@@ -1,0 +1,104 @@
+---
+id: EVSEN505462024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling Stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Three-phase shore (external) supply system for rail vehicles and its connectors
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling Stock - Three-phase shore (external) supply
+    system for rail vehicles and its connectors
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50546-2024
+docidentifier:
+- content: EVS-EN 50546:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The shore supply system is used while the rolling stock is standing still
+    within depots and sidings location for providing power to the AC auxiliary loads
+    (which can include battery charging) when the primary power supply (contact line)
+    is not available or used.This document:-  specifies requirements to the shore
+    supply and to the rolling stock for safe operation on shore supply operation;-  specifies
+    the requirements to ensure compatibility of class C0 and C1 train types as given
+    in CLC/TS 50534:2010 systems and three-phase shore power supply systems; -  provides
+    a complete system design for 63/125 A shore supplies including the interfaces
+    (power and control loop) between shore supply and rolling stock;-  specifies the
+    requirements with regards to interoperability with AC and DC fed traction systems
+    in order to prevent undesired stray currents and adverse interaction with signalling
+    systems when operating on shore supply;-  defines the electrical characteristics
+    of the 63/125 A shore power supply;-  defines the 63/125 A connectors and its
+    intermateability to provide interoperability for rolling stock that is to run
+    across borders;-  defines the 600 A connector and its intermateability;-  can
+    be used for other type of rail vehicles and purposes, if agreed by the manufacturer
+    and customer-  does not apply to shore supplies to move the rolling stock;-  does
+    not describe the 600 A shore supply system.NOTE 1  The 600 A connector is the
+    existing UK standard three-phase shore supply connector which has a long service
+    history.NOTE 2  The connectors are dimensioned using standard rolling stock cables
+    as set out in EN 50264-3-1:2008.NOTE 3  Examples of other usage and rail vehicles
+    are: e.g. light rail vehicles, class A train types, traction battery charging
+    etcetera.'
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50546:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50546'

@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6182012019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for aeronautical ground lighting at aerodromes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fundamental principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations for aeronautical ground lighting at aerodromes
+    - Part 1: Fundamental principles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61820-1-2019
+docidentifier:
+- content: EVS-EN IEC 61820-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61820 covers principles of design and installation requirements
+    for AGL systems including control, monitoring and transformation of energy, the
+    cables and any electrical component utilized to produce the light intended to
+    be used as a visual aid for air and ground navigation.This document defines in
+    general the fundamental principles to provide safe, reliable and efficient operation
+    of AGL systems independent of the particular system design. Where certain aspects
+    of design are specific to a particular type of system (e.g. series-circuit), these
+    are supplemented in the applicable part.NOTE Local / national regulations can
+    be different from the provisions of this document.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61820-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61820-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61820'
+    partnumber: '1'

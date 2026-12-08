@@ -1,0 +1,94 @@
+---
+id: EVSENIEC6327812024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Asset Administration Shell for industrial applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Asset Administration Shell structure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Asset Administration Shell for industrial applications - Part 1: Asset
+    Administration Shell structure'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63278-1-2024
+docidentifier:
+- content: EVS-EN IEC 63278-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the structure of a standardized digital representation
+    of an asset, called Asset Administration Shell. The Asset Administration Shell
+    gives uniform access to information and services.The purpose of the Asset Administration
+    Shell is to enable two or more software applications to exchange information and
+    to mutually use the information that has been exchanged in a trusted and secure
+    way.This document focusses on Asset Administration Shells representing assets
+    of manufacturing enterprises including products produced by those enterprises
+    and the full hierarchy of industrial equipment. It defines the related structures,
+    information, and services.The Asset Administration Shell applies to:- any type
+    of industrial process (discrete manufacturing, continuous process, batch process,
+    hybrid production);- any industrial sector applying industrial-process measurement,
+    control and automation;- the entire life cycle of assets from idea to end of life
+    treatment;- assets which are physical, digital, or intangible entities.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63278-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63278-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 71.100.20
+    text: Gases for industrial application
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63278'
+    partnumber: '1'

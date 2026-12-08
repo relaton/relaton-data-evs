@@ -1,0 +1,114 @@
+---
+id: EVSEN61850742010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-4: Basiccommunication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Compatible logical node classes and data object classes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-4: Basiccommunication structure - Compatible logical node classes and data object
+    classes'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-7-4-2010
+docidentifier:
+- content: EVS-EN 61850-7-4:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61850 specifies the information model of devices and
+    functions generally related to common use regarding applications in systems for
+    power utility automation. It also contains the information model of devices and
+    function-related applications in substations. In particular, it specifies the
+    compatible logical node names and data object names for communication between
+    intelligent electronic devices (IED). This includes the relationship between logical
+    nodes and data objects. The logical node names and data object names defined in
+    this document are part of the class model introduced in IEC 61850-7-1 and defined
+    in IEC 61850-7-2. The names defined in this document are used to build the hierarchical
+    object references applied for communicating with IEDs in systems for power utility
+    automation and, especially, with IEDs in substations and on distribution feeders.
+    The naming conventions of IEC 61850-7-2 are applied in this part. To avoid private,
+    incompatible extensions, this part specifies normative naming rules for multiple
+    instances and private, compatible extensions of logical node (LN) classes and
+    data object names. Any definition is based on IEC 61850 or on referenced well
+    identified public documents. This part does not provide tutorial material. It
+    is recommended to read parts IEC 61850-5 and IEC 61850-7-1 first, in conjunction
+    with IEC 61850-7-3, and IEC 61850-7-2.  This standard is applicable to describe
+    device models and functions of substation and feeder equipment. The concepts defined
+    in this standard are also applied to describe device models and functions for:
+    - substation-to-substation information exchange, - substation-to-control centre
+    information exchange, - power plant-to-control centre information exchange, -
+    information exchange for distributed generation, - information exchange for distributed
+    automation, or - information exchange for metering. Figure 1 provides a general
+    overview of this standard. The groups of logical nodes defined in this standard
+    are shown in Figure 1, ordered according to some semantic meaning, for instance
+    different control levels such as plant level, unit level, etc. For convenience,
+    the logical nodes are defined below in alphabetical order.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-7-4:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-4:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: 7-4

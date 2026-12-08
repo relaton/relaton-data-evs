@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6254162020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Mappings'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 6: Mappings'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-6-2020
+docidentifier:
+- content: EVS-EN IEC 62541-6:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-6:2020 specifies the OPC Unified Architecture (OPC UA) mapping
+    between the security model described in IEC TR 62541-2, the abstract service definitions
+    specified in IEC 62541-4, the data structures defined in IEC 62541-5 and the physical
+    network protocols that can be used to implement the OPC UA specification. This
+    third edition cancels and replaces the second edition published in 2015. This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:a) Encodings:•
+    added JSON encoding for PubSub (non-reversible);• added JSON encoding for Client/Server
+    (reversible);• added support for optional fields in structures;• added support
+    for Unions.b) Transport mappings:• added WebSocket secure connection – WSS;• added
+    support for reverse connectivity;• added support for session-less service invocation
+    in HTTPS.c) Deprecated Transport (missing support on most platforms):• SOAP/HTTP
+    with WS-SecureConversation (all encodings).d) Added mapping for JSON Web Token.e)
+    Added support for Unions to NodeSet Schema.f) Added batch operations to add/delete
+    nodes to/from NodeSet Schema.g) Added support for multi-dimensional arrays outside
+    of Variants.h) Added binary representation for Decimal data types.i) Added mapping
+    for an OAuth2 Authorization Framework.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-6:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-6:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '6'

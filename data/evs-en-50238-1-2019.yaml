@@ -1,0 +1,103 @@
+---
+id: EVSEN5023812019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compatibility between rolling stock and train detection systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Compatibility between rolling stock and train detection
+    systems - Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50238-1-2019
+docidentifier:
+- content: EVS-EN 50238-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard describes a process to demonstrate compatibility
+    between Rolling Stock (RST) and Train Detection Systems (TDS) for specific routes.
+    It references the methods of measurement of interference currents and magnetic
+    fields, the methods of measurement of the susceptibility of train detection systems
+    and the characterization of traction power supplies. The process described in
+    this standard is equally applicable to mainline, lightrail and metro type railways.The
+    basic parameters of compatibility for mainline railways are covered by the ERA
+    Interface document (ERA/ERTMS/033281).It should be noted that the demonstration
+    of compatibility between the rolling stock and infrastructure with respect to
+    physical dimensions is not detailed in this standard.Under the Interoperability
+    Directive, two stages of compatibility are defined. The first stage is for authorization
+    for putting into service against generic limits, and the second stage - for putting
+    into use, when specific limits for compatibility with TDS are addressed which
+    are outside the general limits or non interoperable TDS are installed on the line
+    over which the RST will run.Compatibility requirements for non-mainline or isolated
+    light rail/metro type lines are addressed in one stage of authorization.This European
+    Standard is not generally applicable to those combinations of rolling stock, traction
+    power supply and train detection system which were accepted as compatible prior
+    to the issue of this European Standard. However, as far as is reasonably practicable,
+    this European Standard may be applied to modifications of rolling stock, traction
+    power supply or train detection systems which may affect compatibility.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50238-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50238'
+    partnumber: '1'

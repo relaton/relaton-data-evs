@@ -1,0 +1,98 @@
+---
+id: EVSEN6087051042006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-104: Transmission protocols'
+  type: title-main
+- language: en
+  script: Latn
+  content: Network access for IEC 60870-5-101 using standard transport profiles
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Telecontrol equipment and systems - Part 5-104: Transmission protocols
+    - Network access for IEC 60870-5-101 using standard transport profiles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60870-5-104-2006
+docidentifier:
+- content: EVS-EN 60870-5-104:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60870 applies to telecontrol equipment and systems with
+    coded bit serial data transmission for monitoring and controlling geographically
+    widespread processes. It defines a telecontrol companion standard that enables
+    interoperability among compatible telecontrol equipment. The defined telecontrol
+    companion standard utilizes standards of the IEC 60870-5 series. The specifications
+    of this part present a combination of the application layer of IEC 60870-5-101
+    and the transport functions provided by a TCP/IP (Transmission Control Protocol/Internet
+    Protocol). Within TCP/IP, various network types can be utilized, including X.25,
+    FR (Frame Relay), ATM (Asynchronous Transfer Mode) and ISDN (Integrated Service
+    Data Network). Using the same definitions, alternative ASDUs (Application Service
+    Data Unit) as specified in other IEC 60870-5 companion standards (for example,
+    IEC 60870-5-102) may be combined with TCP/IP, but this is not described further
+    in this part.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60870-5-104:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5-104:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60870'
+    partnumber: 5-104

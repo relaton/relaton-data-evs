@@ -1,0 +1,97 @@
+---
+id: EVSENISO172872011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ergonomic aspects of transport information and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure for assessing suitability for use while driving (ISO 17287:2003)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles - Ergonomic aspects of transport information and control
+    systems - Procedure for assessing suitability for use while driving (ISO 17287:2003)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-17287-2011
+docidentifier:
+- content: EVS-EN ISO 17287:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a procedure for assessing whether
+    specific TICS (transport information and control systems), or a combination of
+    TICS with other in-vehicle systems, are suitable for use by drivers while driving.
+    It addresses user-oriented TICS description and context of use, TICS task description
+    and analysis, the assessment process, and documentation. The TICS description
+    and context of use includes consideration of improper use, reasonably foreseeable
+    misuse and TICS failure. The TICS description, analysis and assessment include
+    a process for identifying and addressing suitability issues. This International
+    Standard does not recommend specific variables for assessing suitability nor does
+    it define criteria for establishing the suitability of use of a TICS table while
+    driving.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17287:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17287:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17287'

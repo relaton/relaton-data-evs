@@ -1,0 +1,87 @@
+---
+id: EVSEN60904102010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Methods of linearity measurement'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 10: Methods of linearity measurement'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60904-10-2010
+docidentifier:
+- content: EVS-EN 60904-10:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60904 describes procedures used to determine the degree
+    of linearity of any photovoltaic device parameter with respect to a test parameter.
+    It is primarily intended for use by calibration laboratories, module manufacturers
+    and system designers.  Photovoltaic (PV) module and system performance evaluations,
+    and performance translations from one set of temperature and irradiance conditions
+    to another frequently rely on the use of linear equations (see IEC 60891 and IEC
+    61829). This standard lays down the linearity requirements and test methods to
+    ensure that these linear equations will give satisfactory results. Indirectly,
+    these requirements dictate the range of the temperature and irradiance variables
+    over which the equations can be used.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-10:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-10:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: '10'

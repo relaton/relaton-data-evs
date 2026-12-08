@@ -1,0 +1,97 @@
+---
+id: EVSENIEC61300342023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-4: Examinations and measurements -- Attenuation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-4: Examinations and measurements -- Attenuation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61300-3-4-2023
+docidentifier:
+- content: EVS-EN IEC 61300-3-4:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61300-3-4: 2022 describes the various methods available to measure
+    the attenuation of optical components. It is not, however, applicable to random
+    mate attenuation measurements as described in IEC 61300-3-34 and IEC 61300-3-45
+    nor for attenuation measurements of dense wavelength division multiplexing (DWDM)
+    devices as described in IEC 61300-3-29. This fourth edition cancels and replaces
+    the third edition published in 2012. This edition constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:a) addition of Clause 3 containing terms, definitions
+    and abbreviated terms;b) addition of a new LSPM measurement method, insertion
+    method (D);c) addition of Annex A describing attenuation measurement of multicore
+    fibre;d) changed reference test method to insertion C and alternative test method
+    to substitution or insertion D for power meter and type 4 DUT.'
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-4:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61300-3-4:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: '3'

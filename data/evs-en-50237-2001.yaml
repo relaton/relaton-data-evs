@@ -1,0 +1,75 @@
+---
+id: EVSEN502372001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gloves and mitts with mechanical protection for electrical purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Gloves and mitts with mechanical protection for electrical purposes
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50237-2001
+docidentifier:
+- content: EVS-EN 50237:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard is applicable to insulating gloves and mitts made of plastic
+    or elastomer for use without over-gloves for mechanical protection. Unless otherwise
+    stated the use of the term "glove" includes both gloves and mitts. The gloves
+    are intended to be used for working live or close to live parts at a nominal voltages
+    up to 7 500 V A.c. (or 11 250 V d.c.). For other voltages detailed information
+    is not yet available.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50237:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 13.340.10
+    text: Protective clothing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50237'

@@ -1,0 +1,106 @@
+---
+id: EVSENIEC61557162024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 16: Equipment for testing the effectiveness of the protective measures
+    of electrical equipment and/or medical electrical equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC - Equipment for testing, measuring or monitoring of protective
+    measures - Part 16: Equipment for testing the effectiveness of the protective
+    measures of electrical equipment and/or medical electrical equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61557-16-2024
+docidentifier:
+- content: EVS-EN IEC 61557-16:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61557-16:2023 specifies the requirements applicable to the performance
+    for test and measurement equipment in order to determine the effectiveness of
+    the protective measures for electrical equipment and/or medical electrical equipment
+    described in IEC 62353.This International Standard is to be used in conjunction
+    with IEC 61557-1:2019.IEC 61557-16:2023 cancels and replaces the first edition
+    published in 2014. This edition constitutes a technical revision.This edition
+    includes the following significant technical changes with respect to the previous
+    edition:a) splitting of uncertainty requirements for medical and non-medical electrical
+    equipment in 4.2.1;b) addition of a definition of ranges with defined uncertainty
+    in 4.2.1 to 4.2.7;c) addition of an optional measuring device (MD) for non-medical
+    devices in 4.2.1;d) addition of a limitation of the maximum intrinsic uncertainty
+    for medical applications at leakage current in 4.2.1;e) change of 4.2.3 from test
+    sockets to sockets for service purposes;f) addition of a warning in the operating
+    instructions;g) integration of former 6.3 into 6.2;h) update of Table 1;i) alignment
+    of the structure with that of the whole IEC 61557 series.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-16:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-16:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61557'
+    partnumber: '16'

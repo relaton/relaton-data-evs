@@ -1,0 +1,101 @@
+---
+id: EVSENISO1425352016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inspection by measurement of workpieces and measuring equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Uncertainty in verification testing of indicating measuring instruments
+    (ISO 14253-5:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Inspection by measurement of
+    workpieces and measuring equipment - Part 5: Uncertainty in verification testing
+    of indicating measuring instruments (ISO 14253-5:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14253-5-2016
+docidentifier:
+- content: EVS-EN ISO 14253-5:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 14253 specifies concepts and terms for evaluating the
+    uncertainties of the test values derived according to a test protocol agreed upon
+    by the parties and relative to instrument indication(s), obtained in verification
+    testing of GPS indicating measuring instruments. NOTE The uncertainty of the test
+    values, referred to as test value uncertainty, is not to be confused with the
+    measurement uncertainty associated with using that indicating measuring instrument
+    to measure workpieces. The former only is covered in this part of ISO 14253; for
+    guidance on the latter see the ISO/IEC Guide 98-3 (GUM) and ISO 14253-2. When
+    a test of an indicating measuring instrument comprises several test values, some
+    relative to the instrument indication and some to other metrological characteristics,
+    this part of ISO 14253 is concerned with the uncertainty of the former only. This
+    part of ISO 14253 does not provide guidelines to ensure the adequacy of a test
+    protocol; rather, once a test protocol is given, it describes how to evaluate
+    the consequent test value uncertainty.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14253-5:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14253-5:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14253'
+    partnumber: '5'

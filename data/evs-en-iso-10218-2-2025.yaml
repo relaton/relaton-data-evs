@@ -1,0 +1,86 @@
+---
+id: EVSENISO1021822025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Robotics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Industrial robot applications and robot cells (ISO 10218-2:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Robotics - Safety requirements - Part 2: Industrial robot applications
+    and robot cells (ISO 10218-2:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10218-2-2025
+docidentifier:
+- content: EVS-EN ISO 10218-2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 10218-2 specifies requirements for the integration of industrial robot applications and industrial robot cells. The following are addressed:\r\n— the design, integration, commissioning, operation, maintenance, decommissioning and disposal, — integration of machines and components, — information for use for the design, integration, commissioning, operation, maintenance, decommissioning and disposal.\r\nIt does not apply to the following uses and applications of industrial robots:\r\n— underwater, law enforcement, military (defence), airborne and space, including outer space uses,— medical, healthcare of a person, prosthetics and other aids for the physically impaired, service robots, consumer products, lifting or transporting people, multi-purpose lifting devices or machinery.\r\nISO 10218-2 deals with the significant hazards, hazardous situations or hazardous events when used as intended and under specified conditions of misuse which are reasonably foreseeable by the integrator.\r\nISO 10218-2:2025 text has been approved in Europe as EN ISO 10218-2:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10218-2:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10218-2:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10218'
+    partnumber: '2'

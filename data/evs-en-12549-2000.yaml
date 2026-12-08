@@ -1,0 +1,80 @@
+---
+id: EVSEN125492000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Noise test code for fastener driving tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Engineering method
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Noise test code for fastener driving tools - Engineering method
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12549-2000
+docidentifier:
+- content: EVS-EN 12549:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to fastener driving tools. The noise created by fastener
+    driving tools directly affecting the surrounding environment (noise emission)
+    shall be calculated in a uniform procedure enabling comparison of the final results.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12549:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 25.140.99
+    text: Other hand-held tools
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12549'

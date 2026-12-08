@@ -1,0 +1,93 @@
+---
+id: EVSEN61169502015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 50: Sectional specification for RF coaxial connectors with inner
+    diameter of outer conductors 4,11 mm with quick lock system -- Characteristic
+    impedance 50 Ohm (type QMA)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 50: Sectional specification for RF coaxial
+    connectors with inner diameter of outer conductors 4,11 mm with quick lock system
+    -- Characteristic impedance 50 Ohm (type QMA)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-50-2015
+docidentifier:
+- content: EVS-EN 61169-50:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61169-50:2014, which is a sectional specification (SS), provides information
+    and rules for the preparation of detail specifications (DS) for type QMA R.F.
+    coaxial connectors with quick lock. The connectors are normally used with 50 Ohms
+    corrugated cable and flexible cables for middle power applications in an operating
+    range up to 6 GHz. It describes the interface dimensions for general purpose connectors
+    with gauging information and the mandatory tests selected from IEC 61169-1, applicable
+    to all detail specifications relative to type QMA connectors. This specification
+    indicates the recommended performance characteristics to be considered when writing
+    a DS and covers all tests schedules and inspection requirements.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-50:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-50:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '50'

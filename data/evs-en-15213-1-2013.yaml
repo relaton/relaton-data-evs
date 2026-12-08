@@ -1,0 +1,104 @@
+---
+id: EVSEN1521312013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Reference architecture and terminology'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - After-theft systems for the recovery of
+    stolen vehicles - Part 1: Reference architecture and terminology'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15213-1-2013
+docidentifier:
+- content: EVS-EN 15213-1:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'For many years, consumers, law enforcement agencies and insurers have
+    been confronted with an ever-increasing number of vehicle thefts, both genuine
+    thefts and insurance frauds, as well as the growing problem of increasing violence
+    and threats against vehicle drivers. Manufacturers have and will continue to introduce
+    after-theft systems that will enable the police to recover stolen vehicles. Different
+    techniques are being used for that purpose. This document refers to them by the
+    generic name of After Theft Systems for Vehicle Recovery (ATSVR). Standards for
+    Automatic Vehicle Identification (AVI) and Automatic Equipment Identification
+    (AEI) are being developed by CEN/TC 278/WG 12 in parallel with EN ISO 14814. This
+    ATSVR standard does not prejudice that work and does not seek to establish parameters
+    for future AVI/AEI standards. DSRC and AVI standards are seen as basic technology
+    blocks for types of short-range ATSVR systems. Certain specialised terms and definitions
+    have been used in writing the ATSVR standards. This preliminary document aims
+    to provide the preliminary framework of ATSVR concepts and definitions for the
+    purpose of following ones. It will therefore: - define the concepts and global
+    architecture models for ATSVR and the appropriate terminology; - identify the
+    various elements that may comprise an ATSVR. The events and associated information
+    that are relevant to the situation prior to the registration of the theft are
+    relevant to the total process, but may be subject to the laws of individual countries.
+    Such events and associated information may be described in the standards to give
+    clarity to the technical processes identified, which obviously does not presume
+    on the prevailing legal conditions.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15213'
+    partnumber: '1'

@@ -1,0 +1,100 @@
+---
+id: EVSENISO1425312014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inspection by measurement of workpieces and measuring equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Decision rules for proving conformity or nonconformity with specification
+    (ISO 14253-1:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Inspection by measurement of
+    workpieces and measuring equipment - Part 1: Decision rules for proving conformity
+    or nonconformity with specification (ISO 14253-1:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14253-1-2014
+docidentifier:
+- content: EVS-EN ISO 14253-1:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of ISO 14253 establishes the rules for determining the conformity
+    or nonconformity with a given tolerance for a characteristic of a workpiece (or
+    a population of workpieces) or limits of maximum permissible errors for a metrological
+    characteristic of a measuring equipment, taking into account the measurement uncertainty.
+    These rules are different for tolerances to individual workpieces and tolerances
+    to workpiece populations. It also gives rules on how to deal with cases where
+    a clear decision (conformity or nonconformity with specification) cannot be taken,
+    i.e. when the measurement result falls within the uncertainty range (see 3.23)
+    that exists around the specification limits. This part of ISO 14253 applies to
+    specifications defined in general GPS standards (see ISO/TR 14638), i.e. standards
+    prepared by ISO/TC 213, including: — workpiece/population of workpieces specifications
+    (usually given as an upper tolerance limit or a lower tolerance limit or both),
+    and; — measuring equipment specifications (usually given as maximum permissible
+    errors). This part of ISO 14253 only applies for characteristics expressed as
+    numerical quantity values. This part of ISO 14253 does not apply to inspection
+    using limit gauges. Inspection with limit gauges is covered by ISO 1938-1.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14253-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14253-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14253'
+    partnumber: '1'

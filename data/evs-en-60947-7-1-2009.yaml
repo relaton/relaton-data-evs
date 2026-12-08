@@ -1,0 +1,90 @@
+---
+id: EVSEN60947712009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Ancillary equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Terminal blocks for copper conductors
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 7-1: Ancillary equipment
+    - Terminal blocks for copper conductors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-7-1-2009
+docidentifier:
+- content: EVS-EN 60947-7-1:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60947 specifies requirements for terminal blocks with
+    screw-type or screw-less-type clamping units primarily intended for industrial
+    or similar use and to be fixed to a support to provide electrical and mechanical
+    connection between copper conductors. lt applies to terminal blocks intended to
+    connect round copper conductors, with or without special preparation, having a
+    cross-section between 0,2 mm2 and 300 mm2 (AWG 24/600 kcmil), intended to be used
+    in circuits of a rated voltage not exceeding 1 000 V a.c. up to 1 000 Hz or 1
+    500 V d.c.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-7-1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-7-1:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: 7-1

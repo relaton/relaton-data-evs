@@ -1,0 +1,94 @@
+---
+id: EVSEN61300372012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-7: Examinations and measurements -- avelength dependence of attenuation
+    and return loss of single mode components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-7: Examinations and measurements -- avelength
+    dependence of attenuation and return loss of single mode components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-7-2012
+docidentifier:
+- content: EVS-EN 61300-3-7:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61300-3 describes the various methods available to measure
+    the wavelength dependence of attenuation A(λ) and return loss RL(λ ), of single-mode
+    passive  optical components (POC) used in fibre-optic (FO) telecommunications.
+    It is not, however, applicable to dense wavelength division multiplexing (DWDM)
+    devices. Measurement methods of wavelength dependence of attenuation of DWDM devices
+    are described in IEC 61300-3-29. Definition of WDM device types is given in IEC
+    62074-1. Three measurement cases are herein considered: - Measurement of A(λ )
+    only; - Measurement of RL(λ ) oonly; - Measurement of A(λ ) and RL(λ ) at the
+    same time. These measurements may be performed in one direction (unidirectional)
+    or bi-directionally.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-7:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-7:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-7

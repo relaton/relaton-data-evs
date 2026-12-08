@@ -1,0 +1,82 @@
+---
+id: EVSEN1375782023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Adaptation layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 8: Adaptation layer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13757-8-2023
+docidentifier:
+- content: EVS-EN 13757-8:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes the functionalities and specifies the requirements
+    of an adaptation layer to be applied when transporting M-Bus upper layers using
+    a wireless communication protocol other than wireless M-Bus. These alternative
+    radio technologies developed outside CEN/TC 294 can be based on Internet Protocol
+    or not and operate either in licensed or unlicensed frequency bands.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-8:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13757'
+    partnumber: '8'

@@ -1,0 +1,85 @@
+---
+id: EVSEN6090932004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short-circuit currents in three-phase a.c. systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Currents during two separate simultaneous line-to-earth short
+    circuits and partial short-circuit currents flowing through earth'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Short-circuit currents in three-phase a.c. systems - Part 3: Currents
+    during two separate simultaneous line-to-earth short circuits and partial short-circuit
+    currents flowing through earth'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60909-3-2004
+docidentifier:
+- content: EVS-EN 60909-3:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies procedures for calculation of the prospective short-circuit currents
+    with an unbalanced short circuit in high-voltage three-phase AC systems operating
+    at nominal frequency 50 Hz or 60 Hz, i.e.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60909-3:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60909-3:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60909'
+    partnumber: '3'

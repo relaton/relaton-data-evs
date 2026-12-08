@@ -1,0 +1,92 @@
+---
+id: EVSEN62343412016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dynamic modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1: Software and hardware interface'
+  type: title-main
+- language: en
+  script: Latn
+  content: 1 x 9 wavelength selective switch
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Dynamic modules - Part 4-1: Software and hardware interface - 1 x 9 wavelength
+    selective switch'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62343-4-1-2016
+docidentifier:
+- content: EVS-EN 62343-4-1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62343-4-1:2016(E) describes and provides specifications for a software
+    and hardware interface for the 1 x 9 wavelength selective switch. These switches
+    can be controlled by resident firmware with this interface. This standard addresses
+    the configuration and function to control a WSS. This interface is intended to
+    enable a user or host to retrieve the switch status and/or adjust relevant switch
+    and attenuation settings.Keywords: wavelength selective switch (WSS), reconfigurable
+    optical add drop multiplexer (ROADM), dense wavelength division multiplexing (DWDM)'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62343-4-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62343-4-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62343'
+    partnumber: 4-1

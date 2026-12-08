@@ -1,0 +1,106 @@
+---
+id: EVSENIEC6101020332021A112021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: "Part 2-033:\r\nParticular requirements for hand-held multimeters for domestic and  professional use, capable of  measuring mains voltage (IEC 61010-2-033:2019)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Safety requirements for electrical equipment for measurement, control, and laboratory use - Part 2-033:\r\nParticular requirements for hand-held multimeters for domestic and  professional use, capable of  measuring mains voltage (IEC 61010-2-033:2019)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61010-2-033-2021-a11-2021-consolidated
+docidentifier:
+- content: EVS-EN IEC 61010-2-033:2021+A11:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This clause of Part 1 is applicable except as follows:1.1.1 Equipment included
+    in scopeReplace the existing text with the following:This part of IEC 61010 specifies
+    safety requirements for hand-held multimeters for domestic and professional use,
+    capable of measuring MAINS.Hand-held multimeters are multi-range multifunction
+    measuring instruments intended to measure voltage and other electrical quantities
+    such as resistance or current. Their primarypurpose is to measure voltage on a
+    live MAINS. They are suitable to be supported by one hand during NORMAL USE.1.1.2
+    Equipment excluded from scopeAdd the following new item to the list and the following
+    paragraph:aa) IEC 61557-1 to IEC 61557-12, Electrical safety in low voltage distribution
+    systems up to1 000 V a.c. and 1 500 V d.c. – Equipment for testing, measuring
+    or monitoring of protective measuresHAND-HELD EQUIPMENT such as oscilloscopes,
+    wattmeters, process control multimeters not RATED for measuring voltage on a live
+    MAINS, clamp multimeters and communications test sets are not within the scope
+    of this document.1.2.1 Aspects included in scopeAdd the following two new paragraphs
+    at the end of the subclause:Requirements for protection against HAZARDS resulting
+    from NORMAL USE and REASONABLY FORESEEABLE MISUSE of measuring circuits are given
+    in Clause 101.Requirements for reliance on the displayed value are given in Clause
+    102.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-2-033:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61010-2-033:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61010-2-033:2021/A11:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61010'
+    partnumber: '2'

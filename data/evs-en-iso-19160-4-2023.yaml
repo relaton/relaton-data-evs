@@ -1,0 +1,107 @@
+---
+id: EVSENISO1916042023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Addressing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: International postal address components and template language
+    (ISO 19160-4:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Addressing - Part 4: International postal address components and template
+    language (ISO 19160-4:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19160-4-2023
+docidentifier:
+- content: EVS-EN ISO 19160-4:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines key terms for postal addressing, postal address components
+    and constraints on their use.Specifically, this document specifies postal address
+    components organized into three hierarchical levels:—    elements, such as organization
+    name or postcode, which have well-defined conceptual meaning and are not themselves
+    made up of subordinate components, though they can be sub-divided for technical
+    purposes;—    constructs, such as organization identification, which group elements
+    into units form a logical portion of a postal address;—    segments, such as addressee
+    specification, which group related postal address constructs and/or postal address
+    elements into units with a specific defined function.This document also specifies
+    a mechanism for the creation of sub-elements, which correspond to either sub-divisions
+    of element content, such as door type or door indicator or to multiple occurrences
+    and locations of elements in an address, such as levels of administrative regions.This
+    document does not specify the length of any component nor the value range of any
+    component.Moreover, this document specifies the codes to identify elements and
+    sub-elements.Further, this document specifies postal address rendering rules.
+    This includes:—    identification and ordering of output lines in a rendered address;—   
+    conditions for the selection of candidate lines;—    the order and concatenation
+    of postal address components;—    required and optional components;—    parameters
+    to contextualize an address for rendering;—    the formatting of the components,
+    subject to constraints on the space available for that task. Postal address rendering
+    rules are represented in this document as a postal address template.Finally, this
+    document specifies language suitable for computer processing to formally express
+    postal address templates.This document does not cover the topic of data protection.
+    Users of the document are nevertheless reminded that the storage and exchange
+    of personal data are subject to legislation in many countries.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19160-4:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19160-4:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19160'
+    partnumber: '4'

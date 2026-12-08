@@ -1,0 +1,83 @@
+---
+id: EVSEN6060112006A22021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements for basic safety and essential performance
+    (IEC 60601-1:2005/A2:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1: General requirements for basic
+    safety and essential performance (IEC 60601-1:2005/A2:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-2006-a2-2021
+docidentifier:
+- content: EVS-EN 60601-1:2006/A2:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 60601-1 applies to the basic safety and essential performance of medical electrical equipment and medical electrical systems. The main text and the consolidated version which consists of the main text and the amendment can be found in the standard’s history. EN 60601-1:2006/A2:2021 modifies the European standard EN 60601-1:2006.\r\nSince the publication of EN 60601-1:2006/A11:2011, the IEC Subcommittee has been collecting issues from a variety of sources including comments from national committees and questions submitted. Those issues selected for inclusion on the final \"short list\" are addressed in this amendment."
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006/A2:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1:2005/A2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: '1'

@@ -1,0 +1,93 @@
+---
+id: EVSEN609762008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Medical electron accelerators
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional performance characteristics
+  type: title-part
+- language: en
+  script: Latn
+  content: Medical electrical equipment - Medical electron accelerators - Functional
+    performance characteristics
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60976-2008
+docidentifier:
+- content: EVS-EN 60976:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to medical ELECTRON ACCELERATORS when
+    used, for therapy purposes, in human medical practice. This standard applies to
+    medical ELECTRON ACCELERATORS which deliver a RADIATION BEAM of either X-RADIATION
+    or ELECTRON RADIATION with NOMINAL ENERGIES in the range 1 MeV to 50 MeV at maximum
+    ABSORBED DOSE RATES between 0,001 Gy s–1 and 1 Gy s–1 at 1 m from the RADIATION
+    SOURCE and at NORMAL TREATMENT DISTANCES between 50 cm and 200 cm from the RADIATION
+    SOURCE.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60976:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60976:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60976'

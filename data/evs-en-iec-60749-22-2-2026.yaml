@@ -1,0 +1,112 @@
+---
+id: EVSENIEC607492222026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 22-2: Bond strength -- Wire bond shear test methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 22-2:
+    Bond strength -- Wire bond shear test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60749-22-2-2026
+docidentifier:
+- content: EVS-EN IEC 60749-22-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60749-22-2:2025 establishes a means for determining the strength of
+    a ball bond to a die or package bonding surface and can be performed on pre-encapsulation
+    or post-encapsulation devices. This measure of bond strength is extremely important
+    in determining two features:a) the integrity of the metallurgical bond which has
+    been formed, andb) the quality of ball bonds to die or package bonding surfaces.This
+    test method covers thermosonic (ball) bonds made with small diameter wire from
+    15 µm to 76 µm (0,000 6" to 0,003").This test method can only be used when the
+    bonds are large enough to allow for proper contact with the shear test chisel
+    and when there are no adjacent interfering structures that would hinder the movement
+    of the chisel. For consistent shear results the ball height will be at least 4,0
+    µm (0,000 6 ") for ball bonds, which is the current state of the art for bond
+    shear test equipment at the time of this revision.This test method can also be
+    used on ball bonds that have had their wire removed and on to which a second bond
+    wire (typically a stitch bond) is placed. This is known as "stitch on ball" and
+    "reverse bonding". See Annex A for additional information.The wire bond shear
+    test is destructive. It is appropriate for use in process development, process
+    control, or quality assurance, or both.This test method can be used on ultrasonic
+    (wedge) bonds, however its use has not been shown to be a consistent indicator
+    of bond integrity. See Annex B for information on performing shear testing on
+    wedge bonds.This test method does not include bond strength testing using wire
+    bond pull testing. Wire bond pull testing is described in IEC 60749-22-1.This
+    first edition, together with the first edition of IEC 60749-22-1, cancels and
+    replaces the first edition IEC 60749-22 published in 2002. This International
+    Standard is to be used in conjunction with IEC 60749-22-1:2025.This edition includes
+    the following significant technical changes with respect to the previous edition:a)
+    Major update, including new techniques and use of new materials (e.g. copper wire)
+    involving a complete rewrite as two separate subparts (this document and IEC 60749‑22‑1).
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-22-2:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-22-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '22'

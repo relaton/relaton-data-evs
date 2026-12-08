@@ -1,0 +1,101 @@
+---
+id: EVSHD603644432010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-43: Protection for safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against overcurrent
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 4-43: Protection for safety
+    - Protection against overcurrent'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-4-43-2010
+docidentifier:
+- content: EVS-HD 60364-4-43:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of HD 60364 provides requirements for the protection of live
+    conductors from the effects of overcurrents.This standard describes how live conductors
+    are protected by one or more devices for the automatic disconnection of the supply
+    in the event of overload (Clause 433) and short-circuit (Clause 434) except in
+    cases where the overcurrent is limited in accordance with Clause 436 or where
+    the conditions described in 433.3 (omission of devices for protection against
+    overload) or 434.3 (omission of devices for protection against short-circuit)
+    are met. Coordination of overload protection and short-circuit protection is also
+    covered (Clause 435).NOTE 1 Live conductors protected against overload in accordance
+    with Clause 433 are considered to be protected also against faults likely to cause
+    overcurrents of a magnitude similar to overload currents.NOTE 2 The requirements
+    of this standard do not take account of external influences. NOTE 3 Protection
+    of conductors according to this standard does not necessarily protect the equipment
+    connected to the conductors.NOTE 4 Flexible cables connecting equipment by plugs
+    and socket-outlet to fixed installations are not part of the scope of this standard  and
+    for this reason are not necessarily protected against overcurrent.NOTE 5 Disconnection
+    does not mean isolation in this standard.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-43:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-43:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 4-43

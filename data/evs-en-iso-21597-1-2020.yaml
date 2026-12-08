@@ -1,0 +1,102 @@
+---
+id: EVSENISO2159712020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information container for linked document delivery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Exchange specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Container (ISO 21597-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information container for linked document delivery - Exchange specification
+    - Part 1: Container (ISO 21597-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-21597-1-2020
+docidentifier:
+- content: EVS-EN ISO 21597-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines an open and stable container format to exchange files
+    of a heterogeneous nature to deliver, store and archive documents that describe
+    an asset throughout its entire lifecycle.It is suitable for all parties dealing
+    with information concerning the built environment, where there is a need to exchange
+    multiple documents and their interrelationships, either as part of the process
+    or as contracted deliverables. The format is intended to use resources either
+    included in the container (such as documents) or referenced remotely (such as
+    web resources). A key feature is that the container can include information about
+    the relationships between the documents. Relevant use-cases reflect the need for
+    information exchange during the entire life cycle of any built asset and can include,
+    but are not limited to, the handover of- a published bidding package,- required
+    project deliverables at a specific project stage (e.g. when proposing different
+    design scenarios),- shared information as background or for further development,-
+    published approval packages, or- information about versions between partners to
+    provide a means to reference particular states of the information and track changes.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21597-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21597-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '21597'
+    partnumber: '1'

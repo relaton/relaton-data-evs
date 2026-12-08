@@ -1,0 +1,92 @@
+---
+id: EVSENIEC62788622020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement procedures for materials used in photovoltaic modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-2: General tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: Moisture permeation testing of polymeric materials
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement procedures for materials used in photovoltaic modules - Part
+    6-2: General tests - Moisture permeation testing of polymeric materials'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62788-6-2-2020
+docidentifier:
+- content: EVS-EN IEC 62788-6-2:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62788-6-2:2020 provides methods for measuring the steady-state water
+    vapour transmission rate (WVTR), water vapour permeability (P), diffusivity (D),
+    solubility (S), and moisture breakthrough time (Ƭ10) (defined as the time to reach
+    10 % of the steady state WVTR) for polymeric materials such as encapsulants, edge
+    seals, frontsheets and backsheets. These measurements can be made at selected
+    temperatures and humidity levels as deemed appropriate for evaluation of their
+    performance in PV modules. Measurement is accomplished by inspection of the transient
+    WVTR curve and by fitting it to a theoretical Fickian model. This document is
+    best applied to monolithic films. If multilayer films are used, the D and S values
+    are only apparent values, but the steady-state values can still be measured.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62788-6-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62788-6-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62788'
+    partnumber: '6'

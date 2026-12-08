@@ -1,0 +1,84 @@
+---
+id: EVSENISO53652024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Designation system for tooth development stages (ISO 5365:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry - Designation system for tooth development stages (ISO 5365:2024)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-5365-2024
+docidentifier:
+- content: EVS-EN ISO 5365:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method for designating the coding and nomenclature
+    for tooth developmental stages using a single letter and number to facilitate
+    data entry and support interoperability.The first letter represents the part of
+    the tooth (crown, root and apex), and the number represents the stage of development
+    of the tooth part.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5365:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5365:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.060.01
+    text: Dentistry in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '5365'

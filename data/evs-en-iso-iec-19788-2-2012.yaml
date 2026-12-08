@@ -1,0 +1,97 @@
+---
+id: EVSENISOIEC1978822012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Learning, education and training
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Metadata for learning resources -- Part 2: Dublin Core elements (ISO/IEC
+    19788-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Learning, education and training - Metadata for
+    learning resources -- Part 2: Dublin Core elements (ISO/IEC 19788-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-19788-2-2012
+docidentifier:
+- content: EVS-EN ISO/IEC 19788-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 19788 specifies, in a rule-based manner, metadata elements and
+    their attributes for the description of learning resources. This includes the
+    rules governing the identification of data elements and the specification of their
+    attributes. These metadata elements are used to form the description of a learning
+    resource, i.e. as a metadata learning resource (MLR) record. This part of ISO/IEC
+    19788 provides a base-level data element set for the description of learning resources,
+    from the ISO 15836:2009 Dublin Core metadata element set, using the framework
+    provided in ISO/IEC 19788-1. This provides interoperability at the time of expressing
+    existing Dublin Core records within MLR. These elements can later be combined
+    with other descriptive elements, including those from other type 1 parts of ISO/IEC
+    19788 or other standards, including Dublin Core refinements and IEEE 1484.12.1-2002,
+    in order to address more specific topics such as technical or educational information.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19788-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19788-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19788'
+    partnumber: '2'

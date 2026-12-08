@@ -1,0 +1,85 @@
+---
+id: EVSEN506682019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Signalling and control systems for non UGTMS Urban Rail systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Signalling and control systems for non UGTMS Urban
+    Rail systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50668-2019
+docidentifier:
+- content: EVS-EN 50668:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies minimum functional requirements for urban rail
+    signalling and control systems-  which operate on line of sight or using automatic
+    interlock signalling with intermittent train control,-  not covered by the existing
+    UGTMS standard EN 62290 series,-  not forming a part of an urban traffic control
+    system but possibly interfaced with such systems.The document is restricted to
+    minimum functional requirements which allow users to define more specific requirements
+    based on the given framework of the system requirements at top level. This document
+    is not applicable to command and control systems for urban rail using continuous
+    data transmission and continuous supervision of train movements by train protection
+    profile (already covered by the EN 62290 series).
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50668:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '93.100'
+    text: Construction of railways
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50668'

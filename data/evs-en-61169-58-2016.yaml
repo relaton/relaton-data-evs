@@ -1,0 +1,93 @@
+---
+id: EVSEN61169582016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 58: Sectional specification for RF coaxial connectors with blind-mate
+    coupling -- characteristic impedance 50 Ω (type SBMA)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 58: Sectional specification for RF coaxial
+    connectors with blind-mate coupling -- characteristic impedance 50 Ω (type SBMA)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-58-2016
+docidentifier:
+- content: EVS-EN 61169-58:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61169-58:2016, which is a sectional specification (SS), provides information
+    and rules for the preparation of detail specifications (DS) for SBMA series coaxial
+    connectors with blind-mate coupling.The connectors are used with cables with characteristic
+    impedance 50 Ω in an operating frequency range up to 28 GHz. The connectors are
+    widely used in communications, antennas, radars and other applications for modules
+    interconnections. It is also normally used in conjunction with appropriate transmission
+    line. It describes the interface dimensions for general purpose connectors with
+    gauging information and the mandatory tests selected from IEC 61169-1, applicable
+    to all detail specifications relative to type SBMA connectors. This specification
+    indicates the recommended performance characteristics to be considered when writing
+    a DS and covers all tests schedules and inspection requirements.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-58:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-58:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '58'

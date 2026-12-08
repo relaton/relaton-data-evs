@@ -1,0 +1,78 @@
+---
+id: EVSEN6060112000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment. Part 1: General requirements for safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment. Part 1: General requirements for safety'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-2000
+docidentifier:
+- content: EVS-EN 60601-1:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This is the major revised and updated baseline of standards for the safety
+    of all medical electrical equipment used by or under the supervision of qualified
+    personnel in the general medical and patient environment. lt also contains certain
+    requirements for reliable operation to ensure safety. Note the change of title
+    from the first (1977) edition. (For particular requirements see series 601-2 below.)
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:1990+A1,2,11-13:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 601-1:1988
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: '1'

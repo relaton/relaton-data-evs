@@ -1,0 +1,87 @@
+---
+id: EVSEN6053452004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control valves
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Marking'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control valves - Part 5: Marking'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60534-5-2004
+docidentifier:
+- content: EVS-EN 60534-5:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies mandatory and supplementary markings of control valves. Some
+    mandatory markings may be inappropriate for some valves of special design, and
+    some supplementary markings may be appropriate only to specific types of control
+    valves. It is recommended that the marking of all valves conform to this standard
+    whenever possible unless otherwise agreed between the manufacturer and purchaser.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60534-5:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60534-5:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60534'
+    partnumber: '5'

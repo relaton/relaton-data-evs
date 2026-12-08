@@ -1,0 +1,89 @@
+---
+id: EVSEN1660350112020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineernig
+  type: title-intro
+- language: en
+  script: Latn
+  content: SpaceFibre
+  type: title-main
+- language: en
+  script: Latn
+  content: Very high-speed serial link
+  type: title-part
+- language: en
+  script: Latn
+  content: Space engineernig - SpaceFibre - Very high-speed serial link
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-50-11-2020
+docidentifier:
+- content: EVS-EN 16603-50-11:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of the SpaceFibre standard is the detailed specification a very
+    high-speed serial link protocol stack reaching from link level Quality layer  down
+    to the Physical layer. The higher layers like packet, network and higher level
+    protocols are the same as for SpaceWire and specified in the respective standards
+    ECSS-E-ST-50-12C and ECSS-E-ST-50-51C to 53C.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-50-11C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-11:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 50-11

@@ -1,0 +1,74 @@
+---
+id: EVSEN621062015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification of the radio data system (RDS) for VHF/FM sound broadcasting
+    in the frequency range from 87,5 MHz to 108,0 MHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification of the radio data system (RDS) for VHF/FM sound broadcasting
+    in the frequency range from 87,5 MHz to 108,0 MHz
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62106-2015
+docidentifier:
+- content: EVS-EN 62106:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes the Radio Data System, RDS, intended
+    for applicationto VHF/FM sound broadcasts in the range 87,5 MHz to 108,0 MHz which
+    may carry eitherstereophonic (pilot-tone system) or monophonic programmes (as
+    stated in ITU-RRecommendation BS 450-3 and ITU-R Recommendation BS.643-3). The
+    main objectives ofRDS are to enable improved functionality for FM receivers and
+    to make them more userfriendlyby using features such as Programme Identification,
+    Programme Service namedisplay and, where applicable, automatic tuning for portable
+    and car radios, in particular. Therelevant basic tuning and switching information
+    therefore has to be implemented by the type 0group (see 6.1.5.1), and it is not
+    optional unlike many of the other possible features in RDS.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62106:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62106:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62106'

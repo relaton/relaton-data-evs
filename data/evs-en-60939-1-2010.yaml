@@ -1,0 +1,94 @@
+---
+id: EVSEN6093912010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Passive filter units for electromagnetic interference suppression Part
+    1: Generic specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Passive filter units for electromagnetic interference suppression Part
+    1: Generic specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60939-1-2010
+docidentifier:
+- content: EVS-EN 60939-1:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This generic specification relates to passive filter units for electromagnetic
+    interference sup-pression for use within, or associated with, electronic or electrical
+    equipment and machines. Both single and multi-channel filters within one enclosure
+    are included within the scope of this generic specification.  Filters constructed
+    of capacitive elements where the inductance is inherent in the construction of
+    the filter are within the scope of this specification. Similarly, filters constructed
+    of inductive elements where the capacitance is inherent in the construction of
+    the filter are also within the scope of this generic specification. The manufacturer
+    should state whether a given component is to be designed as a capacitor, an inductor
+    or a filter. The filter units within the scope of this generic specification are
+    further distinguished as those for which safety tests are appropriate (e.g. those
+    connected to mains supplies) and those for which such tests are not appropriate.
+    A separate sectional specification covers the passive filter units for which safety
+    tests are appropriate. This generic specification establishes standard terms,
+    inspection procedures and methods of test for use in sectional and detail specifications
+    within the IECQ-CECC system for electronic components.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60939-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60939-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60939'
+    partnumber: '1'

@@ -1,0 +1,87 @@
+---
+id: EVSENISO207372026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability of personal health decision support services (ISO 20737:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Interoperability of personal health decision support
+    services (ISO 20737:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-20737-2026
+docidentifier:
+- content: EVS-EN ISO 20737:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies interoperability requirements for personal health
+    decision support (PHDS) services between actors in the PHDS environment, which
+    include PHDS services, data providers, and PHDS clients.It includes requirements
+    for data exchange, validation, and error handling among participants to support
+    accurate and timely decision-making. It also describes the privacy and security
+    considerations for PHDS.However, the specifics of how PHDS services are developed
+    or implemented are not covered.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 20737:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20737:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20737'

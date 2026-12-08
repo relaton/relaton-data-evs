@@ -1,0 +1,74 @@
+---
+id: EVSEN620612005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery – Functional safety of safety-related electrical, electronic
+    and programmable electronic control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery – Functional safety of safety-related electrical, electronic
+    and programmable electronic control systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62061-2005
+docidentifier:
+- content: EVS-EN 62061:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies requirements and makes recommendations for the design, integration
+    and validation of safety-related electrical, electronic and programmable electronic
+    control systems (SRECS) for machines (see Notes 1 and 2). It is applicable to
+    control systems used, either singly or in combination, to carry out safety-related
+    control functions on machines that are not portable by hand while working, including
+    a group of machines working together in a co-ordinated manner.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62061:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62061:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.99
+    text: Other industrial automation systems
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62061'

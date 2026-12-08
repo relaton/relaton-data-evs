@@ -1,0 +1,77 @@
+---
+id: EVSHD445S12003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Subroutines for CAMAC
+  type: title-main
+- language: en
+  script: Latn
+  content: Subroutines for CAMAC
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-445-s1-2003
+docidentifier:
+- content: EVS-HD 445 S1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Presents a set of software subroutines to provide a general capability
+    for communications with CAMAC systems as defined in IEC 60516. The subroutines
+    are suitable for use with Fortran although they are not restricted to that language.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60713:1981
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 445 S1:1983
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '445'

@@ -1,0 +1,88 @@
+---
+id: EVSEN606951022004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 10-2: Abnormal heat'
+  type: title-main
+- language: en
+  script: Latn
+  content: Ball pressure test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire hazard testing - Part 10-2: Abnormal heat - Ball pressure test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60695-10-2-2004
+docidentifier:
+- content: EVS-EN 60695-10-2:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Specifies the ball pressure test as a method for testing parts of non-metallic
+    materials for resistance to heat. Includes the following significant technical
+    changes from the previous edition: a) The post test water immersion time (see
+    7.1) has been changed. b) dimension d is no longer the diameter but the greatest
+    dimension of the indentation (see 7.2 and Figure 2). c) The stated accuracy of
+    the measuring table has been deleted (see 4.4). Has the status of a basic safety
+    publication in accordance with IEC Guide 104.'
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60695-10-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-10-2:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60695'
+    partnumber: 10-2

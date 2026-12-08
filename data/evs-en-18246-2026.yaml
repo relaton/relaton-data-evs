@@ -1,0 +1,93 @@
+---
+id: EVSEN182462026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital product passport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data authentication, reliability and integrity
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital product passport - Data authentication, reliability and integrity
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18246-2026
+docidentifier:
+- content: EVS-EN 18246:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document defines the requirements and frameworks for secure information
+    processing and communication to safeguard integrity, authenticity and reliability
+    in the digital product passport (DPP) data exchange, minimizing product fraud
+    and counterfeiting through data verification and integrity enforcement mechanisms.This
+    document provides a framework for establishing trust, interoperability, and interoperation
+    via secure electronically signed data construct (ESDC) for multi-actor applications,
+    applicable across various sectors and in multilingual environments. Existing hardware
+    and software systems for unique product identification and storage of this identification
+    are to be considered.The following is out of scope of the document: system architecture
+    for DPP, DPP use cases, secure elements related to data carriers and cryptographic
+    security features for unique product identifiers.NOTE 1  While not disrupting
+    existing traceability and authentication systems, this document facilitates interoperability
+    by introducing an ESDC scheme to be combined with existing data constructs to
+    cover and preserve existing data models.NOTE 2  Annex B includes illustrative
+    examples and references to supporting implementations, intended to demonstrate
+    approaches that promote interoperability across diverse environments. These references
+    are provided to assist stakeholders in selecting appropriate solutions that comply
+    with applicable legal obligations and technical standards, while preserving existing
+    systems.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18246:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18246'

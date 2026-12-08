@@ -1,0 +1,104 @@
+---
+id: EVSENIEC6079411242025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibre cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-124: Generic specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic optical cable test procedures -- Mechanical tests methods -- Installation
+    test for microduct cabling, Method E24
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibre cables - Part 1-124: Generic specification - Basic optical
+    cable test procedures -- Mechanical tests methods -- Installation test for microduct
+    cabling, Method E24'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60794-1-124-2025
+docidentifier:
+- content: EVS-EN IEC 60794-1-124:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60794-1-124:2025 contains test procedures, referred to as Method E24,
+    for evaluating the behaviour of microduct cabling (microduct optical cable, fibre
+    unit or hybrid cable etc.) when blown into a microduct or protected microduct.
+    This document describes two blowing track layouts: Method A consists of two mandrels
+    and two long straight sections in between (same curvature). Method B consists
+    of 3 mandrels. The middle mandrel forces the cable to experience both left- and
+    right-hand bending, which is a feature of any realistic blowing route. In addition,
+    this document describes an optional procedure to check the capability of blowing
+    out an installed cable. This first edition cancels and replaces Method E24 of
+    the first edition of IEC 60794‑1‑21 published in 2015 and Amendment 1:2020. This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:a) addition
+    of a blowing route (see Figure 2) which includes a change in the direction of
+    curvature. This was achieved by introducing a third mandrel;b) addition of Annex
+    A (Figure A.1 which shows a practical implementation of the blowing route;c) addition
+    of Annex B which describes the so-called Crash Test;d) addition of Annex C which
+    describes a cable blowing out procedure.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60794-1-124:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60794-1-124:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60794'
+    partnumber: '1'

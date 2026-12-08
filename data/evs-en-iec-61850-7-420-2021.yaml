@@ -1,0 +1,101 @@
+---
+id: EVSENIEC6185074202021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-420: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributed energy resources and distribution automation logical nodes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-420: Basic communication structure - Distributed energy resources and distribution
+    automation logical nodes'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61850-7-420-2021
+docidentifier:
+- content: EVS-EN IEC 61850-7-420:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61850 defines the IEC 61850 information models to be used
+    in the exchange of information with distributed energy resources (DER) and Distribution
+    Automation (DA) systems. DERs include distribution-connected generation systems,
+    energy storage systems, and controllable loads, as well as facility DER management
+    systems, including aggregated DER, such as plant control systems, facility DER
+    energy management systems (EMS), building EMS, campus EMS, community EMS, microgrid
+    EMS, etc. DA equipment includes equipment used to manage distribution circuits,
+    including automated switches, fault indicators, capacitor banks, voltage regulators,
+    and other power management devices.The IEC 61850 DER information model standard
+    utilizes existing IEC 61850-7-4 logical nodes where possible, while defining DER
+    and DA specific logical nodes to provide the necessary data objects for DER and
+    DA functions, including for the DER interconnection grid codes specified by various
+    countries and regions.Although this document explicitly addresses distribution-connected
+    resources, most of the resource capabilities, operational functions, and architectures
+    are also applicable to transmission-connected resources.[...]
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-7-420:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61850-7-420:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: '7'

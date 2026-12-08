@@ -1,0 +1,92 @@
+---
+id: EVSEN6090442010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 4: Reference solar devices"
+  type: title-main
+- language: en
+  script: Latn
+  content: " Procedures for establishing calibration traceability"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices -  Part 4: Reference solar devices -  Procedures
+    for establishing calibration traceability'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60904-4-2010
+docidentifier:
+- content: EVS-EN 60904-4:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60904 sets the requirements for calibration procedures
+    intended to establish the traceability of photovoltaic reference solar devices
+    to SI units as required by IEC 60904-2. This standard applies to photovoltaic
+    (PV) reference solar devices that are used to measure the irradiance of natural
+    or simulated sunlight for the purpose of quantifying the performance of PV devices.
+    The use of a PV reference solar device is required in the application of IEC 60904-1
+    and IEC 60904-3.  This standard has been written with single junction PV reference
+    solar devices in mind, in particular crystalline Silicon. However, the main part
+    of the standard is sufficiently general to include other technologies. The methods
+    described in Annex A, however, are limited to single junction technologies.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-4:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-4:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: '4'

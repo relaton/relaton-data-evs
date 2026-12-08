@@ -1,0 +1,111 @@
+---
+id: EVSENISO33812021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-main
+- language: en
+  script: Latn
+  content: Noise measurement inside railbound vehicles (ISO 3381:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Acoustics - Noise measurement inside railbound vehicles
+    (ISO 3381:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-3381-2021
+docidentifier:
+- content: EVS-EN ISO 3381:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the measurement method and conditions to obtain
+    reproducible and comparable noise levels on-board all kinds of vehicles operating
+    on rails or other types of fixed track, hereinafter conventionally called “unit”,
+    except for track maintenance vehicles in working modes.NOTE For constant speed
+    tests the concept of “comparability” needs further caution, as this term is used
+    as well to classify the measurement precision grade related to track roughness
+    and track decay rates given in this document. Nevertheless, the measurement may
+    be acceptable as type test on a track of controlled acoustic quality, but not
+    compliant to the track specification given in this document.This document is applicable
+    to type testing. It does not include all the instructions to carry out monitoring
+    testing or evaluation of noise exposure of passengers or drivers over a whole
+    journey.This document is not applicable to guided buses.It provides measurement
+    procedures for vehicle interior noise:— when the vehicle is moving at constant
+    speed;— when the vehicle is stationary;— when the vehicle is accelerating or decelerating;—
+    in the driver's cab when an external warning horn is sounding.NOTE In general,
+    a vehicle type acceptance test would require only a selected subset of these tests
+    to be performed.It does not provide measurement procedures for:— audibility or
+    intelligibility of any audible signals;— assessment of warning devices other than
+    warning horns.The assessment of noise exposure of train crew due to operational
+    conditions is not in the scope of this document.The results may be used, for example:—
+    to characterise the noise inside these units;— to compare the internal noise of
+    various units on a particular track section;— to collect basic source data for
+    units.The test procedures specified in this document are of engineering grade
+    (grade 2), that is the preferred one for noise declaration purposes, as defined
+    in EN ISO 12001. If test conditions are relaxed for example as done for monitoring
+    of in-service trains, then the results are no longer of engineering grade.The
+    procedures specified for accelerating and decelerating tests are of survey grade.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3381:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3381:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '3381'

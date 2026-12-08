@@ -1,0 +1,71 @@
+---
+id: EVSENISO1942V22010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary (ISO 1942:2009, Corrected version 2010-03-01)
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry - Vocabulary (ISO 1942:2009, Corrected version 2010-03-01)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-1942-v2-2010
+docidentifier:
+- content: EVS-EN ISO 1942 V2:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides definitions for a number of concepts
+    specific to dentistry in the interest of facilitating development and comprehension
+    of standards, and to improve communication with the Fédération Dentaire Internationale,
+    the World Health Organization and other interested organizations.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1942:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1942:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  - code: 11.060.01
+    text: Dentistry in general
+  structuredidentifier:
+  - agency:
+    - EVS

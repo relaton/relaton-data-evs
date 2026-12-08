@@ -1,0 +1,96 @@
+---
+id: EVSEN153202007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface transport applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperable Public Transport Applications -- Framework
+  type: title-part
+- language: en
+  script: Latn
+  content: Identification card systems - Surface transport applications - Interoperable
+    Public Transport Applications -- Framework
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15320-2007
+docidentifier:
+- content: EVS-EN 15320:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies sets of data presented at an interface,
+    the card sub-system interface, in a structured form as well as the rules for dealing
+    with that data to enable products such as tickets to be written to a Machine Readable
+    Card in a manner which will minimise the amount of data to be held on the card
+    while allowing an authorised party to be able to access and interpret the data
+    easily and efficiently. This is the basis for practical interoperability and as
+    such, this European Standard forms the foundation of interoperability across systems
+    subject to commercial agreements and interchange of details concerning how this
+    European Standard has been physically interpreted. As part of this capability,
+    the design of the data environment allows for the addition of new sets of data
+    to represent new or modified transport products without compromising the ability
+    of existing terminals to continue to handle all sets of data held on the card,
+    whether or not they are to be interpreted and possibly used. Associated with the
+    data is the set of processes which applies to the data within the application.
+    The inclusion of process in the standard means that similar data will be treated
+    in a similar way by all external services and terminals leading to true interoperability
+    that can be achieved and maintained through this European Standard.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15320:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15320'

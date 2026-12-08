@@ -1,0 +1,99 @@
+---
+id: EVSENIEC81001512022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health software and health IT systems safety, effectiveness and security
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Security'
+  type: title-main
+- language: en
+  script: Latn
+  content: Activities in the product life cycle
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health software and health IT systems safety, effectiveness and security
+    - Part 5-1: Security - Activities in the product life cycle'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-81001-5-1-2022
+docidentifier:
+- content: EVS-EN IEC 81001-5-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the LIFE CYCLE requirements for development and maintenance
+    of HEALTH SOFTWARE needed to support conformance to IEC 62443-4-1[11] – taking
+    the specific needs for HEALTH SOFTWARE into account. The set of PROCESSES, ACTIVITIES,
+    and TASKS described in this document establishes a common framework for secure
+    HEALTH SOFTWARE LIFE CYCLE PROCESSES. An informal overview of activities for HEALTH
+    SOFTWARE is shown in Figure 2.[derived from IEC 62304:2006[8], Figure 2]Figure
+    2 - HEALTH SOFTWARE LIFE CYCLE PROCESSESThe purpose is to increase the CYBERSECURITY
+    of HEALTH SOFTWARE by establishing certain ACTIVITIES and TASKS in the HEALTH
+    SOFTWARE LIFE CYCLE PROCESSES and also by increasing the SECURITY of SOFTWARE
+    LIFE CYCLE PROCESSES themselves.It is important to maintain an appropriate balance
+    of the key properties SAFETY, effectiveness and SECURITY as discussed in ISO 81001-1[17].This
+    document excludes specification of ACCOMPANYING DOCUMENTATION contents.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 81001-5-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 81001-5-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '81001'
+    partnumber: '5'

@@ -1,0 +1,79 @@
+---
+id: EVSEN607302102008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use -- Part 2-10:
+    Particular requirements for motor-starting relays'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use -- Part 2-10:
+    Particular requirements for motor-starting relays'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60730-2-10-2008
+docidentifier:
+- content: EVS-EN 60730-2-10:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60730 applies to controls for automatically controlling
+    the starting windings of single phase motors associated with equipment for household
+    and similar use. This standard applies to motor-starting relays using NTC or PTC
+    thermistors, additional requirements for which are contained in Annex J.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60730-2-10:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-2-10:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60730'
+    partnumber: 2-10

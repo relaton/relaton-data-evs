@@ -1,0 +1,82 @@
+---
+id: EVSEN60169232002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors; part 23: pin and socket connector  for use
+    with 3, 5 mm rigid precision coaxial lines with inner  diameter of outer conductor
+    3, 5 mm (0, 1378 in)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors; part 23: pin and socket connector  for use
+    with 3, 5 mm rigid precision coaxial lines with inner  diameter of outer conductor
+    3, 5 mm (0, 1378 in)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60169-23-2002
+docidentifier:
+- content: EVS-EN 60169-23:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Covers a precision pin and socket connector for use with 3,5 mm rigid precision
+    coaxial lines so as to minimize test apparatus errors attributable to coaxial
+    connectors. These connectors are constructed so as to affix on the 50 ohm, 3,5
+    mm rigid precision coaxial line described in IEC 60457-5, and to provide low reflection
+    to 34 GHz.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60169-23:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60169-23:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60169'
+    partnumber: '23'

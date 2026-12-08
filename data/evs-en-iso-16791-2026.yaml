@@ -1,0 +1,90 @@
+---
+id: EVSENISO167912026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for international machine-readable coding of medicinal product
+    package identifiers (ISO 16791:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Requirements for international machine-readable coding
+    of medicinal product package identifiers (ISO 16791:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16791-2026
+docidentifier:
+- content: EVS-EN ISO 16791:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides requirements on identification and labelling of
+    medicinal products from the point of manufacturing of packaged medicinal product
+    to the point of dispensing the product.This document outlines commonly accepted
+    international practices for automatic identification and data capture (AIDC) barcoding
+    solutions for applications and applies to manufacturers, distributors, healthcare
+    facilities and all parties involved in labelling and distribution of packaged
+    medicinal products. These users can, however, consider the coding interoperability
+    requirements for other AIDC technologies, e.g. radio frequency identification
+    (RFID); that technology is not addressed in this document except as for information.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16791:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16791:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16791'

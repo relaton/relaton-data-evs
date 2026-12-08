@@ -1,0 +1,99 @@
+---
+id: EVSENIEC6228281012020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-101: Energy storage systems using fuel cell modules in reverse
+    mode'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures for the performance of solid oxide single cells and stacks,
+    including reversible operation
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 8-101: Energy storage systems using fuel
+    cell modules in reverse mode - Test procedures for the performance of solid oxide
+    single cells and stacks, including reversible operation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62282-8-101-2020
+docidentifier:
+- content: EVS-EN IEC 62282-8-101:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62282-8-101:2020 addresses solid oxide cell (SOC) and stack assembly
+    unit(s). It provides for testing systems, instruments and measuring methods to
+    test the performance of SOC cell/stack assembly units for energy storage purposes.
+    It assesses performance in fuel cell mode, in electrolysis mode and/or in reversible
+    operation.This document is intended for data exchanges in commercial transactions
+    between cell/stack manufacturers and system developers or for acquiring data on
+    a cell or stack in order to estimate the performance of a system based on it.
+    Users of this document may selectively execute test items suitable for their purposes
+    from those described in this document. Users can also substitute selected test
+    methods of this document with equivalent test methods of IEC TS 62282-7-2 for
+    SOC operation in fuel cell mode only.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-8-101:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62282-8-101:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: '8'

@@ -1,0 +1,84 @@
+---
+id: EVSEN1994112006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Eurocode 4: Design of composite steel and concrete structures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-1: General rules and rules for buildings'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Eurocode 4: Design of composite steel and concrete structures - Part 1-1:
+    General rules and rules for buildings'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1994-1-1-2006
+docidentifier:
+- content: EVS-EN 1994-1-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Eurocode 4 applies to the design of composite structures and members for
+    buildings and civil engineering works. It complies with the principles and requirements
+    for the safety and serviceability of structures, the basis of their design and
+    verification that are given in EN 1990 – Basis of structural design.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1994-1-1:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.13
+    text: Steel structures
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1994'
+    partnumber: 1-1

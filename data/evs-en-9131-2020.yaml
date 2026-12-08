@@ -1,0 +1,99 @@
+---
+id: EVSEN91312020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality Management Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Nonconformance Data Definition and Documentation
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Quality Management Systems - Nonconformance Data Definition
+    and Documentation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9131-2020
+docidentifier:
+- content: EVS-EN 9131:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1 ApplicationThis standard defines the common nonconformity data definition
+    and documentation that shall be exchanged between an internal/external supplier
+    or sub-tier supplier, and the customer when informing about a nonconformity requiring
+    formal decision. The requirements are applicable, partly or totally, when reporting
+    a product nonconformity to the owner or operator, as user of the end item (e.g.,
+    engine, aircraft, spacecraft, helicopter), if specified by contract.Reporting
+    of nonconformity data, either electronically or conventionally on paper, is subject
+    to the terms and conditions of the contract. This also includes, where applicable,
+    data access under export control regulations.1.2 PurposeThe process of exchanging,
+    coordinating, and approving nonconformity data via concession or product quality
+    escape varies with the multiple relationships and agreements among all parties
+    concerned. The information provided by this standard forms architecture for submitting
+    and managing data that allows for concise and accurate communication using various
+    documented methods. The main objective of this standard is to provide the definition
+    of a data set that can be integrated into any form of communication (e.g., electronic
+    data interchange, submission of conventional paper forms).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9131:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9131'

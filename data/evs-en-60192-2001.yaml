@@ -1,0 +1,65 @@
+---
+id: EVSEN601922001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low pressure sodium vapour lamps
+  type: title-main
+- language: en
+  script: Latn
+  content: Low pressure sodium vapour lamps
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60192-2001
+docidentifier:
+- content: EVS-EN 60192:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: States the methods of test to be used for determining the characteristics
+    of low pressure sodium vapour lamps of the integral type, both U-shaped and linear,
+    operating on a.c. mains, 50 Hz or 60 Hz.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 192:1973+ A1,2,3,4,5:1994
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60192:1993 + A4,5:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60192'

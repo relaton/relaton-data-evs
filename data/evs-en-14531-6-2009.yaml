@@ -1,0 +1,86 @@
+---
+id: EVSEN1453162009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for calculation of stopping and slowing distances and immobilisation
+    braking
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Step by step calculations for train sets or single vehicles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Methods for calculation of stopping and slowing
+    distances and immobilisation braking - Part 6: Step by step calculations for train
+    sets or single vehicles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14531-6-2009
+docidentifier:
+- content: EVS-EN 14531-6:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard describes a general algorithm that may be used
+    in all types of high speed and conventional vehicle applications, including self-propelling
+    thermal or electric trains, thermal or electric traction units; passenger carriages,
+    mobile railway infrastructure construction and maintenance equipment and freight
+    wagons. This standard does not specify the performance requirements. It enables
+    the calculation of the various aspects of the performance: stopping or slowing
+    distances, dissipated energy, force calculations and immobilization braking.'
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14531-6:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14531'
+    partnumber: '6'

@@ -1,0 +1,93 @@
+---
+id: EVSEN622272008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia home server systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital rights permission code
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimedia home server systems - Digital rights permission code
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62227-2008
+docidentifier:
+- content: EVS-EN 62227:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the permission code, a set of permission
+    related information in short code form, primarily intended for home server systems.
+    The permission code is comprised of a common ID system (content ID, issuer ID,
+    receiver ID, device ID, etc.) and a narrowly-defined permission code. The common
+    ID system is used to systematically identify every entity, device and content
+    that would be involved in the course of digitally distributing content. The permission
+    code can express various sets of permission information and permission conditions
+    necessary for content transmission in a remarkably short code form. The permission
+    code is not defined from a technical perspective, but rather on the basis of permission
+    information that rights holders actually employ in the field. Even after, the
+    permission code is recognized for its technical effectiveness with respect to
+    digital distribution of content.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62227:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62227:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62227'

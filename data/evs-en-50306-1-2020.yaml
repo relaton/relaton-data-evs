@@ -1,0 +1,99 @@
+---
+id: EVSEN5030612020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Railway rolling stock cables having special fire performance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thin wall -- Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Railway rolling stock cables having special fire
+    performance - Thin wall -- Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50306-1-2020
+docidentifier:
+- content: EVS-EN 50306-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EN 50306-1 specifies the general requirements applicable to the cables
+    given in EN 50306-2, EN 50306-3 and EN 50306-4. It includes the detailed requirements
+    for S2 sheathing materials and other components called up in the separate parts.NOTE
+    Detailed requirements for insulation systems are given in EN 50306-2.In particular,
+    EN 50306-1 specifies those requirements relating to fire safety which enable the
+    cables to satisfy Hazard Level 3 of EN 45545-1 and EN 45545-2.These cables are
+    rated for occasional thermal stresses which causes ageing equivalent to continuous
+    operational life at a temperature of 105 °C or 90 °C. For standard cables, this
+    is determined by the acceptance test defined in EN 50305, using accelerated long-term
+    (5 000 h) thermal ageing indicating a 125 °C or 110 °C /20 000 h temperature index.
+    If the customer were to require lifetime predictions, this would be demonstrated
+    based on the temperature index of the product as supplied by the manufacturer.
+    The maximum temperature for short circuit conditions is 160 °C based on duration
+    of 5 s.EN 50306-1 is expected to be used in conjunction with one or more of the
+    other parts of EN 50306.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50306-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 29.060.20
+    text: Cables
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50306'
+    partnumber: '1'

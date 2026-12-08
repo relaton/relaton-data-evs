@@ -1,0 +1,98 @@
+---
+id: EVSEN1660360302015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Satellite AOCS requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Satellite AOCS requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-60-30-2015
+docidentifier:
+- content: EVS-EN 16603-60-30:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Standard specifies a baseline for the attitude and orbit control
+    system requirements to be used in the Project Requirements Document for space
+    applications. Project requirements documents are included in business agreements,
+    which are agreed between the parties and binding them, at any level of space programmes,
+    as described in ECSS-S-ST-00. This Standard deals with the attitude and orbit
+    control systems developed as part of a satellite space project. The classical
+    attitude and orbit control systems considered here include the following functions:•  Attitude
+    estimation•  Attitude guidance•  Attitude control•  Orbit control•  Orbit estimation,
+    called Navigation in this document, can be part of the function for missions which
+    explicitly require this function•  Acquisition and maintenance of a safe attitude
+    in emergency cases and return to nominal mission upon commandThe present Standard
+    does not cover missions that include the following functions: •  Real-time on-board
+    trajectory guidance and control•  Real-time on-board relative position estimation
+    and controlExample of such missions are rendezvous, formation flying, launch vehicles
+    and interplanetary vehicles.Although the present document does not cover the above
+    mentioned types of mission, it can be used as a reference document for them.This
+    standard may be tailored for the specific characteristic and constraints of a
+    space project in conformance with ECSS-S-ST-00.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-60-30C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-60-30:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 60-30

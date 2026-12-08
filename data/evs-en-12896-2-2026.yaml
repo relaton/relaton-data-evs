@@ -1,0 +1,87 @@
+---
+id: EVSEN1289622026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference data model
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Public transport network'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Reference data model - Part 2: Public transport network'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12896-2-2026
+docidentifier:
+- content: EVS-EN 12896-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document incorporates the following main data packages:-  Network
+    Description;-  Fixed Object;-  Tactical Planning Components;-  Explicit Frame.It
+    is composed of the following parts:-  main document representing the data model
+    for the concepts shared by the different domains covered by Transmodel (normative);-  Annex
+    A containing the data dictionary and attribute tables, i.e. the list of all the
+    concepts presented in the main document together with their definitions (normative);-  Annex
+    B presenting the model evolution (informative).-  Annex C, providing details of
+    the significant technical changes between this document and EN 12896-2:2016 (informative).
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12896'
+    partnumber: '2'

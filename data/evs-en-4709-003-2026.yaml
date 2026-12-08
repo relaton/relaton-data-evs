@@ -1,0 +1,97 @@
+---
+id: EVSEN47090032026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 003: Geo-awareness requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Unmanned Aircraft Systems - Part 003: Geo-awareness
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4709-003-2026
+docidentifier:
+- content: EVS-EN 4709-003:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides means to demonstrate compliance with:—  the “geo-awareness”
+    requirements specified in Part 2 points (13), Part 3 points (15) and Part 4 points
+    (10) of the Commission Delegated Regulation (EU) 2019/945; and to—  the requirement
+    on the smooth interaction of the optional geofencing function with the flight
+    control system of the UA set by Part 2 points (14), Part 3 points (16) and Part
+    4 points (11) on the optional geofencing function.This document specifies the
+    minimum performance required from this “geo-awareness” function, without prescribing
+    its design and implementation as far as possible.Compliance with this document
+    is recommended as one means of assuring that the geo-awareness function will perform
+    its intended sub-functions satisfactorily under all conditions normally encountered
+    in routine aeronautical operation.Compliance to the “smooth interaction” requirement
+    is, for a large part, addressed by 6.3 on safe controllability of EN 4709-001:2026.
+    This document will therefore refer to it to a large extend.NOTE  In this document,
+    we will use “function” to designate the objects of this specification, and “equipment”
+    to identify the entity implementing this function in whatever form.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-003:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4709'
+    partnumber: '003'

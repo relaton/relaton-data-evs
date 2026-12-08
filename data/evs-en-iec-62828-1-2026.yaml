@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6282812026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reference conditions and procedures for testing industrial and process
+    measurement transmitters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General procedures for all types of transmitters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Reference conditions and procedures for testing industrial and process
+    measurement transmitters - Part 1: General procedures for all types of transmitters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62828-1-2026
+docidentifier:
+- content: EVS-EN IEC 62828-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Part of IEC 62828 establishes a general framework for defining reference
+    conditions and test procedures applicable for assessing the measurement performances
+    of all types of industrial and process measurement transmitters (PMTs) used in
+    measuring and control systems for industrial process and machinery.For the purpose
+    of this document, an analogue PMT is a process measurement transmitter with only
+    analogue current and/or voltage output(s), irrespective the technology adopted
+    and the complexity of the circuitry. All the other process measurement transmitters,
+    with digital output(s) only or with hybrid analogue and digital output(s), are
+    considered to be digital PMTs.This document constitutes a common reference for
+    the other parts of the IEC 62828 series.Specific test procedures and additional
+    requirements for given types of PMTs (pressure, temperature, level, flow, etc.)
+    are covered by other parts of this series.Sensing devices according to the IEC
+    60947 series are excluded from the scope of this document.NOTE 1 In industrial
+    and process applications, to indicate the process measurement transmitters, it
+    is common also to use the terms "industrial transmitters", or "process transmitters".NOTE
+    2 For better clarity, when the complete definition "industrial and process measurement
+    transmitter" makes the sentence too long in this document, the short term "transmitter",
+    or PMT, is used instead.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62828-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62828-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.020'
+    text: Metrology and measurement in general
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62828'
+    partnumber: '1'

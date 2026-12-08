@@ -1,0 +1,94 @@
+---
+id: EVSENIEC616433312020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Components for low-voltage surge protection
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 331: Performance requirements and test methods for metal oxide varistors
+    (MOV)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Components for low-voltage surge protection - Part 331: Performance requirements
+    and test methods for metal oxide varistors (MOV)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61643-331-2020
+docidentifier:
+- content: EVS-EN IEC 61643-331:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61643-331:2020 is a test specification for metal oxide varistors (MOV),
+    which are used for applications up to 1 000 V AC or 1 500 V DC in power lines,
+    or telecommunication, or signalling circuits. They are designed to protect apparatus
+    or personnel, or both, from high transient voltages. This document applies to
+    MOVs having two electrodes and hybrid surge protection components. This document
+    also does not apply to mountings and their effect on the MOV’s characteristics.
+    Characteristics given apply solely to the MOV mounted only in the ways described
+    for the tests. This third edition cancels and replaces the second edition published
+    in 2017. This edition constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:-
+    a Varistor MCOV rating assurance test;- an energy rating test (2ms);- revised
+    Dielectric strength and insulation resistance tests.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-331:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-331:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.040'
+    text: Resistors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '331'
