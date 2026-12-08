@@ -2,12 +2,11 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '1'
-        year: '2016'
-  :file: data/evs-en-iso-1-2016.yaml
+      _type: pubid:cencenelec:european-norm
+      number: '1'
+      part: '1'
+      year: '2025'
+  :file: data/evs-en-1-1-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -18,27 +17,12 @@
         year: '2022'
   :file: data/evs-en-iso-1-2022.yaml
 - :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1'
-      year: '2000'
-  :file: data/evs-en-1-2000.yaml
-- :id:
     _type: pubid:evs:estonian-standard
     number: '1'
     separator: "/"
     year: '2025'
     evs_type: TS
   :file: data/evs-ts-1-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1'
-      part: '1'
-      year: '2025'
-  :file: data/evs-en-1-1-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58,6 +42,22 @@
       part: '2'
       year: '2025'
   :file: data/evs-en-1-2-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1'
+      year: '2000'
+  :file: data/evs-en-1-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '1'
+        year: '2016'
+  :file: data/evs-en-iso-1-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1114,9 +1114,9 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1009'
-      part: '3'
+      part: '5'
       year: '2020'
-  :file: data/evs-en-1009-3-2020.yaml
+  :file: data/evs-en-1009-5-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1130,17 +1130,17 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1009'
-      part: '4'
+      part: '3'
       year: '2020'
-  :file: data/evs-en-1009-4-2020.yaml
+  :file: data/evs-en-1009-3-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '1009'
-      part: '5'
+      part: '4'
       year: '2020'
-  :file: data/evs-en-1009-5-2020.yaml
+  :file: data/evs-en-1009-4-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1592,6 +1592,23 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10139'
+        part: '2'
+        year: '2016'
+  :file: data/evs-en-iso-10139-2-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10139'
+      year: '2016'
+  :file: data/evs-en-10139-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -1624,58 +1641,9 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10139'
-        part: '2'
-        year: '2016'
-  :file: data/evs-en-iso-10139-2-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10139'
-      year: '2016'
-  :file: data/evs-en-10139-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10139'
         part: '1'
         year: '2018'
   :file: data/evs-en-iso-10139-1-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1014'
-      part: '2'
-      year: '2000'
-  :file: data/evs-en-1014-2-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1014'
-      part: '1'
-      year: '2000'
-  :file: data/evs-en-1014-1-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1014'
-      part: '1'
-      year: '2010'
-  :file: data/evs-en-1014-1-2010.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1014'
-      part: '2'
-      year: '2010'
-  :file: data/evs-en-1014-2-2010.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1689,23 +1657,41 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1014'
+      part: '2'
+      year: '2000'
+  :file: data/evs-en-1014-2-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1014'
       part: '3'
       year: '2010'
   :file: data/evs-en-1014-3-2010.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '10140'
-          part: '3'
-          year: '2010'
-      year: '2015'
-  :file: data/evs-en-iso-10140-3-2010-a1-2015.yaml
+      _type: pubid:cencenelec:european-norm
+      number: '1014'
+      part: '1'
+      year: '2010'
+  :file: data/evs-en-1014-1-2010.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1014'
+      part: '1'
+      year: '2000'
+  :file: data/evs-en-1014-1-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1014'
+      part: '2'
+      year: '2010'
+  :file: data/evs-en-1014-2-2010.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1743,9 +1729,9 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10140'
-        part: '3'
-        year: '2021'
-  :file: data/evs-en-iso-10140-3-2021.yaml
+        part: '4'
+        year: '2010'
+  :file: data/evs-en-iso-10140-4-2010.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1753,9 +1739,9 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10140'
-        part: '4'
-        year: '2010'
-  :file: data/evs-en-iso-10140-4-2010.yaml
+        part: '3'
+        year: '2021'
+  :file: data/evs-en-iso-10140-3-2021.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1796,6 +1782,20 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '10140'
+          part: '3'
+          year: '2010'
+      year: '2015'
+  :file: data/evs-en-iso-10140-3-2010-a1-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -1818,6 +1818,26 @@
       part: '3'
       year: '1999'
   :file: data/evs-en-10149-3-1999.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1015'
+        part: '1'
+        year: '2004'
+      year: '2007'
+  :file: data/evs-en-1015-1-2004-a1-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1015'
+      part: '2'
+      year: '2004'
+  :file: data/evs-en-1015-2-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -1956,26 +1976,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '1015'
-        part: '1'
-        year: '2004'
-      year: '2007'
-  :file: data/evs-en-1015-1-2004-a1-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1015'
-      part: '2'
-      year: '2004'
-  :file: data/evs-en-1015-2-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -2077,6 +2077,15 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10156'
+        year: '2017'
+  :file: data/evs-en-iso-10156-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:amendment
       number: '1'
       base:
@@ -2130,15 +2139,6 @@
         number: '10156'
         year: '2010'
   :file: data/evs-en-iso-10156-2010.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10156'
-        year: '2017'
-  :file: data/evs-en-iso-10156-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -2381,23 +2381,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '10210'
-      part: '3'
-      year: '2020'
-  :file: data/evs-en-10210-3-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10210'
-        year: '2017'
-  :file: data/evs-en-iso-10210-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10210'
       part: '1'
       year: '1999'
   :file: data/evs-en-10210-1-1999.yaml
@@ -2417,6 +2400,23 @@
       part: '1'
       year: '2006'
   :file: data/evs-en-10210-1-2006.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10210'
+      part: '3'
+      year: '2020'
+  :file: data/evs-en-10210-3-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10210'
+        year: '2017'
+  :file: data/evs-en-iso-10210-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -2566,6 +2566,22 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '10217'
+      part: '3'
+      year: '2002'
+  :file: data/evs-en-10217-3-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10217'
+      part: '4'
+      year: '2002'
+  :file: data/evs-en-10217-4-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:amendment
       number: '1'
       base:
@@ -2659,22 +2675,6 @@
       part: '2'
       year: '2002'
   :file: data/evs-en-10217-2-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10217'
-      part: '3'
-      year: '2002'
-  :file: data/evs-en-10217-3-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10217'
-      part: '4'
-      year: '2002'
-  :file: data/evs-en-10217-4-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -2920,14 +2920,6 @@
       _type: pubid:cencenelec:european-norm
       number: '10223'
       part: '2'
-      year: '2003'
-  :file: data/evs-en-10223-2-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10223'
-      part: '2'
       year: '2012'
   :file: data/evs-en-10223-2-2012.yaml
 - :id:
@@ -2938,6 +2930,14 @@
       part: '4'
       year: '2012'
   :file: data/evs-en-10223-4-2012.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10223'
+      part: '2'
+      year: '2003'
+  :file: data/evs-en-10223-2-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -2957,22 +2957,6 @@
         year: '2003'
       year: '2005'
   :file: data/evs-en-10224-2003-a1-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10225'
-      part: '2'
-      year: '2019'
-  :file: data/evs-en-10225-2-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10225'
-      part: '1'
-      year: '2019'
-  :file: data/evs-en-10225-1-2019.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3014,6 +2998,22 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
+      number: '10225'
+      part: '2'
+      year: '2019'
+  :file: data/evs-en-10225-2-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10225'
+      part: '1'
+      year: '2019'
+  :file: data/evs-en-10225-1-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '10226'
       part: '3'
       year: '2005'
@@ -3047,14 +3047,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1023'
-      part: '2'
-      year: '2000'
-  :file: data/evs-en-1023-2-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1023'
       part: '1'
       year: '2000'
   :file: data/evs-en-1023-1-2000.yaml
@@ -3066,6 +3058,14 @@
       part: '3'
       year: '2000'
   :file: data/evs-en-1023-3-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1023'
+      part: '2'
+      year: '2000'
+  :file: data/evs-en-1023-2-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3177,6 +3177,14 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '10244'
+      part: '2'
+      year: '2023'
+  :file: data/evs-en-10244-2-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:european-norm
@@ -3185,6 +3193,14 @@
         year: '2009'
       year: '2011'
   :file: data/evs-en-10244-1-2009-ac-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10244'
+      part: '6'
+      year: '2001'
+  :file: data/evs-en-10244-6-2001.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3206,41 +3222,9 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '10244'
-      part: '2'
-      year: '2023'
-  :file: data/evs-en-10244-2-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10244'
       part: '4'
       year: '2001'
   :file: data/evs-en-10244-4-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10244'
-      part: '6'
-      year: '2001'
-  :file: data/evs-en-10244-6-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10245'
-      part: '2'
-      year: '2011'
-  :file: data/evs-en-10245-2-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10245'
-      part: '1'
-      year: '2001'
-  :file: data/evs-en-10245-1-2001.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3273,6 +3257,38 @@
       part: '3'
       year: '2011'
   :file: data/evs-en-10245-3-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10245'
+      part: '2'
+      year: '2011'
+  :file: data/evs-en-10245-2-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10245'
+      part: '1'
+      year: '2001'
+  :file: data/evs-en-10245-1-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10246'
+      part: '14'
+      year: '2000'
+  :file: data/evs-en-10246-14-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10246'
+      part: '11'
+      year: '2000'
+  :file: data/evs-en-10246-11-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3353,22 +3369,6 @@
       part: '3'
       year: '2000'
   :file: data/evs-en-10246-3-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10246'
-      part: '14'
-      year: '2000'
-  :file: data/evs-en-10246-14-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10246'
-      part: '11'
-      year: '2000'
-  :file: data/evs-en-10246-11-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3543,22 +3543,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '10253'
-      part: '1'
-      year: '2026'
-  :file: data/evs-en-10253-1-2026.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10253'
-      part: '2'
-      year: '2021'
-  :file: data/evs-en-10253-2-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10253'
       part: '4'
       year: '2008'
   :file: data/evs-en-10253-4-2008.yaml
@@ -3594,9 +3578,42 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
+      number: '10253'
+      part: '1'
+      year: '2026'
+  :file: data/evs-en-10253-1-2026.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10253'
+      part: '2'
+      year: '2021'
+  :file: data/evs-en-10253-2-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '10255'
       year: '2004'
   :file: data/evs-en-10255-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10256'
+        part: '2'
+        year: '2018'
+  :file: data/evs-en-iso-10256-2-2018.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10256'
+      year: '2000'
+  :file: data/evs-en-10256-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3627,23 +3644,6 @@
         part: '1'
         year: '2016'
   :file: data/evs-en-iso-10256-1-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10256'
-        part: '2'
-        year: '2018'
-  :file: data/evs-en-iso-10256-2-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10256'
-      year: '2000'
-  :file: data/evs-en-10256-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3703,38 +3703,6 @@
       _type: pubid:cencenelec:european-norm
       number: '10263'
       part: '1'
-      year: '2017'
-  :file: data/evs-en-10263-1-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10263'
-      part: '5'
-      year: '2001'
-  :file: data/evs-en-10263-5-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10263'
-      part: '4'
-      year: '2001'
-  :file: data/evs-en-10263-4-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10263'
-      part: '4'
-      year: '2017'
-  :file: data/evs-en-10263-4-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '10263'
-      part: '1'
       year: '2001'
   :file: data/evs-en-10263-1-2001.yaml
 - :id:
@@ -3761,6 +3729,38 @@
       part: '2'
       year: '2017'
   :file: data/evs-en-10263-2-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10263'
+      part: '1'
+      year: '2017'
+  :file: data/evs-en-10263-1-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10263'
+      part: '5'
+      year: '2001'
+  :file: data/evs-en-10263-5-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10263'
+      part: '4'
+      year: '2001'
+  :file: data/evs-en-10263-4-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '10263'
+      part: '4'
+      year: '2017'
+  :file: data/evs-en-10263-4-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -3956,6 +3956,34 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '10272'
+          part: '2'
+          year: '2017'
+      year: '2023'
+  :file: data/evs-en-iso-10272-2-2017-a1-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '10272'
+          part: '1'
+          year: '2017'
+      year: '2023'
+  :file: data/evs-en-iso-10272-1-2017-a1-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -3980,30 +4008,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10272'
-        part: '1'
-        year: '2006'
-  :file: data/evs-en-iso-10272-1-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '10272'
-          part: '2'
-          year: '2017'
-      year: '2023'
-  :file: data/evs-en-iso-10272-2-2017-a1-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '10272'
       year: '2007'
@@ -4011,17 +4015,13 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '10272'
-          part: '1'
-          year: '2017'
-      year: '2023'
-  :file: data/evs-en-iso-10272-1-2017-a1-2023.yaml
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10272'
+        part: '1'
+        year: '2006'
+  :file: data/evs-en-iso-10272-1-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -6181,6 +6181,26 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10472'
+        part: '5'
+        year: '1999'
+  :file: data/evs-en-iso-10472-5-1999.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10472'
+        part: '4'
+        year: '2008'
+  :file: data/evs-en-iso-10472-4-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10472'
         part: '3'
         year: '1999'
   :file: data/evs-en-iso-10472-3-1999.yaml
@@ -6204,26 +6224,6 @@
         part: '1'
         year: '1999'
   :file: data/evs-en-iso-10472-1-1999.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10472'
-        part: '5'
-        year: '1999'
-  :file: data/evs-en-iso-10472-5-1999.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10472'
-        part: '4'
-        year: '2008'
-  :file: data/evs-en-iso-10472-4-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -6337,186 +6337,9 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '105'
-        part: A11
-        year: '2012'
-  :file: data/evs-en-iso-105-a11-2012.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: B06
-        year: '2004'
-  :file: data/evs-en-iso-105-b06-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: C06
-        year: '2000'
-  :file: data/evs-en-iso-105-c06-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '105'
-          part: C09
-          year: '2003'
-      year: '2007'
-  :file: data/evs-en-iso-105-c09-2003-a1-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:corrigendum
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '105'
-          part: C12
-          year: '2006'
-      year: '2007'
-  :file: data/evs-en-iso-105-c12-2006-ac-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: D02
-        year: '2000'
-  :file: data/evs-en-iso-105-d02-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: E02
-        year: '2013'
-  :file: data/evs-en-iso-105-e02-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: E05
-        year: '2010'
-  :file: data/evs-en-iso-105-e05-2010.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: E07
-        year: '2010'
-  :file: data/evs-en-iso-105-e07-2010.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: N04
-        year: '2000'
-  :file: data/evs-en-iso-105-n04-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: P02
-        year: '2000'
-  :file: data/evs-en-iso-105-p02-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: S01
-        year: '2000'
-  :file: data/evs-en-iso-105-s01-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: X11
-        year: '2000'
-  :file: data/evs-en-iso-105-x11-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: X11
-        year: '2026'
-  :file: data/evs-en-iso-105-x11-2026.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: Z02
-        year: '2000'
-  :file: data/evs-en-iso-105-z02-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: Z06
-        year: '2001'
-  :file: data/evs-en-iso-105-z06-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
         part: Z09
         year: '2000'
   :file: data/evs-en-iso-105-z09-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: A03
-        year: '2019'
-  :file: data/evs-en-iso-105-a03-2019.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -6597,16 +6420,6 @@
         part: B03
         year: '2000'
   :file: data/evs-en-iso-105-b03-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '105'
-        part: B08
-        year: '2000'
-  :file: data/evs-en-iso-105-b08-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -7027,6 +6840,193 @@
         part: X18
         year: '2007'
   :file: data/evs-en-iso-105-x18-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: A03
+        year: '2019'
+  :file: data/evs-en-iso-105-a03-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: A11
+        year: '2012'
+  :file: data/evs-en-iso-105-a11-2012.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: B06
+        year: '2004'
+  :file: data/evs-en-iso-105-b06-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: C06
+        year: '2000'
+  :file: data/evs-en-iso-105-c06-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '105'
+          part: C09
+          year: '2003'
+      year: '2007'
+  :file: data/evs-en-iso-105-c09-2003-a1-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:corrigendum
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '105'
+          part: C12
+          year: '2006'
+      year: '2007'
+  :file: data/evs-en-iso-105-c12-2006-ac-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: D02
+        year: '2000'
+  :file: data/evs-en-iso-105-d02-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: E02
+        year: '2013'
+  :file: data/evs-en-iso-105-e02-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: E05
+        year: '2010'
+  :file: data/evs-en-iso-105-e05-2010.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: B08
+        year: '2000'
+  :file: data/evs-en-iso-105-b08-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: E07
+        year: '2010'
+  :file: data/evs-en-iso-105-e07-2010.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: N04
+        year: '2000'
+  :file: data/evs-en-iso-105-n04-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: P02
+        year: '2000'
+  :file: data/evs-en-iso-105-p02-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: S01
+        year: '2000'
+  :file: data/evs-en-iso-105-s01-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: X11
+        year: '2000'
+  :file: data/evs-en-iso-105-x11-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: X11
+        year: '2026'
+  :file: data/evs-en-iso-105-x11-2026.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: Z02
+        year: '2000'
+  :file: data/evs-en-iso-105-z02-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '105'
+        part: Z06
+        year: '2001'
+  :file: data/evs-en-iso-105-z06-2001.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -7643,6 +7643,16 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10555'
+        part: '3'
+        year: '1999'
+  :file: data/evs-en-iso-10555-3-1999.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10555'
         part: '2'
         year: '1999'
   :file: data/evs-en-iso-10555-2-1999.yaml
@@ -7687,9 +7697,9 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10555'
-        part: '3'
+        part: '5'
         year: '1999'
-  :file: data/evs-en-iso-10555-3-1999.yaml
+  :file: data/evs-en-iso-10555-5-1999.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -7738,16 +7748,6 @@
           year: '1999'
       year: '2000'
   :file: data/evs-en-iso-10555-5-1999-a1-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10555'
-        part: '5'
-        year: '1999'
-  :file: data/evs-en-iso-10555-5-1999.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -8018,26 +8018,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '10619'
-        part: '3'
-        year: '2011'
-  :file: data/evs-en-iso-10619-3-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10619'
-        part: '1'
-        year: '2018'
-  :file: data/evs-en-iso-10619-1-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '10619'
         part: '2'
         year: '2021'
   :file: data/evs-en-iso-10619-2-2021.yaml
@@ -8051,6 +8031,26 @@
         part: '1'
         year: '2011'
   :file: data/evs-en-iso-10619-1-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10619'
+        part: '3'
+        year: '2011'
+  :file: data/evs-en-iso-10619-3-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '10619'
+        part: '1'
+        year: '2018'
+  :file: data/evs-en-iso-10619-1-2018.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -8439,6 +8439,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1071'
+      part: '13'
+      year: '2010'
+  :file: data/evs-en-1071-13-2010.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1071'
+      part: '4'
+      year: '2006'
+  :file: data/evs-en-1071-4-2006.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1071'
       part: '1'
       year: '2003'
   :file: data/evs-en-1071-1-2003.yaml
@@ -8490,22 +8506,6 @@
       part: '10'
       year: '2009'
   :file: data/evs-en-1071-10-2009.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1071'
-      part: '13'
-      year: '2010'
-  :file: data/evs-en-1071-13-2010.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1071'
-      part: '4'
-      year: '2006'
-  :file: data/evs-en-1071-4-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -33998,21 +33998,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13025'
-      part: '2'
-      year: '2006'
-  :file: data/evs-en-13025-2-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13025'
-      year: '2000'
-  :file: data/evs-en-13025-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13025'
       part: '1'
       year: '2005'
   :file: data/evs-en-13025-1-2005.yaml
@@ -34024,6 +34009,21 @@
       part: '3'
       year: '2005'
   :file: data/evs-en-13025-3-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13025'
+      part: '2'
+      year: '2006'
+  :file: data/evs-en-13025-2-2006.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13025'
+      year: '2000'
+  :file: data/evs-en-13025-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -36086,6 +36086,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13126'
+      part: '16'
+      year: '2008'
+  :file: data/evs-en-13126-16-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13126'
+      part: '1'
+      year: '2011'
+  :file: data/evs-en-13126-1-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13126'
       part: '10'
       year: '2025'
   :file: data/evs-en-13126-10-2025.yaml
@@ -36121,22 +36137,6 @@
       part: '12'
       year: '2025'
   :file: data/evs-en-13126-12-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13126'
-      part: '16'
-      year: '2008'
-  :file: data/evs-en-13126-16-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13126'
-      part: '1'
-      year: '2011'
-  :file: data/evs-en-13126-1-2011.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -36364,6 +36364,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13130'
+      part: '2'
+      year: '2004'
+  :file: data/evs-en-13130-2-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13130'
+      part: '4'
+      year: '2004'
+  :file: data/evs-en-13130-4-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13130'
       part: '3'
       year: '2004'
   :file: data/evs-en-13130-3-2004.yaml
@@ -36383,22 +36399,6 @@
       part: '1'
       year: '2004'
   :file: data/evs-en-13130-1-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13130'
-      part: '2'
-      year: '2004'
-  :file: data/evs-en-13130-2-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13130'
-      part: '4'
-      year: '2004'
-  :file: data/evs-en-13130-4-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -36603,55 +36603,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13141'
-      part: '1'
-      year: '2019'
-  :file: data/evs-en-13141-1-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13141'
-      part: '2'
-      year: '2004'
-  :file: data/evs-en-13141-2-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13141'
-      part: '9'
-      year: '2008'
-  :file: data/evs-en-13141-9-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13141'
-        year: '2015'
-  :file: data/evs-en-iso-13141-2015.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13141'
-      part: '3'
-      year: '2004'
-  :file: data/evs-en-13141-3-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13141'
-      part: '3'
-      year: '2017'
-  :file: data/evs-en-13141-3-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13141'
       part: '6'
       year: '2014'
   :file: data/evs-en-13141-6-2014.yaml
@@ -36744,6 +36695,55 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
+      number: '13141'
+      part: '1'
+      year: '2019'
+  :file: data/evs-en-13141-1-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13141'
+      part: '2'
+      year: '2004'
+  :file: data/evs-en-13141-2-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13141'
+      part: '9'
+      year: '2008'
+  :file: data/evs-en-13141-9-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13141'
+        year: '2015'
+  :file: data/evs-en-iso-13141-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13141'
+      part: '3'
+      year: '2004'
+  :file: data/evs-en-13141-3-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13141'
+      part: '3'
+      year: '2017'
+  :file: data/evs-en-13141-3-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '13142'
       year: '2013'
   :file: data/evs-en-13142-2013.yaml
@@ -36827,14 +36827,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13146'
-      part: '2'
-      year: '2003'
-  :file: data/evs-en-13146-2-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13146'
       part: '3'
       year: '2003'
   :file: data/evs-en-13146-3-2003.yaml
@@ -36867,17 +36859,17 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13146'
-      part: '9'
-      year: '2020'
-  :file: data/evs-en-13146-9-2020.yaml
+      part: '1'
+      year: '2019'
+  :file: data/evs-en-13146-1-2019.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '13146'
-      part: '1'
-      year: '2019'
-  :file: data/evs-en-13146-1-2019.yaml
+      part: '9'
+      year: '2020'
+  :file: data/evs-en-13146-9-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -36921,6 +36913,14 @@
       part: '4'
       year: '2020'
   :file: data/evs-en-13146-4-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13146'
+      part: '2'
+      year: '2003'
+  :file: data/evs-en-13146-2-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -37041,14 +37041,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1316'
-      part: '3'
-      year: '2000'
-  :file: data/evs-en-1316-3-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1316'
       part: '2'
       year: '2012'
   :file: data/evs-en-1316-2-2012.yaml
@@ -37060,6 +37052,60 @@
       part: '1'
       year: '2000'
   :file: data/evs-en-1316-1-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1316'
+      part: '3'
+      year: '2000'
+  :file: data/evs-en-1316-3-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13160'
+          part: '5'
+          year: '2016'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13160'
+        part: '5'
+        year: '2016'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2025'
+  :file: data/evs-en-13160-5-2016-a1-2025-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13160'
+        year: '2021'
+  :file: data/evs-en-iso-13160-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13160'
+        year: '2015'
+  :file: data/evs-en-iso-13160-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13160'
+      part: '6'
+      year: '2003'
+  :file: data/evs-en-13160-6-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -37113,6 +37159,26 @@
         targets:
         - _type: pubid:cencenelec:european-norm
           number: '13160'
+          part: '7'
+          year: '2016'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13160'
+        part: '7'
+        year: '2016'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2025'
+  :file: data/evs-en-13160-7-2016-a1-2025-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13160'
           part: '3'
           year: '2016'
       identifiers:
@@ -37132,14 +37198,6 @@
       part: '3'
       year: '2016'
   :file: data/evs-en-13160-3-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13160'
-      part: '6'
-      year: '2003'
-  :file: data/evs-en-13160-6-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -37168,64 +37226,6 @@
         number: '1'
         year: '2025'
   :file: data/evs-en-13160-4-2016-a1-2025-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13160'
-          part: '5'
-          year: '2016'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13160'
-        part: '5'
-        year: '2016'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2025'
-  :file: data/evs-en-13160-5-2016-a1-2025-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13160'
-        year: '2021'
-  :file: data/evs-en-iso-13160-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13160'
-          part: '7'
-          year: '2016'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13160'
-        part: '7'
-        year: '2016'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2025'
-  :file: data/evs-en-13160-7-2016-a1-2025-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13160'
-        year: '2015'
-  :file: data/evs-en-iso-13160-2015.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -38333,6 +38333,13 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '13228'
+      year: '2003'
+  :file: data/evs-en-13228-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:european-norm
@@ -38347,13 +38354,6 @@
       number: '13228'
       year: '2011'
   :file: data/evs-en-13228-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13228'
-      year: '2003'
-  :file: data/evs-en-13228-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -38386,22 +38386,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13230'
-      part: '3'
-      year: '2016'
-  :file: data/evs-en-13230-3-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13230'
-      part: '1'
-      year: '2016'
-  :file: data/evs-en-13230-1-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13230'
       part: '2'
       year: '2009'
   :file: data/evs-en-13230-2-2009.yaml
@@ -38413,6 +38397,22 @@
       part: '4'
       year: '2016'
   :file: data/evs-en-13230-4-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13230'
+      part: '3'
+      year: '2016'
+  :file: data/evs-en-13230-3-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13230'
+      part: '1'
+      year: '2016'
+  :file: data/evs-en-13230-1-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -38477,6 +38477,34 @@
       part: '2'
       year: '2020'
   :file: data/evs-en-13231-2-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13232'
+      part: '8'
+      year: '2023'
+  :file: data/evs-en-13232-8-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13232'
+          part: '2'
+          year: '2003'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13232'
+        part: '2'
+        year: '2003'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2011'
+  :file: data/evs-en-13232-2-2003-a1-2011-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -38645,34 +38673,6 @@
       part: '6'
       year: '2023'
   :file: data/evs-en-13232-6-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13232'
-      part: '8'
-      year: '2023'
-  :file: data/evs-en-13232-8-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13232'
-          part: '2'
-          year: '2003'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13232'
-        part: '2'
-        year: '2003'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2011'
-  :file: data/evs-en-13232-2-2003-a1-2011-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39247,30 +39247,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13274'
-      part: '1'
-      year: '2001'
-  :file: data/evs-en-13274-1-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13274'
-      part: '2'
-      year: '2019'
-  :file: data/evs-en-13274-2-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13274'
-      part: '4'
-      year: '2020'
-  :file: data/evs-en-13274-4-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13274'
       part: '6'
       year: '2002'
   :file: data/evs-en-13274-6-2002.yaml
@@ -39289,20 +39265,19 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13274'
-        year: '2013'
-  :file: data/evs-en-iso-13274-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '13274'
       part: '5'
       year: '2001'
   :file: data/evs-en-13274-5-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13274'
+      part: '2'
+      year: '2019'
+  :file: data/evs-en-13274-2-2019.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39327,6 +39302,31 @@
       part: '8'
       year: '2003'
   :file: data/evs-en-13274-8-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13274'
+        year: '2013'
+  :file: data/evs-en-iso-13274-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13274'
+      part: '1'
+      year: '2001'
+  :file: data/evs-en-13274-1-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13274'
+      part: '4'
+      year: '2020'
+  :file: data/evs-en-13274-4-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39436,14 +39436,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13282'
-      part: '3'
-      year: '2015'
-  :file: data/evs-en-13282-3-2015.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13282'
       part: '1'
       year: '2013'
   :file: data/evs-en-13282-1-2013.yaml
@@ -39455,6 +39447,14 @@
       part: '3'
       year: '2024'
   :file: data/evs-en-13282-3-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13282'
+      part: '3'
+      year: '2015'
+  :file: data/evs-en-13282-3-2015.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39486,38 +39486,6 @@
       number: '13285'
       year: '2018'
   :file: data/evs-en-13285-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13286'
-      part: '1'
-      year: '2003'
-  :file: data/evs-en-13286-1-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13286'
-      part: '2'
-      year: '2004'
-  :file: data/evs-en-13286-2-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13286'
-      part: '2'
-      year: '2010'
-  :file: data/evs-en-13286-2-2010.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13286'
-      part: '48'
-      year: '2005'
-  :file: data/evs-en-13286-48-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39574,6 +39542,14 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13286'
+      part: '49'
+      year: '2004'
+  :file: data/evs-en-13286-49-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13286'
       part: '50'
       year: '2005'
   :file: data/evs-en-13286-50-2005.yaml
@@ -39598,14 +39574,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13286'
-      part: '49'
-      year: '2004'
-  :file: data/evs-en-13286-49-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13286'
       part: '53'
       year: '2005'
   :file: data/evs-en-13286-53-2005.yaml
@@ -39617,6 +39585,38 @@
       part: '1'
       year: '2021'
   :file: data/evs-en-13286-1-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13286'
+      part: '48'
+      year: '2005'
+  :file: data/evs-en-13286-48-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13286'
+      part: '1'
+      year: '2003'
+  :file: data/evs-en-13286-1-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13286'
+      part: '2'
+      year: '2004'
+  :file: data/evs-en-13286-2-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13286'
+      part: '2'
+      year: '2010'
+  :file: data/evs-en-13286-2-2010.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39741,37 +39741,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13297'
-        year: '2018'
-  :file: data/evs-en-iso-13297-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:adopted-european-norm
-          adopted:
-            _type: pubid:iso:international-standard
-            number: '13297'
-            year: '2021'
-      identifiers:
-      - _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '13297'
-          year: '2021'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2022'
-  :file: data/evs-en-iso-13297-2021-a1-2022-csv.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:amendment
       number: '11'
       base:
@@ -39809,6 +39778,37 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13297'
+        year: '2018'
+  :file: data/evs-en-iso-13297-2018.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '13297'
+            year: '2021'
+      identifiers:
+      - _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '13297'
+          year: '2021'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2022'
+  :file: data/evs-en-iso-13297-2021-a1-2022-csv.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '13298'
       year: '2003'
@@ -39841,14 +39841,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1330'
-      part: '7'
-      year: '2005'
-  :file: data/evs-en-1330-7-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1330'
       part: '8'
       year: '1999'
   :file: data/evs-en-1330-8-1999.yaml
@@ -39857,17 +39849,17 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1330'
-      part: '11'
-      year: '2007'
-  :file: data/evs-en-1330-11-2007.yaml
+      part: '2'
+      year: '1999'
+  :file: data/evs-en-1330-2-1999.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '1330'
-      part: '2'
-      year: '1999'
-  :file: data/evs-en-1330-2-1999.yaml
+      part: '11'
+      year: '2007'
+  :file: data/evs-en-1330-11-2007.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39884,6 +39876,14 @@
       part: '10'
       year: '2003'
   :file: data/evs-en-1330-10-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1330'
+      part: '7'
+      year: '2005'
+  :file: data/evs-en-1330-7-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -39924,23 +39924,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13304'
-      year: '2003'
-  :file: data/evs-en-13304-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13304'
-        part: '1'
-        year: '2022'
-  :file: data/evs-en-iso-13304-1-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13304'
       year: '2009'
   :file: data/evs-en-13304-2009.yaml
 - :id:
@@ -39953,6 +39936,23 @@
         part: '2'
         year: '2022'
   :file: data/evs-en-iso-13304-2-2022.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13304'
+      year: '2003'
+  :file: data/evs-en-13304-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13304'
+        part: '1'
+        year: '2022'
+  :file: data/evs-en-iso-13304-1-2022.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -40144,6 +40144,26 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1332'
+      part: '4'
+      year: '2007'
+  :file: data/evs-en-1332-4-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '1332'
+        part: '1'
+        year: '2000'
+      year: '2007'
+  :file: data/evs-en-1332-1-2000-a1-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1332'
       part: '1'
       year: '2000'
   :file: data/evs-en-1332-1-2000.yaml
@@ -40179,26 +40199,6 @@
       part: '3'
       year: '2020'
   :file: data/evs-en-1332-3-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1332'
-      part: '4'
-      year: '2007'
-  :file: data/evs-en-1332-4-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '1332'
-        part: '1'
-        year: '2000'
-      year: '2007'
-  :file: data/evs-en-1332-1-2000-a1-2007.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -40571,17 +40571,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '13365'
-        year: '2002'
-      year: '2005'
-  :file: data/evs-en-13365-2002-a1-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '13365'
       year: '2002'
@@ -40596,6 +40585,17 @@
         part: '1'
         year: '2020'
   :file: data/evs-en-iso-13365-1-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13365'
+        year: '2002'
+      year: '2005'
+  :file: data/evs-en-13365-2002-a1-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -40649,6 +40649,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1337'
+      part: '2'
+      year: '2004'
+  :file: data/evs-en-1337-2-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1337'
+      part: '7'
+      year: '2004'
+  :file: data/evs-en-1337-7-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1337'
       part: '11'
       year: '2000'
   :file: data/evs-en-1337-11-2000.yaml
@@ -40657,17 +40673,17 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1337'
-      part: '3'
-      year: '2005'
-  :file: data/evs-en-1337-3-2005.yaml
+      part: '6'
+      year: '2004'
+  :file: data/evs-en-1337-6-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
       number: '1337'
-      part: '6'
-      year: '2004'
-  :file: data/evs-en-1337-6-2004.yaml
+      part: '3'
+      year: '2005'
+  :file: data/evs-en-1337-3-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -40695,22 +40711,6 @@
       part: '5'
       year: '2005'
   :file: data/evs-en-1337-5-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1337'
-      part: '7'
-      year: '2004'
-  :file: data/evs-en-1337-7-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1337'
-      part: '2'
-      year: '2004'
-  :file: data/evs-en-1337-2-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -40808,6 +40808,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13381'
+      part: '1'
+      year: '2020'
+  :file: data/evs-en-13381-1-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13381'
+      part: '10'
+      year: '2020'
+  :file: data/evs-en-13381-10-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13381'
       part: '7'
       year: '2019'
   :file: data/evs-en-13381-7-2019.yaml
@@ -40859,22 +40875,6 @@
       part: '8'
       year: '2013'
   :file: data/evs-en-13381-8-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13381'
-      part: '1'
-      year: '2020'
-  :file: data/evs-en-13381-1-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13381'
-      part: '10'
-      year: '2020'
-  :file: data/evs-en-13381-10-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -41349,6 +41349,34 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13411'
+      part: '9'
+      year: '2021'
+  :file: data/evs-en-13411-9-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13411'
+          part: '5'
+          year: '2003'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13411'
+        part: '5'
+        year: '2003'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2008'
+  :file: data/evs-en-13411-5-2003-a1-2008-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13411'
       part: '1'
       year: '2002'
   :file: data/evs-en-13411-1-2002.yaml
@@ -41432,34 +41460,6 @@
       part: '7'
       year: '2021'
   :file: data/evs-en-13411-7-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13411'
-      part: '9'
-      year: '2021'
-  :file: data/evs-en-13411-9-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13411'
-          part: '5'
-          year: '2003'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13411'
-        part: '5'
-        year: '2003'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2008'
-  :file: data/evs-en-13411-5-2003-a1-2008-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -41716,13 +41716,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13428'
-      year: '2003'
-  :file: data/evs-en-13428-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13428'
       year: '2004'
   :file: data/evs-en-13428-2004.yaml
 - :id:
@@ -41734,6 +41727,13 @@
         number: '13428'
         year: '2005'
   :file: data/evs-en-iso-13428-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13428'
+      year: '2003'
+  :file: data/evs-en-13428-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -41767,10 +41767,12 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '13431'
-      year: '2004'
-  :file: data/evs-en-13431-2004.yaml
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13431'
+        year: '2024'
+  :file: data/evs-en-iso-13431-2024.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -41785,17 +41787,15 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '13431'
-        year: '2024'
-  :file: data/evs-en-iso-13431-2024.yaml
+        year: '2000'
+  :file: data/evs-en-iso-13431-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13431'
-        year: '2000'
-  :file: data/evs-en-iso-13431-2000.yaml
+      _type: pubid:cencenelec:european-norm
+      number: '13431'
+      year: '2004'
+  :file: data/evs-en-13431-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -41813,15 +41813,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13433'
-        year: '2006'
-  :file: data/evs-en-iso-13433-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '13433'
       year: '2006'
@@ -41833,6 +41824,15 @@
       number: '13433'
       year: '2021'
   :file: data/evs-en-13433-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13433'
+        year: '2006'
+  :file: data/evs-en-iso-13433-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -41923,6 +41923,34 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13445'
+          part: '2'
+          year: '2021'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13445'
+        part: '2'
+        year: '2021'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2023'
+  :file: data/evs-en-13445-2-2021-a1-2023-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13445'
+      part: '8'
+      year: '2026'
+  :file: data/evs-en-13445-8-2026.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '13445'
       part: '1'
@@ -41952,34 +41980,6 @@
       part: '10'
       year: '2021'
   :file: data/evs-en-13445-10-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13445'
-          part: '2'
-          year: '2021'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13445'
-        part: '2'
-        year: '2021'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2023'
-  :file: data/evs-en-13445-2-2021-a1-2023-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13445'
-      part: '8'
-      year: '2026'
-  :file: data/evs-en-13445-8-2026.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -42528,35 +42528,23 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '13476'
-      part: '1'
-      year: '2018'
-  :file: data/evs-en-13476-1-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13476'
-      part: '1'
-      year: '2025'
-  :file: data/evs-en-13476-1-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13476'
-      part: '2'
-      year: '2025'
-  :file: data/evs-en-13476-2-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13476'
-      part: '3'
-      year: '2025'
-  :file: data/evs-en-13476-3-2025.yaml
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13476'
+          part: '2'
+          year: '2018'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13476'
+        part: '2'
+        year: '2018'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2020'
+  :file: data/evs-en-13476-2-2018-a1-2020-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -42580,31 +42568,35 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13476'
-          part: '2'
-          year: '2018'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13476'
-        part: '2'
-        year: '2018'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2020'
-  :file: data/evs-en-13476-2-2018-a1-2020-consolidated.yaml
+      _type: pubid:cencenelec:european-norm
+      number: '13476'
+      part: '1'
+      year: '2025'
+  :file: data/evs-en-13476-1-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '13477'
+      number: '13476'
+      part: '1'
+      year: '2018'
+  :file: data/evs-en-13476-1-2018.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13476'
       part: '2'
-      year: '2021'
-  :file: data/evs-en-13477-2-2021.yaml
+      year: '2025'
+  :file: data/evs-en-13476-2-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13476'
+      part: '3'
+      year: '2025'
+  :file: data/evs-en-13476-3-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -42621,6 +42613,14 @@
       part: '1'
       year: '2001'
   :file: data/evs-en-13477-1-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13477'
+      part: '2'
+      year: '2021'
+  :file: data/evs-en-13477-2-2021.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -42646,6 +42646,15 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '13479'
+        year: '2022'
+  :file: data/evs-en-iso-13479-2022.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13479'
         year: '2009'
   :file: data/evs-en-iso-13479-2009.yaml
 - :id:
@@ -42658,39 +42667,10 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13479'
-        year: '2022'
-  :file: data/evs-en-iso-13479-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '1348'
       year: '2007'
   :file: data/evs-en-1348-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '13480'
-          part: '1'
-          year: '2017'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '13480'
-        part: '1'
-        year: '2017'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2019'
-  :file: data/evs-en-13480-1-2017-a1-2019-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -42769,18 +42749,6 @@
         year: '2017'
       year: '2021'
   :file: data/evs-en-13480-3-2017-a4-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '13480'
-        part: '4'
-        year: '2012'
-      year: '2013'
-  :file: data/evs-en-13480-4-2012-a1-2013.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -42912,6 +42880,18 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13480'
+        part: '4'
+        year: '2012'
+      year: '2013'
+  :file: data/evs-en-13480-4-2012-a1-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -42975,18 +42955,6 @@
         number: '1'
         year: '2019'
   :file: data/evs-en-13480-6-2017-a1-2019-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '13480'
-        part: '6'
-        year: '2017'
-      year: '2019'
-  :file: data/evs-en-13480-6-2017-a1-2019.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -43063,6 +43031,38 @@
       part: '6'
       year: '2024'
   :file: data/evs-en-13480-6-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '13480'
+        part: '6'
+        year: '2017'
+      year: '2019'
+  :file: data/evs-en-13480-6-2017-a1-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '13480'
+          part: '1'
+          year: '2017'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '13480'
+        part: '1'
+        year: '2017'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2019'
+  :file: data/evs-en-13480-1-2017-a1-2019-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -43712,16 +43712,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '13506'
-        part: '1'
-        year: '2017'
-  :file: data/evs-en-iso-13506-1-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13506'
         part: '2'
         year: '2024'
   :file: data/evs-en-iso-13506-2-2024.yaml
@@ -43732,6 +43722,16 @@
       number: '13506'
       year: '2002'
   :file: data/evs-en-13506-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13506'
+        part: '1'
+        year: '2017'
+  :file: data/evs-en-iso-13506-1-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -43848,13 +43848,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '13520'
-      year: '2002'
-  :file: data/evs-en-13520-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -43874,6 +43867,13 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
+      number: '13520'
+      year: '2002'
+  :file: data/evs-en-13520-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '13521'
       year: '2002'
   :file: data/evs-en-13521-2002.yaml
@@ -43889,9 +43889,57 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13523'
-      part: '12'
+      part: '17'
+      year: '2019'
+  :file: data/evs-en-13523-17-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
+      part: '19'
+      year: '2011'
+  :file: data/evs-en-13523-19-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
+      part: '20'
+      year: '2011'
+  :file: data/evs-en-13523-20-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
+      part: '23'
+      year: '2023'
+  :file: data/evs-en-13523-23-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
+      part: '24'
+      year: '2005'
+  :file: data/evs-en-13523-24-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
+      part: '3'
       year: '2024'
-  :file: data/evs-en-13523-12-2024.yaml
+  :file: data/evs-en-13523-3-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
+      part: '21'
+      year: '2024'
+  :file: data/evs-en-13523-21-2024.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -44025,6 +44073,14 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '13523'
+      part: '12'
+      year: '2024'
+  :file: data/evs-en-13523-12-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13523'
       part: '23'
       year: '2015'
   :file: data/evs-en-13523-23-2015.yaml
@@ -44076,14 +44132,6 @@
       part: '2'
       year: '2021'
   :file: data/evs-en-13523-2-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '21'
-      year: '2024'
-  :file: data/evs-en-13523-21-2024.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -44164,54 +44212,6 @@
       part: '17'
       year: '2011'
   :file: data/evs-en-13523-17-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '17'
-      year: '2019'
-  :file: data/evs-en-13523-17-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '19'
-      year: '2011'
-  :file: data/evs-en-13523-19-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '20'
-      year: '2011'
-  :file: data/evs-en-13523-20-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '23'
-      year: '2023'
-  :file: data/evs-en-13523-23-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '24'
-      year: '2005'
-  :file: data/evs-en-13523-24-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13523'
-      part: '3'
-      year: '2024'
-  :file: data/evs-en-13523-3-2024.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -44729,16 +44729,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13577'
-        part: '4'
-        year: '2022'
-  :file: data/evs-en-iso-13577-4-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '13577'
       year: '2007'
@@ -44753,6 +44743,16 @@
         part: '2'
         year: '2023'
   :file: data/evs-en-iso-13577-2-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13577'
+        part: '4'
+        year: '2022'
+  :file: data/evs-en-iso-13577-4-2022.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45208,29 +45208,6 @@
       _type: pubid:cencenelec:european-norm
       number: '13616'
       part: '1'
-      year: '2025'
-  :file: data/evs-en-13616-1-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13616'
-      part: '2'
-      year: '2016'
-  :file: data/evs-en-13616-2-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13616'
-      year: '2004'
-  :file: data/evs-en-13616-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13616'
-      part: '1'
       year: '2016'
   :file: data/evs-en-13616-1-2016.yaml
 - :id:
@@ -45253,6 +45230,29 @@
         number: '1'
         year: '2025'
   :file: data/evs-en-13616-2-2016-a1-2025-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13616'
+      part: '1'
+      year: '2025'
+  :file: data/evs-en-13616-1-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13616'
+      part: '2'
+      year: '2016'
+  :file: data/evs-en-13616-2-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13616'
+      year: '2004'
+  :file: data/evs-en-13616-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45372,24 +45372,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '13628'
-      part: '2'
-      year: '2002'
-  :file: data/evs-en-13628-2-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13628'
-        part: '1'
-        year: '2006'
-  :file: data/evs-en-iso-13628-1-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:adopted-european-norm
@@ -45440,31 +45422,11 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13628'
-        part: '2'
-        year: '2001'
-  :file: data/evs-en-iso-13628-2-2001.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '13628'
       part: '1'
       year: '2002'
   :file: data/evs-en-13628-1-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13628'
-        part: '11'
-        year: '2008'
-  :file: data/evs-en-iso-13628-11-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45485,6 +45447,44 @@
         part: '8'
         year: '2007'
   :file: data/evs-en-iso-13628-8-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13628'
+        part: '2'
+        year: '2001'
+  :file: data/evs-en-iso-13628-2-2001.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13628'
+      part: '2'
+      year: '2002'
+  :file: data/evs-en-13628-2-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13628'
+        part: '11'
+        year: '2008'
+  :file: data/evs-en-iso-13628-11-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13628'
+        part: '1'
+        year: '2006'
+  :file: data/evs-en-iso-13628-1-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45515,6 +45515,22 @@
       part: '1'
       year: '2020'
   :file: data/evs-en-1363-1-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13630'
+      part: '2'
+      year: '2002'
+  :file: data/evs-en-13630-2-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13630'
+      part: '7'
+      year: '2025'
+  :file: data/evs-en-13630-7-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45663,54 +45679,6 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '13630'
-      part: '2'
-      year: '2002'
-  :file: data/evs-en-13630-2-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13630'
-      part: '7'
-      year: '2025'
-  :file: data/evs-en-13630-7-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13631'
-      part: '1'
-      year: '2005'
-  :file: data/evs-en-13631-1-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13631'
-      part: '11'
-      year: '2004'
-  :file: data/evs-en-13631-11-2004.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13631'
-      part: '14'
-      year: '2003'
-  :file: data/evs-en-13631-14-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '13631'
-      part: '1'
-      year: '2025'
-  :file: data/evs-en-13631-1-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
       number: '13631'
       part: '17'
       year: '2025'
@@ -45742,6 +45710,14 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '13631'
+      part: '11'
+      year: '2004'
+  :file: data/evs-en-13631-11-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:european-norm
@@ -45750,6 +45726,14 @@
         year: '2025'
       year: '2026'
   :file: data/evs-en-13631-6-2025-ac-2026.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13631'
+      part: '1'
+      year: '2025'
+  :file: data/evs-en-13631-1-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45791,6 +45775,22 @@
       part: '14'
       year: '2025'
   :file: data/evs-en-13631-14-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13631'
+      part: '1'
+      year: '2005'
+  :file: data/evs-en-13631-1-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '13631'
+      part: '14'
+      year: '2003'
+  :file: data/evs-en-13631-14-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -45896,6 +45896,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1364'
+      part: '4'
+      year: '2014'
+  :file: data/evs-en-1364-4-2014.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1364'
+      part: '5'
+      year: '2017'
+  :file: data/evs-en-1364-5-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1364'
       part: '1'
       year: '2000'
   :file: data/evs-en-1364-1-2000.yaml
@@ -45931,22 +45947,6 @@
       part: '1'
       year: '2015'
   :file: data/evs-en-1364-1-2015.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1364'
-      part: '4'
-      year: '2014'
-  :file: data/evs-en-1364-4-2014.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1364'
-      part: '5'
-      year: '2017'
-  :file: data/evs-en-1364-5-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -46108,6 +46108,22 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '1366'
+      part: '8'
+      year: '2024'
+  :file: data/evs-en-1366-8-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1366'
+      part: '9'
+      year: '2008'
+  :file: data/evs-en-1366-9-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -46254,22 +46270,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1366'
-      part: '8'
-      year: '2024'
-  :file: data/evs-en-1366-8-2024.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1366'
-      part: '9'
-      year: '2008'
-  :file: data/evs-en-1366-9-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1366'
       part: '1'
       year: '2014'
   :file: data/evs-en-1366-1-2014.yaml
@@ -46363,22 +46363,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1367'
-      part: '2'
-      year: '2000'
-  :file: data/evs-en-1367-2-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1367'
-      part: '5'
-      year: '2011'
-  :file: data/evs-en-1367-5-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1367'
       part: '6'
       year: '2008'
   :file: data/evs-en-1367-6-2008.yaml
@@ -46422,6 +46406,22 @@
       part: '1'
       year: '2007'
   :file: data/evs-en-1367-1-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1367'
+      part: '2'
+      year: '2000'
+  :file: data/evs-en-1367-2-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1367'
+      part: '5'
+      year: '2011'
+  :file: data/evs-en-1367-5-2011.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -46713,16 +46713,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '13693'
-        part: '1'
-        year: '2017'
-  :file: data/evs-en-iso-13693-1-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -46745,6 +46735,16 @@
       number: '13693'
       year: '2004'
   :file: data/evs-en-13693-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '13693'
+        part: '1'
+        year: '2017'
+  :file: data/evs-en-iso-13693-1-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -51762,13 +51762,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14031'
-      year: '2021'
-  :file: data/evs-en-14031-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -51784,6 +51777,37 @@
         number: '14031'
         year: '2021'
   :file: data/evs-en-iso-14031-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14031'
+      year: '2021'
+  :file: data/evs-en-14031-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14033'
+      part: '4'
+      year: '2019'
+  :file: data/evs-en-14033-4-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14033'
+      part: '1'
+      year: '2017'
+  :file: data/evs-en-14033-1-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14033'
+      part: '3'
+      year: '2017'
+  :file: data/evs-en-14033-3-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -51812,30 +51836,6 @@
         number: '1'
         year: '2011'
   :file: data/evs-en-14033-3-2010-a1-2011-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14033'
-      part: '4'
-      year: '2019'
-  :file: data/evs-en-14033-4-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14033'
-      part: '1'
-      year: '2017'
-  :file: data/evs-en-14033-1-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14033'
-      part: '3'
-      year: '2017'
-  :file: data/evs-en-14033-3-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -52027,6 +52027,29 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:corrigendum
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '140401'
+        part: '804'
+        year: '2011'
+      year: '2011'
+  :file: data/evs-en-140401-804-2011-ac-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '140401'
+        part: '802'
+        year: '2003'
+      year: '2004'
+  :file: data/evs-en-140401-802-2003-a1-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '140401'
       year: '2009'
@@ -52114,29 +52137,6 @@
         year: '2007'
       year: '2017'
   :file: data/evs-en-140401-803-2007-a3-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:corrigendum
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '140401'
-        part: '804'
-        year: '2011'
-      year: '2011'
-  :file: data/evs-en-140401-804-2011-ac-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '140401'
-        part: '802'
-        year: '2003'
-      year: '2004'
-  :file: data/evs-en-140401-802-2003-a1-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -52387,13 +52387,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14052'
-      year: '2012'
-  :file: data/evs-en-14052-2012.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -52422,9 +52415,9 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '14055'
-      year: '2018'
-  :file: data/evs-en-14055-2018.yaml
+      number: '14052'
+      year: '2012'
+  :file: data/evs-en-14052-2012.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -52450,6 +52443,13 @@
       number: '14055'
       year: '2010'
   :file: data/evs-en-14055-2010.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14055'
+      year: '2018'
+  :file: data/evs-en-14055-2018.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -52611,6 +52611,34 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '14067'
+          part: '4'
+          year: '2024'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '14067'
+        part: '4'
+        year: '2024'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2025'
+  :file: data/evs-en-14067-4-2024-a1-2025-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14067'
+      part: '1'
+      year: '2003'
+  :file: data/evs-en-14067-1-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '14067'
       part: '4'
@@ -52663,34 +52691,6 @@
         year: '2021'
       year: '2023'
   :file: data/evs-en-14067-5-2021-ac-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '14067'
-          part: '4'
-          year: '2024'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '14067'
-        part: '4'
-        year: '2024'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2025'
-  :file: data/evs-en-14067-4-2024-a1-2025-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14067'
-      part: '1'
-      year: '2003'
-  :file: data/evs-en-14067-1-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -52877,26 +52877,6 @@
         targets:
         - _type: pubid:cencenelec:european-norm
           number: '14081'
-          part: '1'
-          year: '2016'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '14081'
-        part: '1'
-        year: '2016'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2019'
-  :file: data/evs-en-14081-1-2016-a1-2019-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '14081'
           part: '2'
           year: '2019'
       identifiers:
@@ -52928,6 +52908,26 @@
         number: '1'
         year: '2011'
   :file: data/evs-en-14081-1-2006-a1-2011-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '14081'
+          part: '1'
+          year: '2016'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '14081'
+        part: '1'
+        year: '2016'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2019'
+  :file: data/evs-en-14081-1-2016-a1-2019-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -53911,6 +53911,15 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14175'
+        year: '2008'
+  :file: data/evs-en-iso-14175-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '14175'
       part: '8'
@@ -53924,15 +53933,6 @@
       part: '7'
       year: '2012'
   :file: data/evs-en-14175-7-2012.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14175'
-        year: '2008'
-  :file: data/evs-en-iso-14175-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -54042,22 +54042,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '14187'
-      part: '9'
-      year: '2019'
-  :file: data/evs-en-14187-9-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14187'
-      part: '4'
-      year: '2017'
-  :file: data/evs-en-14187-4-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14187'
       part: '5'
       year: '2003'
   :file: data/evs-en-14187-5-2003.yaml
@@ -54069,6 +54053,22 @@
       part: '7'
       year: '2003'
   :file: data/evs-en-14187-7-2003.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14187'
+      part: '9'
+      year: '2019'
+  :file: data/evs-en-14187-9-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14187'
+      part: '4'
+      year: '2017'
+  :file: data/evs-en-14187-4-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -54818,16 +54818,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14253'
-        part: '1'
-        year: '2018'
-  :file: data/evs-en-iso-14253-1-2018.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14253'
         part: '3'
         year: '2011'
   :file: data/evs-en-iso-14253-3-2011.yaml
@@ -54841,6 +54831,16 @@
         part: '1'
         year: '2014'
   :file: data/evs-en-iso-14253-1-2014.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14253'
+        part: '1'
+        year: '2018'
+  :file: data/evs-en-iso-14253-1-2018.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -56347,14 +56347,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '14398'
-      part: '1'
-      year: '2003'
-  :file: data/evs-en-14398-1-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14398'
       part: '3'
       year: '2003'
   :file: data/evs-en-14398-3-2003.yaml
@@ -56406,18 +56398,10 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '14399'
+      number: '14398'
       part: '1'
-      year: '2015'
-  :file: data/evs-en-14399-1-2015.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14399'
-      part: '10'
-      year: '2018'
-  :file: data/evs-en-14399-10-2018.yaml
+      year: '2003'
+  :file: data/evs-en-14398-1-2003.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -56434,6 +56418,22 @@
       part: '4'
       year: '2015'
   :file: data/evs-en-14399-4-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14399'
+      part: '1'
+      year: '2015'
+  :file: data/evs-en-14399-1-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14399'
+      part: '10'
+      year: '2018'
+  :file: data/evs-en-14399-10-2018.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -56550,15 +56550,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14403'
-        year: '2002'
-  :file: data/evs-en-iso-14403-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14403'
         part: '1'
         year: '2012'
   :file: data/evs-en-iso-14403-1-2012.yaml
@@ -56572,6 +56563,15 @@
         part: '2'
         year: '2012'
   :file: data/evs-en-iso-14403-2-2012.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14403'
+        year: '2002'
+  :file: data/evs-en-iso-14403-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -56811,6 +56811,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '14420'
+      part: '3'
+      year: '2013'
+  :file: data/evs-en-14420-3-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14420'
+      part: '1'
+      year: '2013'
+  :file: data/evs-en-14420-1-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14420'
       part: '4'
       year: '2022'
   :file: data/evs-en-14420-4-2022.yaml
@@ -56890,22 +56906,6 @@
       part: '2'
       year: '2022'
   :file: data/evs-en-14420-2-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14420'
-      part: '3'
-      year: '2013'
-  :file: data/evs-en-14420-3-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14420'
-      part: '1'
-      year: '2013'
-  :file: data/evs-en-14420-1-2013.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -57101,6 +57101,26 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14451'
+        part: '1'
+        year: '2013'
+  :file: data/evs-en-iso-14451-1-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14451'
+        part: '4'
+        year: '2013'
+  :file: data/evs-en-iso-14451-4-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '14451'
       year: '2005'
@@ -57132,26 +57152,6 @@
         part: '8'
         year: '2013'
   :file: data/evs-en-iso-14451-8-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14451'
-        part: '1'
-        year: '2013'
-  :file: data/evs-en-iso-14451-1-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14451'
-        part: '4'
-        year: '2013'
-  :file: data/evs-en-iso-14451-4-2013.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -57312,13 +57312,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14460'
-      year: '2006'
-  :file: data/evs-en-14460-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -57338,6 +57331,13 @@
           year: '1999'
       year: '2002'
   :file: data/evs-en-iso-14460-1999-a1-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14460'
+      year: '2006'
+  :file: data/evs-en-14460-2006.yaml
 - :id:
     _type: pubid:evs:international-adoption
     number: '14461'
@@ -57614,14 +57614,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14492'
-      part: '1'
-      year: '2006'
-  :file: data/evs-en-14492-1-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:consolidated-identifier
@@ -57662,6 +57654,14 @@
         number: '1'
         year: '2009'
   :file: data/evs-en-14492-1-2006-a1-2009-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14492'
+      part: '1'
+      year: '2006'
+  :file: data/evs-en-14492-1-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -57923,16 +57923,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14509'
-        part: '1'
-        year: '2008'
-  :file: data/evs-en-iso-14509-1-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '14509'
       year: '2006'
@@ -57947,6 +57937,16 @@
         part: '1'
         year: '2018'
   :file: data/evs-en-iso-14509-1-2018.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14509'
+        part: '1'
+        year: '2008'
+  :file: data/evs-en-iso-14509-1-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58159,6 +58159,23 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14526'
+        part: '3'
+        year: '2000'
+  :file: data/evs-en-iso-14526-3-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14526'
+      year: '2017'
+  :file: data/evs-en-14526-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '14526'
       year: '2026'
@@ -58176,20 +58193,10 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14526'
-        part: '3'
-        year: '2000'
-  :file: data/evs-en-iso-14526-3-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
-      number: '14526'
-      year: '2017'
-  :file: data/evs-en-14526-2017.yaml
+      number: '14527'
+      year: '2016'
+  :file: data/evs-en-14527-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58218,13 +58225,6 @@
         part: '2'
         year: '2000'
   :file: data/evs-en-iso-14527-2-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14527'
-      year: '2016'
-  :file: data/evs-en-14527-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58300,14 +58300,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '1453'
-      part: '1'
-      year: '2000'
-  :file: data/evs-en-1453-1-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:european-norm
@@ -58328,6 +58320,24 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
+      number: '1453'
+      part: '1'
+      year: '2000'
+  :file: data/evs-en-1453-1-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14530'
+        part: '1'
+        year: '2000'
+  :file: data/evs-en-iso-14530-1-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
       number: '14530'
       year: '2004'
   :file: data/evs-en-14530-2004.yaml
@@ -58344,30 +58354,11 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14530'
-        part: '1'
-        year: '2000'
-  :file: data/evs-en-iso-14530-1-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '14531'
       part: '6'
       year: '2009'
   :file: data/evs-en-14531-6-2009.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14532'
-        year: '2017'
-  :file: data/evs-en-iso-14532-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58385,6 +58376,15 @@
         number: '14532'
         year: '2005'
   :file: data/evs-en-iso-14532-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14532'
+        year: '2017'
+  :file: data/evs-en-iso-14532-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58430,14 +58430,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '14535'
-      part: '2'
-      year: '2011'
-  :file: data/evs-en-14535-2-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14535'
       part: '1'
       year: '2019'
   :file: data/evs-en-14535-1-2019.yaml
@@ -58449,6 +58441,14 @@
       part: '3'
       year: '2015'
   :file: data/evs-en-14535-3-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14535'
+      part: '2'
+      year: '2011'
+  :file: data/evs-en-14535-2-2011.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -58805,16 +58805,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14577'
-        part: '4'
-        year: '2007'
-  :file: data/evs-en-iso-14577-4-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14577'
         part: '1'
         year: '2026'
   :file: data/evs-en-iso-14577-1-2026.yaml
@@ -58828,6 +58818,16 @@
         part: '5'
         year: '2026'
   :file: data/evs-en-iso-14577-5-2026.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14577'
+        part: '4'
+        year: '2007'
+  :file: data/evs-en-iso-14577-4-2007.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -59930,9 +59930,9 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14644'
-        part: '1'
-        year: '2015'
-  :file: data/evs-en-iso-14644-1-2015.yaml
+        part: '9'
+        year: '2012'
+  :file: data/evs-en-iso-14644-9-2012.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -59943,26 +59943,6 @@
         part: '17'
         year: '2021'
   :file: data/evs-en-iso-14644-17-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14644'
-        part: '18'
-        year: '2023'
-  :file: data/evs-en-iso-14644-18-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14644'
-        part: '9'
-        year: '2012'
-  :file: data/evs-en-iso-14644-9-2012.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -59983,6 +59963,26 @@
         part: '13'
         year: '2026'
   :file: data/evs-en-iso-14644-13-2026.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14644'
+        part: '1'
+        year: '2015'
+  :file: data/evs-en-iso-14644-1-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14644'
+        part: '18'
+        year: '2023'
+  :file: data/evs-en-iso-14644-18-2023.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -60387,6 +60387,26 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14673'
+        part: '1'
+        year: '2002'
+  :file: data/evs-en-iso-14673-1-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14673'
+        part: '2'
+        year: '2002'
+  :file: data/evs-en-iso-14673-2-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -60429,26 +60449,6 @@
       number: '14673'
       year: '2006'
   :file: data/evs-en-14673-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14673'
-        part: '1'
-        year: '2002'
-  :file: data/evs-en-iso-14673-1-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14673'
-        part: '2'
-        year: '2002'
-  :file: data/evs-en-iso-14673-2-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -60703,6 +60703,16 @@
         _type: pubid:iso:international-standard
         number: '14688'
         part: '2'
+        year: '2004'
+  :file: data/evs-en-iso-14688-2-2004.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14688'
+        part: '2'
         year: '2018'
   :file: data/evs-en-iso-14688-2-2018.yaml
 - :id:
@@ -60715,16 +60725,6 @@
         part: '1'
         year: '2003'
   :file: data/evs-en-iso-14688-1-2003.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14688'
-        part: '2'
-        year: '2004'
-  :file: data/evs-en-iso-14688-2-2004.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -61073,30 +61073,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14713'
-        part: '3'
-        year: '2017'
-  :file: data/evs-en-iso-14713-3-2017.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14713'
-      year: '2016'
-  :file: data/evs-en-14713-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14713'
-      year: '2005'
-  :file: data/evs-en-14713-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14713'
         part: '1'
         year: '2010'
   :file: data/evs-en-iso-14713-1-2010.yaml
@@ -61107,9 +61083,33 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14713'
+        part: '3'
+        year: '2017'
+  :file: data/evs-en-iso-14713-3-2017.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14713'
         part: '2'
         year: '2020'
   :file: data/evs-en-iso-14713-2-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14713'
+      year: '2005'
+  :file: data/evs-en-14713-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14713'
+      year: '2016'
+  :file: data/evs-en-14713-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -61476,6 +61476,26 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14744'
+        part: '2'
+        year: '2000'
+  :file: data/evs-en-iso-14744-2-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14744'
+        part: '6'
+        year: '2000'
+  :file: data/evs-en-iso-14744-6-2000.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '14744'
       year: '2005'
@@ -61500,26 +61520,6 @@
         part: '5'
         year: '2000'
   :file: data/evs-en-iso-14744-5-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14744'
-        part: '2'
-        year: '2000'
-  :file: data/evs-en-iso-14744-2-2000.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14744'
-        part: '6'
-        year: '2000'
-  :file: data/evs-en-iso-14744-6-2000.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -61968,13 +61968,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14814'
-      year: '2016'
-  :file: data/evs-en-14814-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -61988,6 +61981,13 @@
       number: '14814'
       year: '2007'
   :file: data/evs-en-14814-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14814'
+      year: '2016'
+  :file: data/evs-en-14814-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -62982,6 +62982,16 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '14907'
+        part: '2'
+        year: '2021'
+  :file: data/evs-en-iso-14907-2-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14907'
         part: '1'
         year: '2020'
   :file: data/evs-en-iso-14907-1-2020.yaml
@@ -62995,16 +63005,6 @@
         part: '1'
         year: '2026'
   :file: data/evs-en-iso-14907-1-2026.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14907'
-        part: '2'
-        year: '2021'
-  :file: data/evs-en-iso-14907-2-2021.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -63988,28 +63988,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:amendment
-      number: '11'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '14971'
-          year: '2019'
-      year: '2021'
-  :file: data/evs-en-iso-14971-2019-a11-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '14971'
-        year: '2019'
-  :file: data/evs-en-iso-14971-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '14971'
       year: '2006'
@@ -64039,27 +64017,25 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14972'
-      part: '12'
-      year: '2024'
-  :file: data/evs-en-14972-12-2024.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '14972'
-      part: '3'
+      _type: pubid:cencenelec:amendment
+      number: '11'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '14971'
+          year: '2019'
       year: '2021'
-  :file: data/evs-en-14972-3-2021.yaml
+  :file: data/evs-en-iso-14971-2019-a11-2021.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '14972'
-      part: '7'
-      year: '2023'
-  :file: data/evs-en-14972-7-2023.yaml
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '14971'
+        year: '2019'
+  :file: data/evs-en-iso-14971-2019.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -64068,6 +64044,14 @@
       part: '11'
       year: '2023'
   :file: data/evs-en-14972-11-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14972'
+      part: '3'
+      year: '2021'
+  :file: data/evs-en-14972-3-2021.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -64148,6 +64132,22 @@
       part: '6'
       year: '2023'
   :file: data/evs-en-14972-6-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14972'
+      part: '12'
+      year: '2024'
+  :file: data/evs-en-14972-12-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '14972'
+      part: '7'
+      year: '2023'
+  :file: data/evs-en-14972-7-2023.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -64521,6 +64521,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15004'
+      part: '4'
+      year: '2020'
+  :file: data/evs-en-15004-4-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15004'
+      part: '5'
+      year: '2008'
+  :file: data/evs-en-15004-5-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15004'
       part: '8'
       year: '2017'
   :file: data/evs-en-15004-8-2017.yaml
@@ -64616,22 +64632,6 @@
         part: '2'
         year: '2007'
   :file: data/evs-en-iso-15004-2-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15004'
-      part: '4'
-      year: '2020'
-  :file: data/evs-en-15004-4-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15004'
-      part: '5'
-      year: '2008'
-  :file: data/evs-en-15004-5-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -64735,6 +64735,34 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '1501'
+      part: '4'
+      year: '2007'
+  :file: data/evs-en-1501-4-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '1501'
+          part: '1'
+          year: '2011'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '1501'
+        part: '1'
+        year: '2011'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2015'
+  :file: data/evs-en-1501-1-2011-a1-2015-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1501'
       part: '1'
       year: '2021'
   :file: data/evs-en-1501-1-2021.yaml
@@ -64794,30 +64822,23 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '1501'
-      part: '4'
-      year: '2007'
-  :file: data/evs-en-1501-4-2007.yaml
+      number: '15011'
+      year: '2020'
+  :file: data/evs-en-15011-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '1501'
-          part: '1'
-          year: '2011'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '1501'
-        part: '1'
-        year: '2011'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2015'
-  :file: data/evs-en-1501-1-2011-a1-2015-consolidated.yaml
+      _type: pubid:cencenelec:amendment
+      number: '1'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '15011'
+          part: '4'
+          year: '2006'
+      year: '2009'
+  :file: data/evs-en-iso-15011-4-2006-a1-2009.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -64838,27 +64859,6 @@
         part: '5'
         year: '2011'
   :file: data/evs-en-iso-15011-5-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15011'
-      year: '2020'
-  :file: data/evs-en-15011-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '1'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '15011'
-          part: '4'
-          year: '2006'
-      year: '2009'
-  :file: data/evs-en-iso-15011-4-2006-a1-2009.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -64923,14 +64923,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '15016'
-      part: '1'
-      year: '2005'
-  :file: data/evs-en-15016-1-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -64956,6 +64948,14 @@
       part: '3'
       year: '2005'
   :file: data/evs-en-15016-3-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15016'
+      part: '1'
+      year: '2005'
+  :file: data/evs-en-15016-1-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -65083,6 +65083,24 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15026'
+      year: '2023'
+    supplements:
+    - separator: "/"
+      kind: NA
+      year: '2025'
+  :file: data/evs-en-15026-2023-na-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15026'
+      year: '2023'
+  :file: data/evs-en-15026-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15026'
       year: '2007'
   :file: data/evs-en-15026-2007.yaml
 - :id:
@@ -65099,21 +65117,23 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '15026'
-      year: '2023'
-    supplements:
-    - separator: "/"
-      kind: NA
-      year: '2025'
-  :file: data/evs-en-15026-2023-na-2025.yaml
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15027'
+        part: '1'
+        year: '2012'
+  :file: data/evs-en-iso-15027-1-2012.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '15026'
-      year: '2023'
-  :file: data/evs-en-15026-2023.yaml
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15027'
+        part: '3'
+        year: '2026'
+  :file: data/evs-en-iso-15027-3-2026.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -65151,26 +65171,6 @@
       number: '15027'
       year: '2007'
   :file: data/evs-en-15027-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15027'
-        part: '1'
-        year: '2012'
-  :file: data/evs-en-iso-15027-1-2012.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15027'
-        part: '3'
-        year: '2026'
-  :file: data/evs-en-iso-15027-3-2026.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -65321,22 +65321,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '15037'
-      part: '5'
-      year: '2013'
-  :file: data/evs-en-15037-5-2013.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15037'
-      part: '1'
-      year: '2008'
-  :file: data/evs-en-15037-1-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -65363,26 +65347,6 @@
         targets:
         - _type: pubid:cencenelec:european-norm
           number: '15037'
-          part: '4'
-          year: '2010'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '15037'
-        part: '4'
-        year: '2010'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2013'
-  :file: data/evs-en-15037-4-2010-a1-2013-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '15037'
           part: '2'
           year: '2009'
       identifiers:
@@ -65397,11 +65361,47 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '15037'
+          part: '4'
+          year: '2010'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '15037'
+        part: '4'
+        year: '2010'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2013'
+  :file: data/evs-en-15037-4-2010-a1-2013-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15037'
+      part: '5'
+      year: '2013'
+  :file: data/evs-en-15037-5-2013.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '15037'
       part: '3'
       year: '2009'
   :file: data/evs-en-15037-3-2009.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15037'
+      part: '1'
+      year: '2008'
+  :file: data/evs-en-15037-1-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -65416,6 +65416,22 @@
       number: '15039'
       year: '2006'
   :file: data/evs-en-15039-2006.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1504'
+      part: '5'
+      year: '2005'
+  :file: data/evs-en-1504-5-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1504'
+      part: '8'
+      year: '2005'
+  :file: data/evs-en-1504-8-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -65435,22 +65451,6 @@
       part: '3'
       year: '2006'
   :file: data/evs-en-1504-3-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1504'
-      part: '5'
-      year: '2005'
-  :file: data/evs-en-1504-5-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1504'
-      part: '8'
-      year: '2005'
-  :file: data/evs-en-1504-8-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -66353,6 +66353,26 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '15118'
+        part: '3'
+        year: '2016'
+  :file: data/evs-en-iso-15118-3-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15118'
+        part: '8'
+        year: '2020'
+  :file: data/evs-en-iso-15118-8-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15118'
         part: '2'
         year: '2016'
   :file: data/evs-en-iso-15118-2-2016.yaml
@@ -66410,26 +66430,6 @@
         number: '1'
         year: '2026'
   :file: data/evs-en-iso-15118-20-2022-a1-2026-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15118'
-        part: '3'
-        year: '2016'
-  :file: data/evs-en-iso-15118-3-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15118'
-        part: '8'
-        year: '2020'
-  :file: data/evs-en-iso-15118-8-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -66538,6 +66538,32 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '1514'
+      part: '8'
+      year: '2005'
+  :file: data/evs-en-1514-8-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '1514'
+        year: '2016'
+  :file: data/evs-en-iso-1514-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '1514'
+        year: '2024'
+  :file: data/evs-en-iso-1514-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -66555,15 +66581,6 @@
         number: '1'
         year: '2021'
   :file: data/evs-en-1514-2-2014-a1-2021-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '1514'
-        year: '2016'
-  :file: data/evs-en-iso-1514-2016.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -66596,23 +66613,6 @@
       part: '4'
       year: '1999'
   :file: data/evs-en-1514-4-1999.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1514'
-      part: '8'
-      year: '2005'
-  :file: data/evs-en-1514-8-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '1514'
-        year: '2024'
-  :file: data/evs-en-iso-1514-2024.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -66837,6 +66837,26 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '15156'
+        part: '1'
+        year: '2020'
+  :file: data/evs-en-iso-15156-1-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15156'
+        part: '3'
+        year: '2015'
+  :file: data/evs-en-iso-15156-3-2015.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15156'
         part: '3'
         year: '2020'
   :file: data/evs-en-iso-15156-3-2020.yaml
@@ -66867,26 +66887,6 @@
         part: '2'
         year: '2020'
   :file: data/evs-en-iso-15156-2-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15156'
-        part: '1'
-        year: '2020'
-  :file: data/evs-en-iso-15156-1-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15156'
-        part: '3'
-        year: '2015'
-  :file: data/evs-en-iso-15156-3-2015.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -66965,14 +66965,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15167'
-      part: '1'
-      year: '2006'
-  :file: data/evs-en-15167-1-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15167'
       part: '2'
       year: '2006'
   :file: data/evs-en-15167-2-2006.yaml
@@ -66984,6 +66976,14 @@
       part: '2'
       year: '2024'
   :file: data/evs-en-15167-2-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15167'
+      part: '1'
+      year: '2006'
+  :file: data/evs-en-15167-1-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67149,6 +67149,22 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '15182'
+      part: '3'
+      year: '2019'
+  :file: data/evs-en-15182-3-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15182'
+      part: '1'
+      year: '2019'
+  :file: data/evs-en-15182-1-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -67175,17 +67191,17 @@
         targets:
         - _type: pubid:cencenelec:european-norm
           number: '15182'
-          part: '4'
+          part: '3'
           year: '2007'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '15182'
-        part: '4'
+        part: '3'
         year: '2007'
       - _type: pubid:cencenelec:amendment
         number: '1'
         year: '2009'
-  :file: data/evs-en-15182-4-2007-a1-2009-consolidated.yaml
+  :file: data/evs-en-15182-3-2007-a1-2009-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67209,39 +67225,23 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:european-norm
-      number: '15182'
-      part: '1'
-      year: '2019'
-  :file: data/evs-en-15182-1-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15182'
-      part: '3'
-      year: '2019'
-  :file: data/evs-en-15182-3-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
         targets:
         - _type: pubid:cencenelec:european-norm
           number: '15182'
-          part: '3'
+          part: '4'
           year: '2007'
       identifiers:
       - _type: pubid:cencenelec:european-norm
         number: '15182'
-        part: '3'
+        part: '4'
         year: '2007'
       - _type: pubid:cencenelec:amendment
         number: '1'
         year: '2009'
-  :file: data/evs-en-15182-3-2007-a1-2009-consolidated.yaml
+  :file: data/evs-en-15182-4-2007-a1-2009-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67266,6 +67266,20 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:european-norm
+      number: '15186'
+      year: '2012'
+  :file: data/evs-en-15186-2012.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15186'
+      year: '2024'
+  :file: data/evs-en-15186-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:adopted-european-norm
       adopted:
         _type: pubid:iso:international-standard
@@ -67287,16 +67301,9 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '15186'
-      year: '2012'
-  :file: data/evs-en-15186-2012.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15186'
-      year: '2024'
-  :file: data/evs-en-15186-2024.yaml
+      number: '15187'
+      year: '2006'
+  :file: data/evs-en-15187-2006.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67317,13 +67324,6 @@
     _type: pubid:evs:national-adoption
     base:
       _type: pubid:cencenelec:european-norm
-      number: '15187'
-      year: '2006'
-  :file: data/evs-en-15187-2006.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
       number: '15188'
       year: '2020'
   :file: data/evs-en-15188-2020.yaml
@@ -67334,37 +67334,6 @@
       number: '15188'
       year: '2007'
   :file: data/evs-en-15188-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15189'
-        year: '2012'
-  :file: data/evs-en-iso-15189-2012.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:adopted-european-norm
-          adopted:
-            _type: pubid:iso:international-standard
-            number: '15189'
-            year: '2022'
-      identifiers:
-      - _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '15189'
-          year: '2022'
-      - _type: pubid:cencenelec:amendment
-        number: '11'
-        year: '2023'
-  :file: data/evs-en-iso-15189-2022-a11-2023-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67402,6 +67371,46 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15189'
+        year: '2012'
+  :file: data/evs-en-iso-15189-2012.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:adopted-european-norm
+          adopted:
+            _type: pubid:iso:international-standard
+            number: '15189'
+            year: '2022'
+      identifiers:
+      - _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '15189'
+          year: '2022'
+      - _type: pubid:cencenelec:amendment
+        number: '11'
+        year: '2023'
+  :file: data/evs-en-iso-15189-2022-a11-2023-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '1519'
+        year: '2011'
+  :file: data/evs-en-iso-1519-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:corrigendum
       base:
         _type: pubid:cencenelec:european-norm
@@ -67419,22 +67428,6 @@
       year: '2019'
   :file: data/evs-en-1519-1-2019.yaml
 - :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '1519'
-        year: '2011'
-  :file: data/evs-en-iso-1519-2011.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15190'
-      year: '2007'
-  :file: data/evs-en-15190-2007.yaml
-- :id:
     _type: pubid:evs:international-adoption
     number: '15190'
     intl_org: ISO
@@ -67446,6 +67439,13 @@
     intl_org: ISO
     year: '2020'
   :file: data/evs-iso-15190-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15190'
+      year: '2007'
+  :file: data/evs-en-15190-2007.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67471,6 +67471,14 @@
         number: '15192'
         year: '2025'
   :file: data/evs-en-iso-15192-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15193'
+      part: '1'
+      year: '2017'
+  :file: data/evs-en-15193-1-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -67500,14 +67508,6 @@
         number: '1'
         year: '2021'
   :file: data/evs-en-15193-1-2017-a1-2021-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15193'
-      part: '1'
-      year: '2017'
-  :file: data/evs-en-15193-1-2017.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -68272,6 +68272,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15267'
+      part: '1'
+      year: '2009'
+  :file: data/evs-en-15267-1-2009.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15267'
+      part: '1'
+      year: '2023'
+  :file: data/evs-en-15267-1-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15267'
       part: '2'
       year: '2023'
   :file: data/evs-en-15267-2-2023.yaml
@@ -68291,22 +68307,6 @@
       part: '3'
       year: '2023'
   :file: data/evs-en-15267-3-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15267'
-      part: '1'
-      year: '2009'
-  :file: data/evs-en-15267-1-2009.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15267'
-      part: '1'
-      year: '2023'
-  :file: data/evs-en-15267-1-2023.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -68469,14 +68469,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15273'
-      part: '1'
-      year: '2025'
-  :file: data/evs-en-15273-1-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15273'
       part: '4'
       year: '2025'
   :file: data/evs-en-15273-4-2025.yaml
@@ -68500,6 +68492,14 @@
         number: '1'
         year: '2017'
   :file: data/evs-en-15273-2-2013-a1-2017-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15273'
+      part: '1'
+      year: '2025'
+  :file: data/evs-en-15273-1-2025.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -68841,6 +68841,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15316'
+      part: 4-1
+      year: '2008'
+  :file: data/evs-en-15316-4-1-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15316'
+      part: 4-3
+      year: '2007'
+  :file: data/evs-en-15316-4-3-2007.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15316'
       part: 3-2
       year: '2007'
   :file: data/evs-en-15316-3-2-2007.yaml
@@ -68935,22 +68951,6 @@
       part: 2-1
       year: '2007'
   :file: data/evs-en-15316-2-1-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15316'
-      part: 4-1
-      year: '2008'
-  :file: data/evs-en-15316-4-1-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15316'
-      part: 4-3
-      year: '2007'
-  :file: data/evs-en-15316-4-3-2007.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -70126,6 +70126,17 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15421'
+        year: '2002'
+        copublishers:
+        - IEC
+  :file: data/evs-en-iso-iec-15421-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '15421'
       year: '2021'
@@ -70137,17 +70148,6 @@
       number: '15421'
       year: '2007'
   :file: data/evs-en-15421-2007.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15421'
-        year: '2002'
-        copublishers:
-        - IEC
-  :file: data/evs-en-iso-iec-15421-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -70322,22 +70322,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15433'
-      part: '6'
-      year: '2008'
-  :file: data/evs-en-15433-6-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15433'
-      part: '1'
-      year: '2008'
-  :file: data/evs-en-15433-1-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15433'
       part: '4'
       year: '2008'
   :file: data/evs-en-15433-4-2008.yaml
@@ -70349,6 +70333,22 @@
       part: '3'
       year: '2008'
   :file: data/evs-en-15433-3-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15433'
+      part: '6'
+      year: '2008'
+  :file: data/evs-en-15433-6-2008.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15433'
+      part: '1'
+      year: '2008'
+  :file: data/evs-en-15433-1-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -70528,14 +70528,6 @@
       _type: pubid:cencenelec:european-norm
       number: '1545'
       part: '2'
-      year: '2005'
-  :file: data/evs-en-1545-2-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '1545'
-      part: '2'
       year: '2015'
   :file: data/evs-en-1545-2-2015.yaml
 - :id:
@@ -70546,6 +70538,14 @@
       part: '1'
       year: '2005'
   :file: data/evs-en-1545-1-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '1545'
+      part: '2'
+      year: '2005'
+  :file: data/evs-en-1545-2-2005.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -71051,33 +71051,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:corrigendum
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '15502'
-        part: '1'
-        year: '2021'
-      year: '2022'
-  :file: data/evs-en-15502-1-2021-ac-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15502'
-      part: 2-1
-      year: '2022'
-  :file: data/evs-en-15502-2-1-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15502'
-      part: 2-3
-      year: '2023'
-  :file: data/evs-en-15502-2-3-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:consolidated-identifier
       relations:
       - type: consolidates
@@ -71100,9 +71073,36 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15502'
+      part: 2-1
+      year: '2022'
+  :file: data/evs-en-15502-2-1-2022.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15502'
       part: 2-2
       year: '2024'
   :file: data/evs-en-15502-2-2-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:corrigendum
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '15502'
+        part: '1'
+        year: '2021'
+      year: '2022'
+  :file: data/evs-en-15502-1-2021-ac-2022.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15502'
+      part: 2-3
+      year: '2023'
+  :file: data/evs-en-15502-2-3-2023.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -72152,6 +72152,15 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15607'
+        year: '2019'
+  :file: data/evs-en-iso-15607-2019.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
       _type: pubid:cencenelec:european-norm
       number: '15607'
       year: '2009'
@@ -72168,15 +72177,6 @@
 - :id:
     _type: pubid:evs:national-adoption
     base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15607'
-        year: '2019'
-  :file: data/evs-en-iso-15607-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
       _type: pubid:cencenelec:european-norm
       number: '15608'
       year: '2008'
@@ -72190,6 +72190,23 @@
         number: '15608'
         year: '2025'
   :file: data/evs-en-iso-15608-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15609'
+      year: '2021'
+  :file: data/evs-en-15609-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15609'
+        part: '2'
+        year: '2002'
+  :file: data/evs-en-iso-15609-2-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -72275,23 +72292,6 @@
         part: '1'
         year: '2019'
   :file: data/evs-en-iso-15609-1-2019.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15609'
-      year: '2021'
-  :file: data/evs-en-15609-2021.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15609'
-        part: '2'
-        year: '2002'
-  :file: data/evs-en-iso-15609-2-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -72448,6 +72448,26 @@
         number: '15613'
         year: '2025'
   :file: data/evs-en-iso-15613-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15614'
+        part: '10'
+        year: '2005'
+  :file: data/evs-en-iso-15614-10-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15614'
+        part: '12'
+        year: '2014'
+  :file: data/evs-en-iso-15614-12-2014.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -72706,26 +72726,6 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '15614'
-        part: '10'
-        year: '2005'
-  :file: data/evs-en-iso-15614-10-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15614'
-        part: '12'
-        year: '2014'
-  :file: data/evs-en-iso-15614-12-2014.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15614'
         part: '5'
         year: '2004'
   :file: data/evs-en-iso-15614-5-2004.yaml
@@ -72812,16 +72812,6 @@
         _type: pubid:iso:international-standard
         number: '15618'
         part: '1'
-        year: '2002'
-  :file: data/evs-en-iso-15618-1-2002.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '15618'
-        part: '1'
         year: '2016'
   :file: data/evs-en-iso-15618-1-2016.yaml
 - :id:
@@ -72834,6 +72824,16 @@
         part: '2'
         year: '2002'
   :file: data/evs-en-iso-15618-2-2002.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '15618'
+        part: '1'
+        year: '2002'
+  :file: data/evs-en-iso-15618-1-2002.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -73076,6 +73076,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '15632'
+      part: '1'
+      year: '2022'
+  :file: data/evs-en-15632-1-2022.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15632'
+      part: '2'
+      year: '2022'
+  :file: data/evs-en-15632-2-2022.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15632'
       part: '4'
       year: '2009'
   :file: data/evs-en-15632-4-2009.yaml
@@ -73107,22 +73123,6 @@
       part: '4'
       year: '2022'
   :file: data/evs-en-15632-4-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15632'
-      part: '1'
-      year: '2022'
-  :file: data/evs-en-15632-1-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15632'
-      part: '2'
-      year: '2022'
-  :file: data/evs-en-15632-2-2022.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -74042,22 +74042,6 @@
       _type: pubid:cencenelec:european-norm
       number: '15714'
       part: '3'
-      year: '2009'
-  :file: data/evs-en-15714-3-2009.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15714'
-      part: '5'
-      year: '2022'
-  :file: data/evs-en-15714-5-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '15714'
-      part: '3'
       year: '2022'
   :file: data/evs-en-15714-3-2022.yaml
 - :id:
@@ -74068,6 +74052,22 @@
       part: '4'
       year: '2025'
   :file: data/evs-en-15714-4-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15714'
+      part: '3'
+      year: '2009'
+  :file: data/evs-en-15714-3-2009.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '15714'
+      part: '5'
+      year: '2022'
+  :file: data/evs-en-15714-5-2022.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -79082,6 +79082,34 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '16186'
+      part: '7'
+      year: '2025'
+  :file: data/evs-en-16186-7-2025.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:consolidated-identifier
+      relations:
+      - type: consolidates
+        targets:
+        - _type: pubid:cencenelec:european-norm
+          number: '16186'
+          part: '8'
+          year: '2022'
+      identifiers:
+      - _type: pubid:cencenelec:european-norm
+        number: '16186'
+        part: '8'
+        year: '2022'
+      - _type: pubid:cencenelec:amendment
+        number: '1'
+        year: '2024'
+  :file: data/evs-en-16186-8-2022-a1-2024-consolidated.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '16186'
       part: '4'
       year: '2019'
   :file: data/evs-en-16186-4-2019.yaml
@@ -79117,34 +79145,6 @@
       part: '8'
       year: '2022'
   :file: data/evs-en-16186-8-2022.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '16186'
-      part: '7'
-      year: '2025'
-  :file: data/evs-en-16186-7-2025.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:consolidated-identifier
-      relations:
-      - type: consolidates
-        targets:
-        - _type: pubid:cencenelec:european-norm
-          number: '16186'
-          part: '8'
-          year: '2022'
-      identifiers:
-      - _type: pubid:cencenelec:european-norm
-        number: '16186'
-        part: '8'
-        year: '2022'
-      - _type: pubid:cencenelec:amendment
-        number: '1'
-        year: '2024'
-  :file: data/evs-en-16186-8-2022-a1-2024-consolidated.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -83216,6 +83216,22 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '16602'
+      part: 20-07
+      year: '2016'
+  :file: data/evs-en-16602-20-07-2016.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '16602'
+      part: 30-11
+      year: '2014'
+  :file: data/evs-en-16602-30-11-2014.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '16602'
       part: 60-14
       year: '2020'
   :file: data/evs-en-16602-60-14-2020.yaml
@@ -83515,22 +83531,6 @@
       part: 70-71
       year: '2016'
   :file: data/evs-en-16602-70-71-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '16602'
-      part: 20-07
-      year: '2016'
-  :file: data/evs-en-16602-20-07-2016.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '16602'
-      part: 30-11
-      year: '2014'
-  :file: data/evs-en-16602-30-11-2014.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -88051,17 +88051,6 @@
         number: '17038'
         part: '2'
         year: '2019'
-      year: '2020'
-  :file: data/evs-en-17038-2-2019-ac-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:corrigendum
-      base:
-        _type: pubid:cencenelec:european-norm
-        number: '17038'
-        part: '2'
-        year: '2019'
       year: '2021'
   :file: data/evs-en-17038-2-2019-ac-2021.yaml
 - :id:
@@ -88075,6 +88064,17 @@
         year: '2019'
       year: '2021'
   :file: data/evs-en-17038-1-2019-ac-2021.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:corrigendum
+      base:
+        _type: pubid:cencenelec:european-norm
+        number: '17038'
+        part: '2'
+        year: '2019'
+      year: '2020'
+  :file: data/evs-en-17038-2-2019-ac-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -88120,10 +88120,43 @@
       adopted:
         _type: pubid:iso:international-standard
         number: '17043'
+        year: '2023'
+        copublishers:
+        - IEC
+  :file: data/evs-en-iso-iec-17043-2023.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:amendment
+      number: '11'
+      base:
+        _type: pubid:cencenelec:adopted-european-norm
+        adopted:
+          _type: pubid:iso:international-standard
+          number: '17043'
+          year: '2023'
+          copublishers:
+          - IEC
+      year: '2024'
+  :file: data/evs-en-iso-iec-17043-2023-a11-2024.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '17043'
         year: '2010'
         copublishers:
         - IEC
   :file: data/evs-en-iso-iec-17043-2010.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '17043'
+      year: '2018'
+  :file: data/evs-en-17043-2018.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -88150,39 +88183,6 @@
         number: '11'
         year: '2024'
   :file: data/evs-en-iso-iec-17043-2023-a11-2024-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:amendment
-      number: '11'
-      base:
-        _type: pubid:cencenelec:adopted-european-norm
-        adopted:
-          _type: pubid:iso:international-standard
-          number: '17043'
-          year: '2023'
-          copublishers:
-          - IEC
-      year: '2024'
-  :file: data/evs-en-iso-iec-17043-2023-a11-2024.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '17043'
-        year: '2023'
-        copublishers:
-        - IEC
-  :file: data/evs-en-iso-iec-17043-2023.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '17043'
-      year: '2018'
-  :file: data/evs-en-17043-2018.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -88441,6 +88441,26 @@
         _type: pubid:iso:international-standard
         number: '17076'
         part: '1'
+        year: '2020'
+  :file: data/evs-en-iso-17076-1-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '17076'
+        part: '2'
+        year: '2011'
+  :file: data/evs-en-iso-17076-2-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:adopted-european-norm
+      adopted:
+        _type: pubid:iso:international-standard
+        number: '17076'
+        part: '1'
         year: '2012'
   :file: data/evs-en-iso-17076-1-2012.yaml
 - :id:
@@ -88468,26 +88488,6 @@
         number: '1'
         year: '2025'
   :file: data/evs-en-17076-2020-a1-2025-consolidated.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '17076'
-        part: '1'
-        year: '2020'
-  :file: data/evs-en-iso-17076-1-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:adopted-european-norm
-      adopted:
-        _type: pubid:iso:international-standard
-        number: '17076'
-        part: '2'
-        year: '2011'
-  :file: data/evs-en-iso-17076-2-2011.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -91357,14 +91357,6 @@
     base:
       _type: pubid:cencenelec:european-norm
       number: '17414'
-      part: '3'
-      year: '2020'
-  :file: data/evs-en-17414-3-2020.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: '17414'
       part: '2'
       year: '2020'
   :file: data/evs-en-17414-2-2020.yaml
@@ -91376,6 +91368,14 @@
       part: '1'
       year: '2020'
   :file: data/evs-en-17414-1-2020.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: '17414'
+      part: '3'
+      year: '2020'
+  :file: data/evs-en-17414-3-2020.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
@@ -132206,24 +132206,6 @@
       _type: pubid:cencenelec:european-norm
       number: 300 440
       part: '2'
-      year: '2005'
-      version: " V1.1.2"
-  :file: data/evs-en-300-440-2-v1-1-2-2005.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: 300 440
-      part: '1'
-      year: '2008'
-      version: " V1.4.1"
-  :file: data/evs-en-300-440-1-v1-4-1-2008.yaml
-- :id:
-    _type: pubid:evs:national-adoption
-    base:
-      _type: pubid:cencenelec:european-norm
-      number: 300 440
-      part: '2'
       year: '2009'
       version: " V1.3.1"
   :file: data/evs-en-300-440-2-v1-3-1-2009.yaml
@@ -132236,6 +132218,24 @@
       year: '2011'
       version: " V1.6.1"
   :file: data/evs-en-300-440-1-v1-6-1-2011.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: 300 440
+      part: '2'
+      year: '2005'
+      version: " V1.1.2"
+  :file: data/evs-en-300-440-2-v1-1-2-2005.yaml
+- :id:
+    _type: pubid:evs:national-adoption
+    base:
+      _type: pubid:cencenelec:european-norm
+      number: 300 440
+      part: '1'
+      year: '2008'
+      version: " V1.4.1"
+  :file: data/evs-en-300-440-1-v1-4-1-2008.yaml
 - :id:
     _type: pubid:evs:national-adoption
     base:
