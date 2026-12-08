@@ -1,0 +1,123 @@
+---
+id: EVSEN55016162015A1A22022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for radio disturbance and immunity measuring apparatus and
+    methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-6: Radio disturbance and immunity measuring apparatus'
+  type: title-main
+- language: en
+  script: Latn
+  content: EMC antenna calibration (CISPR 16-1-6:2014 + CISPR 16-1-6:2014/A1:2017
+    + CISPR 16-1-6:2014/AMD2:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Specification for radio disturbance and immunity measuring apparatus and
+    methods - Part 1-6: Radio disturbance and immunity measuring apparatus - EMC antenna
+    calibration (CISPR 16-1-6:2014 + CISPR 16-1-6:2014/A1:2017 + CISPR 16-1-6:2014/AMD2:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55016-1-6-2015-a1-a2-2022-consolidated
+docidentifier:
+- content: EVS-EN 55016-1-6:2015+A1+A2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of CISPR 16 provides procedures and supporting information for
+    the calibration of antennas for determining antenna factors (AF) that are applicable
+    to antennas intended for use in radiated disturbance measurements.It has the status
+    of a basic EMC Standard in accordance with IEC Guide 107, Electromagnetic compatibility
+    – Guide to the drafting of electromagnetic compatibility publications.The AF of
+    an antenna is influenced by nearby surroundings and by its position in space relative
+    to the radiating source. This standard focuses on antenna calibrations that provide
+    the AF in a free-space environment in the direction of the boresight of the antenna.
+    The frequency range addressed is 9 kHz to 18 GHz. The relevant antenna types covered
+    in this standard are monopole, loop, dipole, biconical, log-periodic dipole-array
+    (LPDA), hybrid and horn antennas.Guidance is also provided on measurement uncertainties
+    associated with each calibration method and configuration, and the test instrumentation
+    used.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 16-1-6:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-6:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 16-1-6:2014/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-6:2015/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 16-1-6:2014/AMD2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-6:2015/A2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55016'
+    partnumber: 1-6

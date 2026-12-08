@@ -1,0 +1,93 @@
+---
+id: EVSENIEC623861032022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 103: General requirements -- Control devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 103: General requirements
+    -- Control devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62386-103-2022
+docidentifier:
+- content: EVS-EN IEC 62386-103:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62386-103:2022 is applicable to control devices for control by digital
+    signals of electronic lighting equipment. This second edition cancels and replaces
+    the first edition published in 2014 and Amendment 1:2018. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition:- the scope has been updated;- quiescent
+    mode has been updated;- non-volatile memory (NVM) save time has been added, and
+    SAVE PERSISTENT VARIABLES command removed;- memory bank 0 has been modified, and
+    common memory bank requirements have been added;- IDENTIFY DEVICE has been updated;-
+    version number has been changed;- bus unit configuration has been added; and-
+    instance types and configuration have been added.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-103:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-103:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62386'
+    partnumber: '103'

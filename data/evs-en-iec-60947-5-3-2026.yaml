@@ -1,0 +1,108 @@
+---
+id: EVSENIEC60947532026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Control circuit devices and switching elements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for proximity devices with defined behaviour under fault conditions
+    (PDDB)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 5-3: Control circuit devices
+    and switching elements - Requirements for proximity devices with defined behaviour
+    under fault conditions (PDDB)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-5-3-2026
+docidentifier:
+- content: EVS-EN IEC 60947-5-3:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60947 provides additional requirements to those given
+    in IEC 60947-5-2 and IEC 60947-5-1:2024, Annex D (reed contact magnetic switches).
+    It addresses the fault performance aspects of proximity devices with a defined
+    behaviour under fault conditions (PDDB). It does not address any other characteristics
+    that can be required for specific applications.This document does not apply to
+    protective equipment to directly detect the presence of persons, that are covered
+    by the IEC 61496 series or IEC TS 62998 series.NOTE 1 A PDDB device can be used
+    to detect indirectly the presence of a person, for example by detecting the position
+    of a platform on which the operator stands (example, garbage trucks).This document
+    does not specify requirements for the analogue output of PDDB, if any.This document
+    does not deal with any specific requirements on acoustic noise as the noise emission
+    of proximity devices is not considered to be a relevant hazard.A PDDB product
+    is intended to be used as sensing subsystem of a safety related control system
+    according to IEC 62061 or ISO 13849-1. Depending on construction principles and
+    complexity, this document is based on product development of the IEC 61508 series
+    to meet the product specific requirements of one or more of the following:– IEC
+    61508 series;– IEC 62061;– ISO 13849 series.NOTE 2 The Functional safety device
+    type classification regarding functional safety correlates with IEC 62683-2-3.This
+    document includes requirements for PDDB when designed for use as part of an interlocking
+    device according to ISO 14119.This document does not consider aspects of:– software
+    updates and self-evolving behaviour;– explosive atmospheres
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-5-3:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-5-3:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '5'

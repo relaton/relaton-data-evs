@@ -1,0 +1,86 @@
+---
+id: EVSEN1660320062020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spacecraft charging
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Spacecraft charging
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-20-06-2020
+docidentifier:
+- content: EVS-EN 16603-20-06:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard provides clear and consistent provisions to the application
+    of measures to assess, in order to avoid and minimize hazardous effects arising
+    from spacecraft charging and other environmental effects on a spacecraft’s electrical
+    behaviour. This standard is applicable to any type of spacecraft including launchers,
+    when above the atmosphere. Although spacecraft systems are clearly subject to
+    electrical interactions while still on Earth (e.g. lightning and static electricity
+    from handling), these aspects are not covered, since they are common to terrestrial
+    systems and covered elsewhere. Instead this standard covers electrical effects
+    occurring in space (i.e.from the ionosphere upwards). This standard may be tailored
+    for the specific characteristic and constrains of a space project in conformance
+    with ECSS-S-ST-00.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-20-06:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 20-06

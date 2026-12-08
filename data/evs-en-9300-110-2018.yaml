@@ -1,0 +1,107 @@
+---
+id: EVSEN93001102018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR -LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 110: CAD mechanical 3D Explicit geometry information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR -LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data - Part 110: CAD mechanical
+    3D Explicit geometry information'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9300-110-2018
+docidentifier:
+- content: EVS-EN 9300-110:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-07-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1  IntroductionThis document defines the requirements on a digital archive
+    to preserve for the long term the 3D explicit geometry of single CAD parts. The
+    goal is to preserve the 3D information without loss with respect to the geometry
+    produced by the original CAD system, following the principles laid down in EN
+    9300-003 "Fundamentals and Concepts" including the use of an open data format.1.2  In
+    scopeThe following is in scope of this part of EN 9300:-  business specification
+    for long term archiving and retrieval of CAD 3D explicit geometry (see Clause
+    5);-  essential information of CAD 3D explicit geometry (solids, curves, surfaces,
+    and points) to be preserved (see Clause 6);-  data structures detailing the main
+    fundamentals and concepts of CAD 3D explicit geometry (see Clause 7);-  verification
+    rules to check CAD 3D explicit geometry for consistency and data quality (see
+    Clause 8);-  validation rules to be stored with the CAD 3D explicit geometry in
+    the archive to check essential characteristics after retrieval (see Clause 9).NOTE  This
+    includes the geometrical external shape resulting from CAD disciplines 3D entities
+    (e.g., 3D Structural components, 3D Tubing, 3D electrical harness, 3D composite,
+    etc.).1.3  Out of scopeThe following is outside the scope of this part of EN 9300:  -  the
+    formal definition of validation and verification rules to check 3D explicit geometry
+    for consistency and data quality using a machine-readable syntax;-  implicit or
+    parametric geometry;-  Geometric Dimensioning & Tolerancing (GD&T), Product &
+    Manufacturing Information (PMI);-  assembly structures;-  presentation of explicit
+    geometry.
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300-110:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9300'
+    partnumber: '110'

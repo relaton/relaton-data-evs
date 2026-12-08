@@ -1,0 +1,97 @@
+---
+id: EVSEN610004202010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-20: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission and immunity testing in transverse electromagnetic (TEM) waveguides
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-20: Testing and measurement
+    techniques - Emission and immunity testing in transverse electromagnetic (TEM)
+    waveguides'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-20-2010
+docidentifier:
+- content: EVS-EN 61000-4-20:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 relates to emission and immunity test methods for
+    electrical and electronic equipment using various types of transverse electromagnetic
+    (TEM) waveguides. These types include open structures (for example, striplines
+    and electromagnetic pulse simulators) and closed structures (for example, TEM
+    cells). These structures can be further classified as one-, two-, or multi-port
+    TEM waveguides. The frequency range depends on the specific testing requirements
+    and the specific TEM waveguide type. The object of this standard is to describe
+    - TEM waveguide characteristics, including typical frequency ranges and EUT-size
+    limitations; - TEM waveguide validation methods for EMC tests; - the EUT (i.e.
+    EUT cabinet and cabling) definition; - test set-ups, procedures, and requirements
+    for radiated emission testing in TEM waveguides and - test set-ups, procedures,
+    and requirements for radiated immunity testing in TEM waveguides.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-20:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-20:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-20

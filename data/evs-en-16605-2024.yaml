@@ -1,0 +1,101 @@
+---
+id: EVSEN166052024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Galileo Timing Receiver
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional and Performance Requirements and associated Tests
+  type: title-part
+- language: en
+  script: Latn
+  content: Space - Galileo Timing Receiver - Functional and Performance Requirements
+    and associated Tests
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16605-2024
+docidentifier:
+- content: EVS-EN 16605:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document is intended to stablish and define functional and performance
+    requirements and associated tests for Galileo Timing Receivers. This document
+    covers the following topics related to Galileo Timing Receivers:- GNSS constellations
+    and frequencies processed: Galileo plus additionally GPS, with nominal mode being
+    dual-frequency processing,- Time scales processed, including at least Galileo
+    System Time and Universal Time Coordinate,- User dynamics, with two operation
+    modes: static users with well-known and static antenna position and dynamics users
+    with moving antenna,- Holdover devices,- Nominal and back-up modes, including
+    single-frequency modes, single-constellation modes and holdover mode.- Processing
+    of timing integrity information disseminated by the Galileo System,- Time Receiver
+    Autonomous Integrity Monitoring processing,- Anti-jamming and anti-spoofing capabilities,
+    including Automatic Gain Control monitoring and Galileo Open Service Navigation
+    Message Authentication processing,- Robustness to multipath.In addition, this
+    document gives guidelines for the installation and maintenance of the receiver,
+    including antenna, cabling and receiver installation, initial and periodic receiver
+    calibration, and periodic maintenance.On top of the functional requirements, performance
+    requirements this document defines in terms of different key performance indicators
+    such as:- Accuracy, availability, continuity and integrity requirements,- T-RAIM
+    performances, including time to alert,- Holdover performances including maximum
+    degradation of the timing solution with time and maximum holdover time,This document
+    also gives a simple test suite to verify the most fundamental requirements of
+    the Galileo Timing Receivers.'
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16605:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.070.40
+    text: Satellite
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16605'

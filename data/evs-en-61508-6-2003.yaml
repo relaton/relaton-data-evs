@@ -1,0 +1,86 @@
+---
+id: EVSEN6150862003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety of electrical/electronic/programmable electronic safety-related
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Guidelines on the application of IEC 61508-2 and IEC 61508-3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety of electrical/electronic/programmable electronic safety-related
+    systems - Part 6: Guidelines on the application of IEC 61508-2 and IEC 61508-3'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61508-6-2003
+docidentifier:
+- content: EVS-EN 61508-6:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of standard series contains information and guidelines on parts
+    2 and 3, and gives a brief overview of the requirements and sets out the functional
+    steps in their application. It gives an example technique for calculating the
+    probabilities of failure, gives a worked example of calculating diagnostic coverage,
+    gives a methodology for quantifying the effect of hardware-related common cause
+    failures on the probability of failure, and gives worked examples of the application
+    of the software safety integrity.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-6:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-6:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61508'
+    partnumber: '6'

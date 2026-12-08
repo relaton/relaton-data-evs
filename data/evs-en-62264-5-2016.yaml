@@ -1,0 +1,100 @@
+---
+id: EVSEN6226452016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise-control system integration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Business to manufacturing transactions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise-control system integration - Part 5: Business to manufacturing
+    transactions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62264-5-2016
+docidentifier:
+- content: EVS-EN 62264-5:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62264-5:2016 defines transactions in terms of information exchanges
+    between applications performing business and manufacturing activities associated
+    with Levels 3 and 4. The exchanges are intended to enable information collection,
+    retrieval, transfer and storage in support of enterprise-control system integration.
+    This part of IEC 62264 is consistent with the IEC 62264-2 and IEC 62264-4 object
+    models attributes. This standard also defines transactions that specify how to
+    exchange the objects defined in IEC 62264-2, IEC 62264-4 and this standard. This
+    second edition cancels and replaces the first edition published in 2011. This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition: The addition
+    of transaction rules for objects defined in IEC 62264-4: Job, Job List, Job Response,
+    Job Response List, Work Alert Definition, Work Alert, Work Calendar Definition,
+    Work Calendar, Work Capability Work Directive, Work Master, Work Performance,
+    Work Record, Work Schedule, Workflow Specification Node Type, Workflow Specification.
+    It is published as a double logo standard.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62264-5:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-5:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.99
+    text: Other industrial automation systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62264'
+    partnumber: '5'

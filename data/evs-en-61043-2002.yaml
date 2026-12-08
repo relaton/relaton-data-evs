@@ -1,0 +1,91 @@
+---
+id: EVSEN610432002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instruments for the measurement of sound intensity
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement with pairs of pressure sensing microphones
+  type: title-part
+- language: en
+  script: Latn
+  content: Electroacoustics - Instruments for the measurement of sound intensity -
+    Measurement with pairs of pressure sensing microphones
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61043-2002
+docidentifier:
+- content: EVS-EN 61043:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this Standard is to ensure the accuracy of measurements
+    of sound intensity applied to the determination of sound power in accordance with
+    ISO 9614-1. To meet the requirements of that standard, instruments are required
+    to analyse the sound intensity in one-third octave bands, and optionally to provide
+    A-weighted band levels. They are also required to measure sound pressure level
+    in addition to sound intensity level to facilitate the use of the field indicators
+    described in ISO 9614-1.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61043:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61043:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61043'

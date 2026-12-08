@@ -1,0 +1,98 @@
+---
+id: EVSEN6107631182010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Part 3-118:Rectangular connectors -- Detail specification for a 4 pole
+    + PE power connector with push-pull coupling
+  type: title-part
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment - Product requirements - Part 3-118:Rectangular
+    connectors -- Detail specification for a 4 pole + PE power connector with push-pull
+    coupling
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61076-3-118-2010
+docidentifier:
+- content: EVS-EN 61076-3-118:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61076 establishes specifications and test requirements
+    for a connector with four contacts plus PE contact, for use in industrial environments.
+    NOTE For a definition of PE, see IEV, for example IEV 195-02-09. This International
+    Standard specifies free and fixed connectors, with round contacts, suitable for
+    screw or crimp terminations. Other terminations techniques, as solder or printed
+    board connections are upon agreement between manufacturer and user. The free and
+    fixed connectors have a push-pull locking mechanism for IP65 and IP67 protection
+    according to IEC 60529. The PE contact is first-make last-break.  Connectors according
+    this International Standard are without breaking capacity COC according to IEC
+    61984, therefore they are not intended to be engaged or disengaged in normal use
+    when live or under load, if not otherwise specified by the manufacturer.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-3-118:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-3-118:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: 3-118

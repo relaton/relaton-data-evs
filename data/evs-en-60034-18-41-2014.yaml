@@ -1,0 +1,92 @@
+---
+id: EVSEN6003418412014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 18-41: Partial discharge free electrical insulation systems (Type
+    I) used in rotating electrical machines fed from voltage converters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Qualification and quality control tests
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 18-41: Partial discharge free electrical
+    insulation systems (Type I) used in rotating electrical machines fed from voltage
+    converters - Qualification and quality control tests'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-18-41-2014
+docidentifier:
+- content: EVS-EN 60034-18-41:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines criteria for assessing the insulation system of stator/rotor windings
+    which are subjected to pulse width modulation drives. Applies to stator/rotor
+    windings of single or polyphase AC machines with insulation systems for converter
+    operation. Describes qualification and type tests on representative samples or
+    on complete machines which verify fitness for operation with voltage source converters.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-18-41:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-18-41:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: 18-41

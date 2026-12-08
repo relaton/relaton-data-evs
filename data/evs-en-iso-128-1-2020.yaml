@@ -1,0 +1,93 @@
+---
+id: EVSENISO12812020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation (TPD)
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles of representation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction and fundamental requirements (ISO 128-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Technical product documentation (TPD) - General principles of representation
+    - Part 1: Introduction and fundamental requirements (ISO 128-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-128-1-2020
+docidentifier:
+- content: EVS-EN ISO 128-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document gives general rules for the execution of technical drawings
+    (2D and 3D), as well as presenting the structure of the other parts of the ISO
+    128 series. This document is applicable to technical drawing in the fields of
+    mechanical engineering, construction, architecture and shipbuilding. It is applicable
+    to both manual and computer-based technical drawings.For the purpose of this document
+    the term "technical drawing" shall be interpreted in the broadest possible sense,
+    encompassing the total package of documentation specifying the product (workpiece,
+    subassembly, assembly).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 128-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 128-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '128'
+    partnumber: '1'

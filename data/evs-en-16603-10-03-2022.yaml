@@ -1,0 +1,106 @@
+---
+id: EVSEN1660310032022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-10-03-2022
+docidentifier:
+- content: EVS-EN 16603-10-03:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard addresses the requirements for performing verification by
+    testing of space segment elements and space segment equipment on ground prior
+    to launch. The document is applicable for tests performed on qualification models,
+    flight models (tested at acceptance level) and protoflight models.The standard
+    provides:• Requirements for test programme and test management,• Requirements
+    for retesting,• Requirements for redundancy testing,• Requirements for environmental
+    tests,• General requirements for functional and performance tests,NOTE Specific
+    requirements for functional and performance tests are not part of this standard
+    since they are defined in the specific project documentation.• Requirements for
+    qualification, acceptance, and protoflight testing including qualification, acceptance,
+    and protofight models’ test margins and duration,• Requirements for test factors,
+    test condition, test tolerances, and test accuracies,• General requirements for
+    development tests pertinent to the start of the qualification test programme,NOTE
+    Development tests are specific and are addressed in various engineering discipline
+    standards.• Content of the necessary documentation for testing activities (e.g.
+    DRD).Due to the specific aspects of the follow ing types of test, this Standard
+    does not address:• Space system testing (i.e. testing above space segment element),
+    in particular the system validation test,• In-orbit testing,• Testing of space
+    segment subsystems,NOTE Tests of space segment subsystems are often limited to
+    functional tests that, in some case, are run on dedicated models. If relevant,
+    qualification tests for space segment subsystems are assumed to be covered in
+    the relevant discipline standards.Testing of hardware below space segment equipment
+    levels (including assembly, parts, and components),• Testing of stand-alone software,
+    NOTE For verification of flight or ground softw are, EN 16603-40 (ECSS-E-ST-40)
+    and EN 16602-80 (ECSS-Q-ST-80) apply.• Qualification testing of tw o-phase heat
+    transport equipment,NOTE For qualification testing of tw o-phase heat transport
+    equipment, EN 16603-31-02 (ECSS-E-ST-31-02) applies.• Tests of launcher segment,
+    subsystem and equipment, and launch facilities,• Tests of facilities and ground
+    support equipment,• Tests of ground segment.This activity will be the update of
+    EN16603-10-03:2014 NOTE: Parallel development of update of EN Standard and the
+    new European TR17603-10-03.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-10-03:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 10-03

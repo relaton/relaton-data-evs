@@ -1,0 +1,99 @@
+---
+id: EVSENIEC6338712026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Hybrid CPV/PV modules: General characteristics and measurement procedures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 1: Performance measurements and power rating
+  type: title-main
+- language: en
+  script: Latn
+  content: Irradiance and temperature
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Hybrid CPV/PV modules: General characteristics and measurement procedures
+    - Part 1: Performance measurements and power rating - Irradiance and temperature'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63387-1-2026
+docidentifier:
+- content: EVS-EN IEC 63387-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63387 specifies the methods for evaluating CPV/PV hybrid
+    module performance in terms of power rating. Standard conditions for assessing
+    the power produced by the module and the procedures to measure the power as a
+    function of AOI, irradiance, and temperature are described. A methodology for
+    determining a set of characterization parameter values for the hybrid CPV/PV module
+    (FoV) is also included. In order to compare the performance of different hybrid
+    CPV/PV modules whose output is discontinuous and time dependent, the concept of
+    effective nominal power is introduced.This document is applicable to CPV/PV hybrid
+    modules which include both solar cells designed to collect concentrated light
+    (CPV cells array) and solar cells designed to collect diffuse or global light
+    (PV cells array), the latter with bifacial or monofacial illumination. This document
+    applies to hybrid CPV/PV modules with a geometrical concentration ratio > 3x for
+    the CPV cells.For lower geometrical concentration ratio (≤ 3x), the IEC 60904-1
+    [11] and IEC 61853 series apply.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63387-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63387-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63387'
+    partnumber: '1'

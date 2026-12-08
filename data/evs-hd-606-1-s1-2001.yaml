@@ -1,0 +1,87 @@
+---
+id: EVSHD6061S12001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of smoke density of electric cables burning under defined conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test apparatus'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of smoke density of electric cables burning under defined
+    conditions - Part 1: Test apparatus'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-606-1-s1-2001
+docidentifier:
+- content: EVS-HD 606.1 S1:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides details of the test apparatus to be
+    used for measuring smoke emission when electrical cables are burned under defined
+    conditions, for example, a few cables burned horizontally. The light transmittance
+    (It) for flaming and smouldering conditions can be used as a means of comparing
+    different cables or complying with specific requirements.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1034-1:1990
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 606.1 S1:1992
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '606'
+    partnumber: '1'

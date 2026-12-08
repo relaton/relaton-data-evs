@@ -1,0 +1,83 @@
+---
+id: EVSENISO191462010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cross-domain vocabularies
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Cross-domain vocabularies
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19146-2010
+docidentifier:
+- content: EVS-EN ISO 19146:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines a methodology for cross-mapping technical
+    vocabularies that have been adopted by industry-specific geospatial communities.
+    It also specifies an implementation of ISO 19135 for the registration of geographic
+    information concepts for the purpose of integrating multiple domain-based vocabularies.
+    Methodologies for the development of ontologies and taxonomies that relate to
+    geographic information and geomatics are not within the scope of this International
+    Standard.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19146:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19146:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19146'

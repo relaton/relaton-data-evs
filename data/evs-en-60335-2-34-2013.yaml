@@ -1,0 +1,90 @@
+---
+id: EVSEN603352342013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-34: Particular requirements for motor-compressors (IEC 60335-2-34:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety - Part 2-34: Particular
+    requirements for motor-compressors (IEC 60335-2-34:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-34-2013
+docidentifier:
+- content: EVS-EN 60335-2-34:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This clause of Part 1 is replaced by the following. This International
+    Standard deals with the safety of sealed (hermetic and semi-hermetic type) motor-compressors,
+    their protection and control systems, if any, which are intended for use in equipment
+    for household and similar purposes and which conform with the standards applicable
+    to such equipment. It applies to motor-compressors tested separately, under the
+    most severe conditions that may be expected to occur in normal use, their rated
+    voltage being not more than 250 V for single-phase motor-compressors and 480 V
+    for other motorcompressors.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-34:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-34:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 97.040.30
+    text: Domestic refrigerating appliances
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-34

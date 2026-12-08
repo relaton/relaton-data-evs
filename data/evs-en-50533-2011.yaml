@@ -1,0 +1,83 @@
+---
+id: EVSEN505332011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Three-phase train line voltage characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Three-phase train line voltage characteristics
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50533-2011
+docidentifier:
+- content: EVS-EN 50533:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard describes the electrical characteristics of the
+    three-phase train line which delivers the electrical energy from the auxiliary
+    power converter system to the auxiliary loads. It applies to: - locomotive hauled
+    passenger trains, - electric multiple units, - diesel electric multiple units.
+    This European Standard may apply to other rolling stock types (e.g. light rail
+    vehicles, tramways, metros, etc.) if they are not in the scope of another specific
+    standard.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50533:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50533'

@@ -1,0 +1,102 @@
+---
+id: EVSEN6202622013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Controller-device interfaces (CDIs)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Actuator sensor interface (AS-i) (IEC 62026-2:2008, modified)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Controller-device interfaces
+    (CDIs) - Part 2: Actuator sensor interface (AS-i) (IEC 62026-2:2008, modified)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62026-2-2013
+docidentifier:
+- content: EVS-EN 62026-2:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62026 specifies a method for communication between a
+    single control device and switching elements, and establishes a system for the
+    interoperability of components with the specified communication interfaces. The
+    complete system is called “Actuator Sensor interface (AS-i)”. This standard describes
+    a method for connecting switching elements, such as low-voltage switchgear and
+    controlgear, standardized within IEC 60947, and controlling devices. The method
+    may also be applied for connecting other devices and elements. Where inputs and
+    outputs I/O are described in this standard, their meaning is regarding the master,
+    the meaning regarding the application is the opposite. The object of this standard
+    is to specify the following requirements for control circuit devices and switching
+    elements: - requirements for a transmission system and for interfaces between
+    a slave, a master and electromechanical structures; - requirements for a complete
+    interoperability of different devices within any network, when meeting this standard;
+    - requirements for an interchangeability of devices within a network, when fulfilling
+    the profiles of this standard; - normal service conditions for the slaves, electromechanical
+    devices and master; - constructional and performance requirements; - tests to
+    verify conformance to requirements..'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62026-2:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62026-2:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62026'
+    partnumber: '2'

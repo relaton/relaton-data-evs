@@ -1,0 +1,80 @@
+---
+id: EVSEN612652002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instruments for measurement of aircraft noise
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements for systems to measure one-third-octave band sound
+    pressure levels in noise certification of transport-category aeroplanes
+  type: title-part
+- language: en
+  script: Latn
+  content: Electroacoustics - Instruments for measurement of aircraft noise - Performance
+    requirements for systems to measure one-third-octave band sound pressure levels
+    in noise certification of transport-category aeroplanes
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61265-2002
+docidentifier:
+- content: EVS-EN 61265:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies requirements for the electroacoustic
+    performance of systems of instruments used to measure sound for the purpose of
+    aeroplane noise certification, and recommends methods by which tests may be made
+    periodically to verify that the performance continues to comply with the requirements
+    given within stated tolerances.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61265:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61265:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61265'

@@ -1,0 +1,91 @@
+---
+id: EVSEN1660310092014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference coordinate system
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Reference coordinate system
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-10-09-2014
+docidentifier:
+- content: EVS-EN 16603-10-09:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The objective of the Coordinate Systems Standard is to define the requirements
+    related to the various coordinate systems, as well as their related mutual inter-relationships
+    and transformations, which are used for mission definition, engineering, verification,
+    operations and output data processing of a space system and its elements.This
+    Standard aims at providing a practical, space-focused implementation of Coordinate
+    Systems, developing a set of definitions and requirements. These constitute a
+    common reference or “checklist” of maximum utility for organising and conducting
+    the system engineering activities of a space system project or for participating
+    as customer or supplier at any level of system decomposition.This standard may
+    be tailored for the specific characteristics and constraints of a space project
+    in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-10-09C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-10-09:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 10-09

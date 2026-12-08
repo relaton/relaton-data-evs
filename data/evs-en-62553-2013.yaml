@@ -1,0 +1,91 @@
+---
+id: EVSEN625532013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement for digital network
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance characteristics of terrestrial digital multimedia transmission
+    network (IEC 62553:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement for digital network - Performance characteristics
+    of terrestrial digital multimedia transmission network (IEC 62553:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62553-2013
+docidentifier:
+- content: EVS-EN 62553:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: When a transmission network for digital terrestrial television broadcasting
+    (DTTB) is being deployed, new networking technologies such as the Single Frequency
+    Network (SFN) can be employed excelling the conventional analogue TV systems.
+    However, new technical evaluation parameters must be introduced for installing
+    SFN systems. In addition new quality evaluation methods must also be established
+    in order to achieve stable and high-quality broadcasting services avoiding the
+    cliff effect, which is one of the typical phenomena in the digital transmission
+    that the signal quality is abruptly degraded when the received C/N becomes just
+    lower than a specific value representing the system limit. Given these backgrounds
+    described above, this standard has the purposes of - establishing measuring methods
+    that enable the objective evaluation of the performance of transmission networks
+    so as to make stable DTTB services a reality, - establishing a technical baseline,
+    such as a definition of technical terms, to standardize measuring methods. The
+    measurement methods described in this standard are intended for digital terrestrial
+    television transmission network test and validation. The measurement methods for
+    digital terrestrial transmitter are not included in this document. These methods
+    are described in IEC 62273-1 written in clause 2. This document does not give
+    any regulations and/or mandatory requirements. The specifications and requirements
+    defined for each system shall be given priority to this document. However there
+    may be some cases that details are not specified in each individual specification
+    or different system should be evaluated under common measurement method. The purpose
+    of this document is to provide common technical baseline that makes measurement
+    result's comparable in such cases.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62553:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62553:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62553'

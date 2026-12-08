@@ -1,0 +1,80 @@
+---
+id: EVSEN3194125V2612026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Trust Infrastructures (ESI);\r\nCertificate Profiles; \r\nPart 5: QCStatements"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Trust Infrastructures (ESI);\r\nCertificate Profiles; \r\nPart 5: QCStatements"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-412-5-v2-6-1-2026
+docidentifier:
+- content: EVS-EN 319 412-5 V2.6.1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines specific QCStatement for the qcStatements
+    extension as defined in IETF RFC 3739, clause 3.2.6, including requirements for
+    their use in EU qualified certificates. Some of these QCStatements can be used
+    for other forms of certificate. The QCStatements defined in the present document
+    can be used in combination with any certificate profile, either defined in ETSI
+    EN 319 412-2, ETSI EN 319 412-3 and ETSI EN 319 412-4, or defined elsewhere. The
+    QCStatements defined in clause 4.3 can be applied to regulatory environments outside
+    the EU. Other requirements specified in clause 4 are specific to Regulation (EU)
+    No 910/2014 but may be adapted for other regulatory environments.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 412-5 V2.6.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 412
+    partnumber: '5'

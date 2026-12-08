@@ -1,0 +1,76 @@
+---
+id: EVSEN613732010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Shock and vibration tests
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock equipment - Shock and vibration tests
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61373-2010
+docidentifier:
+- content: EVS-EN 61373:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the requirements for testing items
+    of equipment intended for use on railway vehicles which are subsequently subjected
+    to vibrations and shock owing to the nature of railway operational environment.
+    To gain assurance that the quality of the equipment is acceptable, it has to withstand
+    tests of reasonable duration that simulate the service conditions seen throughout
+    its expected life.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61373:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61373:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61373'

@@ -1,0 +1,99 @@
+---
+id: EVSENIEC609342019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circuit breakers for equipment (CBE)
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit breakers for equipment (CBE)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60934-2019
+docidentifier:
+- content: EVS-EN IEC 60934:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is applicable to mechanical switching devices designed as
+    "circuit-breakers for equipment" (CBE) for household and similar applications.
+    CBEs according to this document are intended to provide protection to circuits
+    within electrical equipment including itscomponents (e.g. motors, transformers,
+    internal wiring). This document covers also CBEsapplicable for protection of electrical
+    equipment in case of undervoltage and/or overvoltage.This document also covers
+    CBEs which are suitable for isolation.NOTE The term "equipment" includes appliances.CBEs
+    are not applicable for overcurrent protection of wiring installations of buildings.CBEs
+    according to this document have:– a rated voltage not exceeding 440 V AC (between
+    phases) and/or DC not exceeding 250 V;– a rated current not exceeding 125 A;–
+    a short-circuit capacity (Icn) of at least 6 × In (AC types) and 4 × In (DC types)
+    but not exceeding 3 000 A.CBEs may have a conditional short-circuit current (Inc)
+    rating in association with a specified short-circuit protective device (SCPD).
+    A guide for coordination of a CBE associated in the same circuit with a SCPD is
+    given in Annex F.For CBEs having a degree of protection higher than IP20 according
+    to IEC 60529, for use in locations where hazardous environmental conditions prevail
+    (e.g. excessive humidity, heat or cold or deposition of dust) and in hazardous
+    locations (e.g. where explosions are liable tooccur), special constructions may
+    be required.This document contains all the requirements necessary to ensure compliance
+    with the operational characteristics required for these devices by type tests.
+    It also contains the details relative to test requirements and methods of testing
+    necessary to ensure reproducibility of test results.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60934:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60934:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60934'

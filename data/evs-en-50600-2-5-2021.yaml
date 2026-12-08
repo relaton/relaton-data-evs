@@ -1,0 +1,99 @@
+---
+id: EVSEN50600252021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data centre facilities and infrastructures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-5: Security systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Data centre facilities and infrastructures -
+    Part 2-5: Security systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50600-2-5-2021
+docidentifier:
+- content: EVS-EN 50600-2-5:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document addresses the physical security of data centres based upon
+    the criteria and classifications for“availability”, “security” and “energy efficiency
+    enablement” within EN 50600-1.This document provides designations for the data
+    centres spaces defined in EN 50600-1.This document specifies requirements and
+    recommendations for those data centre spaces, and the systemsemployed within those
+    spaces, in relation to protection against:a) unauthorized access addressing organizational
+    and technological solutions;b) intrusion;c) fire events igniting within data centres
+    spaces;d) environmental events (other than fire) within the data centre spaces
+    which would affect the defined levelof protection;e) environmental events outside
+    the data centre spaces which would affect the defined level of protection.NOTE
+    Constructional requirements and recommendations are provided by reference to EN
+    50600-2-1.Safety and electromagnetic compatibility (EMC) requirements are outside
+    the scope of this document andare covered by other standards and regulations.
+    However, the information given in this document can be ofassistance in meeting
+    these standards and regulations.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50600-2-5:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.110'
+    text: Networking
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50600'
+    partnumber: 2-5

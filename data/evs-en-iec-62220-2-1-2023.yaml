@@ -1,0 +1,104 @@
+---
+id: EVSENIEC62220212023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characteristics of digital X-ray imaging devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-1: Determination of dual-energy subtraction efficiency -- Detectors
+    used for dual-energy radiographic imaging'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Characteristics of digital X-ray imaging
+    devices - Part 2-1: Determination of dual-energy subtraction efficiency -- Detectors
+    used for dual-energy radiographic imaging'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62220-2-1-2023
+docidentifier:
+- content: EVS-EN IEC 62220-2-1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes the performance metrics associated with DUAL-ENERGY
+    IMAGING capable DIGITAL X-RAY IMAGING DEVICES meant for medical applications and
+    specifies the methods for their determination. These metrics can be used to analyze
+    TISSUE-SUBTRACTED IMAGES and to evaluate dose performance, noise characteristics,
+    and tissue-subtraction efficacy of DIGITAL X-RAY IMAGING DEVICES. The described
+    methods indicate the procedures to obtain MULTI-SPECTRAL PRIMARY DATA and to compute
+    their derived TISSUE-SUBTRACTED IMAGES.The intended users of this part of IEC
+    62220 are MANUFACTURERS and well-equipped test laboratories. This document is
+    restricted to DIGITAL X-RAY IMAGING DEVICES that are used for single or multiple
+    exposure dual-energy radiographic imaging based on, for example, CR systems, direct
+    and indirect flat panel-detector based systems.This document excludes and is not
+    applicable to:– DIGITAL X-RAY IMAGING DEVICES intended to be used in mammography
+    or in dental RADIOGRAPHY;– slot scanning DIGITAL X-RAY IMAGING DEVICES;– COMPUTED
+    TOMOGRAPHY or CONE-BEAM COMPUTED TOMOGRAPHY;– photon-energy discriminating devices
+    such as photon counting X-RAY IMAGING DEVICES;– devices for dynamic imaging (where
+    series of images are acquired, as in fluoroscopy or cardiac imaging).– DIGITAL
+    X-RAY IMAGING DEVICES intended to be used with RADIOTHERAPY beams.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62220-2-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62220-2-1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62220'
+    partnumber: '2'

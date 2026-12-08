@@ -1,0 +1,84 @@
+---
+id: EVSEN605672011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Oil-filled electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling of gases and analysis of free and dissolved gases
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance
+  type: title-part
+- language: en
+  script: Latn
+  content: Oil-filled electrical equipment - Sampling of gases and analysis of free
+    and dissolved gases - Guidance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60567-2011
+docidentifier:
+- content: EVS-EN 60567:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard deals with the techniques for sampling free
+    gases from gascollecting relays from power transformers. Three methods of sampling
+    free gases are described. The techniques for sampling oil from oil-filled equipment
+    such as power and instrument transformers, reactors, bushings, oil-filled cables
+    and oil-filled tank-type capacitors are no longer covered by this standard, but
+    are instead described in 4.2 of IEC 60475:2011. Before analysing the gases dissolved
+    in oil, they are first extracted from the oil. Three basic methods are described,
+    one using extraction by vacuum (Toepler and partial degassing), another by displacement
+    of the dissolved gases by bubbling the carrier gas through the oil sample (stripping)
+    and the last one by partition of gases between the oil sample and a small volume
+    of the carrier gas (headspace). The gases are analysed quantitatively after extraction
+    by gas chromatography; a method of analysis is described. Free gases from gas-collecting
+    relays are analysed without preliminary treatment.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60567:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60567:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.040'
+    text: Insulating fluids
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60567'

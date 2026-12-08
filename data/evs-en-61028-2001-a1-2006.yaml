@@ -1,0 +1,87 @@
+---
+id: EVSEN610282001A12006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Amendment 1
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical measuring instruments
+  type: title-main
+- language: en
+  script: Latn
+  content: X-Y recorders
+  type: title-part
+- language: en
+  script: Latn
+  content: Amendment 1 - Electrical measuring instruments - X-Y recorders
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61028-2001-a1-2006
+docidentifier:
+- content: EVS-EN 61028:2001/A1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to X-Y recorders used for recording analogue electrical signals
+    of another electrical quantity or a non-electrical quantity. Applies also to accessories
+    which are not covered by a separate standard. Safety requirements are part of
+    IEC 61010.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61028:1991/A1:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61028:1993/A1:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61028'

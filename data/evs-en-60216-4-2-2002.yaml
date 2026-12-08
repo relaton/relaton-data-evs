@@ -1,0 +1,99 @@
+---
+id: EVSEN60216422002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal endurance properties
+  type: title-main
+- language: en
+  script: Latn
+  content: " Part 4-2: Ageing ovens; Precision ovens for use up to 300 °C"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties -  Part
+    4-2: Ageing ovens; Precision ovens for use up to 300 °C'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60216-4-2-2002
+docidentifier:
+- content: EVS-EN 60216-4-2:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Covers minimum performance requirements for ventilated and  electrically
+    heated precision ovens for thermal endurance evaluation of electrical insulating
+    materials and other appropriate applications. It covers ovens designed to operate
+    over all or part of the temperature range from 20 K above room temperature up
+    to 300°C. Two possible methods of achieving the required performance are described:
+    a) where the required performance is achieved by precise control of temperature
+    in a simple single chamber oven, i.e., upgraded versions of ovens conforming to
+    IEC 60216-4-1, and, otherwise b)where the required performance is achieved by
+    utilizing a second chamber (iso-box), mounted within the chamber of a single-chamber
+    oven, the purpose of which is to reduce the magnitude of any temperature changes
+    to an acceptable level whilst maintaining the required levels of air changes and
+    circulation.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60216-4-2:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-4-2:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60216'
+    partnumber: 4-2

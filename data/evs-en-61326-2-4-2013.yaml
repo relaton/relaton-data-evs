@@ -1,0 +1,100 @@
+---
+id: EVSEN61326242013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-4: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for insulation monitoring devices according
+    to IEC 61557-8 and for equipment for insulation fault location according to IEC
+    61557-9 (IEC 61326-2-4:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-4: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for insulation monitoring devices according
+    to IEC 61557-8 and for equipment for insulation fault location according to IEC
+    61557-9 (IEC 61326-2-4:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61326-2-4-2013
+docidentifier:
+- content: EVS-EN 61326-2-4:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: In addition to IEC 61236-1, this part of IEC 61326 specifies more detailed
+    test configurations, operational conditions and performance criteria than IEC
+    61326-1 for equipment for - insulation monitoring according to IEC 61557-8; -
+    insulation fault location according to IEC 61557-9. This applies to insulation
+    monitoring devices and insulation fault location systems permanently or semi-permanently
+    connected to the distribution system.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-2-4:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-2-4:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: 2-4

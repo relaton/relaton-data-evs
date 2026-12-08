@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6304462021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and building electronic systems (HBES) and building automation and
+    control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Requirements for planning and installation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Home and building electronic systems (HBES) and building automation and
+    control systems (BACS) - Part 6: Requirements for planning and installation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63044-6-2021
+docidentifier:
+- content: EVS-EN IEC 63044-6:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63044-6:2021 specifies the requirements for planning and installation
+    of HBES/BACS and the supporting infrastructure.Radio frequency (RF) HBES/BACS
+    are also considered.Safety requirements are covered by IEC 60364 (all parts).Information
+    and communication technology (ICT) and broadcasting and communication technology
+    (BCT) network installations are typically interfaced with HBES/BACS.The requirements
+    for ICT and BCT network installations are covered by ISO/IEC 14763-2.This document
+    does not cover HBES/BACS implementation with:- optical fibre,- power lines,- power
+    over Ethernet (PoE).
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63044-6:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63044-6:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63044'
+    partnumber: '6'

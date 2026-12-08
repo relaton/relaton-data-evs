@@ -1,0 +1,107 @@
+---
+id: EVSENIEC614002112019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 21-1: Measurement and assessment of electrical characteristics'
+  type: title-main
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 21-1: Measurement and assessment
+    of electrical characteristics - Wind turbines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-21-1-2019
+docidentifier:
+- content: EVS-EN IEC 61400-21-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61400 includes:• definition and specification of the
+    quantities to be determined for characterizing the electrical characteristics
+    of a grid-connected wind turbine;• measurement procedures for quantifying the
+    electrical characteristics;• procedures for assessing compliance with electrical
+    connection requirements, including estimation of the power quality expected from
+    the wind turbine type when deployed at aspecific site.The measurement procedures
+    are valid for single wind turbines with a three-phase grid connection. The measurement
+    procedures are valid for any size of wind turbine, though this part of IEC 61400
+    only requires wind turbine types intended for connection to an electricity supply
+    network to be tested and characterized as specified in this part of IEC 61400.The
+    measured characteristics are valid for the specific configuration and operational
+    mode of the assessed wind turbine product platform. If a measured property is
+    based on control parameters and the behavior of the wind turbine can be changed
+    for this property, it is stated in the test report. Example: Grid protection,
+    where the disconnect level is based on a parameter and the test only verifies
+    the proper functioning of the protection, not the specific level.The measurement
+    procedures are designed to be as non-site-specific as possible, so that electrical
+    characteristics measured at for example a test site can be considered representative
+    for other sites.This document is for the testing of wind turbines; all procedures,
+    measurements and tests related to wind power plants are covered by IEC 61400-21-2.The
+    procedures for assessing electrical characteristics are valid for wind turbines
+    with the connection to the PCC in power systems with stable grid frequency.'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-21-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-21-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '21'

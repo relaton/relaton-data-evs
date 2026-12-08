@@ -1,0 +1,94 @@
+---
+id: EVSEN173582020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: eCall OAD for multiple Optional Additional Datasets
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - eCall OAD for multiple Optional
+    Additional Datasets
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17358-2020
+docidentifier:
+- content: EVS-EN 17358:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines an additional data concept that may be transferred
+    as an ‘optional additional data concept’ as defined in EN 15722, eCall MSD, that
+    may be transferred from a vehicle to a PSAP in the event of a crash or emergency
+    via an eCall communication session.The purpose of this document is simply to enable
+    the existing MSD to house multiple OADs. This is achieved by providing a short
+    optional additional data concept, which facilitates the inclusion of multiple
+    additional data sets within the currently defined MSD of 140 bytes (Every OAD
+    still requires its own specification).This document can be seen as an addendum
+    to EN 15722; it contains as little redundancy as possible.NOTE 1  The communications
+    media protocols and methods for the transmission of the eCall message are not
+    specified in this document.NOTE 2  Additional data concepts can also be transferred,
+    and it is advised to register any such data concepts using a data registry as
+    defined in EN ISO 24978. See www.esafetydata.com for an example.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17358:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17358'

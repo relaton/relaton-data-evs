@@ -1,0 +1,101 @@
+---
+id: EVSEN3001756V2912022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nCommon Interface (CI);\r\nPart 6: Identities and addressing"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nCommon Interface (CI);\r\nPart 6: Identities and addressing"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-175-6-v2-9-1-2022
+docidentifier:
+- content: EVS-EN 300 175-6 V2.9.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document is one of the parts of the specification of the Digital
+    Enhanced Cordless Telecommunications (DECT) Common Interface (CI).The present
+    document specifies the identities and addressing structure of the Digital Enhanced
+    Cordless Telecommunications (DECT) Common Interface (CI).There are four categories
+    of identities to be used for identification and addressing in a general DECT environment.
+    These four categories are:• Fixed Part (FP) identities;• Portable Part (PP) identities;•
+    connection-related identities;• equipment-related identities.Fixed part identities
+    and portable part identities are used for:• access information from fixed parts
+    to portable parts;• access requests from portable parts;• identification of portable
+    parts;• identification of fixed parts and radio fixed parts;• paging;• billing.These
+    identities support: • different environments, such as residential, public or private;•
+    supply to manufacturers, installers, and operators of globally unique identity
+    elements with a minimum of central administration;• multiple access rights for
+    the same portable;• large freedom for manufacturers, installers, and operators
+    to structure the fixed part identities, e.g. to facilitate provision of access
+    rights to groups of DECT systems;• roaming agreements between DECT networks run
+    by the same or different owners/operators;• indication of handover domains;• indication
+    of location areas, i.e. paging area;• indication of subscription areas of a public
+    service.The present document also provides for length indicators and other messages
+    that can override the default location and/or paging area and domain indications
+    given by the structure of the identities.Connection related identities are used
+    to identify the protocol instances associated with a call and are used for peer-to-peer
+    communication.Equipment related identities are used to identify a stolen PP and
+    to derive a default identity coding for PP emergency call set-up.Coding of identity
+    information elements for higher layer messages is found in ETSI EN 300 175-5,
+    clause 7.7.User authentication and ciphering need additional key information and
+    is outside the scope of the present document, but is covered in other parts of
+    ETSI EN 300 175, e.g. ETSI EN 300 175-7.The present document includes New Generation
+    DECT, a further development of the DECT standard introducing wideband speech,
+    improved data services, new slot types and other technical enhancements.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 175-6 V2.9.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 175
+    partnumber: '6'

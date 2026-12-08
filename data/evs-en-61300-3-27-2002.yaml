@@ -1,0 +1,93 @@
+---
+id: EVSEN613003272002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-27: Examinations and measurements -- Measurement method for the
+    hole location of a multiway connector plug'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-27: Examinations and measurements -- Measurement
+    method for the hole location of a multiway connector plug'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-27-2002
+docidentifier:
+- content: EVS-EN 61300-3-27:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The object of this part of IEC 61300 is to measure the hole location of
+    a multiway connector plug which has multiple fibre holes for arraying fibres and
+    two guide holes for positioning two alignment pins. The following dimensions on
+    the endface of the plug shall be accurately measured to satisfy the specified
+    mechanical and optical performance of the connector: - Distance between two guide-hole
+    centres (L) - Position deviation of each fibre-hole centre (Pi)'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-27:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-27:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-27

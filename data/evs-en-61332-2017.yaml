@@ -1,0 +1,77 @@
+---
+id: EVSEN613322017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soft ferrite material classification
+  type: title-main
+- language: en
+  script: Latn
+  content: Soft ferrite material classification
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61332-2017
+docidentifier:
+- content: EVS-EN 61332:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61332:2016(E) specifies classification rules for soft ferrite materials
+    used in inductive components (inductors and transformers) fulfilling  the requirements
+    of the electronic industries. This document addresses the following issues for
+    ferrite suppliers and users:- cross-reference between materials from multiple
+    suppliers;- assistance to customers in understanding the published technical data
+    in catalogues when comparing multiple suppliers;- guidance to customers in selecting
+    the most applicable material for each application;- setting of nomenclature for
+    IEC standards relating to ferrite;- establishing uniform benchmarks for suppliers
+    for performance in new development of materials.This edition includes the following
+    significant technical changes with respect to the previous edition:a) deleted
+    "c" rank from subclass from Table 3, because of too large power loss density;b)
+    added "a-wide" rank in subclasses PW3, PW4 and PW5 in Table 3;c) changed "B" of
+    PW3 class from 100 mT to 200 mT; "B x f" and "power loss density" have also been
+    changed;d) changed "B" of PW4 class from 50 mT to 100 mT; "B x f" and "power loss
+    density" have also been changed.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61332:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61332:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61332'

@@ -1,0 +1,95 @@
+---
+id: EVSENISO1917812025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Training data markup language for artificial intelligence
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Conceptual model (ISO 19178-1:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Training data markup language for artificial
+    intelligence - Part 1: Conceptual model (ISO 19178-1:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19178-1-2025
+docidentifier:
+- content: EVS-EN ISO 19178-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of training data for Earth Observation (EO) Artificial
+    Intelligence Machine Learning (AI/ML), this document specifies a conceptual model
+    that:—     establishes a UML model with a target of maximizing the interoperability
+    and usability of EO imagery training data;—     specifies different AI/ML tasks
+    and labels in EO in terms of supervised learning, including scene level, object
+    level and pixel level tasks;—     describes the permanent identifier, version,
+    licence, training data size, measurement or imagery used for annotation;—    
+    specifies a description of quality (e.g. training data errors, training data representativeness,
+    quality measures) and provenance (e.g. agents who perform the labelling, labelling
+    procedure).
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19178-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19178-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19178'
+    partnumber: '1'

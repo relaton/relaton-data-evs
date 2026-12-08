@@ -1,0 +1,73 @@
+---
+id: EVSEN612772002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terrestrial photovoltaic (PV) power generating systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: General and guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Terrestrial photovoltaic (PV) power generating systems - General and guide
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61277-2002
+docidentifier:
+- content: EVS-EN 61277:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International standard constitutes a guide and gives an overview of
+    terrestrial PV power generating systems and the functional elements of such systems,
+    as shown in figure 1.Systems and the functional elements of such systems, as described
+    in this guide, should serve as an introduction to future IEC PV system standards
+    under consideration.This standard contains:- an overview of major sub-systems-
+    a functional description of major components and interfaces (figure 1)- a table
+    with possible configurations which can be derived from the layout in figure 2.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61277:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61277:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61277'

@@ -1,0 +1,98 @@
+---
+id: EVSENISOIEC1978812012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Learning, education and training
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Metadata for learning resources -- Part 1: Framework (ISO/IEC 19788-1:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Learning, education and training - Metadata for
+    learning resources -- Part 1: Framework (ISO/IEC 19788-1:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-19788-1-2012
+docidentifier:
+- content: EVS-EN ISO/IEC 19788-1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The primary purpose of ISO/IEC 19788 is to specify metadata elements and
+    their attributes for the description of learning resources. This includes the
+    rules governing the identification of data elements and the specification of their
+    attributes. NOTE All concepts are defined in Clause 3. ISO/IEC 19788 provides
+    data elements for the description of learning resources and resources directly
+    related to learning resources. This part of ISO/IEC 19788 provides principles,
+    rules and structures for the specification of the description of a learning resource;
+    it identifies and specifies the attributes of a data element as well as the rules
+    governing their use. The key principles stated in this part of ISO/IEC 19788 are
+    informed by a user requirements-driven context with the aim of supporting multilingual
+    and cultural adaptability requirements from a global perspective. This part of
+    ISO/IEC 19788 is information-technology-neutral and defines a set of common approaches,
+    i.e. methodologies and constructs, which apply to the development of the subsequent
+    parts of ISO/IEC 19788.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19788-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19788-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19788'
+    partnumber: '1'

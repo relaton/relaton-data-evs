@@ -1,0 +1,90 @@
+---
+id: EVSENISO1911122012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by coordinates
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Extension for parametric values (ISO 19111-2:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Spatial referencing by coordinates - Part 2:
+    Extension for parametric values (ISO 19111-2:2009)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19111-2-2012
+docidentifier:
+- content: EVS-EN ISO 19111-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 19111 specifies the conceptual schema for the description
+    of spatial referencing using parametric values or functions. It applies the schema
+    of ISO 19111 to combine a position referenced by coordinates with a parametric
+    value to form a spatio-parametric coordinate reference system (CRS). The spatio-parametric
+    CRS can optionally be extended to include time. The intended users of this part
+    of ISO 19111 are producers and users of environmental information. Parameters
+    which are attributes of spatial locations or features, but which are not involved
+    in their spatial referencing, are not addressed by this part of ISO 19111.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19111-2:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19111'
+    partnumber: '2'

@@ -1,0 +1,83 @@
+---
+id: EVSENISO277992026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security controls in health based on ISO/IEC 27002 (ISO 27799:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Information security controls in health based on ISO/IEC
+    27002 (ISO 27799:2025)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-27799-2026
+docidentifier:
+- content: EVS-EN ISO 27799:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 27799 provides information security controls, including implementation guidance, for health organisations. It is based on ISO/IEC 27002:2022\r\nIn addition to generic ICT equipment and software used in many other environments, the scope of this standard includes software and systems specifically for healthcare. Such examples are electronic health record systems and medical devices incorporating health software. Medical devices can be programmed or programmable and can contain software, firmware or both. Other digital equipment (such as that for environmental and infection control, building management, and physical security), which can be used in premises where healthcare is provided, is also in scope.\r\nISO 27799 applies to information in all its forms, regardless of how the information is represented. This includes text, numerical data, sound recordings, drawings, images, and video.\r\nThe standard applies irrespective of how the information is acquired or captured, how it is stored (for example, on paper or electronically), or how it is transferred or exchanged, including oral communication, physical delivery, postal services, movement of storage media, direct links, or networked systems.\r\nISO 27799 is for organisations of all types and sizes that provide healthcare or are custodians of personal health information for other reasons. The information that they are responsible for can be stored and processed in many possible ways and locations, including on premises or in the cloud.\r\nThis standard applies to all physical settings where healthcare is intended to be delivered. Examples are hospitals, clinics and other locations or facilities designated for healthcare purposes such as ambulances and mobile imaging or diagnostic units. It also applies to care provided elsewhere, such as in residential premises. In addition to the range of settings, ISO 27799 applies to all methods of service provision including remote or virtual healthcare.\r\nISO 27799:2025 text has been approved in Europe as EN ISO 27799:2026 without any changes."
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 27799:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 27799:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27799'

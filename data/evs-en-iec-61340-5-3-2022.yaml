@@ -1,0 +1,96 @@
+---
+id: EVSENIEC61340532022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Protection of electronic devices from electrostatic phenomena'
+  type: title-main
+- language: en
+  script: Latn
+  content: Properties and requirements classification for packaging intended for electrostatic
+    discharge sensitive devices
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 5-3: Protection of electronic devices from electrostatic
+    phenomena - Properties and requirements classification for packaging intended
+    for electrostatic discharge sensitive devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61340-5-3-2022
+docidentifier:
+- content: EVS-EN IEC 61340-5-3:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61340 defines the ESD protective packaging properties
+    needed to protect ESD sensitive devices (ESDS) through all phases of production,
+    rework/maintenance, transport and storage. Test methods are referenced to evaluate
+    packaging and packaging materials for these product and material properties. Performance
+    limits are provided.This standard does not address protection from electromagnetic
+    interference (EMI), electromagnetic pulsing (EMP) or protection of electrically
+    initiated explosive materials or devices.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-5-3:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61340-5-3:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: '5'

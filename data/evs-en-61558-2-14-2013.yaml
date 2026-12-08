@@ -1,0 +1,93 @@
+---
+id: EVSEN615582142013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of transformers, reactors, power supply units and combinations thereof
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-14: Particular requirements and test for variable transformers
+    and power supply units incorporating variable transformers (IEC 61558-2-14:2012)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of transformers, reactors, power supply units and combinations
+    thereof - Part 2-14: Particular requirements and test for variable transformers
+    and power supply units incorporating variable transformers (IEC 61558-2-14:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61558-2-14-2013
+docidentifier:
+- content: EVS-EN 61558-2-14:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61558 deals with safety of variable transformers for general
+    applications and power supply units incorporating variable transformers for general
+    applications. Transformers incorporating electronic circuits are also covered
+    by this standard. NOTE 1 Safety includes electrical, thermal, mechanical and chemical
+    aspects. Unless otherwise specified, from here onward, the term transformer covers
+    variable transformers for general applications and power supply units incorporating
+    variable transformers for general applications. The rated supply voltage does
+    not exceed 1 000 V a.c., and the rated supply frequency does not exceed 500 Hz.
+    This standard is applicable to transformers and power supply units (linear) with
+    internal operational frequencies not exceeding 500 Hz. This standard used in combination
+    with Part 2-16 for switch mode power supply units (SMPS) is also applicable to
+    power supplies with internal operational frequencies higher than 500 Hz. Where
+    the two requirements are in conflict the most severe take precedence
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61558-2-14:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61558-2-14:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61558'
+    partnumber: 2-14

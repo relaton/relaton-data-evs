@@ -1,0 +1,72 @@
+---
+id: EVSEN11752020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of industrial trucks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical/electronic requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of industrial trucks - Electrical/electronic requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1175-2020
+docidentifier:
+- content: EVS-EN 1175:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 1175 specifies electrical requirements for the design and construction of electrical installation in self-propelled industrial trucks within the scope of ISO 5053-1, except for variable reach trucks, straddle carriers, and specific functions, parts, or systems used for the automatic operation of driverless industrial trucks. It provides control system requirements for electrical/electronic and safety-related parts to fulfil the requirements in relevant parts of the EN ISO 3691 and EN 16307 series.\r\nEN 1175 deals with safety requirements for all electrical and electronic components of industrial trucks, including electrically actuated hydraulic and pneumatic valves. It specifies minimum performance levels required for safety functions realized by safety-related parts of control systems. It is intended to be used to avoid or minimize hazards or hazardous situations.\r\nThe standard does not deal with hazards which could occur:\r\n— during construction,— when operating in potentially explosive atmospheres,— because of malfunction of non-electric safety-related parts of control systems, e.g. hydraulic and pneumatic elements like pistons, non-electric valves, pumps etc."
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1175:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1175'

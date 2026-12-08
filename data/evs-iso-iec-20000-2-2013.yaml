@@ -1,0 +1,85 @@
+---
+id: EVSISOIEC2000022013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Guidance on the application of service management systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Service management - Part 2: Guidance on the
+    application of service management systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-20000-2-2013
+docidentifier:
+- content: EVS-ISO/IEC 20000-2:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO/IEC 20000 provides guidance on the application of an SMS
+    based on ISO/IEC 20000-1. This part of ISO/IEC 20000 provides examples and suggestions
+    to enable organizations to interpret and apply ISO/IEC 20000-1, including references
+    to other parts of ISO/IEC 20000 and other relevant standards. This part of ISO/IEC
+    20000 is independent of specific best practice frameworks and the service provider
+    can apply a combination of generally accepted guidance and their own techniques.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 20000-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.080.99
+    text: Other services
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20000'
+    partnumber: '2'

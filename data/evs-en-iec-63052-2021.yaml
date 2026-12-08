@@ -1,0 +1,109 @@
+---
+id: EVSENIEC630522021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power frequency overvoltage protective devices (POPs) for household and
+    similar applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Power frequency overvoltage protective devices (POPs) for household and
+    similar applications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63052-2021
+docidentifier:
+- content: EVS-EN IEC 63052:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to devices for power frequency overvoltage protection
+    (hereafter referred to as "POP") for household and similar uses, with a rated
+    frequency of 50 Hz, 60 Hz or 50/60 Hz, with rated voltage not exceeding 230 V
+    AC (between phase and neutral), and with rated current not exceeding 63 A, either
+    consisting of a functional unit in combination with a main protective device (MPD),
+    or as one single device having opening means able to open the protected circuit
+    in specified conditions. The main protective device is a circuit-breaker, an RCCB
+    or an RCBO.NOTE 1 A POP, as one single device, is not a protective device to be
+    used for automatic disconnection of the supply within the meaning specified in
+    IEC 60364-4-41.POPs are intended for use in an environment with pollution degree
+    2 and overvoltage category III. Devices for POPs are suitable for isolation.POPs
+    can be designed as a POP unit assembled to or integrated in a main protective
+    device by the manufacturer or as an assembly of a main protective device mechanically
+    or electrically coupled on site with the POP unit, or as one single POP having
+    opening means able to open the protected circuit in specified conditions.POPs
+    are intended to mitigate the effects of power frequency overvoltages between a
+    phase and neutral conductor (e.g. caused by loss of a neutral conductor in the
+    three-phase supply upstream of the POP) for downstream equipment by opening the
+    protected circuit when an overvoltage between phase and neutral is detected.NOTE
+    2 In this context, the verb "mitigate" means that the POP will provide protection
+    in most cases of power frequency overvoltages.POPs intended for monitoring one
+    line-to-neutral conductor voltage can be used between two-phase conductors in
+    a phase-to-phase electrical supply system not exceeding 230 V if both conductors
+    are switched and declared as such by the manufacturer.POPs according to this document
+    are suitable for use in an IT system provided all active conductors are switched.This
+    document does not apply to protection against common mode overvoltages.This document
+    does not apply to surge protective devices.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63052:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63052:2019/COR1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63052:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63052'

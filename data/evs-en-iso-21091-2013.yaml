@@ -1,0 +1,96 @@
+---
+id: EVSENISO210912013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Directory services for healthcare providers, subjects of care and other
+    entities (ISO 21091:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Directory services for healthcare providers, subjects
+    of care and other entities (ISO 21091:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-21091-2013
+docidentifier:
+- content: EVS-EN ISO 21091:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines minimal specifications for directory
+    services for healthcare. It can be used to enable communications between organizations,
+    devices, servers, application components, systems, technical actors, and devices.
+    This International Standard provides the common directory information and services
+    needed to support the secure exchange of healthcare information over public networks
+    where directory information and services are used for these purposes. It addresses
+    the health directory from a community perspective in anticipation of supporting
+    inter-enterprise, inter-jurisdiction, and international healthcare communications.
+    While several options are supported by this International Standard, a given service
+    will not need to include all of the options. In addition to the support of security
+    services, such as access control and confidentiality, this International Standard
+    provides specification for other aspects of communication, such as addresses and
+    protocols of communication entities. This International Standard also supports
+    directory services aiming to support identification of health professionals and
+    organizations and the subjects of care.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21091:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21091:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '21091'

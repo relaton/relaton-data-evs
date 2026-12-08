@@ -1,0 +1,96 @@
+---
+id: EVSENISO200452024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of the radioactivity in the environment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Air: tritium'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using bubbler sampling (ISO 20045:2023, including corrected
+    version 2023-09)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of the radioactivity in the environment - Air: tritium - Test
+    method using bubbler sampling (ISO 20045:2023, including corrected version 2023-09)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-20045-2024
+docidentifier:
+- content: EVS-EN ISO 20045:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes a test method to determine the activity concentration
+    of atmospheric tritium by trapping tritium in air by bubbling through a water
+    solution. The formulae are given for a sampling system with four bubblers. They
+    can also be applied to trapping systems with only one trapping module consisting
+    of two bubblers if only tritiated water vapour (HTO) is in the atmosphere to be
+    sampled.This document does not cover laboratory test sample results, in becquerel
+    per litre of trapping solution, according to ISO 9698 or ISO 13168.The test method
+    detection limit result is between 0,2 Bq∙m-3 and 0,5 Bq∙m-3 when the sampling
+    duration is about one week.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 20045:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20045:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20045'

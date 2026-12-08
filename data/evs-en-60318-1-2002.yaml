@@ -1,0 +1,87 @@
+---
+id: EVSEN6031812002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Simulators of human head and ear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Ear simulator for the calibration of supra-aural earphones'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Simulators of human head and ear - Part 1: Ear simulator
+    for the calibration of supra-aural earphones'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60318-1-2002
+docidentifier:
+- content: EVS-EN 60318-1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard relates to the specification of an ear simulator
+    which covers the frequency band 20 Hz to 10000 Hz and is intended for calibrating
+    supra-aural earphones used in audiometry andtelephonometry applied to the ear
+    without acoustical leakage. This device is not intended for the calibration of
+    circumaural earphones.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60318-1:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60318-1:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60318'
+    partnumber: '1'

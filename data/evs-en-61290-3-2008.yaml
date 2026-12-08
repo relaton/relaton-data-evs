@@ -1,0 +1,91 @@
+---
+id: EVSEN6129032008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Test methods -- Part 3: Noise figure parameters'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods -- Part 3: Noise figure parameters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61290-3-2008
+docidentifier:
+- content: EVS-EN 61290-3:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard applies to all commercially available optical
+    amplifiers (OAs), including OAs using optically pumped fibres (OFAs based on either
+    rare-earth doped fibres or on the Raman effect), semiconductor optical amplifiers
+    (SOAs) and planar waveguide optical amplifiers (PWOAs). The object of this standard
+    is to provide the general background for OA noise figure parameters measurements
+    and to indicate those IEC standard test methods for accurate and reliable measurements
+    of the following OA parameters, as defined in IEC 61291-1: a)  noise figure (NF);
+    b)  noise factor (F); c)  multiple path interference (MPI) figure of merit; d)
+    signal-spontaneous noise figure; e)  (equivalent) spontaneous-spontaneous optical
+    bandwidth (Bsp-sp); f)  forward amplified spontaneous emission (ASE) power level;
+    g)  reverse ASE power level; h) ASE bandwidth.'
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-3:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-3:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: '3'

@@ -1,0 +1,99 @@
+---
+id: EVSEN46600022011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modular and Open Avionics Architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 002: Common Functional Modules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Modular and Open Avionics Architectures - Part 002:
+    Common Functional Modules'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4660-002-2011
+docidentifier:
+- content: EVS-EN 4660-002:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard defines the functionality and principle interfaces for the
+    Common Functional Module (CFM) to ensure the interoperability of Common Functional
+    Modules and provides design guidelines to assist in implementation of such a CFM.
+    It is one of a set of standards that define an ASAAC (Allied Standard Avionics
+    Architecture Council) Integrated Modular Avionics System. This definition of interfaces
+    and functionality allows a CFM design that is interoperable with all other CFM
+    to this standard, that is technology transparent, that is open to a multi-vendor
+    market and that can make the best use of COTS technologies. Although the physical
+    organisation and implementation of a CFM should remain the manufacturer’s choice,
+    in accordance with the best use of the current technology, it is necessary to
+    define a structure for each CFM in order to achieve a logical definition of the
+    CFM with a defined functionality. This definition includes: - The Generic CFM,
+    which defines the generic functionality applicable to the complete set of CFMs.
+    The generic functionality is defined in 4.1. - The processing capability, which
+    defines the unique functionality associated with each CFM type within the set.
+    This functionality is defined in 4.3. - The logical and physical interfaces that
+    enable CFMs to be interoperable and interchangeable, these are defined in Clause
+    6. - The functionality required by a CFM to support the operation of the System
+    is defined in Clause 6.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-002:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4660'
+    partnumber: '002'

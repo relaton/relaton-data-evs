@@ -1,0 +1,95 @@
+---
+id: EVSEN6149922013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Function blocks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Software tool requirements (IEC 61499-2:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Function blocks - Part 2: Software tool requirements (IEC 61499-2:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61499-2-2013
+docidentifier:
+- content: EVS-EN 61499-2:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61499 defines requirements for software tools to support
+    the following systems engineering tasks enumerated in IEC 61499-1: - the specification
+    of function block types; - the functional specification of resource types and
+    device types; - the specification, analysis, and validation of distributed IPMCSs;
+    - the configuration, implementation, operation, and maintenance of distributed
+    IPMCSs; - the exchange of information among software tools. It is assumed that
+    such software tools may be used in the context of an Engineering Support System
+    (ESS) as described in IEC 61499-1. It is beyond the scope of this standard to
+    specify the entire life cycle of industrial-process measurement and control systems
+    (IPMCSs), or the entire set of tasks and activities required to support an IPCMS
+    over its life cycle. However, other standards which do specify such tasks and
+    activities may extend or modify the requirements specified in this part of IEC
+    61499.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61499-2:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61499-2:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61499'
+    partnumber: '2'

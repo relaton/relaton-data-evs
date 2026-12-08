@@ -1,0 +1,77 @@
+---
+id: EVSEN604052007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Constructional requirements and classification of radiometric gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear instrumentation - Constructional requirements and classification
+    of radiometric gauges
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60405-2007
+docidentifier:
+- content: EVS-EN 60405:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to the manufacture and installation
+    of electrical measuring systems and instruments utilizing radioactive sources
+    (radiometric gauges, hereinafter called gauges). It does not apply to portable
+    gauges which, because of their construction and purposes for use, are intended
+    to be operated as mobile equipment and it does not apply to gauges operated with
+    X-ray tubes, but it can be analogously applicable to these gauges. The purpose
+    of this standard is to specify constructional requirements for the design of instruments
+    and the radiation protection to be provided in the case of radiometric gauges.
+    In this context, special attention is attached to the stability of the source
+    housing in the event of fire.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60405:2003 (Modified)
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60405:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.120'
+    text: Nuclear energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60405'

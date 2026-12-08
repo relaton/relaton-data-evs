@@ -1,0 +1,97 @@
+---
+id: EVSENIEC6210932022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of power converters for use in photovoltaic power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Particular requirements for electronic devices in combination
+    with photovoltaic elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of power converters for use in photovoltaic power systems - Part
+    3: Particular requirements for electronic devices in combination with photovoltaic
+    elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62109-3-2022
+docidentifier:
+- content: EVS-EN IEC 62109-3:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62109-3:2020 covers the particular safety requirements for electronic
+    elements that are mechanically and/or electrically incorporated with photovoltaic
+    (PV) modules or systems. Mechanically and/or electrically incorporated means that
+    the whole combination of electronic device with the photovoltaic element is sold
+    as one product. Nevertheless, tests provided in this document may also be used
+    to evaluate compatibility of PV modules and electronic devices that are sold separately
+    and are intended to be installed close to each other. The purpose of the requirements
+    of this document is to provide additional safety-related testing requirements
+    for the following types of integrated electronics, collectively referred to as
+    module integrated equipment (MIE): a) Type A MIE where the PV element can be evaluated
+    as a PV module according to IEC 61730-1 and IEC 61730‑2 independently from the
+    electronic element; b) Type B MIE where the PV element cannot be evaluated as
+    a PV module according to IEC 61730-1 and IEC 61730-2 independently from the electronic
+    element.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62109-3:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62109-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62109'
+    partnumber: '3'

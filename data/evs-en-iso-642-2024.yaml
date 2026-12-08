@@ -1,0 +1,84 @@
+---
+id: EVSENISO6422024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hardenability test by end quenching (Jominy test) (ISO 642:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Steel - Hardenability test by end quenching (Jominy test) (ISO 642:2024)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-642-2024
+docidentifier:
+- content: EVS-EN ISO 642:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method for determining the hardenability of steel
+    by end quenching (Jominy test) by using a test piece 25 mm in diameter and at
+    least 100 mm long.By agreement and for a defined field of application, the test
+    described in this document can be replaced by the calculation of the Jominy curve
+    according to an accepted mathematical model.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 642:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 642:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 77.040.99
+    text: Other methods of testing of metals
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '642'

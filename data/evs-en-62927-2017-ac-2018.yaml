@@ -1,0 +1,84 @@
+---
+id: EVSEN629272017AC2018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for static synchronous compensator
+    (STATCOM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for static synchronous compensator
+    (STATCOM) - Electrical Testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62927-2017-ac-2018
+docidentifier:
+- content: EVS-EN 62927:2017/AC:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigedum for EN 62927:2017
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62927:2017/COR1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62927:2017/AC:2018-01
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62927'

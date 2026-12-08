@@ -1,0 +1,102 @@
+---
+id: EVSENIEC61347222024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Controlgear for electric light sources
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-2: Particular requirements -- Electronic step-down convertors for
+    filament lamps'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Controlgear for electric light sources - Safety - Part 2-2: Particular
+    requirements -- Electronic step-down convertors for filament lamps'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61347-2-2-2024
+docidentifier:
+- content: EVS-EN IEC 61347-2-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61347-2-2:2024 specifies safety requirements for electronic step-down
+    convertors for use on DC supplies of up to 1 500 V or AC supplies of up to 1 000
+    V at 50 Hz or 60 Hz, and with a rated output voltage ≤ 50 V (RMS) at a frequency
+    deviating from the supply frequency, or 120 V ripple free DC between conductors
+    and between any conductor and earth, associated with tungsten-halogen lamps as
+    specified in IEC 60357, and other filament lamps.This third edition cancels and
+    replaces the second edition published in 2011. This edition constitutes a technical
+    revision.This edition includes the following significant technical changes with
+    respect to the previous edition:a) alignment with respect to the fourth edition
+    of IEC 61347-1;- introduction of dated references to the fourth edition of IEC
+    61347-1 as appropriate;- deletion of the clauses and subclauses which are either
+    no longer relevant or now covered in IEC 61347-1;b) scope extension to 1 500 V
+    for direct current;c) scope clarification;d) deletion of unused definitions;e)
+    revision of information and marking requirements;f) revision of compliance conditions
+    for the measurement of the output voltage during fault condition testing and during
+    thermal testing.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61347-2-2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61347-2-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61347'
+    partnumber: '2'

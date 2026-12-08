@@ -1,0 +1,88 @@
+---
+id: EVSEN618292016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) array
+  type: title-intro
+- language: en
+  script: Latn
+  content: On-site measurement of current-voltage characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) array - On-site measurement of current-voltage characteristics
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61829-2016
+docidentifier:
+- content: EVS-EN 61829:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61829:2015 specifies procedures for on-site measurement of flat-plate
+    photovoltaic (PV) array characteristics, the accompanying meteorological conditions,
+    and use of these for translating to standard test conditions (STC) or other selected
+    conditions. This new edition includes the following significant technical changes
+    with respect to the previous edition:- it addresses many outdated procedures;-
+    it accommodates commonly used commercial I-V curve tracers;- it provides a more
+    practical approach for addressing field uncertainties;- it removes and replaces
+    procedures with references to other updated and pertinent standards, including
+    the IEC 60904 series, andIEC 60891.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61829:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61829:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61829'

@@ -1,0 +1,78 @@
+---
+id: EVSEN603052003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insulators for overhead lines with a nominal voltage above 1000 V
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ceramic or glass insulator units for a.c. systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Characteristics of insulator units of the cap and pin type
+  type: title-part
+- language: en
+  script: Latn
+  content: Insulators for overhead lines with a nominal voltage above 1000 V - Ceramic
+    or glass insulator units for a.c. systems - Characteristics of insulator units
+    of the cap and pin type
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60305-2003
+docidentifier:
+- content: EVS-EN 60305:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to string insulator units of the cap and pin type with insulating
+    parts of ceramic material or glass, intended for a.c. overhead lines with a nominal
+    voltage greater than 1 000 V and a frequency not greater than 100 Hz and to insulators
+    of similar design used in substations
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60305:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60305:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60305'

@@ -1,0 +1,105 @@
+---
+id: EVSENIEC610004182019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-18: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Damped oscillatory wave immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-18: Testing and measurement
+    techniques - Damped oscillatory wave immunity test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-4-18-2019
+docidentifier:
+- content: EVS-EN IEC 61000-4-18:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 focuses on the immunity requirements and test methods
+    for electrical and electronic equipment, under operational conditions, with regard
+    to:a) repetitive slow damped oscillatory waves occurring mainly in power, control
+    and signal cables installed in high voltage and medium voltage (HV/MV) substations;b)
+    repetitive fast damped oscillatory waves occurring mainly in power, control and
+    signal cables installed in gas insulated substations (GIS) and in some cases also
+    air insulated substations (AIS) or in any installation due to high-altitude electromagnetic
+    pulse (HEMP) phenomena.The object of this document is to establish a common and
+    reproducible reference for evaluating the immunity of electrical and electronic
+    equipment when subjected to damped oscillatory waves on supply, signal, control
+    and earth ports. The test method documented in this part of IEC 61000 describes
+    a consistent method to assess the immunity of an equipment or system against a
+    defined phenomenon.NOTE As described in IEC Guide 107, this is a basic EMC publication
+    for use by product committees of the IEC.As also stated in Guide 107, the IEC
+    product committees are responsible for determining whether this immunity test
+    standard is applied or not, and if applied, they are responsible for determining
+    the appropriate test levels and performance criteria. 1The document defines:–
+    test voltage and current waveforms;– ranges of test levels;– test equipment;–
+    calibration and verification procedures of test equipment;– test setups;– test
+    procedure.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-18:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-18:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '4'

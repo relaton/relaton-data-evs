@@ -1,0 +1,78 @@
+---
+id: EVSEN605292001AC2016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Degrees of protection provided by enclosures (IP Code)
+  type: title-main
+- language: en
+  script: Latn
+  content: Degrees of protection provided by enclosures (IP Code)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60529-2001-ac-2016
+docidentifier:
+- content: EVS-EN 60529:2001/AC:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum for EN 60529:1991
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60529 Edition 2.2 Corrigendum 2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60529:1991/AC:2016-12
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60529'

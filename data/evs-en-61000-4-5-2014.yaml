@@ -1,0 +1,86 @@
+---
+id: EVSEN61000452014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-5: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Surge immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-5: Testing and measurement
+    techniques - Surge immunity test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-5-2014
+docidentifier:
+- content: EVS-EN 61000-4-5:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-4-5 relates to the immunity requirements, test methods, and range of recommended test levels for equipment regarding unidirectional surges caused by overvoltages from switching and lightning transients. Several test levels are defined which relate to different environments and installation conditions. These requirements are developed for and apply to electrical and electronic equipment.\r\nThe object of IEC 61000-4-5 is to establish a common reference for evaluating the immunity of electrical and electronic equipment when subjected to surges. The test method documented in IEC 61000-4-5 describes a consistent method to assess the immunity of equipment or systems against a defined phenomenon.\r\nIEC 61000-4-5 defines:\r\n— a range of test levels,— test equipment,— test setups,— test procedures.\r\nThe task of the described laboratory test is to find the reaction of the equipment under test (EUT) under specified operational conditions to surge voltages caused by switching and lightning effects. It is not intended to test the capability of the EUT's insulation to withstand high-voltage stress. Direct injections of lightning currents, i.e. direct lightning strikes, are not considered in this standard.\r\nThe text of IEC 61000-4-5:2014 has been approved in Europe as EN 61000-4-5:2014 without any changes."
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-5:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-5

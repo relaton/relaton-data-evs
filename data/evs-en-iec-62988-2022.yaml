@@ -1,0 +1,105 @@
+---
+id: EVSENIEC629882022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Selection and use of wireless devices
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control systems important to
+    safety - Selection and use of wireless devices
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62988-2022
+docidentifier:
+- content: EVS-EN IEC 62988:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes requirements relevant to the selection and use
+    of wireless devices in instrumentation and control (I&C) systems important to
+    safety used in nuclear power plants (NPPs). Those I&C systems may fully consist
+    of wireless devices.NOTE The word “use” refers to the integration of the device,
+    its qualification, administrative control, and every other activity that may be
+    necessary to use the device in an important to safety application.This document
+    applies to the I&C of new NPPs and to backfit of I&C in existing NPPs. Every wireless
+    device or wireless system that is important to safety is in the scope of this
+    document. Both fixed and mobile devices and all data types (voice, process data,
+    etc.) are included within the scope if they provide a safety classified function.
+    This document restricts the use of wireless devices to systems supporting category
+    C functions according to IEC 61226, excluding explicitly their use for categories
+    A and B.Non-safety devices and systems may use this document as guidelines, for
+    example to ensure that important to safety devices are not disturbed.– Clause
+    5 describes the fundamental requirements regarding safety and cybersecurity. –
+    Clause 6 gives wireless-specific requirements that have to be included in the
+    system design. – Clause 7 describes the requirements for the selection and integration
+    of wireless devices. – Clause 8 deals with electromagnetic compatibility and spectrum
+    management. – Clause 9 gives wireless-specific requirements regarding cybersecurity.
+    – Clause 10 describes the requirements for the qualification of wireless devices
+    and their environment.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62988:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62988:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62988'

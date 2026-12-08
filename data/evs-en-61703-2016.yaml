@@ -1,0 +1,102 @@
+---
+id: EVSEN617032016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mathematical expressions for reliability, availability, maintainability
+    and maintenance support terms
+  type: title-main
+- language: en
+  script: Latn
+  content: Mathematical expressions for reliability, availability, maintainability
+    and maintenance support terms
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61703-2016
+docidentifier:
+- content: EVS-EN 61703:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61703:2016 provides mathematical expressions for selected reliability,
+    availability, maintainability and maintenance support measures defined in IEC
+    60050­192:2015. In addition, it introduces some terms not covered in IEC 60050-192:2015.
+    They are related to aspects of the system of item classes (see hereafter). According
+    to IEC 60050-192:2015, dependability [192-01-22] is the ability of an item to
+    perform as and when required and an item [192-01-01] can be an individual part,
+    component, device, functional unit, equipment, subsystem, or system. To account
+    for mathematical constraints, this standard splits the items between the individual
+    items considered as a whole (e.g. individual components) and the systems made
+    of several individual items. It provides general considerations for the mathematical
+    expressions for systems as well as individual items but the individual items which
+    are easier to model are analysed in more detail with regards to their repair aspects.
+    This standard is mainly applicable to hardware dependability, but many terms and
+    their definitions may be applied to items containing software. This second edition
+    cancels and replaces the first edition published in 2001. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition:- standard made as self containing
+    as possible;- item split between individual items and systems;- generalization
+    of the dependability concepts for systems made of several components [introduction
+    of the conditional failure intensity (Vesely failure rate);- introduction of the
+    state-transition and the Markovian models;- generalization of the availability
+    to production availability];- introduction of curves to illustrate the various
+    concepts.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61703:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61703:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61703'

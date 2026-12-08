@@ -1,0 +1,86 @@
+---
+id: EVSEN619704032008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 403: Generic data access'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    403: Generic data access'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-403-2008
+docidentifier:
+- content: EVS-EN 61970-403:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard provides a generic request/reply-oriented
+    data access mechanism for applications from independent suppliers to access CIM
+    data in combination with  IEC 61970-402: Common Services. An application is expected
+    to use the Generic Data Access (GDA) service as part of an initialisation process
+    or an occasional information synchronization step. GDA is generic in that it can
+    be used by an application to access any CIM data. GDA is also generic in that
+    it also provides a back end storage mechanism independent query capability that
+    can be used to facilitate the creation of CIM data warehouses.'
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-403:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-403:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '403'

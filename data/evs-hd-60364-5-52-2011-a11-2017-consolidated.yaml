@@ -1,0 +1,106 @@
+---
+id: EVSHD603645522011A112017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-52:  Selection and erection of electrical equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Wiring systems (IEC 60364-5-52:2009, modified)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 5-52:  Selection and erection
+    of electrical equipment - Wiring systems (IEC 60364-5-52:2009, modified)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-5-52-2011-a11-2017-consolidated
+docidentifier:
+- content: EVS-HD 60364-5-52:2011+A11:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Part 5-52 of IEC 60364 deals with the selection and erection of wiring
+    systems.NOTE 1 This standard also applies in general to protective conductors,
+    while IEC 60364-5-54 contains furtherrequirements for those conductors.NOTE 2
+    Guidance on Part 5-52 of IEC 60364 is given in IEC 61200-52.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-5-52:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-5-52:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-5-52/Cor 1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-5-52:2011/A11:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-HD 60364-5-52:2011/AC:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 5-52

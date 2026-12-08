@@ -1,0 +1,100 @@
+---
+id: EVSENIEC62590212026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic power converters for fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-1: DC traction applications -- Uncontrolled rectifiers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electronic power converters for fixed installations
+    - Part 2-1: DC traction applications -- Uncontrolled rectifiers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62590-2-1-2026
+docidentifier:
+- content: EVS-EN IEC 62590-2-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document includes the following significant technical changes with
+    respect to IEC 62589 and the former IEC 62590:a) Reduction of the requirements
+    for uncontrolled rectifiers only;b) Interface model for the different systems
+    connected;c) Energy efficiency addressed.This part of IEC 62590 describes functions
+    and working principles, specifies requirements, interfaces and test methods of
+    uncontrolled rectifiers for DC electric traction power supply systems. Uncontrolled
+    rectifiers connect a 3AC power network with a DC electric traction system with
+    a unidirectional power flow using diode assemblies.The coordination between the
+    transformer and the rectifier diode assembly is included.This document applies
+    to fixed installations of following electric traction power supply systems:• railway
+    networks;• metropolitan transport networks including metros, tramways, trolleybuses
+    and fully automated transport systems, magnetic levitated transport systems, electric
+    road systems.This first edition of IEC 62590-2-1, in conjunction with the other
+    parts of the IEC 62590 series, cancels and replaces the first edition of IEC 62589
+    published in 2010 and the second edition of IEC 62590 published in 2019.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62590-2-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62590-2-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62590'
+    partnumber: '2'

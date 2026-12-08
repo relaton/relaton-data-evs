@@ -1,0 +1,83 @@
+---
+id: EVSETS3008122000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terrestrial Trunked Radio (TETRA); Security aspects; Subscriber Identity
+    Module to Mobile Equipment (SIM
+  type: title-intro
+- language: en
+  script: Latn
+  content: ME) interface
+  type: title-main
+- language: en
+  script: Latn
+  content: Terrestrial Trunked Radio (TETRA); Security aspects; Subscriber Identity
+    Module to Mobile Equipment (SIM - ME) interface
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-812-2000
+docidentifier:
+- content: EVS-ETS 300 812:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This ETS defines the interface between the Subscriber Identity Module (SIM)
+    and the Mobile Equipment (ME) for use during the network operation phase of TETRA
+    as well as those aspects of the internal organization of the SIM which are related
+    to the network operation phase. This is to ensure interoperability between a SIM
+    and an ME independently of the respective manufacturers and operators. The concept
+    of a split of the MS into these elements as well as the distinction between the
+    TETRA network operation phase,which is also called TETRA operations, and the administrative
+    management phase is described in the User Requirement Specification ETR 295 [9].
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300 812
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

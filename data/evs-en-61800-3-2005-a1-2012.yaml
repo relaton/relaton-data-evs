@@ -1,0 +1,84 @@
+---
+id: EVSEN6180032005A12012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: EMC requirements and specific test methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 3: EMC requirements
+    and specific test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61800-3-2005-a1-2012
+docidentifier:
+- content: EVS-EN 61800-3:2005/A1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies electromagnetic compatibility (EMC) requirements for power drive
+    systems (PDSs). A PDS is defined in 3.1. These are adjustable speed a.c. or d.c.
+    motor drives. Requirements are stated for PDSs with converter input and/or output
+    voltages (line-to-line voltage), up to 35 kV a.c. r.m.s.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-3:2004/A1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-3:2004/A1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61800'
+    partnumber: '3'

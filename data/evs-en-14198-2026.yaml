@@ -1,0 +1,93 @@
+---
+id: EVSEN141982026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for the brake system of trains hauled by locomotives
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Requirements for the brake system of trains
+    hauled by locomotives
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14198-2026
+docidentifier:
+- content: EVS-EN 14198:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies basic requirements for the braking of trains hauled
+    by locomotives.This document is applicable for trains hauled by locomotives and
+    vehicles intended for use in general operation or in fixed or predefined formation.NOTE  This
+    ensures technical compatibility of the brake function between vehicles of various
+    origins in a train (see 5.4).If concerned, the EN-UIC brake architecture described
+    in this document (see 5.4) is also applicable to brakes for multiple unit train
+    and high speed trains and urban rail described in the EN 16185 series and the
+    EN 15734 series and the EN 13452 series respectively.This document also takes
+    into account electrical and electronic control functions and additional brake
+    systems like dynamic brakes and adhesion independent brakes.The brake system requirements,
+    which are specific for railbound construction and maintenance machines are set
+    out in EN 14033-1.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14198:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14198'

@@ -1,0 +1,83 @@
+---
+id: EVSEN303215V1512025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Environmental Engineering (EE);\r\nMeasurement methods and limits for power consumption in broadband telecommunication networks equipment"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Environmental Engineering (EE);\r\nMeasurement methods and limits for power consumption in broadband telecommunication networks equipment"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-215-v1-5-1-2025
+docidentifier:
+- content: EVS-EN 303 215 V1.5.1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines the power consumption metrics, the methodology
+    and the test conditions to measure the power consumption of broadband fixed telecommunication
+    networks equipment. The present document does not cover all possible configuration
+    of equipment but only homogenous configurations.The types of broadband access
+    technologies covered by the present document are the ones widely deployed at the
+    date of publication. Currently, the present document considers DSLAM DSL, MSAN,
+    PON OLT and Point to Point OLT equipment. Other access technologies may be included
+    in further versions of the present document.The present document also considers
+    measurement methodology for VDSL2 equipment with vectoring functionality.In addition
+    to the full power state, power-saving states as defined in DSL standards ITU-T
+    G.992.3 (2009) and ITU-T G.992.5 (2010) are also covered.The present document
+    focuses on Network Equipment. The end-user equipment is handled in other documents,
+    see ETSI EN 301 575 for CPE and ETSI EN 303 423 for network standby.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 215 V1.5.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 215

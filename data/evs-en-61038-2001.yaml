@@ -1,0 +1,72 @@
+---
+id: EVSEN610382001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Time switches for tariff and load control
+  type: title-main
+- language: en
+  script: Latn
+  content: Time switches for tariff and load control
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61038-2001
+docidentifier:
+- content: EVS-EN 61038:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies requirements for the type test of newly manufactured indoor time
+    switches with operation reserve that are used to control electrical loads, multi-tariff
+    registers and maximum demand devices at certain days and hours throughout the
+    year. These time switches may employ various types of operation including the
+    use of electronic circuits. This Standard does not apply to time switches operated
+    by remote control or synchronized by radio-frequency.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1038:1990+A1:1996+A2:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61038:1992+A1:1996+A2:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 39.040.20
+    text: Clocks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61038'

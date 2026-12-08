@@ -1,0 +1,88 @@
+---
+id: EVSEN627452017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for cableless control systems of machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Requirements for cableless control systems of machinery
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62745-2017
+docidentifier:
+- content: EVS-EN 62745:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62745:2017(E) specifies requirements for the functionality and interfacing
+    of cableless (for example, radio, infra-red) control systems that provide communication
+    between operator control station(s) and the control system of a machine. Specific
+    requirements are included for such operator control stations that are portable
+    by the operator.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62745:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62745:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62745'

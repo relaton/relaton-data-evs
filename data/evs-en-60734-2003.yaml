@@ -1,0 +1,74 @@
+---
+id: EVSEN607342003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Hard water for testing
+  type: title-part
+- language: en
+  script: Latn
+  content: Household electrical appliances - Performance - Hard water for testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60734-2003
+docidentifier:
+- content: EVS-EN 60734:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes the preparation of three types of water of differend hardness
+    for testing the performance of household appliances (e.g. washing machines, dishwashers,
+    dryers, steam irons, etc). It defines the characteristics of these waters and
+    gives various methods for obtaining them
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60734:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60734:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60734'

@@ -1,0 +1,94 @@
+---
+id: EVSENISO86592020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermoplastics valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fatigue strength
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method (ISO 8659:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermoplastics valves - Fatigue strength - Test method (ISO 8659:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-8659-2020
+docidentifier:
+- content: EVS-EN ISO 8659:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the endurance test necessary to confirm the ability
+    of hand-operated plastics valves to withstand prolonged use, with repeated opening
+    and closure. It does not specify the ability of valves to withstand adverse conditions,
+    in particular those of chemically aggressive fluid media and/or environments,
+    or excessive fluid velocities and cavitation.NOTE Concerning the chemical aggression
+    of the materials, a classification table is reported in ISO/TR 10358[1].This document
+    includes values of the parameters necessary for the proper performance of the
+    endurance test, with the reservation that the parameters are different in particular
+    product standards (see 5.1).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8659:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 8659:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.01
+    text: Valves in general
+  - code: 83.140.30
+    text: Plastics pipes and fittings for non fluid use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '8659'

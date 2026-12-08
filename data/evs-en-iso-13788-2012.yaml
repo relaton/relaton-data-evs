@@ -1,0 +1,102 @@
+---
+id: EVSENISO137882012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Internal surface temperature to avoid critical surface humidity and interstitial
+    condensation
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation methods (ISO 13788:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements -
+    Internal surface temperature to avoid critical surface humidity and interstitial
+    condensation - Calculation methods (ISO 13788:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13788-2012
+docidentifier:
+- content: EVS-EN ISO 13788:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard gives simplified calculation methods for:
+    a) The internal surface temperature of a building component or building element
+    below which mould growth is likely, given the internal temperature and relative
+    humidity. The method can also be used to assess the risk of other internal surface
+    condensation problems. b) The assessment of the risk of interstitial condensation
+    due to water vapour diffusion. The method used does not take account of a number
+    of important physical phenomena including: - the variation of material properties
+    with moisture content; - capillary suction and liquid moisture transfer within
+    materials; - air movement from within the building into the component through
+    gaps or within air spaces; - the hygroscopic moisture capacity of materials. Consequently,
+    the method is applicable only where the effects of these phenomena can be considered
+    to be negligible. c) The time taken for water, from any source, in a layer between
+    two high vapour resistance layers to dry out and the risk of interstitial condensation
+    occurring elsewhere in the component during the drying process.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13788:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13788:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.060.01
+    text: Elements of buildings in general
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13788'

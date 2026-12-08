@@ -1,0 +1,83 @@
+---
+id: EVSEN5015212008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particular requirements for a.c. switchgear -- Part 1: Single-phase circuit-breakers
+    with Un above 1 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Particular requirements for
+    a.c. switchgear -- Part 1: Single-phase circuit-breakers with Un above 1 kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50152-1-2008
+docidentifier:
+- content: EVS-EN 50152-1:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This EN 50152-1 is applicable to single-phase a.c. one-pole circuit-breakers
+    designed for indoor or outdoor fixed installations for operation at frequencies
+    of 16,7 Hz and 50 Hz on traction systems having an Unm above 1 kV up to 52 kV.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152-1:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50152'
+    partnumber: '1'

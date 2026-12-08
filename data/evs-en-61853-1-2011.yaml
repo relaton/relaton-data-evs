@@ -1,0 +1,95 @@
+---
+id: EVSEN6185312011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) module performance testing and energy rating
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Irradiance and temperature performance measurements and power
+    rating'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic (PV) module performance testing and energy rating - Part
+    1: Irradiance and temperature performance measurements and power rating'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61853-1-2011
+docidentifier:
+- content: EVS-EN 61853-1:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61853 describes requirements for evaluating PV module
+    performance in terms of power (watts) rating over a range of irradiances and temperatures.
+    IEC 61853-2 describes test procedures for measuring the performance effect of
+    angle of incidence; the estimation of module temperature from irradiance, ambient
+    temperature and wind speed; and impact of spectral response on energy production.
+    IEC 61853-3 describes the calculations of PV module energy (watt-hours) ratings.
+    IEC 61853-4 describes the standard time periods and weather conditions that can
+    be utilized for calculating standardized energy ratings. The object of this part
+    of IEC 61853 is to define a testing and rating system, which provides the PV module
+    power (watts) at maximum power operation for a set of defined conditions. A second
+    purpose is to provide a full set of characterization parameters for the module
+    under various values of irradiance and temperature. This set of measurements is
+    required in order to perform the module energy rating described in IEC 61853-3.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61853-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61853-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61853'
+    partnumber: '1'

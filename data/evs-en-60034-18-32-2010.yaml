@@ -1,0 +1,92 @@
+---
+id: EVSEN6003418322010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 18-32: Functional evaluation of insulation systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures for form-wound windings -- Evaluation by electrical endurance
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 18-32: Functional evaluation of insulation
+    systems - Test procedures for form-wound windings -- Evaluation by electrical
+    endurance'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-18-32-2010
+docidentifier:
+- content: EVS-EN 60034-18-32:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60034-18 describes test procedures for the evaluation
+    of electrical endurance of insulation systems for use in a.c. or d.c. rotating
+    electrical machines using form-wound windings. The test procedures are comparative
+    in nature, such that the performance of a candidate insulation system is compared
+    to that of a reference insulation system with proven service experience. The test
+    procedures are principally directed at the insulation systems in air-cooled machines
+    but may also be used for evaluating parts of the insulation systems in hydrogen
+    cooled machines. Note that the qualification procedures of inverter duty insulation
+    systems for form-wound windings can be found in IEC 60034-18-42.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-18-32:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-18-32:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: 18-32

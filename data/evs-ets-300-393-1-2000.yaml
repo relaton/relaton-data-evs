@@ -1,0 +1,78 @@
+---
+id: EVSETS30039312000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Packet Data Optimized (PDO); Part 1:
+    General network design'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Packet Data Optimized (PDO); Part 1:
+    General network design'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-393-1-2000
+docidentifier:
+- content: EVS-ETS 300 393-1:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This ETS applies to the TETRA Packet Data Optimised (PDO) radio air  interface
+    standard. It establishes the TETRA general network design of the TETRA PDO standard.
+    It specifies the technical realisation of the  Connection Oriented Network Protocol
+    (CONP) and Specific Connectionless Network Protocol (SCLNP) toprovide the services
+    on the network layer of the TETRA radio air interface. It defines the packet mode
+    reference points for the Mobile Station (MS), Line Station (LS) and Network Management
+    Unit (NMU).
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300 393-1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

@@ -1,0 +1,106 @@
+---
+id: EVSENIEC618512312026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 23-1: DC electric vehicle supply equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Automated connection device
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 23-1: DC electric vehicle
+    supply equipment - Automated connection device'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61851-23-1-2026
+docidentifier:
+- content: EVS-EN IEC 61851-23-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of the IEC 61851 series, together with [IEC 61851-1 Ed. 3] and
+    [IEC 61851-23 Ed 2.0]1, gives the requirements for DC electric vehicle charging
+    stations with an Automated connection device (ACD) for conductive connection to
+    the vehicle, with a rated supply voltage up to 1 000 V AC or up to 1 500 V DC
+    and a rated output voltage up to 1 500 V DC.NOTE 1 This standard includes information
+    on EV for conductive connection, but limited to the necessary content for describing
+    the power and signalling interface.This part specifies the DC charging systems
+    with an Automated connection device based on- system A described in Annex AA of
+    [IEC 61851-23 Ed 2.0].- system B described in Annex BB of [IEC 61851-23 Ed 2.0].-
+    system C described in Annex CC of [IEC 61851-23 Ed 2.0].EMC requirements for DC
+    EV charging stations are defined in [IEC 61851-21-2 Ed. 1 CDV].This standard provides
+    the general requirements for the control communication between a DC EV charging
+    station and an EV. The requirements for digital communication between DC EV charging
+    station and electric vehicle for control of DC charging are defined in [ISO15118-20
+    DIS] and [IEC 61851-24 Ed 2.0 CD].This part only applies to Automatic couplers
+    of category 2: using an electro-mechanical interface defined by [EN50696] for
+    Systems described in Annex CC and Annex KK. System A, B are under consideration.This
+    part does not apply for Automatic coupler of category 1: using a vehicle coupler
+    defined by IEC 62196-2 or IEC 62196-3.This standard does not cover all safety
+    aspects related to maintenance.Non-regulated DC EV supply equipment is not covered
+    by this edition'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61851-23-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-23-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61851'
+    partnumber: '23'

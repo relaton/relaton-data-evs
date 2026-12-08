@@ -1,0 +1,88 @@
+---
+id: EVSENIEC60204322025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical equipment of machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 32: Requirements for hoisting machines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Electrical equipment of machines - Part 32: Requirements
+    for hoisting machines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60204-32-2025
+docidentifier:
+- content: EVS-EN IEC 60204-32:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60204-32 applies to electrical, electronic, programmable electronic equipment and systems to hoisting machines and related equipment. Also, a group of hoisting machines working together in a coordinated manner. The equipment covered by IEC 60204-32 starts at the point where the supply connects to the electrical equipment of the hoisting machine (crane-supply-switch). It also includes power supply and control feeder systems located outside the hoisting machine. Examples include flexible cables, conductor wires, or conductor bars.\r\nThis standard applies to equipment or parts of equipment not exceeding 1 000 V AC or 1 500 V DC between lines and with nominal frequencies not exceeding 200 Hz.\r\nIEC 60204-32 does not cover all the requirements (for example guarding, interlocking, or control) that are needed or required by other standards or regulations to protect persons from hazards other than electrical hazards. Each type of hoisting machine has unique requirements that must be accommodated to provide adequate safety. IEC 60204-32 does not cover noise and vibration risks.\r\nAdditional and special requirements can apply to the electrical equipment of hoisting machines including those that:\r\n— handle or transport potentially explosive material (e.g. paint or sawdust),— are intended for use in potentially explosive or flammable atmospheres,— have special risks when transporting or moving certain materials,— are intended for use in mines.\r\nFor this standard, hoisting machines include cranes of all types, winches of all types and storage and retrieval machines. The following product groups are included: overhead travelling cranes, mobile cranes, tower cranes, slewing luffing cranes, gantry cranes, offshore cranes, floating cranes, winches of all types, hoists and accessories, loader cranes, cable cranes, load holding devices, storage and retrieval machines, monorail hoists, straddle carriers, rubber tyred gantry cranes (RTGs).\r\nThis standard does not cover individual items of electrical equipment, except for their selection for use and erection.\r\nIEC 60204-32:2023 text has been approved in Europe as EN IEC 60204-32:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60204-32:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60204-32:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 53.020.01
+    text: Lifting appliances in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60204'
+    partnumber: '32'

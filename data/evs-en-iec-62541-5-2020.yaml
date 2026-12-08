@@ -1,0 +1,98 @@
+---
+id: EVSENIEC6254152020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 5: Information Model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-5-2020
+docidentifier:
+- content: EVS-EN IEC 62541-5:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62541-5:2020 defines the Information Model of the OPC Unified Architecture.
+    The Information Model describes standardized Nodes of a Server’s AddressSpace.
+    These Nodes are standardized types as well as standardized instances used for
+    diagnostics or as entry points to server-specific Nodes. Thus, the Information
+    Model defines the AddressSpace of an empty OPC UA Server. However, it is not expected
+    that all Servers will provide all of these Nodes. This third edition cancels and
+    replaces the second edition published in 2015.This edition constitutes a technical
+    revision. This edition includes the following significant technical changes with
+    respect to the previous edition:a) Added Annex F on User Authentication. Describes
+    the Role Information Model that also allows configuration of Roles.b) Added new
+    data types: "Union", "Decimal", "OptionSet", "DateString", "TimeString", "DurationString",
+    NormalizedString", "DecimalString", and "AudioDataType".c) Added Method to request
+    a state change in a Server.d) Added Method to set Subscription to persistent mode.e)
+    Added Method to request resending of data from a Subscription. f) Added concept
+    allowing to temporarily create a file to write to or read from a server in C.4.g)
+    Added new Variable type to support Selection Lists.h) Added optional properties
+    to FiniteStateMachineType to expose currently available states and transitions.i)
+    Added UrisVersion Property to ServerType. This version information can be used
+    for session-less service invocation.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-5:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-5:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '5'

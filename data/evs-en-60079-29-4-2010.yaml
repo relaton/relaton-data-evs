@@ -1,0 +1,88 @@
+---
+id: EVSEN600792942010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 29-4: Gas detectors'
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements of open path detectors for flammable gases
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 29-4: Gas detectors - Performance requirements
+    of open path detectors for flammable gases'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60079-29-4-2010
+docidentifier:
+- content: EVS-EN 60079-29-4:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60079-29 specifies performance requirements of equipment
+    for the detection and measuring of flammable gases or vapours in ambient air by
+    measuring the spectral absorption by the gases or vapours over extended optical
+    paths, ranging typically from one meter to a few kilometres. Such equipment measures
+    the integral concentration of the absorbing gas over the optical path in units
+    such as LFL.meter for flammable gases.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079-29-4:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-29-4:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60079'
+    partnumber: 29-4

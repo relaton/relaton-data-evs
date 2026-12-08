@@ -1,0 +1,93 @@
+---
+id: EVSEN610004252003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-25: Testing and measurement techniques   HEMP immunity test methods
+    for equipment and systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-25: Testing and measurement
+    techniques   HEMP immunity test methods for equipment and systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-25-2003
+docidentifier:
+- content: EVS-EN 61000-4-25:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes the immunity test levels and related test methods for electrical
+    and electronic equipment and systems exposed to high-altitude electromagnetic
+    pulse (HEMP) environments.   Specifications for test equipment and instrumentation
+    test set-up, test procedures, pass/fail criteria, and test documentation requirements
+    are also defined by this standard. These tests are intended to demonstrate the
+    immunity of electrical and electronic equipment when subjected to HEMP radiated
+    and conducted electromagnetic disturbances.   The objective of this part of IEC
+    61000 is to establish a common and reproducible basis for evaluating the performance
+    of electrical and electronic equipment, when subjected to HEMP radiated environments
+    and the associated conducted transients on power, antenna, and input/output (I/O)
+    signal and control lines.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-25:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-25:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.99
+    text: Other aspects related to EMC
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-25

@@ -1,0 +1,101 @@
+---
+id: EVSEN626652016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia systems and equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multimedia e-publishing and e-books technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: Texture map for auditory presentation of printed texts
+  type: title-part
+- language: en
+  script: Latn
+  content: Multimedia systems and equipment - Multimedia e-publishing and e-books
+    technologies - Texture map for auditory presentation of printed texts
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62665-2016
+docidentifier:
+- content: EVS-EN 62665:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62665:2015(E) this International Standard specifies:- a text encoding
+    scheme to generate a texture map,- a physical shape and dimension of the texture
+    map for printing,- additional features for texture map printing and- a texture
+    map decoding and an auditory presentation of decoded texts. These specifications
+    enable the interchange of documents and publications between visually impaired
+    and non-impaired people. This  second edition cancels and replaces the first edition
+    published in 2012 and constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition.
+    Two different control codes are described by the different terms: "control codes
+    for text" and "control codes for speech". Pack processing and LZSS processing
+    are shown in their additional subclauses. An example of the header file "Speechio.h"
+    is added. An example of error correction encoding is shown in additional Annex
+    D.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62665:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62665:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62665'

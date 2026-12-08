@@ -1,0 +1,85 @@
+---
+id: EVSEN606012492015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-49: Particular requirements for basic safety and essential performance
+    of multifunction patient monitoring equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2-49: Particular requirements for
+    basic safety and essential performance of multifunction patient monitoring equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-2-49-2015
+docidentifier:
+- content: EVS-EN 60601-2-49:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This particular standard applies to BASIC SAFETY and ESSENTIAL PERFORMANCE
+    requirements of MULTIFUNCTION PATIENT MONITORING EQUIPMENT as defined in 201.3.63,
+    hereafter referred to as ME EQUIPMENT. The scope of this standard is restricted
+    to  ME EQUIPMENT having either two or more APPLIED PARTS or two or more SINGLE
+    FUNCTIONS on an APPLIED PART, intended for connection to a single PATIENT. This
+    standard does not specify requirements for individual monitoring functions.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-2-49:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-49:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 2-49

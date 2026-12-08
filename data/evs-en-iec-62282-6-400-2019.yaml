@@ -1,0 +1,100 @@
+---
+id: EVSENIEC6228264002019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-400: Micro fuel cell power systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Power and data interchangeability
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 6-400: Micro fuel cell power systems - Power
+    and data interchangeability'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62282-6-400-2019
+docidentifier:
+- content: EVS-EN IEC 62282-6-400:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62282 covers the interchangeability of power and data
+    between micro fuel cell power systems and electronic devices to provide the micro
+    fuel cell power system compatibility for a variety of electronic devices while
+    maintaining the safety and performance of the micro fuel cell system. For that
+    purpose, this document covers power interfaces and their connector configuration.
+    The power management circuitry and power sharing methodology are also provided.This
+    document also covers the data communication protocol and its data specification.
+    Operation modes and alert conditions are also provided for the means to comply
+    with the power control requirements of the electronic device.A micro fuel cell
+    power system and micro fuel cell power unit block diagram is shown in Figure 1.
+    Micro fuel cell power systems and micro fuel cell power units are defined as devices
+    that are wearable or easily carried by hand, providing DC outputs that do not
+    exceed 60 V DC and power outputs that do not exceed 240 VA. This document covers
+    the power and data interfaces between the micro fuel cell power unit and electronic
+    device.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-6-400:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62282-6-400:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: '6'

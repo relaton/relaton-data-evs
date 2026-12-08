@@ -1,0 +1,82 @@
+---
+id: EVSIEC600504822013A22020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 482: Primary and secondary cells and batteries (IEC 60050-482:2004/Amd
+    2:2020, identical)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary (IEV) - Part 482: Primary and
+    secondary cells and batteries (IEC 60050-482:2004/Amd 2:2020, identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60050-482-2013-a2-2020
+docidentifier:
+- content: EVS-IEC 60050-482:2013/A2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to IEC 60050-482:2004.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-482:2004/AMD2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 29.220.10
+    text: Primary cells and batteries
+  - code: 29.220.20
+    text: Acid secondary cells and batteries
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60050'
+    partnumber: '482'

@@ -1,0 +1,91 @@
+---
+id: EVSEN6113132013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Programmable controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Programming languages (IEC 61131-3:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Programmable controllers - Part 3: Programming languages (IEC 61131-3:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61131-3-2013
+docidentifier:
+- content: EVS-EN 61131-3:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Part of IEC 61131 specifies syntax and semantics of programming languages
+    for program mable controllers as defined in part 1 of IEC 61131. The functions
+    of program entry, testing, monitoring, operating system, etc., are specified in
+    Part 1 of IEC 61131. This Part of IEC 61131 specifies the syntax and semantics
+    of a unified suite of programming languages for programmable controllers (PCs).
+    This suite consists of two textual languages, Instruction List (IL) and Structured
+    Text (ST), and two graphical languages, Ladder Diagram (LD) and Function Block
+    Diagram (FBD). An additional set of graphical and equivalent textual elements
+    named Sequential Function Chart (SFC) is defined for structuring the internal
+    organization of programmable controller programs and function blocks. Also, configuration
+    elements are defined which support the installation of programmable controller
+    programs into programmable controller systems.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61131-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61131'
+    partnumber: '3'

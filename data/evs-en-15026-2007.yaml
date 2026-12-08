@@ -1,0 +1,90 @@
+---
+id: EVSEN150262007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Assessment of moisture transfer by numerical simulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements -
+    Assessment of moisture transfer by numerical simulation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15026-2007
+docidentifier:
+- content: EVS-EN 15026:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies the equations to be used in a simulation method
+    for calculating the non steady transferof heat and moisture through building structures.It
+    also provides a benchmark example intended to be used for validating a simulation
+    method claimingconformity with this standard, together with the allowed tolerances.The
+    equations in this standard take account of the following storage and one-dimensional
+    transportphenomena:• heat storage in dry building materials and absorbed water;•
+    heat transport by moisture-dependent thermal conduction;• latent heat transfer
+    by vapour diffusion;• moisture storage by vapour sorption and capillary forces;•
+    moisture transport by vapour diffusion;• moisture transport by liquid transport
+    (surface diffusion and capillary flow).The equations described in this standard
+    account for the following climatic variables:• internal and external temperature;•
+    internal and external humidity;• solar and longwave radiation;• precipitation
+    (normal and driving rain);• wind speed and direction.The hygrothermal equations
+    described in this standard shall not be applied in cases where:• convection takes
+    place through holes and cracks;• two-dimensional effects play an important part
+    (e.g. rising damp, conditions around thermal bridges,effect of gravitational forces);•
+    hydraulic, osmotic, electrophoretic forces are present;• daily mean temperatures
+    in the component exceed 50 °C.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15026:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.080.01
+    text: Structures of buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15026'

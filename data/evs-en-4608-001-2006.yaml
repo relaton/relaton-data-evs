@@ -1,0 +1,84 @@
+---
+id: EVSEN46080012006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable, electrical, fire resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Single and twisted multicore assembly, screened (braided) and jacketed
+    -- Operating temperatures between -- 65 °C and 260 °C -- Part 001: Technical specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Cable, electrical, fire resistant - Single and twisted
+    multicore assembly, screened (braided) and jacketed -- Operating temperatures
+    between -- 65 °C and 260 °C -- Part 001: Technical specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4608-001-2006
+docidentifier:
+- content: EVS-EN 4608-001:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the required characteristics and test procedures
+    for fire resistant or fire proof electrical cables for use in aircraft electrical
+    systems. They shall be operated at a rated AC voltage of 600 VAC, a frequency
+    of maximum 2 000 Hz and a long-term temperature of up to 260 °C (ambient temperature
+    plus temperatures rise in conductor).
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4608-001:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4608'
+    partnumber: '001'

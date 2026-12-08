@@ -1,0 +1,104 @@
+---
+id: EVSHD603648822025A112025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-82: Functional aspects'
+  type: title-main
+- language: en
+  script: Latn
+  content: Prosumer's low-voltage electrical installations (IEC 60364-8-82:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 8-82: Functional aspects -
+    Prosumer''s low-voltage electrical installations (IEC 60364-8-82:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-8-82-2025-a11-2025-consolidated
+docidentifier:
+- content: EVS-HD 60364-8-82:2025+A11:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60364 provides requirements and recommendations that apply
+    to low-voltageelectrical installations connected or not to a distribution network
+    able to operate:– with local power supplies, and/or– with local storage units,and
+    that monitors and controls the energy from the locally connected sources delivering
+    it to:– current-using equipment, and/or– local storage units, and/or– distribution
+    networks.Such electrical installations are designated as prosumer's electrical
+    installations (PEIs).These requirements and recommendations apply to new installations
+    and modifications ofexisting installations.This document also provides requirements
+    and recommendations for the safe, efficient andcorrect behaviour of these installations
+    when integrated into a smart grid.NOTE Requirements for electrical sources for
+    safety services are given in IEC 60364-5-56.Information related to grid interaction
+    to ensure the stability of the electrical system for gridconnected PEIs is given
+    in Annex B.This document covers the requirements related to stability of islanded
+    and stand-alone PEIs.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-8-82:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-8-82:2022/A11:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-8-82:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 8-82

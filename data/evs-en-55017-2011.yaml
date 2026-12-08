@@ -1,0 +1,93 @@
+---
+id: EVSEN550172011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement of the suppression characteristics of passive EMC
+    filtering devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurement of the suppression characteristics of passive EMC
+    filtering devices
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55017-2011
+docidentifier:
+- content: EVS-EN 55017:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International standard specifies methods to measure the radio interference
+    suppression characteristics of passive EMC filtering devices used in power and
+    signal lines, and in other circuits. The defined methods may also be applied to
+    combinations of over-voltage protection devices and EMC filtering devices. The
+    measurement method covers the frequency range from 9 kHz to several GHz depending
+    on the device and test circuit. NOTE Measurement methods in this standard may
+    be applied up to 40 GHz. The standard describes procedures for laboratory tests
+    (type tests) as well as factory tests. Test methods with and without bias conditions
+    are defined. Measurement procedures are provided for unbiased and bias conditions.
+    Measurements under bias conditions are performed to determine potential non-linear
+    behaviour of the EMC filtering devices such as saturation effects in inductors
+    with magnetic cores. This testing serves to show the usability in a specific application
+    (such as frequency converters that produce high amplitudes of common mode pulse
+    current and thus may drive inductors into saturation). Measurement under bias
+    conditions may be omitted if the non-linear behaviour can be determined by other
+    methods (e.g. separate saturation measurement of the inductors used).
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 17:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55017:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55017'

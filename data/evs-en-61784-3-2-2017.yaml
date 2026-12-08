@@ -1,0 +1,99 @@
+---
+id: EVSEN61784322017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Functional safety fieldbuses -- Additional specifications for
+    CPF 2'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-2: Functional safety
+    fieldbuses -- Additional specifications for CPF 2'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-2-2017
+docidentifier:
+- content: EVS-EN 61784-3-2:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61784 3-2:2016 specifies a safety communication layer (services and
+    protocol) based on CPF 2 of IEC 61784-1, IEC 61784-2 and IEC 61158 Type 2. It
+    identifies the principles for functional safety communications defined in IEC
+    61784-3 that are relevant for this safety communication layer. This safety communication
+    layer is intended for implementation in safety devices only. This third edition
+    cancels and replaces the second edition published in 2010. This edition constitutes
+    a technical revision. The main changes with respect to the previous edition are
+    listed below (and highlighted in yellow in this document):- Added detailed requirements
+    for use of FSCP 2/1 in conjunction with CP 16/3 (see 4.1, 6.4.3, 6.5.3, 8.2, 8.13,
+    and miscellaneous references when referencing CPF 2 networks);- Defined object
+    class section keywords for safety to EDS file definition in 8.10.2.1;- New sections
+    on safety CRC overview in 7.1.2.1 and Rollover counts for EF format in 7.4;- Corrections
+    to PFH calculations in 9.5.2;- Change from MACID to NodeID as general reference
+    to network identifier.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: 3-2

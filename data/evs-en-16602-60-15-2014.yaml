@@ -1,0 +1,96 @@
+---
+id: EVSEN1660260152014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radiation hardness assurance
+  type: title-main
+- language: en
+  script: Latn
+  content: EEE components
+  type: title-part
+- language: en
+  script: Latn
+  content: Space product assurance - Radiation hardness assurance - EEE components
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-60-15-2014
+docidentifier:
+- content: EVS-EN 16602-60-15:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard specifies the requirements for ensuring radiation hardness
+    assurance (RHA) of space projects. These requirements form the basis for a RHA
+    program that is required for all space projects in conformance to ECSS-Q-ST-60.
+    RHA program is project specific. This standard addresses the three main radiation
+    effects on electronic components: Total Ionizing Dose (TID), Displacement Damage
+    or TotalNon-Ionizing Dose (TNID), and Single event Effects (SEE). Spacecraft charging
+    effects are out of the scope of this standard.In this standard the word “component”
+    refers to Electrical, Electronic, and Electromechanical (EEE) components only.
+    Other fundamental constituents of space hardware units and sub-systems such as
+    solar cells, optical materials, adhesives, polymers, and any other materialare
+    not covered by this standard.This standard may be tailored for the specific characteristic
+    and constrains of a space project in conformance with ECSS-S-ST-00.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-60-15C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60-15:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 60-15

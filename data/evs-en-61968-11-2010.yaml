@@ -1,0 +1,95 @@
+---
+id: EVSEN61968112010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Common Information Model (CIM) extensions for distribution'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 11: Common Information Model (CIM) extensions for
+    distribution'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61968-11-2010
+docidentifier:
+- content: EVS-EN 61968-11:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the distribution extensions of the
+    Common Information Model (CIM) specified in IEC 61970-301. It defines a standard
+    set of extensions of common information model (CIM), which support message definitions
+    in Parts 3 to 9 of IEC 61968, IEC 61968-13 and IEC 61968-141). The scope of this
+    document is the information model that extends the base CIM for the needs of distribution
+    networks, as well as for integration with enterprise-wide information systems
+    typically used within electrical utilities. The information model is defined in
+    UML which is platform-independent and electronically processable language that
+    is then used to create message payload definitions in different required formats.
+    In this way, this standard will not be impacted by the specification, development
+    and/or deployment of next generation infrastructures, either through the use of
+    standards or proprietary means.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61968-11:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-11:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61968'
+    partnumber: '11'

@@ -1,0 +1,110 @@
+---
+id: EVSENIEC61158642019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-4: Application layer protocol specification -- Type 4 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 6-4:
+    Application layer protocol specification -- Type 4 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61158-6-4-2019
+docidentifier:
+- content: EVS-EN IEC 61158-6-4:2019
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The fieldbus application layer (FAL) provides user programs with a means
+    to access the fieldbus communication environment. In this respect, the FAL can
+    be viewed as a “window between corresponding application programs.”This part of
+    IEC 61158 provides common elements for basic time-critical and non-time-critical
+    messaging communications between application programs in an automation environment
+    and material specific to Type 4 fieldbus. The term “time-critical” is used to
+    represent the presence of a time-window, within which one or more specified actions
+    are required to be completed with some defined level of certainty. Failure to
+    complete specified actions within the time window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life.This International Standard specifies interactions between remote applications
+    and defines the externally visible behavior provided by the Type 4 fieldbus application
+    layer in terms ofa) the formal abstract syntax defining the application layer
+    protocol data units conveyed between communicating application entities;b) the
+    transfer syntax defining encoding rules that are applied to the application layer
+    protocol data units;c) the application context state machine defining the application
+    service behavior visiblebetween communicating application entities;d) the application
+    relationship state machines defining the communication behavior visible between
+    communicating application entities.The purpose of this document is to define the
+    protocol provided to1) define the wire-representation of the service primitives
+    defined in IEC 61158-5-4, and2) define the externally visible behavior associated
+    with their transfer.This document specifies the protocol of the Type 4 fieldbus
+    application layer, in conformance with the OSI Basic Reference Model (ISO/IEC
+    7498-1) and the OSI application layer structure (ISO/IEC 9545).
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-6-4:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-4:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: '6'

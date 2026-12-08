@@ -1,0 +1,87 @@
+---
+id: EVSENISO52102026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multi-turn actuator attachments (ISO 5210:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial valves - Multi-turn actuator attachments (ISO 5210:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-5210-2026
+docidentifier:
+- content: EVS-EN ISO 5210:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the requirements for the attachment of multi-turn
+    actuators to valves.Throughout this document, “actuator” can be understood as
+    “actuator” or “combination of actuator with gearbox” providing a multi-turn or
+    linear output.This document specifies:flange dimensions necessary for the attachment
+    of actuators to industrial valves [see Figure 1 a)] or to intermediate supports
+    [see Figure 1 b)];those driving component dimensions of actuators which are necessary
+    to attach them to the driven components;reference values for torque and thrust
+    for flanges having the dimensions specified in this document.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5210:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5210:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.99
+    text: Other valves
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '5210'

@@ -1,0 +1,99 @@
+---
+id: EVSEN60728732010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals,  sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 7-3: Hybrid fibre coax outside plant status monitoring"
+  type: title-main
+- language: en
+  script: Latn
+  content: " Power supply to transponder interface bus (PSTIB)"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals,  sound signals and interactive
+    services -  Part 7-3: Hybrid fibre coax outside plant status monitoring -  Power
+    supply to transponder interface bus (PSTIB)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-7-3-2010
+docidentifier:
+- content: EVS-EN 60728-7-3:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60728 specifies requirements for the Hybrid Fibre Coax
+    (HFC) Outside Plant (OSP) Power Supplies (PS). This standard is part of a series
+    developed to support the design and implementation of interoperable management
+    systems for evolving HFC cable networks. The purpose of the standards is to support
+    the design and implementation of interoperable management systems for evolving
+    HFC cable networks. The Power Supply to Transponder In-terface Bus (PSTIB) specification
+    describes the physical (PHY) interface and related messag-ing and protocols implemented
+    at the Data Link Layer (DLL), layers 1 and 2 respectively in the 7-layer ISO-OSI
+    reference model, that support communications between compliant trans-ponders and
+    the managed OSP power supplies and other related power equipment to which they
+    interface.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-7-3:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-7-3:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: 7-3

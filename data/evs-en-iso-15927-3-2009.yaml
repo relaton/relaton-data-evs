@@ -1,0 +1,103 @@
+---
+id: EVSENISO1592732009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation andpresentation of climatic data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Calculation of a drivingrain index for vertical surfaces from
+    hourly wind and rain data'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Hygrothermal performance of buildings - Calculation andpresentation of
+    climatic data - Part 3: Calculation of a drivingrain index for vertical surfaces
+    from hourly wind and rain data'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15927-3-2009
+docidentifier:
+- content: EVS-EN ISO 15927-3:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 15927 specifies two procedures for providing an estimate
+    of the quantity of water likely to impact on a wall of any given orientation.
+    It takes account of topography, local sheltering and the type of building and
+    wall. The first method, given in Clause 3 and based on coincident hourly rainfall
+    and wind data, defines a means of calculating -  the annual average index, which
+    influences the moisture content of an absorbent surface, such as masonry, and
+    -  the spell index, which influences the likelihood of rain penetration through
+    masonry and joints in other walling systems. The second method, given in Clause
+    4 and based on average wind data and a qualitative recording of the presence and
+    intensity of rain (the present weather code for rain), defines a means of calculating
+    the spell length during which an absorbent material such as masonry is moistened,
+    which has a 10 % probability of being exceeded in any year (commonly referred
+    to as having a mean return period of 10 years). A comparison between the two methods
+    is given in informative Annex D.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15927-3:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15927-3:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15927'
+    partnumber: '3'

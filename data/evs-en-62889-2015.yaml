@@ -1,0 +1,77 @@
+---
+id: EVSEN628892015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital video interface
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gigabit video interface for multimedia systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital video interface - Gigabit video interface for multimedia systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62889-2015
+docidentifier:
+- content: EVS-EN 62889:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62889:2015(E) describes a serial digital interface, gigabit video interface
+    (GVIF) for the interconnection of digital video equipment. The GVIF is primarily
+    intended to carry high-speed digital video data for general usage and is well
+    suited for multimedia entertainment systems in a vehicle. It specifies the physical
+    layer of the interface including transmission line characteristics and electrical
+    characteristics of transmitter and receiver. Mechanical and physical specifications
+    of connectors are not included.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62889:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62889:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62889'

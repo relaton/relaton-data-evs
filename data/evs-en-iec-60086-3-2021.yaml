@@ -1,0 +1,86 @@
+---
+id: EVSENIEC6008632021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Primary batteries
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Watch batteries'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Primary batteries - Part 3: Watch batteries'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60086-3-2021
+docidentifier:
+- content: EVS-EN IEC 60086-3:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60086-3-5:2021 specifies dimensions, designation, methods of tests
+    and requirements for primary batteries for watches. In several cases, a menu of
+    test methods is given. When presenting battery electrical characteristics and/or
+    performance data, the manufacturer specifies which test method was used.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60086-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60086-3:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.10
+    text: Primary cells and batteries
+  - code: 39.040.10
+    text: Watches
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60086'
+    partnumber: '3'

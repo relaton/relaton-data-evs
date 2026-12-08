@@ -1,0 +1,85 @@
+---
+id: EVS2382302003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 30: Computer vision'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Vocabulary - Part 30: Computer vision'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-2382-30-2003
+docidentifier:
+- content: EVS 2382-30:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: A system capable of acquiring one or more images using an optical non-contact
+    sensing device capable of processing, analyzing and measuring various characteristics
+    so decisions can be made. NOTE Functions of a vision system may include location,
+    inspection, gauging, identification, recognition, counting, and motion tracking.
+    A system using an a priori model to derive a desired description of the original
+    scene from an image.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: 'ISO/IEC CD2 2382-30:'
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS

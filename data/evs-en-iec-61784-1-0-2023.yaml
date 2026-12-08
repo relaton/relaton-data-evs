@@ -1,0 +1,95 @@
+---
+id: EVSENIEC61784102023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-0: Fieldbus profiles -- General concepts and terminology'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 1-0: Fieldbus profiles -- General
+    concepts and terminology'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61784-1-0-2023
+docidentifier:
+- content: EVS-EN IEC 61784-1-0:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The IEC 61784-1 series defines several Communication Profile Families (CPF).
+    Each CPF specifies a set of protocol specific communication profiles (CPs) based
+    primarily on the IEC 61158 series, to be used in the design of devices involved
+    in communications in factory manufacturing and process control.This part of IEC
+    61784-1 defines a common terminology for all CPFs and conventions to be used in
+    the specification of the CPs. It also provides a compliance statement and an overview
+    of the structure and contents of the CPFs in the IEC 61784-1 series. NOTE The
+    added value of the IEC 61784-1 series is explained in Annex A.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1-0:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-1-0:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: '1'

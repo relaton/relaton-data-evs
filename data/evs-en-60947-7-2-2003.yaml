@@ -1,0 +1,85 @@
+---
+id: EVSEN60947722003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Ancillary equipment -- Section 2: Protective conductor terminal
+    blocks for copper conductors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 7: Ancillary equipment --
+    Section 2: Protective conductor terminal blocks for copper conductors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-7-2-2003
+docidentifier:
+- content: EVS-EN 60947-7-2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section of IEC 947-7 applies to protective conductor terminal blocks
+    with PE function up to 120 mm2 (250 MCM) and to protective conductor terminal
+    blocks with PEN function equal to and above 10 mm2 (AWG 8) with screw-type or
+    screwless-type clamping units, primarily intended for industrial applications.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-7-2:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-7-2:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.20
+    text: Connecting devices
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: 7-2

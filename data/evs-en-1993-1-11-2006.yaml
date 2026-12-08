@@ -1,0 +1,87 @@
+---
+id: EVSEN19931112006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Eurocode 3
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design of steel structures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-11: Design of structures with tension components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 3 - Design of steel structures - Part 1-11: Design of structures
+    with tension components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1993-1-11-2006
+docidentifier:
+- content: EVS-EN 1993-1-11:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: N1993-1-11 gives design rules for structures with tension components made
+    of steel, which, due to their connections with the structure, are adjustable and
+    replaceable.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1993-1-11:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.13
+    text: Steel structures
+  - code: '93.040'
+    text: Bridge construction
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1993'
+    partnumber: 1-11

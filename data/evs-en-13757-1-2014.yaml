@@ -1,0 +1,80 @@
+---
+id: EVSEN1375712014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Data exchange'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 1: Data exchange'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13757-1-2014
+docidentifier:
+- content: EVS-EN 13757-1:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies data exchange and communications for meters
+    and remote reading of meters in a generic way.This European Standard establishes
+    a protocol specification for the Application Layer for meters and establishes
+    several protocols for meter communications which may be applied depending on the
+    application being fulfilled.NOTE  Electricity meters are not covered by this standard,
+    as the standardization of remote readout of electricity meters is a task for CENELEC.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13757'
+    partnumber: '1'

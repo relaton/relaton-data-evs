@@ -1,0 +1,81 @@
+---
+id: EVSEN623812012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automation systems in the process industry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Factory acceptance test (FAT), site acceptance test (SAT) and site integration
+    test (SIT)
+  type: title-main
+- language: en
+  script: Latn
+  content: Automation systems in the process industry - Factory acceptance test (FAT),
+    site acceptance test (SAT) and site integration test (SIT)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62381-2012
+docidentifier:
+- content: EVS-EN 62381:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines procedures and specifications for the
+    Factory Acceptance Test (FAT), the Site Acceptance Test (SAT), and the Site Integration
+    Test (SIT). These tests are carried out to prove that the automation system is
+    in accordance with the specification. Engineering and manufacturing activities
+    prior to these tests are not covered by this standard. For application in the
+    pharmaceutical or other highly specialized industries, additional guidelines (for
+    example, Good Automated Manufacturing Practice (GAMP)), definitions and stipulations
+    should apply in accordance with existing standards, for example, for GMP Compliance
+    21 CFR (FDA) and the Standard Operating Procedure of the European Medicines Agency
+    (SOP/INSP/2003). The description of activities given in this standard can be taken
+    as a guideline and adapted to the specific requirements of the process, plant
+    or equipment. A typical sequence of activities and events is shown in Figure 1,
+    and their relationship are shown in Figures 2 and Figure 3.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62381:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62381:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62381'

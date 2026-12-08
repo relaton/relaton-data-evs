@@ -1,0 +1,90 @@
+---
+id: EVSEN6159532002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multichannel digital audio tape recorder (DATR), reel-to-reel system, for
+    professional use
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: 24 bit operation for 16 bit media'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Multichannel digital audio tape recorder (DATR), reel-to-reel system,
+    for professional use - Part 3: 24 bit operation for 16 bit media'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61595-3-2002
+docidentifier:
+- content: EVS-EN 61595-3:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This international standard is applicable to the use of a 16 bit track-pair
+    to record 24 bit data words per channel.The request for media to store audio signal
+    of wider than 16 bit digital audio words has arisen in the market with the availability
+    of A/D converters with a resolution better than 16 bit and the introduction of
+    digital mixing consoles with a resolution better than 16 bit signal processing.
+    Digital multitrack tapes with their enormous data storage capacity are in ideal
+    medium for such an implementation. The described method here is also applicable
+    to any other medium with a minimum of 2 tracks.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61595-3:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61595-3:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.30
+    text: Audio systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61595'
+    partnumber: '3'

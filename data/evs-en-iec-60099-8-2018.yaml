@@ -1,0 +1,111 @@
+---
+id: EVSENIEC6009982018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surge arresters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Metal-oxide surge arresters with external series gap (EGLA) for
+    overhead transmission and distribution lines of a.c. systems above 1 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Surge arresters - Part 8: Metal-oxide surge arresters with external series
+    gap (EGLA) for overhead transmission and distribution lines of a.c. systems above
+    1 kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60099-8-2018
+docidentifier:
+- content: EVS-EN IEC 60099-8:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60099-8:2017 covers metal-oxide surge arresters with external series
+    gap (externally gapped line arresters (EGLA)) that are applied on overhead transmission
+    and distribution lines, only to protect insulator assemblies from lightning-caused
+    flashovers.  This document defines surge arresters to protect the insulator assembly
+    from lightning-caused over-voltages only. Therefore, and since metal-oxide resistors
+    are not permanently connected to the line, the following items are not considered
+    for this document:- switching impulse spark-over voltage;- residual voltage at
+    steep current and switching current impulse;- thermal stability;- long-duration
+    current impulse withstand duty;- power-frequency voltage versus time characteristics
+    of an arrester;- disconnector test;- aging duties by power-frequency voltage.Considering
+    the particular design concept and the special application on overhead transmission
+    and distribution lines, some unique requirements and tests are introduced, such
+    as the verification test for coordination between insulator withstand and EGLA
+    protective level, the follow current interrupting test, mechanical load tests,
+    etc. Designs with the EGLA's external series gap installed in parallel to an insulator
+    are not covered by this document. This second edition cancels and replaces the
+    first edition published in 2011. This edition constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:The Lightning discharge capability test has been completely
+    re-written and re-named to Test to verify the repetitive charge transfer rating,
+    Qrs with lightning discharges to reflect changes introduced in IEC 60099-4 Ed.3
+    (2014) regarding new methods for rating the energy and charge handling capability
+    of metal-oxide arresters. In addition to testing to evaluate the performance of
+    the MO resistors, procedures for evaluating the performance of the EGLA series
+    gaps have been introduced.- Omissions from Ed. 1 of this standard have been included,
+    notably an RIV test and a means for determining the thermal time constant of the
+    SUV portion of the EGLA.- Definitions for new terms have been added- A number
+    of NOTES in Ed. 1 have been converted to normative requirements
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60099-8:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60099-8:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60099'
+    partnumber: '8'

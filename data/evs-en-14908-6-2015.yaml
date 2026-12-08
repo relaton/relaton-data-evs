@@ -1,0 +1,94 @@
+---
+id: EVSEN1490862015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Application  elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 6: Application  elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14908-6-2015
+docidentifier:
+- content: EVS-EN 14908-6:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard provides mechanisms through which various vendors
+    of building automation, control, and building management systems may exchange
+    information in a standardized way. This document provides specifications for the
+    Application Elements of Control Network Protocol packets as follows:-  definitions
+    of standardized packet (network-variable) data types;-  definitions of device-interface
+    files;-  definitions of standardized configuration-property types;-  definitions
+    of standardized enumeration types;-  definitions of standardized functional profiles;-  definition
+    of the standardized method of file transfer between devices.The purpose of this
+    specification is to ensure interoperability between various CNP implementations.
+    This document contains all the information necessary to read and interpret the
+    format of data and control information that is used by EN 14908-5. It also defines
+    the device interface for a device as specified, which is necessary to exchange
+    data between various devices from different manufacturers.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-6:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14908'
+    partnumber: '6'

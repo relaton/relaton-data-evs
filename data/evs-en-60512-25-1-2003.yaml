@@ -1,0 +1,89 @@
+---
+id: EVSEN605122512003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment -Tests and measurements
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 25-1: Test 25a'
+  type: title-main
+- language: en
+  script: Latn
+  content: Crosstalk ratio
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment -Tests and measurements - Part 25-1:
+    Test 25a - Crosstalk ratio'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-25-1-2003
+docidentifier:
+- content: EVS-EN 60512-25-1:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes test procedures for measuring the magnitude of the electric and
+    magnetic coupling between driven and quiet lines of an interconnect assembly.
+    Both time domain and frequency domain methods for single-ended and differential
+    transmission are described.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-25-1:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-25-1:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 25-1

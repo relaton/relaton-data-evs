@@ -1,0 +1,106 @@
+---
+id: EVSEN1680332020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport Systems (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Assessment of security performances of GNSS-based positioning
+    terminals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space - Use of GNSS-based positioning for road Intelligent Transport Systems
+    (ITS) - Part 3: Assessment of security performances of GNSS-based positioning
+    terminals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16803-3-2020
+docidentifier:
+- content: EVS-EN 16803-3:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document shall be considered as a complementary standard to EN 16803-2
+    that is intended to assessment of the performances of a GBPT placed in real-life
+    or simulated road environments. This document is instead specifically targeting
+    security attacks such as interferences, jamming, meaconing or spoofing. This document
+    cannot be applied independently from EN 16803-2 that describes in details the
+    general methodology of the assessment procedure.This document provides normative
+    information necessary to replay in the lab standardized scenarios specifically
+    dedicated to security tests applied to GNSS.Depending on the case (jamming or
+    spoofing), these scenarios are composed of data sets combining either real life
+    recorded SIS and jamming signals or simulated SIS and spoofing signals. The reason
+    for that will be explained in Clause 6.Although a high-level categorization of
+    GNSS attacks is given in Annex A, a comprehensive and detailed categorization
+    of possible GNSS attacks is out of the scope of this document.It is not the aim
+    of this EN to standardize the record procedure neither to define the specific
+    requirements for the generation of the attack scenarios. The record procedure
+    itself and its quality framework for accredited GNSS-specialized laboratories
+    (Lab-A), with the detailed definition of standardized attack scenarios, will be
+    totally and precisely described in EN 16803-4 (under preparation). The list of
+    attack scenarios will have to be regularly updated considering the evolution of
+    GNSS technologies, emerging threats, and countermeasures.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16803'
+    partnumber: '3'

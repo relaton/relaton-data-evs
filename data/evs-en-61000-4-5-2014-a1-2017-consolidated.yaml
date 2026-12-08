@@ -1,0 +1,96 @@
+---
+id: EVSEN61000452014A12017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-5: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Surge immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-5: Testing and measurement
+    techniques - Surge immunity test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-5-2014-a1-2017-consolidated
+docidentifier:
+- content: EVS-EN 61000-4-5:2014+A1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-4-5 relates to the immunity requirements, test methods, and range of recommended test levels for equipment regarding unidirectional surges caused by overvoltages from switching and lightning transients. Several test levels are defined which relate to different environments and installation conditions. These requirements are developed for and apply to electrical and electronic equipment.\r\nThe object of IEC 61000-4-5 is to establish a common reference for evaluating the immunity of electrical and electronic equipment when subjected to surges. The test method documented in IEC 61000-4-5 describes a consistent method to assess the immunity of equipment or systems against a defined phenomenon.\r\nIn this consolidated version you can find informative Annex I:\r\n— that explains issues relating to powering EUTs having DC/DC converters at the input— and offers considerations for remediation.\r\nThe text of IEC 61000-4-5:2014 has been approved in Europe as EN 61000-4-5:2014 without any changes. This consolidated version consists of the main text and the amendment, which can also be found separately from the standards history."
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-5:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-5:2014/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-5:2014/A1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-5

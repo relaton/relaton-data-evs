@@ -1,0 +1,96 @@
+---
+id: EVSEN122612024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Turbine gas meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas meters - Turbine gas meters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12261-2024
+docidentifier:
+- content: EVS-EN 12261:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the measuring conditions, requirements and tests
+    for the construction, performance and safety of class 1,0 axial and radial turbine
+    gas meters with mechanical indicating devices, hereinafter referred to as a meter(s),
+    having in-line pipe connections for gas flow measurement.This document applies
+    to turbine gas meters used to measure the volume of fuel gases of the 1st and
+    2nd gas families, the composition of which is specified in EN 437:2021, at maximum
+    working pressures up to 420 bar, actual flow rates up to 25 000 m3/h over a gas
+    temperature range of at least 40 K and for a climatic environmental temperature
+    range of at least 50 K.This document applies to meters that are installed in locations
+    with vibration and shocks of low significance and in:-  closed locations (indoor
+    or outdoor with protection as specified by the manufacturer) with condensing or
+    with non-condensing humidity;or, if specified by the manufacturer,-  open locations
+    (outdoor without any covering) with condensing humidity or with non-condensing
+    humidity;and in locations with electromagnetic disturbances.Unless otherwise specified
+    in this document:-  all pressures used are gauge;-  all influence quantities,
+    except the one under test, are kept relatively constant at their reference value.Clauses
+    1 to 7 and Annex B are for design and type testing only, with the exception of
+    6.2.4.3, 6.2.5.3, 6.7.1.2.2 and 6.7.2.2.2. Annex C can be used to provide guidance
+    on periodic tests during use. Clause 8 and Annexes D and E are for each meter
+    prior to dispatch. Annex A is intended to be used for both type and individual
+    testing. Annex F is intended to be used for individual testing. Annex G is intended
+    to be used for design.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12261:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12261'
