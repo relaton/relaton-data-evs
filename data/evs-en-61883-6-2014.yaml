@@ -1,0 +1,95 @@
+---
+id: EVSEN6188362014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer audio/video equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Audio and music data transmission protocol'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Consumer audio/video equipment - Digital interface - Part 6: Audio and
+    music data transmission protocol'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61883-6-2014
+docidentifier:
+- content: EVS-EN 61883-6:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61883 describes a protocol for the transmission of audio
+    and music data employing IEEE 1394 and specifies essential requirements for the
+    application of the protocol. This protocol can be applied to all modules or devices
+    that have any kind of audio and/or music data processing, generation and conversion
+    function blocks. This document deals only with the transmission of audio and music
+    data; the control, status and machine-readable description of these modules or
+    devices should be defined outside of this document according to each application
+    area.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-6:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61883-6:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61883'
+    partnumber: '6'

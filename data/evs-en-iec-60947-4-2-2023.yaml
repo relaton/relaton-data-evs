@@ -1,0 +1,95 @@
+---
+id: EVSENIEC60947422023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor motor controllers, starters and soft-starters
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 4-2: Contactors and motor-starters
+    - Semiconductor motor controllers, starters and soft-starters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-4-2-2023
+docidentifier:
+- content: EVS-EN IEC 60947-4-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60947-4-2:2020 applies to semiconductor motor controllers, starters
+    and soft-starters which can include a series mechanical switching device, intended
+    to be connected to circuits the rated voltage of which does not exceed 1 000 V
+    AC.This fourth edition cancels and replaces the third edition published in 2011.
+    This edition constitutes a technical revision.This edition includes the following
+    significant technical changes with respect to the previous edition:- scope exclusions;-
+    editorial correction of notes and hanging paragraphs;- reference to IEC 62683-1;-
+    safety aspects related to:- general aspects;- limited energy circuits;- electronic
+    circuits;- mention of dedicated wiring accessories;- power consumption measurement;-
+    alignment to IEC 60947-1:2020.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-4-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '4'

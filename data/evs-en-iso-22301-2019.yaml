@@ -1,0 +1,99 @@
+---
+id: EVSENISO223012019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security and resilience
+  type: title-intro
+- language: en
+  script: Latn
+  content: Business continuity management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements (ISO 22301:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Security and resilience - Business continuity management systems - Requirements
+    (ISO 22301:2019)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-22301-2019
+docidentifier:
+- content: EVS-EN ISO 22301:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements to implement, maintain and improve
+    a management system to protect against, reduce the likelihood of the occurrence
+    of, prepare for, respond to and recover from disruptions when they arise.The requirements
+    specified in this document are generic and intended to be applicable to all organizations,
+    or parts thereof, regardless of type, size and nature of the organization. The
+    extent of application of these requirements depends on the organization’s operating
+    environment and complexity.This document is applicable to all types and sizes
+    of organizations that:a) implement, maintain and improve a BCMS;b) seek to ensure
+    conformity with stated business continuity policy;c) need to be able to continue
+    to deliver products and services at an acceptable predefined capacity during a
+    disruption;d) seek to enhance their resilience through the effective application
+    of the BCMS.This document can be used to assess an organization’s ability to meet
+    its own business continuity needs and obligations.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22301:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22301:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '22301'

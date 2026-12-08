@@ -1,0 +1,91 @@
+---
+id: EVSEN6222822017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC evaluation of transceivers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: LIN transceivers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuits - EMC evaluation of transceivers - Part 2: LIN transceivers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62228-2-2017
+docidentifier:
+- content: EVS-EN 62228-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62228-2:2016 specifies test and measurement methods for EMC evaluation
+    of LIN transceiver ICs under network condition. It defines test configurations,
+    test conditions, test signals, failure criteria, test procedures, test setups
+    and test boards. It is applicable for standard LIN transceiver ICs and ICs with
+    embedded LIN transceiver and covers:- the emission of RF disturbances,- the immunity
+    against RF disturbances,- the immunity against impulses and - the immunity against
+    electrostatic discharges (ESD).
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62228-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62228-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62228'
+    partnumber: '2'

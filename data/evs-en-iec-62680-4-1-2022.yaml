@@ -1,0 +1,86 @@
+---
+id: EVSENIEC62680412022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal Serial Bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1: Universal Serial Bus 4 ™ Specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Universal Serial Bus interfaces for data and power - Part 4-1: Universal
+    Serial Bus 4 ™ Specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62680-4-1-2022
+docidentifier:
+- content: EVS-EN IEC 62680-4-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The specification is primarily targeted at peripheral developers and platform/adapter
+    developers, but provides valuable information for platform operating system/BIOS/device
+    driver, adapter independent hardware vendors/independent software vendors, and
+    system OEMs. This specification can be used for developing new products and associated
+    software.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-4-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-4-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: '4'

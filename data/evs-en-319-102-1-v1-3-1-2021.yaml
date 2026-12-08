@@ -1,0 +1,97 @@
+---
+id: EVSEN3191021V1312021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nProcedures for Creation and Validation of AdES Digital Signatures;\r\nPart 1: Creation and Validation"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nProcedures for Creation and Validation of AdES Digital Signatures;\r\nPart 1: Creation and Validation"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-102-1-v1-3-1-2021
+docidentifier:
+- content: EVS-EN 319 102-1 V1.3.1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies procedures for: • the creation of AdES
+    digital signatures (specified in ETSI EN 319 122-1, ETSI EN 319 132-1, ETSI EN
+    319 142-1 respectively);• establishing whether an AdES digital signature is technically
+    valid;whenever the AdES digital signature is based on public key cryptography
+    and supported by Public Key Certificates (PKCs). To improve readability of the
+    present document, AdES digital signatures are meant when the term signature is
+    being used.NOTE 1: Regulation (EU) No 910/2014 defines the terms electronic signature,
+    advanced electronic signature, electronic seals and advanced electronic seal.
+    These signatures and seals are usually created using digital signature technology.
+    The present document aims at supporting the Regulation (EU) No 910/2014 for creation
+    and validation of advanced electronic signatures and seals when they are implemented
+    as AdES digital signatures.The present document introduces general principles,
+    objects and functions relevant when creating or validating signatures based on
+    signature creation and validation constraints and defines general classes of signatures
+    that allow for verifiability over long periods.The following aspects are considered
+    to be out of scope:• generation and distribution of Signature Creation Data (keys,
+    etc.), and the selection and use of cryptographic algorithms;• format, syntax
+    or encoding of data objects involved, specifically format or encoding for documents
+    to be signed or signatures created; and• the legal interpretation of any signature,
+    especially the legal validity of a signature.NOTE 2: The signature creation and
+    validation procedures specified in the present document provide several options
+    and possibilities. The selection of these options is driven by a signature creation
+    policy, a signature augmentation policy or a signature validation policy respectively.
+    Note that legal requirements can be provided through specific policies, e.g. in
+    the context of qualified electronic signatures as defined in the Regulation (EU)
+    910/2014.'
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 102-1 V1.3.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 102
+    partnumber: '1'

@@ -1,0 +1,82 @@
+---
+id: EVSEN39092008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test fluids and test methods for electric components and sub-assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series - Test fluids and test methods for electric components
+    and sub-assemblies
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-3909-2008
+docidentifier:
+- content: EVS-EN 3909:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies tests to demonstrate that components and sub-assemblies
+    will not be adversely affected by contaminating fluids to which they may be exposed.
+    The fluids listed are representative of those commonly used and encountered in
+    airborne and ground operations, and align with the requirements of Section 11
+    – Fluids susceptibility of ISO 7137. Fluids not listed, and for which a test is
+    required, should be included in the product standards. These tests are not intended
+    to demonstrate the suitability of components and sub-assemblies to perform in
+    continuous contact with a fluid e.g. on an immersed fuel pump, nor are they tests
+    to demonstrate immunity from electrolytic corrosion. It shall be used together
+    with TR 4542.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 3909:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '3909'

@@ -1,0 +1,90 @@
+---
+id: EVSENISO191562023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Observations, measurements and samples (ISO 19156:2023)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Observations, measurements and samples (ISO 19156:2023)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19156-2023
+docidentifier:
+- content: EVS-EN ISO 19156:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a conceptual schema for observations, for features
+    involved in the observation process, and for features involved in sampling when
+    making observations. These provide models for the exchange of information describing
+    observation acts and their results, both within and between different scientific
+    and technical communities.Observations commonly involve sampling of an ultimate
+    feature-of-interest. This document defines a common set of sample types according
+    to their spatial, material (for ex situ observations) or statistical nature. The
+    schema includes relationships between sample features (sub-sampling, derived samples).This
+    document concerns only externally visible interfaces and places no restriction
+    on the underlying implementations other than what is needed to satisfy the interface
+    specifications in the actual situation.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19156:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19156:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19156'

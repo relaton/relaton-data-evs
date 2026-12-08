@@ -1,0 +1,91 @@
+---
+id: EVSHD6036477122006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 7-712: Requirements for special installations or locations – Solar photovoltaic (PV) power supply systems"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical installations of buildings -  Part 7-712: Requirements for
+    special installations or locations – Solar photovoltaic (PV) power supply systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-7-712-2006
+docidentifier:
+- content: EVS-HD 60364-7-712:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The particular requirements of this section apply to the electrical installations
+    of PV power supply systems including systems with AC modules.NOTE 1 Standards
+    for PV equipment are being prepared by IEC TC 82.NOTE 2 Requirements for PV power
+    supply systems which are intended for stand-alone operation are underconsideration.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-7-712:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-712:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-712:2005/AC:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 7-712

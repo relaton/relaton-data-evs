@@ -1,0 +1,70 @@
+---
+id: EVSEN610712007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Capacitors for power electronics
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacitors for power electronics
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61071-2007
+docidentifier:
+- content: EVS-EN 61071:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to capacitors for power electronics
+    applications. The operating frequency of the systems in which these capacitors
+    are used is usually up to 15kHz, while the pulse frequencies may be up to 5 to
+    10 times the operating frequency. The standard distinguishes between a.c. and
+    d.c. capacitors which are considered as components when mounted in enclosures.
+    This standard covers an extremely wide range of capacitor technologies for numerous
+    applications, e.g. overvoltage protection, d.c. and a.c. filtering, switching
+    circuits, d.c. Energy storage, auxiliary inverters, etc.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61071:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61071:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61071'

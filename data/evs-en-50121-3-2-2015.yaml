@@ -1,0 +1,90 @@
+---
+id: EVSEN50121322015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility -- Part 3-2: Rolling stock'
+  type: title-main
+- language: en
+  script: Latn
+  content: Apparatus
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility -- Part 3-2: Rolling
+    stock - Apparatus'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50121-3-2-2015
+docidentifier:
+- content: EVS-EN 50121-3-2:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to emission and immunity aspects of EMC
+    for electrical and electronic apparatus intended for use on railway rolling stock.
+    EN 50121-3-2 applies for the integration of apparatus on rolling stock.The frequency
+    range considered is from DC to 400 GHz. No measurements need to be performed at
+    frequencies where no requirement is specified.The application of tests shall depend
+    on the particular apparatus, its configuration, its ports, its technology and
+    its operating conditions.This standard takes into account the internal environment
+    of the railway rolling stock and the external environment of the railway, and
+    interference to the apparatus from equipment such as hand-held radio-transmitters.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '29.080'
+    text: Insulation
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50121'
+    partnumber: 3-2

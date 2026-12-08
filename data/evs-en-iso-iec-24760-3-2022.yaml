@@ -1,0 +1,89 @@
+---
+id: EVSENISOIEC2476032022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: 'A framework for identity management -- Part 3: Practice (ISO/IEC 24760-3:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Security techniques - A framework for identity
+    management -- Part 3: Practice (ISO/IEC 24760-3:2016)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-24760-3-2022
+docidentifier:
+- content: EVS-EN ISO/IEC 24760-3:2022
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 24760-3:2016 provides guidance for the management of identity information
+    and for ensuring that an identity management system conforms to ISO/IEC 24760-1
+    and ISO/IEC 24760-2.ISO/IEC 24760-3:2016 is applicable to an identity management
+    system where identifiers or PII relating to entities are acquired, processed,
+    stored, transferred or used for the purposes of identifying or authenticating
+    entities and/or for the purpose of decision making using attributes of entities.
+    Practices for identity management can also be addressed in other standards.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 24760-3:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 24760-3:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24760'
+    partnumber: '3'

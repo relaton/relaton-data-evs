@@ -1,0 +1,99 @@
+---
+id: EVSENISO239032021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability and integration reference architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Model and framework (ISO 23903:2021, Corrected version 2021-07)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health Informatics - Interoperability and integration reference architecture
+    - Model and framework (ISO 23903:2021, Corrected version 2021-07)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-23903-2021
+docidentifier:
+- content: EVS-EN ISO 23903:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides a model and framework for integrating
+    different standards as well as systems based on those specifications by supporting
+    the use case specific identification and consistent, formal representation including
+    constraints of necessary components and their relationships. It facilitates analysis
+    and improvement of specifications under revision as well as the design of new
+    projects. The approach is future proof due to its scientific soundness, based
+    on systems theory, knowledge representation and knowledge management via ontology
+    development and harmonization, that way supporting advanced interoperability between
+    dynamic, multi-domain systems through knowledge and skills sharing in the context
+    of intelligent cooperation. The approach is successfully deployed in several standards
+    such as ISO 22600, ISO 21298, ISO 13606, ISO 12967,ISO 13940 and ISO 13972 (both
+    under way), but also in most of the HL7 security specifications. The intended
+    International Standard adopts objectives, content and presentation style used
+    in other foundational standards such as ISO/IEC 10746, this way qualifying for
+    a potential ISO/IEC 10746-6.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 23903:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 23903:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '23903'

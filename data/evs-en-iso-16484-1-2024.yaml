@@ -1,0 +1,93 @@
+---
+id: EVSENISO1648412024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building automation and control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Project specification and implementation (ISO 16484-1:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building automation and control systems (BACS) - Part 1: Project specification
+    and implementation (ISO 16484-1:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16484-1-2024
+docidentifier:
+- content: EVS-EN ISO 16484-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies guiding principles for project design and implementation
+    and for the integration ofother systems into the building automation and control
+    systems (BACS).This document specifies the phases required for the BACS project,
+    including— design (determination of project requirements and production of design
+    documents including technicalspecifications),— engineering (detailed function
+    and hardware design),— installation (installing and commissioning of the BACS),
+    and— completion (handover, acceptance and project finalization).This document
+    also specifies the requirements for as-built documentation and training.This document
+    is not applicable to operation and maintenance, nor is it applicable to retro
+    or continuouscommissioning, including a commissioning authority.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16484-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16484'
+    partnumber: '1'

@@ -1,0 +1,106 @@
+---
+id: EVSENIEC607931412024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-41: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Bandwidth
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-41: Measurement methods and test procedures -
+    Bandwidth'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60793-1-41-2024
+docidentifier:
+- content: EVS-EN IEC 60793-1-41:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60793-1-41:2024 describes three methods for determining and measuring
+    the modal bandwidth of multimode optical fibres (see IEC 60793-2-10, IEC 60793-2-30,
+    and the IEC 60793‑2‑40 series). The baseband frequency response is directly measured
+    in the frequency domain by determining the fibre response to a sinusoidaly modulated
+    light source. The baseband response can also be measured by observing the broadening
+    of a narrow pulse of light. The calculated response is determined using differential
+    mode delay (DMD) data. The three methods are:Method A – Time domain (pulse distortion)
+    measurementMethod B – Frequency-domain measurementMethod C – Overfilled launch
+    modal bandwidth calculated from differential mode delay (OMBc)Method A and method
+    B can be performed using one of two launches: an overfilled launch (OFL) condition
+    or a restricted mode launch (RML) condition. Method C is only defined for A1-OM3
+    to A1-OM5 multimode fibres and uses a weighted summation of DMD launch responses
+    with the weights corresponding to an overfilled launch condition. The relevant
+    test method and launch condition is chosen according to the type of fibre.NOTE
+    1 These test methods are commonly used in production and research facilities and
+    are not easily accomplished in the field.NOTE 2 OFL has been used for the modal
+    bandwidth value for LED-based applications for many years. However, no single
+    launch condition is representative of the laser (e.g. VCSEL) sources that are
+    used for gigabit and higher rate transmission. This fact drove the development
+    of IEC 60793-1-49 for determining the effective modal bandwidth of laser optimized
+    50 µm fibres. See IEC 60793-2-10 and IEC 61280-4-1 for more information.'
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793-1-41:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60793-1-41:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60793'
+    partnumber: '1'

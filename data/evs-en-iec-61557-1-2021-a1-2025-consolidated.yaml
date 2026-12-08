@@ -1,0 +1,110 @@
+---
+id: EVSENIEC6155712021A12025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements (IEC 61557-1:2019 + IEC 61557-1:2019/AMD1:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC - Equipment for testing, measuring or monitoring of protective
+    measures - Part 1: General requirements (IEC 61557-1:2019 + IEC 61557-1:2019/AMD1:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61557-1-2021-a1-2025-consolidated
+docidentifier:
+- content: EVS-EN IEC 61557-1:2021+A1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61557 specifies the general requirements applicable to
+    measuring and monitoring equipment for testing the electrical safety in low-voltage
+    distribution systems with nominal voltages up to 1 000 V AC and 1 500 V DC.When
+    measuring equipment or measuring installations involve measurement tasks of various
+    measuring equipment covered by this series of standards, then the part of this
+    series relevant to each of the measurement tasks is applicable.NOTE The term "measuring
+    equipment" will hereafter be used to designate "testing, measuring and monitoring
+    equipment".Other parts of IEC 61557 can specify additional requirements or deviations.This
+    document does not cover functional safety or cybersecurity.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-1:2019/AMD1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-1:2021/A1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61557'
+    partnumber: '1'

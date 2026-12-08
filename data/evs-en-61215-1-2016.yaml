@@ -1,0 +1,95 @@
+---
+id: EVSEN6121512016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terrestrial photovoltaic (PV) modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design qualification and type approval
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Terrestrial photovoltaic (PV) modules - Design qualification and type
+    approval - Part 1: Test requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61215-1-2016
+docidentifier:
+- content: EVS-EN 61215-1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61215-1:2016 lays down requirements for the design qualification and
+    type approval of terrestrial photovoltaic (PV) modules suitable for long-term
+    operation in general open-air climates, as defined in IEC 60721-2-1. This standard
+    is intended to apply to all terrestrial flat plate module materials such as crystalline
+    silicon module types as well as thin-film modules. The objective of this test
+    sequence is to determine the electrical and thermal characteristics of the module
+    and to show, as far as possible within reasonable constraints of cost and time,
+    that the module is capable of withstanding prolonged exposure in climates described
+    in the scope. This edition of IEC 61215-1 includes the following significant technical
+    changes with respect to the second edition of IEC 61215:2005: new standard series
+    structure consistent with other IEC standards: Part 1 lists general requirements,
+    Part 1-x specifics for each PV technology and Part 2 defines testing. All tests
+    defined in Part 2 are MQTs (module quality tests).'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61215-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61215-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61215'
+    partnumber: '1'

@@ -1,0 +1,97 @@
+---
+id: EVSEN61784382017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-8: Functional safety fieldbuses -- Additional specifications for
+    CPF 8'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-8: Functional safety
+    fieldbuses -- Additional specifications for CPF 8'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-8-2017
+docidentifier:
+- content: EVS-EN 61784-3-8:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61784-3-8:2016 specifies a safety communication layer (services and
+    protocol) based on CPF 8 of IEC 61784-1, IEC 61784-2 and IEC 61158 Type 18 and
+    Type 23. It identifies the principles for functional safety communications defined
+    in IEC 61784-3 that are relevant for this safety communication layer. This safety
+    communication layer is intended for implementation in safety devices only. This
+    second edition cancels and replaces the first edition published in 2010. This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:- Added FSCP
+    8/2;- Added FSCP 8/2 Clause 12;- Added content for FSCP 8/2 to Clauses 1 to 3
+    (scope, references, terms);- Moved previous FSCP 8/1 to Clause 11 (demoting all
+    old heading levels by one);- Restructured old Clauses 4 to 10 to point to appropriate
+    subclauses as appropriate.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3-8:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-8:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: 3-8

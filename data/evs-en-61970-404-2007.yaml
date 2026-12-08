@@ -1,0 +1,88 @@
+---
+id: EVSEN619704042007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) -- Part
+    404: High Speed Data Access (HSDA)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) -- Part
+    404: High Speed Data Access (HSDA)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-404-2007
+docidentifier:
+- content: EVS-EN 61970-404:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The IEC 61970-404 High Speed Data Access (HSDA) specification specifies
+    a generalized interface for efficient exchange of data. The specification takes
+    into account the latencies caused by a Local Area Network (LAN) providing efficient
+    data exchange also over Local Area Networks. IEC 61970-404 is derived from the
+    Object Management Group (OMG) Data Acquisition from Industrial Systems section
+    Data Access (DAIS DA) specification. OMG DAIS DA relies on the OMG Data Access
+    Facility (DAF) and OPC Data Access (DA) specifications. OMG DAIS DA is a Platform
+    Specific Model (PSM) with CORBA as the platform and OPC DA is a PSM with Microsoft
+    COM as the platform. IEC 61970-404 describes the functionality of these PSMs in
+    a technology independent way (i.e., as a Platform Independent Model (PIM)). Hence
+    it explains the functionality to a level that can be used to create additional
+    PSMs or act as an introduction to existing PSMs, i.e. DAIS DA and OPC DA. Implementers
+    wanting an introduction to OMG DAIS DA and OPC DA shall read these documents.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-404:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-404:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '404'

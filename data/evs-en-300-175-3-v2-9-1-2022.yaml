@@ -1,0 +1,84 @@
+---
+id: EVSEN3001753V2912022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nCommon Interface (CI);\r\nPart 3: Medium Access Control (MAC) layer"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nCommon Interface (CI);\r\nPart 3: Medium Access Control (MAC) layer"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-175-3-v2-9-1-2022
+docidentifier:
+- content: EVS-EN 300 175-3 V2.9.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document is one of the parts of the specification of the Digital
+    Enhanced Cordless Telecommunications (DECT) Common Interface (CI).The present
+    document specifies the Medium Access Control (MAC) layer. The MAC layer is part
+    3 of the DECT Common Interface standard and layer 2a of the DECT protocol stack.It
+    specifies three groups of MAC services:• the broadcast message control service;•
+    the connectionless message control service; and• the multi-bearer control service.It
+    also specifies the logical channels that are used by the above mentioned services,
+    and how they are multiplexed and mapped into the Service Data Units (SDUs) that
+    are exchanged with the Physical Layer (PHL).(3) Network layer C-plane/Network
+    layer U-plane(2b) DLC layer C-plane/DLC layer U-plane(2a) MAC layer(1) Physical
+    layerFigure 1.1: The DECT protocol stackThe present document includes New Generation
+    DECT, a further development of the DECT standard introducing wideband speech,
+    improved data services, new slot types and other technical enhancements.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 175-3 V2.9.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 175
+    partnumber: '3'

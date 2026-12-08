@@ -1,0 +1,86 @@
+---
+id: EVSEN6124352002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Voltage detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Voltage detecting systems (VDS)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Live working - Voltage detectors - Part 5: Voltage detecting systems (VDS)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61243-5-2002
+docidentifier:
+- content: EVS-EN 61243-5:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard is applicable to voltage detecting systems that are single
+    pole capacitively coupled to live parts and that are used to detect the presence
+    or absence of operating voltage on AC electrical systems forvoltages from 1 kV
+    to 52 kV and frequencies from 16 2/3 Hz til 60 Hz. This standard is also applicable
+    to phase comparators designed for voltage detecting systems.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61243-5:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61243-5:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61243'
+    partnumber: '5'

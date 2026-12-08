@@ -1,0 +1,118 @@
+---
+id: EVSENIEC620612021A12024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety of safety-related control systems (IEC 62061:2021 + IEC
+    62061:2021/AMD1:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Functional safety of safety-related control systems
+    (IEC 62061:2021 + IEC 62061:2021/AMD1:2024)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62061-2021-a1-2024-consolidated
+docidentifier:
+- content: EVS-EN IEC 62061:2021+A1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies requirements and makes recommendations
+    for the design,integration and validation of safety-related control systems (SCS)
+    for machines. It is applicableto control systems used, either singly or in combination,
+    to carry out safety functions onmachines that are not portable by hand while working,
+    including a group of machines workingtogether in a co-ordinated manner.This document
+    is a machinery sector specific standard within the framework of IEC 61508 (allparts).The
+    design of complex programmable electronic subsystems or subsystem elements is
+    notwithin the scope of this document. This is in the scope of IEC 61508 or standards
+    linked to it;see Figure 1.NOTE 1 Elements such as systems on chip or microcontroller
+    boards are considered complex programmableelectronic subsystems.The main body
+    of this sector standard specifies general requirements for the design, andverification
+    of a safety-related control system intended to be used in high/continuous demandmode.This
+    document:– is concerned only with functional safety requirements intended to reduce
+    the risk ofhazardous situations;– is restricted to risks arising directly from
+    the hazards of the machine itself or from a groupof machines working together
+    in a co-ordinated manner;NOTE 2 Requirements to mitigate risks arising from other
+    hazards are provided in relevant sector standards.For example, where a machine(s)
+    is part of a process activity, additional information is available in IEC 61511.This
+    document does not cover– electrical hazards arising from the electrical control
+    equipment itself (e.g. electric shock –see IEC 60204-1);– other safety requirements
+    necessary at the machine level such as safeguarding;– specific measures for security
+    aspects – see IEC TS 63074.This document is not intended to limit or inhibit technological
+    advancement.Figure 1 illustrates the scope of this document.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62061:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62061:2021/AMD1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62061:2021/A1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62061:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.99
+    text: Other industrial automation systems
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62061'

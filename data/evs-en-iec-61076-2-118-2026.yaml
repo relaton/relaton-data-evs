@@ -1,0 +1,123 @@
+---
+id: EVSENIEC6107621182026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-118: Circular connectors -- Detail specification for shielded and
+    unshielded, free and fixed connectors with bayonet-locking size B12, B17, B23
+    and B40, for power, signal and data transmission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment - Product requirements
+    - Part 2-118: Circular connectors -- Detail specification for shielded and unshielded,
+    free and fixed connectors with bayonet-locking size B12, B17, B23 and B40, for
+    power, signal and data transmission'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61076-2-118-2026
+docidentifier:
+- content: EVS-EN IEC 61076-2-118:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60679 describes the general properties, performance characteristics
+    and usage precautions for quartz crystal oscillators. This document mainly describes
+    crystal oscillators, but some descriptions also apply to oscillators other than
+    crystal units (e.g. MEMS resonators). This part of IEC 61076 specifies circular
+    connectors with bayonet locking size B12, B17, B23 and B40, typically used for
+    power, signal and data transmissions in industrial applications.These connectors
+    consist of fixed and free connectors either rewirable or non-rewirable. NOTE B
+    indicates that the connector is equipped with bayonet locking, while 12, 17, 23,
+    40 are the approximate dimensions in millimetres of the contact carrier diameter
+    of these circular connectors.Power contacts of male connectors are round contacts
+    with Ø 1 mm, Ø 1,5 mm, Ø 1,8 mm, Ø 2,25 mm and Ø 4 mm, with current ratings up
+    to 64 A per pole and rated voltage of 50 V, 300 V or 600 V AC/DC. Power contact
+    groups are classified by type and identified throughout this document as “P” followed
+    by two digits “01” through “09” (see 4.3, Table 1).Signal contacts of male connectors
+    are round contacts with Ø 1 mm and Ø 1,8 mm, with current ratings up to 20 A per
+    pole and rated voltage of 50 V AC/DC. Signal contact groups are classified by
+    type and identified throughout this document as “S” followed by “0”, “1”, or “2”
+    (see 4.3, Table 2).Male data contacts are round with Ø 0,8 mm and Ø 1 mm, with
+    current ratings up to 4 A and rated voltage of 50 V AC/DC, Data modules are classified
+    by type and identified throughout this document as “D” followed by “1”, or “2”
+    (see 4.3, Table 3). D1 modules provide data transmission with frequencies from
+    1 MHz to 100 MHz; D2 modules provide data transmission with frequencies from 0,1 MHz
+    to 600 MHz.Besides the size of their bayonet locking (B12, B17, B23 or B40), connectors
+    according to this document can be identified by data module (D) and complementing
+    power (P) and signal (S) contact groups and optionally by number of poles, and
+    finally by their application.These connectors are designated for two main target
+    applications, which differ as follows:– Application A is for data transmission
+    with power over data.– Application B is for data transmission without power over
+    data.Connectors with power, signal and data contacts of the same gender are intended
+    to also transmit power over the data contacts (application A), while connectors
+    with data contacts not of the same gender of power and signal contacts are not
+    intended to transmit power over the data contacts (application B).The codings
+    provided by this document prevent the mating to any other connector with similarly
+    sized interfaces covered by this document.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-2-118:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61076-2-118:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: '2'

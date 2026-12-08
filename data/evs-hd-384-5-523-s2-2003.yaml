@@ -1,0 +1,83 @@
+---
+id: EVSHD3845523S22003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Selection and erection of electrical equipment -- Section 523:
+    Current-carrying capacities in wiring systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations of buildings - Part 5: Selection and erection
+    of electrical equipment -- Section 523: Current-carrying capacities in wiring
+    systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-384-5-523-s2-2003
+docidentifier:
+- content: EVS-HD 384.5.523 S2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the selection and erection of wiring systems.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-5-523:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 384.5.523 S2:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.060.01
+    text: Electrical wires and cables in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '384'
+    partnumber: '5.523'

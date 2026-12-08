@@ -1,0 +1,89 @@
+---
+id: EVSHD6036477222016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-722: Requirements for special installations or locations'
+  type: title-main
+- language: en
+  script: Latn
+  content: Supplies for electric vehicles
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 7-722: Requirements for special
+    installations or locations - Supplies for electric vehicles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-7-722-2016
+docidentifier:
+- content: EVS-HD 60364-7-722:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60364-7-722:2015 applies to- circuits intended to supply energy to
+    electric vehicles,- circuits intended for feeding back electricity from electric
+    vehicles into the supply network. The requirements for feeding back electricity
+    from electric vehicles into the supply network are under consideration. Inductive
+    charging is not covered.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-7-722:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-722:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 7-722

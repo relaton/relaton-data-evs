@@ -1,0 +1,118 @@
+---
+id: EVSENIEC60947612026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-1: Multiple function equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: Transfer switching equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 6-1: Multiple function equipment
+    - Transfer switching equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-6-1-2026
+docidentifier:
+- content: EVS-EN IEC 60947-6-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document applies to transfer switching equipment (TSE), to be used
+    in power systems for ensuring the continuity of the supply and allowing the energy
+    management of the installation, by transferring a load between power supply sources,
+    the rated voltage of which does not exceed 1 000 V AC or 1 500 V DC. Specific
+    requirements for bypass/isolation transfer switch equipment are given in Annex
+    C, ATSE having closed transition capability are given in Annex D, stand-alone
+    ATS controllers are given in Annex E, and TSE for electric driven fire pump controllers
+    are given in Annex F. It covers: – manually operated transfer switching equipment
+    (MTSE); – remotely operated transfer switching equipment (RTSE); – automatic transfer
+    switching equipment (ATSE), including the controller; – stand-alone ATS controllers;
+    – bypass/isolation transfer switch equipment (BTSE); – ATSE having closed transition
+    capability; – fire pump TSE. It does not cover: – TSE configurations that are
+    not fully manufacturer type tested or marked according to this document as a complete
+    transfer switch; – auxiliary contacts (for guidance, see IEC 60947-5-1); – transfer
+    switches used in explosive atmospheres (for guidance, see IEC 60079 (all parts));
+    – embedded software design (for guidance, see IEC TR 63201); – cybersecurity aspects
+    (for guidance, see IEC 63208); – TSE rated for direct-on-line starting asynchronous
+    motor of design NE and HE, according to IEC 60034-12. (for guidance, see AC-3e
+    utilisation category according to IEC 60947-4-1); – other types of TSE under consideration
+    including overlapping neutral TSE, multi-source TSE (i.e. TSE with more than two
+    sources of supply), TSE with load-shedding functions, bus-tie TSE, and hybrid
+    TSE; – static transfer switches covered by IEC 62310 series. NOTE TSE used for
+    safety services and for emergency escape lighting systems as described in IEC
+    60364-5-56 are subject to specific rules and legal requirements. The object of
+    this document is to state:  a) the required characteristics of the equipment;  b)
+    the conditions with which the equipment is to comply with respect to: 1) operation
+    for which the equipment is intended; 2) operation and behaviour in case of specified
+    abnormal conditions, for example, short circuit; 3) dielectric properties; 4)
+    electromagnetic compatibility; c) the tests intended to confirm that these conditions
+    have been met and the methods for performing these tests;  d) the product information
+    to be provided by the manufacturer.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-6-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-6-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '6'

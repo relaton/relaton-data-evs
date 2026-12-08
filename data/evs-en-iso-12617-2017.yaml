@@ -1,0 +1,93 @@
+---
+id: EVSENISO126172017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Liquefied natural gas (LNG) refuelling connector
+  type: title-main
+- language: en
+  script: Latn
+  content: 3,1 MPa connector (ISO 12617:2015, Corrected version 2016-01-15)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles - Liquefied natural gas (LNG) refuelling connector - 3,1
+    MPa connector (ISO 12617:2015, Corrected version 2016-01-15)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-12617-2017
+docidentifier:
+- content: EVS-EN ISO 12617:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 12617:2015 specifies liquefied natural gas (LNG) refuelling nozzles
+    and receptacles constructed entirely of new and unused parts and materials for
+    road vehicles powered by LNG. An LNG refuelling connector consists of, as applicable,
+    the receptacle and its protective cap (mounted on the vehicle) and the nozzle.
+    This International standard is applicable only to such devices designed for a
+    maximum working pressure of 3,4 MPa (34 bar) to those using LNG as vehicle fuel
+    and having standardized mating components.NOTE All references to pressures given
+    in megapascals and bar (1 bar = 0,1 MPa = 105 Pa; 1 MPa = 1 N/mm2) are to be considered
+    gauge pressures, unless otherwise specified.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12617:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12617:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 43.060.40
+    text: Fuel systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12617'

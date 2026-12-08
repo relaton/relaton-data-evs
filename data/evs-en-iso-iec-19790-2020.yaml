@@ -1,0 +1,100 @@
+---
+id: EVSENISOIEC197902020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Security requirements for cryptographic modules (ISO/IEC 19790:2012, including
+    corrected version 2015-12)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Security requirements for
+    cryptographic modules (ISO/IEC 19790:2012, including corrected version 2015-12)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-19790-2020
+docidentifier:
+- content: EVS-EN ISO/IEC 19790:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 19790:2012 the security requirements for a cryptographic module
+    utilised within a security system protecting sensitive information in computer
+    and telecommunication systems.  This International Standard defines four security
+    levels for cryptographic modules to provide for a wide spectrum of data sensitivity
+    (e.g. low value administrative data, million dollar funds transfers, life protecting
+    data, personal identity information, and sensitive information used by government)
+    and a diversity of application environments (e.g. a guarded facility, an office,
+    removable media, and a completely unprotected location).  This International Standard
+    specifies four security levels for each of 11 requirement areas with each security
+    level increasing security over the preceding level.ISO/IEC 19790:2012 specifies
+    security requirements specifically intended to maintain the security provided
+    by a cryptographic module and compliance with this International Standard is not
+    sufficient to ensure that a particular module is secure or that the security provided
+    by the module is sufficient and acceptable to the owner of the information that
+    is being protected.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19790:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19790:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19790'

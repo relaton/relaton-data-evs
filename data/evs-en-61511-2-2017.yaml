@@ -1,0 +1,95 @@
+---
+id: EVSEN6151122017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety instrumented systems for the process industry sector
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Guidelines for the application of IEC 61511-1'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety - Safety instrumented systems for the process industry
+    sector - Part 2: Guidelines for the application of IEC 61511-1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61511-2-2017
+docidentifier:
+- content: EVS-EN 61511-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61511-2:2016 provides guidance on the specification, design, installation,
+    operation and maintenance of SIFs and related SIS as defined in IEC 61511-1:2016.
+    This second edition cancels and replaces the first edition published in 2003.
+    This edition constitutes a technical  revision. This edition includes  the following
+    significant technical changes with respect to the previous edition: guidance examples
+    based on all phases of the safety life cycle provided based on usage experience  with
+    IEC61511  1st edition; annexes replaced to address transition  from software to
+    application programming.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61511-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61511-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61511'
+    partnumber: '2'

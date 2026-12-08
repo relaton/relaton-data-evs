@@ -1,0 +1,70 @@
+---
+id: EVSEN619212003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power capacitors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Low-voltage power factor correction banks
+  type: title-main
+- language: en
+  script: Latn
+  content: Power capacitors - Low-voltage power factor correction banks
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61921-2003
+docidentifier:
+- content: EVS-EN 61921:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applicable to low-voltage a.c. capacitor banks intended to be used for
+    power factor correction purposes, equipped with a built-in switchgear and controlgear
+    apparatus capable of connecting to or disconnecting from the mains part(s) of
+    the bank with the aim to correct its power factor
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61921:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61921:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61921'

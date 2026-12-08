@@ -1,0 +1,88 @@
+---
+id: EVSEN50065452023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz Part 4-5: Low voltage decoupling filter'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Segmentation filter
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz Part 4-5: Low voltage decoupling filter - Segmentation filter'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50065-4-5-2023
+docidentifier:
+- content: EVS-EN 50065-4-5:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to segmentation filters in a mains communication
+    system intended for utility networks or household and similar fixed installation
+    including residential, commercial and light industrial buildings.These filters
+    are used to control the coupling of signals between two areas of a mains communication
+    system, as illustrated in Figure 1.This document defines in the relevant frequency
+    range:- the minimum impedance at both ports of the filter,- the minimum attenuation
+    of signals transmitted between the ports of the filter.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-4-5:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50065'
+    partnumber: 4-5

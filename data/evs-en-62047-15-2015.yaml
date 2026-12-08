@@ -1,0 +1,95 @@
+---
+id: EVSEN62047152015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Micro-electromechanical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Test method of bonding strength between PDMS and glass'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Micro-electromechanical devices - Part 15: Test
+    method of bonding strength between PDMS and glass'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62047-15-2015
+docidentifier:
+- content: EVS-EN 62047-15:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62047-15:2015 describes test method for bonding strength between poly
+    dimethyl siloxane (PDMS) and glass. Silicone-based rubber, PDMS, is used for building
+    of chip-based microfluidic devices fabricated using lithography and replica moulding
+    processes. The problem of bonding strength is mainly for high pressure applications
+    as in the case of certain peristaltic pump designs where an off chip compressed
+    air supply is used to drive the fluids in micro channels created by a twin layer,
+    one formed by bondage between glass with replica moulded PDMS and another between
+    PDMS and PDMS. Also, in case of systems having pneumatic microvalves, a relatively
+    high level of bonding particularly between two replica moulded layers of PDMS
+    becomes quite necessary. Usually there is a leakage and debonding phenomena between
+    interface of bonded areas, which causes unstability and shortage of lifetime for
+    MEMS devices. This standard specifies general procedures on bonding test of PDMS
+    and glass chip.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62047-15:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62047-15:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62047'
+    partnumber: '15'

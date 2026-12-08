@@ -1,0 +1,100 @@
+---
+id: EVSEN6228233002012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-300: Stationary fuel cell power systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Installation
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 3-300: Stationary fuel cell power systems
+    - Installation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62282-3-300-2012
+docidentifier:
+- content: EVS-EN 62282-3-300:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62282  provides minimum safety requirements for the installation
+    of indoor and outdoor stationary fuel cell power systems in compliance with IEC
+    62282-3-100 and applies to the installation of the following systems: - intended  for
+    electrical connection to mains directly or with a  readily accessible, manually
+    operable switch or circuit-breaker; - intended for a stand-alone power distribution
+    system; - intended to provide AC or DC power; - with or without the ability to
+    recover useful heat. This standard is limited to those conditions  that may be
+    created by the installation process that can lead to personnel hazards or damage
+    to equipment or property external to the fuel cell power system.  This standard
+    does not cover the safety requirements of the stationary  fuel cell power system
+    which are covered by IEC 62282-3-100. Additionally, this standard does not cover:
+    - fuel supply and/or fuel storage systems; - auxiliary media supply and disposal;
+    - switches or circuit-breakers; - portable fuel cell power systems; - propulsion
+    fuel cell power systems; - APU (auxiliary power units) applications. A typical
+    stationary fuel cell power system installation is represented in Figure 1.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-3-300:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62282-3-300:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: 3-300

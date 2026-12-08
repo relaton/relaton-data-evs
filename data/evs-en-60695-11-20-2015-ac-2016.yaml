@@ -1,0 +1,87 @@
+---
+id: EVSEN6069511202015AC2016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-20: Test flames'
+  type: title-main
+- language: en
+  script: Latn
+  content: 500 W flame test method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire hazard testing - Part 11-20: Test flames - 500 W flame test method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60695-11-20-2015-ac-2016
+docidentifier:
+- content: EVS-EN 60695-11-20:2015/AC:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum for EN 60695-11-20:2015
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60695-11-20:2015/COR1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-20:2015/AC:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60695'
+    partnumber: 11-20

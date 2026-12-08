@@ -1,0 +1,117 @@
+---
+id: EVSENIEC6271452022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering data exchange format for use in industrial automation systems
+    engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation Markup Language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering - Automation Markup Language - Part 5: Communication'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62714-5-2022
+docidentifier:
+- content: EVS-EN IEC 62714-5:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Engineering processes of technical systems and their embedded automation
+    systems have to be executed with increasing efficiency and quality. Especially
+    since the project duration tends to increase as the complexity of the engineered
+    system increases. To solve this problem, the engineering process is more often
+    being executed by exploiting software based engineering tools exchanging engineering
+    information and artefacts along the engineering process related tool chain.Communication
+    systems establish an important part of modern technical systems and, especially,
+    of automation systems embedded within them. Following the increasing decentralisation
+    of automation systems and the application of fieldbus and Ethernet technology
+    connecting automation devices and further interacting entities have to fulfil
+    special requirements on communication quality, safety and security. Thus, within
+    the engineering process of modern technical systems, engineering information and
+    artefacts relating to communication systems also have to be exchanged along the
+    engineering process tool chain.In each phase of the engineering process of technical
+    systems, communication system related information can be created which can be
+    consumed in later engineering phases. A typical application case is the creation
+    of configuration information for communication components of automation devices
+    including communication addresses and communication package structuring within
+    controller programming devices during the control programming phase and its use
+    in a device configuration tool. Another typical application case is the transmission
+    of communication device configurations to virtual commissioning tools, to documentation
+    tools, or to diagnosis tools.At present, the consistent and lossless transfer
+    of communication system engineering information along the complete engineering
+    chain of technical systems is unsolved. While user organisations and companies
+    have provided data exchange formats for parts of the relevant information like
+    FDCML, EDDL, and GSD the above named application cases cannot be covered by a
+    data exchange format. Notably the networking related information describing communication
+    relations and their properties and qualities cannot be modelled by a data exchange
+    format.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62714-5:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62714-5:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62714'
+    partnumber: '5'

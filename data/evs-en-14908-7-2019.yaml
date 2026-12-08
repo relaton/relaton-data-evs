@@ -1,0 +1,96 @@
+---
+id: EVSEN1490872019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open communication in building automation, controls and building management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Communication via internet protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open communication in building automation, controls and building management
+    - Control Network Protocol - Part 7: Communication via internet protocols'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14908-7-2019
+docidentifier:
+- content: EVS-EN 14908-7:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a communication protocol for networked control
+    systems. The protocol provides peer-to-peer communication for networked control
+    using web-services. The document describes services in layer 2 and layer 3.The
+    layer 2 (data link layer) specification also describes the MAC sub-layer interface
+    to the physical layer. The physical layer provides a choice of transmission media.
+    The layer 3 (network layer), as described in EN 14908-1, is integrated in UDP/IP
+    communication using IPv4 and IPv6 protocols.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ANSI/CEA-709.1-B
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-7:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14908'
+    partnumber: '7'

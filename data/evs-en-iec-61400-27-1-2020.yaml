@@ -1,0 +1,96 @@
+---
+id: EVSENIEC614002712020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 27-1: Electrical simulation models'
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 27-1: Electrical simulation models
+    - Generic models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-27-1-2020
+docidentifier:
+- content: EVS-EN IEC 61400-27-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-27-1:2020 defines standard electrical simulation models for wind
+    turbines and wind power plants. The specified models are time domain positive
+    sequence simulation models, intended to be used in power system and grid stability
+    analyses. The models are applicable for dynamic simulations of short term stability
+    in power systems. This document defines the generic terms and parameters for the
+    electrical simulation models. This document specifies electrical simulation models
+    for the generic wind power plant topologies / configurations currently on the
+    market. The wind power plant models include wind turbines, wind power plant control
+    and auxiliary equipment. The wind power plant models are described in a modular
+    way which can be applied for future wind power plant concepts and with different
+    wind turbine concepts
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-27-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-27-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '21.180'
+    text: Housings, enclosures, other machine parts
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '27'

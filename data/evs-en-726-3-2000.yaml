@@ -1,0 +1,83 @@
+---
+id: EVSEN72632000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunications integrated circuit(s) cards and terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Application independent card requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - Telecommunications integrated circuit(s)
+    cards and terminals - Part 3: Application independent card requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-726-3-2000
+docidentifier:
+- content: EVS-EN 726-3:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of EN 726 specifies the application-independent characteristics
+    of multi-application IC-cards and plug-in modules for telecommunication applications
+    in order to ensure interoperability for telecommunication cards with the various
+    systems and terminals. Mono-application cards are considered tobe a subset of
+    multi-application cards. All common characteristics, necessary for the interactions
+    between the card and the external world are defined.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 726-3:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '726'
+    partnumber: '3'

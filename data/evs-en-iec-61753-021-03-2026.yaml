@@ -1,0 +1,112 @@
+---
+id: EVSENIEC61753021032026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance standard
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 021-03: Single-mode fibre optic connectors terminated as pigtails
+    and patchcords for category OP -- Outdoor protected environment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Performance
+    standard - Part 021-03: Single-mode fibre optic connectors terminated as pigtails
+    and patchcords for category OP -- Outdoor protected environment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61753-021-03-2026
+docidentifier:
+- content: EVS-EN IEC 61753-021-03:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61753-021-03:2026 defines minimum initial test and measurement requirements
+    and severities which single-mode fibre optic connectors terminated as a pigtail
+    or a patchcord satisfy in order to be categorized as meeting the IEC standard
+    category OP (outdoor protected environment), as defined in IEC 61753-1. If tests
+    are performed on the connectors terminated as pigtails or patchcords for category
+    OPHD, OP+ or OP+HD and the product passes these tests, the product will be automatically
+    qualified or categorized as meeting the IEC standard for category OP. If tests
+    are performed on the connectors terminated as pigtails or patchcords for category
+    OP, and the product passes these tests, the product will be automatically qualified
+    or categorized as meeting the IEC standard for category C or CHD.This first edition
+    cancels and replaces the first edition of IEC 61753-021-3 published in 2012.This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:a) update of
+    environmental categories (from U to OP), tests and their severities in accordance
+    with IEC 61753‑1;b) changes in the terms and definitions of the different types
+    of test samples (pigtail test samples and patchcord test samples) used in the
+    various tests to avoid confusion;c) update of fibre naming conventions in accordance
+    with IEC 60793‑2‑50 and addition of provisions for B‑657 fibres;d) addition of
+    all the attenuation and return loss grades defined in IEC 61753‑1;e) deletion
+    of the static side load test;f) addition of provisions for rectangular ferrule
+    connectors;g) addition of the fibre optic connector proof test with static load
+    – side pull;h) update of the flexing of the strain relief test to use change of
+    attenuation instead of transient loss;i) addition of Annex B for visual examination
+    of the outer cable sheath movement of reinforced cables as an additional requirement
+    for change of temperature, cable retention and flexing of the strain relief tests.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61753-021-03:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61753-021-03:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61753'
+    partnumber: '021'

@@ -1,0 +1,85 @@
+---
+id: EVSEN612422001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable reels for household and similar purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical accessories - Cable reels for household and similar purposes
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61242-2001
+docidentifier:
+- content: EVS-EN 61242:2001
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to cable reels for a.c. only, provided
+    with a non-detachable flexible cable with a rated voltage above 50 V and not exeeding
+    250 V for single-phase cable reels and above 50 V and not exceeding 440 V for
+    all other cable reels, and a rated current not exceeding 16 A.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1242:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61242:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.060.20
+    text: Cables
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61242'

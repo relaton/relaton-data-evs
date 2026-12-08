@@ -1,0 +1,94 @@
+---
+id: EVSEN47090052026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 005: Verification method for the Geocaging function'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Unmanned Aircraft Systems - Part 005: Verification
+    method for the Geocaging function'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4709-005-2026
+docidentifier:
+- content: EVS-EN 4709-005:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements, test methods and pass criteria for
+    the:—  implemented static geocage function used to prevent the UA from breaching
+    the horizontal and vertical limits of the planned operational volume;—  information
+    to be provided in the manufacturer’s instructions describing this function, its
+    limits and the required size of the contingency volume after accounting the errors,
+    reaction time and corrections.This document does not cover the dynamic geocage
+    function. In addition, this document only covers the termination of the flight
+    of the UA by the geo-caging function when breaching the OV. It does not address
+    the compliance to the technical requirements imposed by Regulation (EU) 2019/945
+    on the Flight Termination System which are fully addressed by standard EN 4709-006,
+    including the automatic triggering of the termination performed independently
+    from the geo-caging function.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-005:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4709'
+    partnumber: '005'

@@ -1,0 +1,87 @@
+---
+id: EVSEN154522015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface transport applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Transport and travel payment related data elements and code lists'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - Surface transport applications - Part 2:
+    Transport and travel payment related data elements and code lists'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1545-2-2015
+docidentifier:
+- content: EVS-EN 1545-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies data formats, data elements and data elements
+    with associated code lists for use within Surface Transport Applications on ICs.
+    This European Standard defines those data elements and code lists related to transport
+    and travel payment and the specific data elements needed for low memory capacity
+    ICs.The mechanism for how to establish the application context, including the
+    decision of which encoding rules to use, is outside the scope of this European
+    Standard.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1545-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1545'
+    partnumber: '2'

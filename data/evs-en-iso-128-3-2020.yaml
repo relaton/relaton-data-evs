@@ -1,0 +1,89 @@
+---
+id: EVSENISO12832020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles of representation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Views, sections and cuts (ISO 128-3:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Technical product documentation - General principles of representation
+    - Part 3: Views, sections and cuts (ISO 128-3:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-128-3-2020
+docidentifier:
+- content: EVS-EN ISO 128-3:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the general principles for presenting views, sections
+    and cuts applicable to various kinds of technical drawings (e.g. mechanical, electrical,
+    architectural, civil engineering), following the orthographic projection methods
+    specified in ISO 5456-2. Views and sections for shipbuilding technical drawings
+    are discussed in ISO 128-15. Views and sections for 3D models are discussed in
+    ISO 16792.Attention has also been given in this document to the requirements of
+    reproduction, including microcopying in accordance with ISO 6428.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 128-3:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 128-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '128'
+    partnumber: '3'

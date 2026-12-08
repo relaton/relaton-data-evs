@@ -1,0 +1,71 @@
+---
+id: EVSEN612302001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portable equipment for earthing or earthing and short-circuiting
+  type: title-main
+- language: en
+  script: Latn
+  content: Live working - Portable equipment for earthing or earthing and short-circuiting
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61230-2001
+docidentifier:
+- content: EVS-EN 61230:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to portable equipment, with or without matching fixed connection
+    points, for temporary earthing or earthing and short-circuiting of electrically
+    isolated a.c. transmission and distribution systems, including railway systems,
+    for the protection of workers. Provides recommendations for manufacture, selection,
+    use and maintenance of this equipment.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1230:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61230:1995+A11:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.340.20
+    text: Head protective equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61230'

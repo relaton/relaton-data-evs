@@ -1,0 +1,95 @@
+---
+id: EVSENIEC8000062022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Electromagnetism'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Quantities and units - Part 6: Electromagnetism'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-80000-6-2022
+docidentifier:
+- content: EVS-EN IEC 80000-6:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 80000-6:2022 gives names, symbols, and definitions for quantities
+    and units of electromagnetism. Where appropriate, conversion factors are also
+    given. International Standard IEC 80000-6 has been prepared by IEC technical committee
+    25: Quantities and units, and their letter symbols in close cooperation with ISO/TC
+    12, Quantities and units.This standard is based on classical electromagnetism,
+    i.e. mainly Maxwell’s equations. No reference is made to quantum field theories.IEC
+    80000-6:2022 cancels and replaces the first edition published in 2008. This edition
+    constitutes a technical revision.This edition includes the following significant
+    technical changes with respect to the previous edition:1) With the new definitions
+    in SI, some previously exact values for quantities now must be determined experimentally
+    while other quantities are given as exact values;2) Item 6-2.2, elementary charge
+    added;3) Item 6-11.4, induced voltage, added;4) Index of entries added;5) Editorial
+    alignment to other parts of the IEC and ISO 80000 series.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 80000-6:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 80000-6:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '80000'
+    partnumber: '6'

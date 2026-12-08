@@ -1,0 +1,107 @@
+---
+id: EVSEN300392313V1212020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 13: Transport layer independent Additional Network Feature Group Call (ANF-ISIGC)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 13: Transport layer independent Additional Network Feature Group Call (ANF-ISIGC)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-3-13-v1-2-1-2020
+docidentifier:
+- content: EVS-EN 300 392-3-13 V1.2.1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document defines the group call communication of interworking
+    at the Inter-System Interface (ISI) for Terrestrial Trunked Radio system (TETRA)
+    supporting Voice plus Data (V+D).The TETRA V+D interworking - basic operation
+    part defines the interworking between TETRA networks over the corresponding interface:
+    the Inter-System Interface (ISI). It comprises the following sub-parts:• Transport
+    Layer Independent Specification ISI general design;• General Design, PSS1 over
+    E.1;• General Design, SIP/IP;• Transport Layer Independent Additional Network
+    Feature - ISI Individual Call (ANF-ISIIC);• Transport Layer Independent Additional
+    Network Feature Group Call (ANF-ISIGC) (the present document);• Transport Layer
+    Independent Additional Network Feature Short Data service (ANF-ISISD);• Transport
+    Layer Independent Additional Network Feature Mobility Management (ANF-ISIMM);•
+    Generic Speech Format Implementation.The present document is the ANF-ISIGC sub-part
+    3-13.In analogy with Recommendation ITU-T I.130, the stage one, stage two and
+    stage three of the three level structure is used to describe the TETRA Inter-System
+    Interface services as provided by European Private or Public Trunked Radio System
+    operators:• Stage 1, is an overall service description, from the service subscriber''s
+    and user''s standpoint;• Stage 2, identifies the functional capabilities and information
+    flows needed to support the services described instage 1; andNOTE: The information
+    flows in stage 2 have been drawn as Message Sequence Charts (MSC).• Stage 3, defines
+    the signalling system protocols and functions needed to implement the services
+    described in stage 1.The present document details the Interworking Basic Operation
+    of the Terrestrial Trunked Radio system (TETRA). Specifically the present document
+    details the stage 1 aspects (overall service description) of the ANF-ISIGC as
+    seen from the TETRA Switching and Maintenance Infrastructure point of view at
+    the Inter-System Interface (ISI). It details the stage 2 aspects (functional partitioning)
+    of ANF-ISIGC which includes the identification of the functional entities and
+    the flows between them, and finally it details the stage 3 signalling protocols
+    for the ANF-ISIGC services, i.e. the protocols at the relevant reference points
+    between the functional entities defined in stage 2.The ANF-ISIGC service specifies:•
+    TETRA Group Call Clear Speech over the ISI, acknowledged and unacknowledged;•
+    TETRA Group Call End-to-End Encrypted Speech over the ISI;• TETRA Group Call Circuit
+    Mode one slot data over the ISI;• TETRA Group Call Circuit Mode one slot End-to-End
+    Encrypted data over the ISI;• TETRA Group Call Circuit Mode N × 2,4 kbit/s, N
+    × 4,8 kbit/s or N × 7,2 kbit/s data, with N = 2, 3 or 4;• TETRA Group Call Circuit
+    Mode N × 2,4 kbit/s N × 4,8 kbit/s or N × 7,2 kbit/s End-to-End Encrypted data,
+    with N = 2, 3 or 4.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 392-3-13 V1.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: 3-13

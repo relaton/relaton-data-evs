@@ -1,0 +1,108 @@
+---
+id: EVSENISO107032021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gamma-ray emitting radionuclides
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using high resolution gamma-ray spectrometry (ISO 10703:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Gamma-ray emitting radionuclides - Test method using high
+    resolution gamma-ray spectrometry (ISO 10703:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10703-2021
+docidentifier:
+- content: EVS-EN ISO 10703:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies a method for the physical pre-treatment and conditioning
+    of water samples and the determination of the activity concentration of various
+    radionuclides emitting gamma-rays with energies between 40 keV and 2 MeV, by gamma‑ray
+    spectrometry according to the generic test method described in ISO 20042.The method
+    is applicable to test samples of drinking water, rainwater, surface and ground
+    water as well as cooling water, industrial water, domestic and industrial wastewater
+    after proper sampling, sample handling, and test sample preparation (filtration
+    when necessary and taking into account the amount of dissolved material in the
+    water). This method is only applicable to homogeneous samples or samples which
+    are homogeneous via timely filtration.The lowest limit that can be measured without
+    concentration of the sample or by using only passive shield of the detection system
+    is about 5·10-2 Bq/l for e.g. 137Cs.1 The upper limit of the activity corresponds
+    to a dead time of 10 %. Higher dead times may be used but evidence of the accuracy
+    of the dead-time correction is required.Depending on different factors, such as
+    the energy of the gamma-rays, the emission probability per nuclear disintegration,
+    the size and geometry of the sample and the detector, the shielding, the counting
+    time and other experimental parameters, the sample may require to be concentrated
+    by evaporation if activities below 5·10-2 Bq/l need to be measured. However, volatile
+    radionuclides (e.g. radon and radioiodine) can be lost during the source preparation.This
+    method is suitable for application in emergency situations. 1The sample geometry:
+    3l Marinelli beaker; detector: GE HP N relative efficiency 55 % ; counting time:
+    18h.'
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10703:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10703:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10703'

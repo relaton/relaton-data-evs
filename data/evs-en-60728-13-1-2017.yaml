@@ -1,0 +1,95 @@
+---
+id: EVSEN607281312017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 13-1: Bandwidth expansion for broadcast signal over FTTH system'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 13-1: Bandwidth expansion for broadcast signal over FTTH system'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-13-1-2017
+docidentifier:
+- content: EVS-EN 60728-13-1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60728-13-1:2017(E) is the precise description of an FTTH (fibre to
+    the home) system for expanding broadband broadcast signal transmission from CATV
+    services only, towards CATV plus broadcast satellite (BS) plus communication satellite
+    (CS) services, additionally to other various signals such as data services.This
+    second edition cancels and replaces the first edition published in 2012. This
+    edition constitutes a technical revision.This edition includes the following significant
+    technical changes with respect to the previous edition.- Transmission frequency
+    was expanded in order to achieve satellite signal for 4 K video service. The transmission
+    frequency over FTTH would be 3 300 MHz.- High signal modulation case like 16 APSK
+    and 32 APSK was added in order to correspond to transmission for 4 K video service.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-13-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-13-1:2017/COR1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-13-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: 33.180.01
+    text: Fibre optic systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: 13-1

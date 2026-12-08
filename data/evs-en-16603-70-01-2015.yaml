@@ -1,0 +1,90 @@
+---
+id: EVSEN1660370012015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: On-board control procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - On-board control procedures
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-70-01-2015
+docidentifier:
+- content: EVS-EN 16603-70-01:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines the concept for an OBCP system, identifying the on-board
+    functionality for OBCP execution and the ground functionality for OBCP preparation
+    and subsequent control.This Standard also defines the development lifecycle for
+    OBCPs and identifies the relationships of this lifecycle with the overall space
+    system, and in particular with the other elements of the on-board software. This
+    Standard assumes that missions implementing OBCPs are also compliant with ECSS-E-70-41,
+    since a number of services contained therein are invoked in support of the operation
+    of OBCPs and their interaction with the ground.This Standard may be tailored for
+    the specific characteristic and constraints of a space project in conformance
+    with ECSS-S-ST-00.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-70-01C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-70-01:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 70-01

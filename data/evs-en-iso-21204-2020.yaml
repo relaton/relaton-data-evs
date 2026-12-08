@@ -1,0 +1,102 @@
+---
+id: EVSENISO212042020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transition specification (ISO 21204:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Transition specification (ISO
+    21204:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-21204-2020
+docidentifier:
+- content: EVS-EN ISO 21204:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a number of specification operators for the specification
+    of extended edge transition features between features. An edge transition feature
+    is an integral feature connecting two adjacent integral features. The extended
+    edge transition feature includes portions of the adjacent features. All these
+    specifications apply to any line in a defined direction in the extended edge transition
+    feature. This document also defines the specification modifiers and the drawing
+    indications for such transition specifications.The proportions and dimensions
+    of the graphical symbols to be used are also specified.The specifications defined
+    in this document are suitable for relatively simple edge transition functions,
+    for example ensuring assembly without interference. For more complex functions,
+    geometrical tolerancing offers more precise tools.This document is by intention
+    limited to only edge transition features between two planes and between a cylinder
+    and a plane nominally perpendicular to it.Annex A gives the first approach for
+    an algorithm to identify toleranced features and adjacent reference sections.
+    This algorithm is subject to change as more experience is gathered.This document
+    provides a set of tools to express several transition specifications. It does
+    not present any information on the relationship between a function or a use and
+    a transition specification.NOTE 1 Corners (the transition between three or more
+    features) are not edge transition features and are consequently not covered by
+    this document.NOTE 2 An edge transition feature exists between two single features.
+    A defined edge transition feature has a defined nominal shape and is not sharp
+    (r = 0).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21204:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21204:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.01
+    text: Linear and angular measurements in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '21204'

@@ -1,0 +1,88 @@
+---
+id: EVSEN619704522017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 452: CIM static transmission network model profiles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    452: CIM static transmission network model profiles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-452-2017
+docidentifier:
+- content: EVS-EN 61970-452:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61970-452:2017 defines the subset of classes, class attributes, and
+    roles from the CIM necessary to execute state estimation and power flow applications.
+    This standard is intended for two distinct audiences, data producers and data
+    recipients, and may be read from two perspectives. From the standpoint of model
+    export software used by a data producer, the document describes a minimum subset
+    of CIM classes, attributes, and associations which must be present in an XML formatted
+    data file for model exchange. This new edition includes the following significant
+    technical changes with respect to the previous edition: the Equipment profile
+    has been split into three separate profiles, CoreEquipment, Operation and ShortCircuit;
+    the HVDC model has been replaced with the new model defined in Edition 6 of 61970‑301.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-452:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-452:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '452'

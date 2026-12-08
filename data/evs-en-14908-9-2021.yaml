@@ -1,0 +1,93 @@
+---
+id: EVSEN1490892021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Wireless Communication in ISM bands'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 9: Wireless Communication in ISM
+    bands'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14908-9-2021
+docidentifier:
+- content: EVS-EN 14908-9:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies an adaptation layer for the control network protocol
+    (CNP), as described in EN 14908-1 to utilize wireless communication network. This
+    document defines the services of the wireless communication provided to CNP layer
+    for delivering data and commands towards and from sensors, actuators, etc. which
+    are wirelessly connected as part of the EN 14908-1 network.In addition, this document
+    defines the requirements for the radio communication applicable for CNP layer
+    operation.For the radio communication different frequency bands can be utilized.
+    Annex A defines requirement for operation in different frequency bands.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-9:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14908'
+    partnumber: '9'

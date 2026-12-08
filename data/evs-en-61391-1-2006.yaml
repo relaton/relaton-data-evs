@@ -1,0 +1,90 @@
+---
+id: EVSEN6139112006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultrasonics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Pulse-echo scanners -- Part 1: Techniques for calibrating spatial measurement
+    systems and measurement of system point-spread function response'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Ultrasonics - Pulse-echo scanners -- Part 1: Techniques for calibrating
+    spatial measurement systems and measurement of system point-spread function response'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61391-1-2006
+docidentifier:
+- content: EVS-EN 61391-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard describes methods of calibrating the spatial
+    measurement facilities and point-spread function of ultrasonic imaging equipment
+    in the ultrasonic frequency range 0,5 MHz to 15 MHz. This standard is relevant
+    for ultrasonic scanners based on the pulse-echo principle of the types listed
+    below: − mechanical sector scanners; − electronic phased-array sector scanners;
+    − electronic linear-array scanners; − electronic curved-array sector scanners;  −
+    water-bath scanners based on any of the above four scanning mechanisms; − 3D-volume
+    reconstruction systems.'
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61391-1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61391-1:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61391'
+    partnumber: '1'

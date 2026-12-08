@@ -1,0 +1,97 @@
+---
+id: EVSENISO172632012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: System parameters (ISO 17263:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic vehicle and equipment identification
+    - System parameters (ISO 17263:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-17263-2012
+docidentifier:
+- content: EVS-EN ISO 17263:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes an AEI system based on radio frequency
+    technologies. This system is intended for general application in RTTT/TICS. It
+    allows the transfer of the identification codes and further information about
+    equipment and vehicles used in intermodal transport into such RTTT/TICS and information
+    systems related to intermodal transport processes. Within the intermodal context
+    of the RTTT/TICS Sector, AEI systems have the specific objective of achieving
+    an unambiguous identification of an ITU or related equipment or vehicle or item
+    used in intermodal transport, and to make that identification automatically. Vehicles
+    will be considered and handled under Intermodal aspects as “Intermodal Equipment”.
+    Therefore, a differentiation between AEI and AVI systems for the purpose of this
+    standard is not required.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17263:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17263:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17263'

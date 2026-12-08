@@ -1,0 +1,106 @@
+---
+id: EVSENISOIEC270402016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Storage security (ISO/IEC 27040:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Storage security (ISO/IEC
+    27040:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27040-2016
+docidentifier:
+- content: EVS-EN ISO/IEC 27040:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 27040:2015 provides detailed technical guidance on how organizations
+    can define an appropriate level of risk mitigation by employing a well-proven
+    and consistent approach to the planning, design, documentation, and implementation
+    of data storage security. Storage security applies to the protection (security)
+    of information where it is stored and to the security of the information being
+    transferred across the communication links associated with storage. Storage security
+    includes the security of devices and media, the security of management activities
+    related to the devices and media, the security of applications and services, and
+    security relevant to end-users during the lifetime of devices and media and after
+    end of use.Storage security is relevant to anyone involved in owning, operating,
+    or using data storage devices, media, and networks. This includes senior managers,
+    acquirers of storage product and service, and other non-technical managers or
+    users, in addition to managers and administrators who have specific responsibilities
+    for information security or storage security, storage operation, or who are responsible
+    for an organization's overall security program and security policy development.
+    It is also relevant to anyone involved in the planning, design, and implementation
+    of the architectural aspects of storage network security.ISO/IEC 27040:2015 provides
+    an overview of storage security concepts and related definitions. It includes
+    guidance on the threat, design, and control aspects associated with typical storage
+    scenarios and storage technology areas. In addition, it provides references to
+    other International Standards and technical reports that address existing practices
+    and techniques that can be applied to storage security.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27040:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27040:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27040'

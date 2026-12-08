@@ -1,0 +1,98 @@
+---
+id: EVSENISOIEEE11073101032025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10103: Nomenclature, implantable device, cardiac (ISO/IEEE 11073-10103:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Device interoperability - Part 10103: Nomenclature,
+    implantable device, cardiac (ISO/IEEE 11073-10103:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-ieee-11073-10103-2025
+docidentifier:
+- content: EVS-EN ISO/IEEE 11073-10103:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The base nomenclature provided in IEEE 11073 to support terminology for
+    implantable cardiac devices is extended in this standard. Devices within the scope
+    of this nomenclature are implantable devices such as pacemakers, defibrillators,
+    devices for cardiac resynchronization therapy, and implantable cardiac monitors.
+    The discrete terms necessary to convey a clinically relevant summary of the information
+    obtained during a device interrogation are defined in this nomenclature. To improve
+    workflow efficiencies, cardiology and electrophysiology practices require the
+    management of summary interrogation information from all vendor devices and systems
+    in a central system such as an Electronic Health Records (EHR) system or a device
+    clinic management system. To address this requirement, the Implantable Device,
+    Cardiac (IDC) Nomenclature defines a standard-based terminology for device data.
+    The nomenclature facilitates the transfer of data from the vendor proprietary
+    systems to the clinic EHR or device clinic management system.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEEE 11073-10103:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10103:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '10103'

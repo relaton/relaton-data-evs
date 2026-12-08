@@ -1,0 +1,78 @@
+---
+id: EVSEN2832000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Swap bodies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Swap bodies - Testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-283-2000
+docidentifier:
+- content: EVS-EN 283:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard lays down the basic testing requirements for swap
+    bodies of class A, B and C, which are suitable for conveyance by road and rail
+    vehicles, including interchange between these modes of transport. This standard
+    does not apply to specific cargo swap bodies (e.g. tank type swap bodies).
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 283:1991
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 55.180.99
+    text: Other standards related to freight distribution of goods
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '283'

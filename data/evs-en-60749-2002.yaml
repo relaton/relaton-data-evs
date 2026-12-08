@@ -1,0 +1,72 @@
+---
+id: EVSEN607492002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Semiconductor devices - Mechanical and climatic test methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-2002
+docidentifier:
+- content: EVS-EN 60749:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard lists test methods applicable to semiconductor
+    devices (discrete devices and integrated circuits) from which a selection may
+    be made. However, additional test methods may be required for non-cavity devices.
+    This standard has taken into account, wherever possible, IEC 68. The object of
+    this standard is to establish uniform preferred test methods with preferred values
+    for stress levels for judging the environmental properties of semiconductor devices.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749:1996+A1:2000+A2:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749:1999+A1:2000+A2:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'

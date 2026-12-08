@@ -1,0 +1,88 @@
+---
+id: EVSEN619842009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements and tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Connectors - Safety requirements and tests
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61984-2009
+docidentifier:
+- content: EVS-EN 61984:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to connectors with rated voltages above
+    50 V and up to 1000 V a.c. and d.c. and rated currents up to 125 A per contact,
+    for which either no detail specification (DS) exists or the DS calls up this standard
+    for safety aspects.  For connectors with rated voltage up to 50 V, this standard
+    may be used as a guide. In this case, reference is made to IEC 60664-1 for clearance
+    and creepage distances. This standard may also be used as a guide for connectors
+    with rated current higher than 125 A per pole.  This standard does not apply to
+    connectors in or on equipment where application specific safety requirements for
+    connectors exist.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61984:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61984:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61984'

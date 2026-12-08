@@ -1,0 +1,100 @@
+---
+id: EVSENIEC6205712023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical energy meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test equipment, techniques and procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Stationary meter test units (MTUs)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical energy meters - Test equipment, techniques and procedures -
+    Part 1: Stationary meter test units (MTUs)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62057-1-2023
+docidentifier:
+- content: EVS-EN IEC 62057-1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62057-1:2023 applies to stationary meter test units (MTUs) permanently
+    installed in laboratories, used for testing and calibration of electricity meters,
+    in particular for their type test, acceptance test and verification test. It covers
+    the requirements for automatic MTUs for indoor laboratory application and applies
+    to newly manufactured MTUs to test electricity meters on 50 Hz or 60 Hz networks
+    with an AC voltage up to 600 V (phase to neutral).If meters are intended for system
+    voltages not specified in this document, special requirements are agreed between
+    the manufacturer and the purchaser.This document also defines the kind of tests
+    to perform as type tests / routine tests / acceptance tests and commissioning
+    tests for MTUs.It does not apply to:• portable reference meters and portable sources;•
+    electricity meters;• data interfaces to the meter and test procedures of data
+    interface;• transformer operated MTUs;• personal computers supplied together with
+    the MTU.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62057-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62057-1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62057'
+    partnumber: '1'

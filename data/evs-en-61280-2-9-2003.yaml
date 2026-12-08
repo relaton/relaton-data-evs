@@ -1,0 +1,91 @@
+---
+id: EVSEN61280292003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic communication subsystem test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-9: Digital systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical signal-to-noise ratio measurement for dense wavelength-division
+    multiplexed systems
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures - Part 2-9: Digital
+    systems - Optical signal-to-noise ratio measurement for dense wavelength-division
+    multiplexed systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61280-2-9-2003
+docidentifier:
+- content: EVS-EN 61280-2-9:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Provides a parameter definition and test method for obtaining optical
+    signal-to-noise ratio (OSNR) using apparatus that measure the optical spectrum
+    at a multichannel interface. The measured noise does not include source relative
+    intensity noise (RIN) or receiver noise. Three implementations for an OSA are
+    discussed: a diffraction-grating-based OSA, a Michelson interferometer-based OSA,
+    and a Fabry-Perot-based OSA. Characteristics of the OSA that affect OSNR measurement
+    accuracy are provided'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61280-2-9:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61280-2-9:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61280'
+    partnumber: 2-9

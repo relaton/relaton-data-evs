@@ -1,0 +1,90 @@
+---
+id: EVSEN1701622026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Public Procurement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ordering
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Transactions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic Public Procurement - Ordering - Part 2: Transactions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17016-2-2026
+docidentifier:
+- content: EVS-EN 17016-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes the transaction information requirements of the
+    transactions used in the collaborations described in EN 17016-1:2024. For each
+    transaction are specified the transaction business requirements, the transaction
+    information data model containing definitions of terms, usage descriptions and
+    cardinality of the information elements and the transaction business rules.This
+    document describes the following transactions:1)  Order;2)  Order Change;3)  Order
+    Cancellation;4)  Order Response Simple5)  Order Confirmation;6)  Order Rejection;7)  Order
+    Response;8)  Order Change Confirmation;9)  Order Change Rejection;10)  Order Cancellation
+    Confirmation;11)  Order Cancellation Rejection;12)  Order Agreement.How to claim
+    compliance to a transaction is specified in Clause 6.How to claim conformance
+    to a transaction is also specified in Clause 6.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17016-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17016'
+    partnumber: '2'

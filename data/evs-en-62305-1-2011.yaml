@@ -1,0 +1,90 @@
+---
+id: EVSEN6230512011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection against lightning
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Protection against lightning - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62305-1-2011
+docidentifier:
+- content: EVS-EN 62305-1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62305 provides general principles to be followed for
+    protection of structures against lightning, including their installations and
+    contents, as well as persons. The following cases are outside the scope of this
+    standard: - railway systems; - vehicles, ships, aircraft, offshore installations;
+    - underground high pressure pipelines; -pipe, power and telecommunication lines
+    placed outside the structure.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62305-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62305-1:2011/AC:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62305-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62305'
+    partnumber: '1'

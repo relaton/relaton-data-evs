@@ -1,0 +1,92 @@
+---
+id: EVSEN61169542016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 54: Sectional specification for coaxial connectors with 10 mm inner
+    diameter of outer conductor, nominal characteristic impedance 50 Ω, series 4,3-10'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 54: Sectional specification for coaxial
+    connectors with 10 mm inner diameter of outer conductor, nominal characteristic
+    impedance 50 Ω, series 4,3-10'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-54-2016
+docidentifier:
+- content: EVS-EN 61169-54:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61169-54:2016 is a sectional specification which provides information
+    and rules for the preparation of detail specifications (DS) for coaxial connectors
+    with 10 mm inner diameter of outer conductor, characteristic impedance 50 Ohms,
+    series 4,3-10 with screw type, hand screw type or quick-lock type coupling, for
+    an upper operating frequency limit of 6 GHz, for use in wireless telecommunication
+    and wireless network applications in conjunction with appropriate transmission
+    line types for these applications. It also describes mating face dimensions for
+    general purpose connectors, gauging information and tests selected from IEC 61169-1,
+    applicable to all detail specifications relating to 4,3-10 series connectors.
+    This specification indicates the recommended performance characteristics to be
+    considered when writing a detail specification and it covers test schedules and
+    inspection requirements for assessment levels M and H.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-54:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-54:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '54'

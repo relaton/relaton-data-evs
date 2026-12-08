@@ -1,0 +1,86 @@
+---
+id: EVSENISOIEC270022022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security controls (ISO/IEC 27002:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Information
+    security controls (ISO/IEC 27002:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27002-2022
+docidentifier:
+- content: EVS-EN ISO/IEC 27002:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/IEC 27002 focuses on information security controls and how to implement them. It is designed for organizations of all types and sizes who create, collect, process, store, transmit and dispose of electronic, physical or verbal information like conversations and presentations.\r\nThe value of information goes beyond written words, numbers and images. In an interconnected world, information requires protection against various risk sources. Information security is achieved by implementing a suitable set of controls, including policies, rules, processes, procedures, organizational structures and software and hardware functions.\r\nISO/IEC 27002 is meant to be used as part of an information security management system. It is intended to be used for implementing information security controls based on internationally recognized best practices or for developing organization-specific information security management guidelines.\r\nIt can be used by organizations to help them protect their information and follow best practices. The document is meant to be used as part of an information security management system, which is based on international standards. To meet its specific security and business objectives, the organization should define, implement, monitor, review and improve these controls where necessary.\r\nThe text of the international standard has been approved in Europe as EN ISO/IEC 27002:2022 without any changes and it supersedes EN ISO/IEC 27002:2017."
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27002:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27002:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-EN ISO/IEC 27002:2022/AC:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27002'

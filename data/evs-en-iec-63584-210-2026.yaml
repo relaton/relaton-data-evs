@@ -1,0 +1,82 @@
+---
+id: EVSENIEC635842102026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Charge Point Protocol 2.1
+  type: title-main
+- language: en
+  script: Latn
+  content: Open Charge Point Protocol 2.1
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63584-210-2026
+docidentifier:
+- content: EVS-EN IEC 63584-210:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63584-210:2025 is the OCPP version 2.1. Version 2.1 is an extension
+    of OCPP 2.0.1. OCPP 2.1 has its own JSON schemas, but the schemas are OCPP 2.0.1
+    schemas that have been extended with optional fields that are used by OCPP 2.1
+    functionality. With the minor exceptions mentioned below, all application logic
+    developed for OCPP 2.0.1 will continue to work in OCPP 2.1 without any changes.
+    The new features of OCPP 2.1, of course, require new application logic.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63584-210:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63584-210:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63584'
+    partnumber: '210'

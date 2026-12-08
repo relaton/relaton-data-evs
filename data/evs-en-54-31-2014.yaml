@@ -1,0 +1,91 @@
+---
+id: EVSEN54312014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire detection and fire alarm system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Multi-sensor fire detectors -- Point detectors using a combination
+    of smoke, carbon monoxide and optionally heat sensors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire detection and fire alarm system - Part 31: Multi-sensor fire detectors
+    -- Point detectors using a combination of smoke, carbon monoxide and optionally
+    heat sensors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-54-31-2014
+docidentifier:
+- content: EVS-EN 54-31:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies requirements, test methods and performance
+    criteria for point-type multi-sensor fire detectors for use in fire detection
+    and fire alarm systems installed in and around buildings (see EN 54 1:2011), incorporating
+    in one mechanical enclosure at least one optical or ionization smoke sensor and
+    at least one carbon monoxide (CO) sensor and optionally one or more heat sensors,
+    utilizing the combination of the detected phenomena. This European Standard covers
+    only modes of operation, where at least the signals of both smoke and carbon monoxide
+    sensors are continuously evaluated. This European Standard provides for the assessment
+    and verification of constancy of performance (AVCP) of point detectors using a
+    combination of smoke, carbon monoxide and optionally heat sensors to this EN.
+    Point detectors using a combination of smoke, carbon monoxide and optionally heat
+    sensors, which are having special characteristics suitable for the detection of
+    specific fire risks are not covered by this European Standard. The performance
+    requirements for any additional functions are beyond the scope of this standard
+    (e.g. additional features or enhanced functionality for which this European Standard
+    does not define a test or assessment method).
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 54-31:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '54'
+    partnumber: '31'

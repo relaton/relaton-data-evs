@@ -1,0 +1,93 @@
+---
+id: EVSEN622711022003A22013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 102: Alternating current disconnectors and earthing switches (IEC
+    62271-102:2001/A2:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 102: Alternating current
+    disconnectors and earthing switches (IEC 62271-102:2001/A2:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-102-2003-a2-2013
+docidentifier:
+- content: EVS-EN 62271-102:2003/A2:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This annex is applicable to resistor fitted disconnectors in metal-enclosed
+    gas insulated switchgear (GIS). The maximum VFTO (very fast transient overvoltage)
+    in GIS systems with a rated voltage of 800 kV and above may reach the insulation
+    level of lightning impulse withstand voltage in certain cases during switching
+    of disconnectors. The purpose of fitting a resistor is to mitigate the VFTO in
+    such cases. Three different types of resistor fitted disconnectors are given as
+    examples in Figure H.1. The resistor can be positioned in parallel or in series
+    to the switching gap. In the arc-commutation method the current is switched to
+    the parallel resistor during an opening operation by commutation of the arc from
+    the main contact to the resistor contact. NOTE Typically resistors of values 200
+    Ω to 1 000 Ω are used. The overvoltage damping factor depends on the ratio of
+    the resistance of the resistor and the system impedance.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-102:2001/A2:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-102:2002/A2:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '102'

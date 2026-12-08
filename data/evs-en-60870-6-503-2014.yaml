@@ -1,0 +1,96 @@
+---
+id: EVSEN6087065032014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-503: Telecontrol protocols compatible with ISO standards and ITU-T
+    recommendations'
+  type: title-main
+- language: en
+  script: Latn
+  content: TASE.2 Services and protocol
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Telecontrol equipment and systems - Part 6-503: Telecontrol protocols
+    compatible with ISO standards and ITU-T recommendations - TASE.2 Services and
+    protocol'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60870-6-503-2014
+docidentifier:
+- content: EVS-EN 60870-6-503:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60870-6-503:2014 specifies a method of exchanging time-critical control
+    centre data through wide-area and local-area networks using a full ISO compliant
+    protocol stack. It contains provisions for supporting both centralized and distributed
+    architectures. This standard includes the exchange of real-time data indications,
+    control operations, time-series data, scheduling and accounting information, remote
+    program control and event notification. This new edition includes the following
+    significant technical changes with respect to the previous edition:- certain objects
+    were made informative;- services associated with the informative objects were
+    made informative;- certain TASE.2 conformance blocks were made out-of-scope.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60870-6-503:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-6-503:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60870'
+    partnumber: 6-503

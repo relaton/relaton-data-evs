@@ -1,0 +1,106 @@
+---
+id: EVSENIEC61000632021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-3: Generic standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard for equipment in residential environments
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 6-3: Generic standards - Emission
+    standard for equipment in residential environments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-6-3-2021
+docidentifier:
+- content: EVS-EN IEC 61000-6-3:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This generic EMC emission standard is applicable only if no relevant dedicated
+    product orproduct family EMC emission standard has been published.This part of
+    IEC 61000 for emission requirements applies to electrical and electronic equipmentintended
+    for use at residential (see 3.1.14) locations. This part of IEC 61000 also applies
+    toelectrical and electronic equipment intended for use at other locations that
+    do not fall within thescope of IEC 61000-6-8 or IEC 61000-6-4.The intention is
+    that all equipment used in the residential, commercial and light-industrialenvironments
+    are covered by IEC 61000-6-3 or IEC 61000-6-8. If there is any doubt therequirements
+    in IEC 61000-6-3 apply.The conducted and radiated emission requirements in the
+    frequency range up to 400 GHz areconsidered essential and have been selected to
+    provide an adequate level of protection of radioreception in the defined electromagnetic
+    environment. Not all disturbance phenomena havebeen included for testing purposes
+    but only those considered relevant for the equipmentintended to operate within
+    the locations included within this document.The emission requirements in this
+    document are not intended to be applicable to the intentionaltransmissions and
+    their harmonics from a radio transmitter as defined by the ITU.NOTE 1 Safety considerations
+    are not covered by this document.NOTE 2 In special cases, situations will arise
+    where the levels specified in this document will not offer adequateprotection;
+    for example where a sensitive receiver is used in close proximity to an equipment.
+    In these instances,special mitigation measures can be employed.NOTE 3 Disturbances
+    generated in fault conditions of equipment are not covered by this document.NOTE
+    4 As the requirements in this document are more stringent or equivalent to those
+    requirements in IEC 61000-6-4 and IEC 61000-6-8, equipment fulfilling the requirements
+    of this document comply with the requirements ofIEC 61000-6-4 and IEC 61000-6-8.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-6-3:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-3:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '6'

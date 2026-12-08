@@ -1,0 +1,96 @@
+---
+id: EVSENIEC61169232025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23: Pin and socket connector for use with 3,5 mm rigid precision
+    coaxial lines with inner diameter of outer conductor of 3,5 mm (0,1378 in)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 23: Pin and socket connector for use
+    with 3,5 mm rigid precision coaxial lines with inner diameter of outer conductor
+    of 3,5 mm (0,1378 in)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61169-23-2025
+docidentifier:
+- content: EVS-EN IEC 61169-23:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61169-23:2025, which is a sectional specification (SS), provides information
+    and rules for the preparation of detail specifications (DS) for pin and socket
+    connector for use with 3,5 mm rigid precision coaxial lines with inner diameter
+    of outer conductor 3,5 mm (0,137 8 in).This document specifies mating face dimensions
+    for high performance connectors – grade 1, dimensional details of standard test
+    connectors – grade 0, gauging information and tests selected from IEC 61169-1,
+    applicable to all detail specifications relating to series 3,5 mm RF connectors.This
+    document indicates recommended performance characteristics to be considered when
+    writing a detail specification and it covers test schedules and inspection requirements
+    for assessment levels M and H.These connectors are constructed so as to affix
+    on the 50 Ω, 3,5 mm rigid precision coaxial line described in IEC 60457-5, and
+    to provide low reflection to 34 GHz. These connectors can be intermated with SMA
+    (IEC 61169-15) and 2,92 mm (IEC 61169-35) connectors.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-23:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61169-23:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '23'

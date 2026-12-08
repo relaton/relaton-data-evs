@@ -1,0 +1,95 @@
+---
+id: EVSEN3003921222V1712026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 12: Supplementary services stage 3;\r\nSub-part 22: Dynamic Group Number Assignment (DGNA)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 12: Supplementary services stage 3;\r\nSub-part 22: Dynamic Group Number Assignment (DGNA)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-12-22-v1-7-1-2026
+docidentifier:
+- content: EVS-EN 300 392-12-22 V1.7.1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines the stage 3 specifications of the Supplementary
+    Service Dynamic Group Number Assignment (SS-DGNA) for the Terrestrial Trunked
+    Radio (TETRA).The SS-DGNA enables a user to dynamically define group identities
+    and group related parameters to the TETRA system and to the subscribers in the
+    system. These definitions are used to enable group call invocations to dynamically
+    defined groups. The SS-DGNA specification defines the creation, modification,
+    deletion and interrogation of group definitions in the Switching and Management
+    Infrastructure (SwMI), in the Mobile Station (MS).The present document does not
+    include the specification for access priority used for random access in uplink
+    and call priority used by SwMI for resource allocation in a group call. Access
+    priority and call priority can be specified and applied for groups using Supplementary
+    Services Access Priority (SS-AP), Priority Call (SS-PC) and Pre-emptive Priority
+    Call (SS-PPC). Thus, the definition procedure of these priorities is outside the
+    scope of the present document.Man Machine Interface (MMI) and charging principles
+    are also outside the scope of the present document.Supplementary service stage
+    3 specification is preceded by the stage 1 and the stage 2 specifications of the
+    service. Stage 1 describes the functional capabilities from the user's point of
+    view. Stage 2 defines the functional behaviour in terms of functional entities
+    and information flows. Stage 3 gives the precise description of the supplementary
+    service from the implementation point of view. It defines the protocols for the
+    service and the encoding rules for the information flows. It defines the processes
+    for the functional entities and their behaviour. The described protocols and their
+    behaviour apply for the SwMI and for the MS and can be applied over the Inter-System
+    Interface (ISI) between TETRA systems.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 392-12-22 V1.7.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.070.10
+    text: Terrestrial Trunked Radio (TETRA)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: 12-22

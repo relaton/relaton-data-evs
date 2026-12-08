@@ -1,0 +1,101 @@
+---
+id: EVSEN55016422004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for radio disturbance and immunity measuring apparatus and
+    methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Uncertainties, statistics and limit modelling'
+  type: title-main
+- language: en
+  script: Latn
+  content: Uncertainty in EMC measurements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Specification for radio disturbance and immunity measuring apparatus and
+    methods - Part 4-2: Uncertainties, statistics and limit modelling - Uncertainty
+    in EMC measurements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55016-4-2-2004
+docidentifier:
+- content: EVS-EN 55016-4-2:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of CISPR 16 is designated a basic standard, which specifies the
+    manner in which measurement uncertainty is to be taken in to account in determining
+    compliance with CISPR limits. The material is also relevant to any EMC test when
+    interpretation of the results and conclusions reached will be impacted by the
+    uncertainty of the instrumentation used during the testing. Annex A contains the
+    background material used in providing the amount of measurement uncertainty found
+    in generating the CISPR values shown in Clause 4 and hence provides valuable background
+    material for those needing both initial and further information on measurement
+    uncertainty and how to take into account individual uncertainties in the measurement
+    chain. The annex however is not intended to be a tutorial of user manual or to
+    be copied when making uncertainty calculations.  CISPR 16-1, CISPR 16-2, CISPR
+    16-3 and CISPR 16-4 have been reorganised into 14 parts, to accommodate growth
+    and easier maintenance. This first edition of CISPR 16-4-2 cancels and replaces
+    the first edition   of CISPR 16-4 published in 2002. It contains the clauses of  CISPR  16-4  without
+    technical changes.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 16-4-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-4-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55016'
+    partnumber: 4-2

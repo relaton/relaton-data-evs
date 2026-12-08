@@ -1,0 +1,115 @@
+---
+id: EVSEN121862025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas infrastructure
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gas pressure control stations for transmission and distribution
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Gas infrastructure - Gas pressure control stations for transmission and
+    distribution - Functional requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12186-2025
+docidentifier:
+- content: EVS-EN 12186:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the functional requirements relevant for design,
+    materials, construction, testing, operation and maintenance of gas pressure control
+    stations to ensure their reliability in terms of safety of the station itself
+    and the downstream system and continuity of service.This document is applicable
+    for gas pressure control stations which are part of gas transmission or distribution
+    systems for hydrogen, and hydrogen rich, and methane rich gases. Additional requirements
+    in the case of gases heavier than air and/or toxic or corrosive gases are not
+    covered by this document.This document does not apply to gas pressure control
+    stations in operation prior to the publication of this document. However, Annex
+    D of this document can be used as guidance for the evaluation of stations in operation
+    prior to the publication of this document, regarding the change of the type of
+    gas, e.g. repurposing for the use with hydrogen.The stations covered by this document
+    have a maximum upstream operating pressure, which does not exceed 100 bar. For
+    higher maximum upstream operating pressures, this document can be used as a guideline.If
+    the inlet pipework of the station is a service line and the maximum upstream operating
+    pressure does not exceed 16 bar and the design flow rate is equal to 2000 kW based
+    on the gross calorific value or less, EN 12279 applies.This document contains
+    the basic system requirements for gas pressure control stations. Requirements
+    for individual components (valves, regulators, safety devices, pipes, etc.) or
+    installation of the components are contained in the appropriate European Standards.NOTE  For
+    combined control and measuring stations, the additional requirements of EN 1776
+    can apply.The requirements in this document do not apply to the design and construction
+    of auxiliary facilities such as sampling, calorimetering, odorization systems
+    and density measuring. These facilities are covered by the appropriate European
+    Standards, where existing, or applicable national standards.The requirements of
+    this document are based on good gas engineering practice under conditions normally
+    encountered in the gas industry. Requirements for unusual conditions cannot be
+    specifically provided for, nor are all engineering and construction details prescribed.The
+    objective of this document is to ensure the safe operation of such stations. This
+    does not, however, relieve all concerned of the responsibility for taking the
+    necessary care and applying effective quality and safety management during the
+    design, construction, operation and maintenance.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12186:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 27.060.20
+    text: Gas fuel burners
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12186'

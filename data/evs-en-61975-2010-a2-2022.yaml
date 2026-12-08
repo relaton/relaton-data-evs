@@ -1,0 +1,82 @@
+---
+id: EVSEN619752010A22022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage direct current (HVDC) installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: System tests
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage direct current (HVDC) installations - System tests
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61975-2010-a2-2022
+docidentifier:
+- content: EVS-EN 61975:2010/A2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EN 61975:2010
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61975:2010/AMD2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61975:2010/A2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61975'

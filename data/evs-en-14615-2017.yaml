@@ -1,0 +1,91 @@
+---
+id: EVSEN146152017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital postage marks
+  type: title-main
+- language: en
+  script: Latn
+  content: Applications, security and design
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal services - Digital postage marks - Applications, security and design
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14615-2017
+docidentifier:
+- content: EVS-EN 14615:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies a recommended procedure for the development
+    of specifications for applications of digital postage marks (DPMs) – i.e. applications
+    linked to the use of digital printing and image data capture technologies in the
+    postal industry, most particularly for the evidencing of postage accounting and/or
+    payment. It is not intended to prescribe or to recommend any particular architecture
+    or design for such applications, only to specify the process through which such
+    an architecture or design should be developed. The document covers only requirements
+    and considerations relating to applications that use digital postage marks, on
+    individual postal items, as a means of communicating data (messages). The clause
+    on design covers only the design of the digital postage marks themselves. It does
+    not cover other aspects of design, including the possible use of other messages,
+    transported by other means (e.g. statements of mailing), to provide for the communication
+    of additional data, even though these might be just as important.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14615:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14615'

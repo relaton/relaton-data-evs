@@ -1,0 +1,127 @@
+---
+id: EVSENIEC6338212026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Management of distributed energy storage systems based on electrically
+    chargeable vehicle batteries
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Use cases and architectures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Management of distributed energy storage systems based on electrically
+    chargeable vehicle batteries - Part 1: Use cases and architectures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63382-1-2026
+docidentifier:
+- content: EVS-EN IEC 63382-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63382-1:2025 series specifies the management of distributed energy
+    storage systems, composed of electrically chargeable vehicle batteries (ECV-DESS),
+    which are handled by an aggregator/flexibility operator (FO) to provide energy
+    flexibility services to grid operators.IEC 63382-1:2025 describes the technical
+    characteristics and architectures of ECV-DESS, including:– EV charging stations
+    configurations, comprising several AC-EVSEs and/or DC-EVSEs;– individual EVs connected
+    to grid via an EVSE and managed by an aggregator/FO.The focus of this document
+    is on the interface between the FO and the FCSBE and the data exchange at this
+    interface, necessary to perform energy flexibility services (FS).The data exchange
+    between FO and FCSBE typically includes:– flexibility service request and response;–
+    flexibility services parameters;– EV charging station configuration and technical
+    capabilities;– credentials check of parties involved in the flexibility service;–
+    FS execution related notifications;– event log, detailed service record, proof
+    of work.The exchange of credentials has the purpose to identify, authenticate
+    and authorize the actors involved in the flexibility service transaction, to check
+    the validity of a FS contract and to verify the technical capabilities of the
+    system EV + CS, and conformity to applicable technical standards to provide the
+    requested flexibility service.This document also describes the technical requirements
+    of ECV-DESS, the use cases, the information exchange between the EV charging station
+    operator (CSO) and the aggregator/FO, including both technical and business data.It
+    covers many aspects associated to the operation of ECV-DESS, including:– privacy
+    issues consequent to GDPR application (general data protection regulation);– cybersecurity
+    issues;– grid code requirements, as set in national guidelines, to include ancillary
+    services, mandatory functions and remunerated services;– grid functions associated
+    to V2G operation, including new services, as fast frequency response;– authentication/authorization/transactions
+    relative to charging sessions, including roaming, pricing and metering information;–
+    management of energy transfers and reporting, including information interchange,
+    related to power/energy exchange, contractual data, metering data;– demand response,
+    as smart charging (V1G).It makes a distinction between mandatory grid functions
+    and market driven services, taking into account the functions which are embedded
+    in the FW control of DER smart inverters.This document deals with use cases, requirements
+    and architectures of the ECV-DESSs with the associated EV charging stations.Some
+    classes of energy flexibility services (FS) have been identified and illustrated
+    in dedicated use cases:– following a dynamic setpoint from FO;– automatic execution
+    of a droop curve provided by FO, according to local measurements of frequency,
+    voltage and power;– demand response tasks, stimulated by price signals from FO;–
+    fast frequency response.Furthermore, some other more specific flexibility service
+    use cases include:– V2G for tertiary control with reserve market;– V2H with dynamic
+    pricing linked to the wholesale market price;– distribution grid congestion by
+    EV charging and discharging.FS are performed under flexibility service contracts
+    (FSC) which can be stipulated
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63382-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63382-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63382'
+    partnumber: '1'

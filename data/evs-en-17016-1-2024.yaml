@@ -1,0 +1,90 @@
+---
+id: EVSEN1701612024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Public Procurement
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ordering
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Choreographies'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic Public Procurement - Ordering - Part 1: Choreographies'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17016-1-2024
+docidentifier:
+- content: EVS-EN 17016-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This choreographies document specify ordering between Buyer and Seller
+    where the Buyer wants to reach an agreement with the Seller about an order. It
+    specifies a series of activities that govern communication between the parties
+    and refers to the specifications where information and rules that apply are specified.The
+    various possible behaviours of the Seller and Buyer subsequent to the first order
+    communication are conveyed by variants of this choreography that are specified
+    in 5.2.Previous activities (e.g. cataloguing) and subsequent activities (e.g.
+    invoicing) are outside the scope of this document. If performed electronically,
+    their implementation is covered by other choreographies.The identifier of this
+    choreographies document is EN 17016-1:2024.How to claim compliance to this choreography
+    is specified in 5.2.3.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17016-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17016'
+    partnumber: '1'

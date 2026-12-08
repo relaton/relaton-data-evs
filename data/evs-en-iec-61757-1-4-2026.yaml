@@ -1,0 +1,99 @@
+---
+id: EVSENIEC61757142026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic sensors
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-4: Strain measurement'
+  type: title-main
+- language: en
+  script: Latn
+  content: Distributed sensing based on Rayleigh scattering
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic sensors - Part 1-4: Strain measurement - Distributed sensing
+    based on Rayleigh scattering'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61757-1-4-2026
+docidentifier:
+- content: EVS-EN IEC 61757-1-4:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61757-1-4:2025 defines the terminology, structure, and measurement
+    methods of distributed fibre optic sensors for absolute strain measurements based
+    on spectral correlation analysis of Rayleigh backscattering signatures in single-mode
+    fibres, where the fibre is the distributed strain measurement element in a measurement
+    range from about 10 m to tens of km. This document also applies to hybrid sensor
+    systems that combine the advantages of Brillouin and Rayleigh backscattering effects
+    to obtain optimal measurement quality. This document also specifies the most important
+    features and performance parameters of these distributed fibre optic strain sensors
+    defines procedures for measuring these features and parameters. This part of IEC
+    61757 does not apply to point measurements or to dynamic strain measurements.
+    Distributed strain measurements using Brillouin scattering in single-mode fibres
+    are covered in IEC 61757-1-2. The most relevant applications of this strain measurement
+    technique are listed in Annex A, while Annex B provides a short description of
+    the underlying measurement principle.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61757-1-4:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61757-1-4:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61757'
+    partnumber: '1'
