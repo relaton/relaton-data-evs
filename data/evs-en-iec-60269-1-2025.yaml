@@ -1,0 +1,84 @@
+---
+id: EVSENIEC6026912025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage fuses - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60269-1-2025
+docidentifier:
+- content: EVS-EN IEC 60269-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60269-1:2024 is applicable to fuses incorporating enclosed current-limiting
+    fuse-links with rated breaking capacities of not less than 6 kA, intended for
+    protecting power-frequency AC circuits of nominal voltages not exceeding 1 000
+    V or DC circuits of nominal voltages not exceeding 1 500 V.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60269-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60269-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60269'
+    partnumber: '1'

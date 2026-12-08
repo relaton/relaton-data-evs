@@ -1,0 +1,86 @@
+---
+id: EVSEN6226112007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Television METADATA -- Part 1: Metadata dictionary structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Television METADATA -- Part 1: Metadata dictionary structure'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62261-1-2007
+docidentifier:
+- content: EVS-EN 62261-1:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The metadata dictionary structure defined in this part of IEC 62261 covers
+    the use of metadata for all types of essence (video, audio, and data in their
+    various forms). Applications of individual dictionary entries will vary but, when
+    used, metadata shall conform to the definitions and formats in this metadata dictionary
+    structure standard and the associated metadata dictionary recommended practice
+    (IEC 62261-3). IEC 62261-3 defines a registered set of metadata element descriptions
+    for association with essence or other metadata and this standard and the contents
+    practice shall be used together as a pair – neither shall be used in isolation.
+    The IEC may, from time to time, appoint other bodies to act as its Registration
+    Authority and Agent for the compilation and safe keeping of IEC 62261-3 as described
+    in IEC 62261-2.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62261-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62261-1:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62261'
+    partnumber: '1'

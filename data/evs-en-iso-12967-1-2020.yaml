@@ -1,0 +1,92 @@
+---
+id: EVSENISO1296712020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture (HISA)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Enterprise viewpoint (ISO 12967-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture (HISA) - Part 1: Enterprise
+    viewpoint (ISO 12967-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-12967-1-2020
+docidentifier:
+- content: EVS-EN ISO 12967-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides guidance and requirements for the description, planning
+    and development of new systems, as well as for the integration of existing information
+    systems, both within one enterprise and across different healthcare organizations,
+    through an architecture integrating the common data and business logic into a
+    specific architectural layer (i.e. the middleware), distinct from individual applications
+    and accessible throughout the whole information system through services, as shown
+    in Figure 2.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12967-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12967'
+    partnumber: '1'

@@ -1,0 +1,87 @@
+---
+id: EVSEN6214882003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic active components and devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Package and interface standards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: SFF LC 20-pin transceivers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic active components and devices - Package and interface standards
+    - Part 8: SFF LC 20-pin transceivers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62148-8-2003
+docidentifier:
+- content: EVS-EN 62148-8:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides the physical interface specifications for the SFF LC 20-pin fibre
+    optic transceiver module family. The physical requirements of an optical transceiver
+    that will enable mechanical interchangeability of transceivers complying with
+    this specification both at the printed-circuit wiring board and for any panel-mounting
+    requirement are spcified
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62148-8:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62148-8:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62148'
+    partnumber: '8'

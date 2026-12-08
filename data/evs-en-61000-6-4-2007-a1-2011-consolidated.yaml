@@ -1,0 +1,98 @@
+---
+id: EVSEN61000642007A12011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-4: Generic standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Emission standard for industrial environments
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 6-4: Generic standards - Emission
+    standard for industrial environments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-6-4-2007-a1-2011-consolidated
+docidentifier:
+- content: EVS-EN 61000-6-4:2007+A1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 for EMC emission requirements applies to electrical
+    and electronic apparatus intended for use in industrial environments as described
+    below. Emission requirements in the frequency range 0 Hz to 400 GHz are covered.
+    No measurement needs to be performed at frequencies where no requirement is specified.This
+    generic EMC emission standard is applicable if no relevant dedicated product or
+    product-family EMC emission standard exists. This standard applies to a apparatus
+    intended to be connected to a power network supplied from a high or medium voltage
+    transformer dedicated to the supply of an installation feeding manufacturing or
+    similar plant, and intended to operate in or in proximity to industrial locations,
+    as described below. This standard applies also to apparatus, which is battery
+    operated and intended to be used in industrial locations.the environments encompassed
+    by this standard are industrial, both indoor and outdoor.Industrial locations
+    are in addition characterised by the existence of one or more of the following
+    examples:– industrial, scientific and medical (ISM) )) apparatus;– heavy inductive
+    or capacitive loads that are frequently switched;– high currents and associated
+    magnetic fields
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-6-4:2006 + IEC 61000-6-4:2006/Amd 1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-6-4:2007+EN 61000-6-4:2007/A1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 6-4

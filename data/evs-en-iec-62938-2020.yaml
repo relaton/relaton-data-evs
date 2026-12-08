@@ -1,0 +1,88 @@
+---
+id: EVSENIEC629382020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-uniform snow load testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) modules - Non-uniform snow load testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62938-2020
+docidentifier:
+- content: EVS-EN IEC 62938:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EVS-EN IEC 62938:2020 provides a method for determining how well a framed
+    PV module performs mechanically under the influence of inclined non-uniform snow
+    loads. This document is applicable for framed modules with frames protruding beyond
+    the front glass surface on the lower edge after intended installation and as such
+    creates an additional barrier to snow sliding down from modules. For modules with
+    other frame constructions, such as backrails formed in frames, on the side edges,
+    on the top edge and on the lower edge not creating an additional snow slide barrier,
+    this document is not applicable. The test method determines the mechanical non-uniform-load
+    limit of a framed PV module.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62938:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62938:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62938'

@@ -1,0 +1,101 @@
+---
+id: EVSENISO92414102008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics of human-system interaction
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 410: Design criteria for physical input devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Ergonomics of human-system interaction - Part 410: Design criteria for
+    physical input devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-9241-410-2008
+docidentifier:
+- content: EVS-EN ISO 9241-410:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 9241 specifies criteria based on ergonomics factors for
+    the design of physical input devices for interactive systems including keyboards,
+    mice, pucks, joysticks, trackballs, trackpads, tablets and overlays, touch-sensitive
+    screens, styli and light pens, and voice- and gesture-controlled devices. It gives
+    guidance on the design of these devices, taking into consideration the capabilities
+    and limitations of users, and specifies generic design criteria for physical input
+    devices, as well as specific criteria for each type of device. Requirements for
+    the design of products are given either as a result of context-free considerations,
+    or else can be determined based on the specified design criteria for the intended
+    use; such specified criteria generally having been subdivided into task-oriented
+    categories, wherever applicable. EXAMPLE The resolution of a pointing device is
+    given in relation to four levels of index of difficulty for the Fitts test. The
+    required category for the resolution can be determined on the basis of the task
+    characteristics, user population and context of use for the intended application.
+    This part of ISO 9241 does not specify the categories that are appropriate for
+    devices as, according to the concept of usability, a product has no inherent usability.
+    Selecting the category to which a certain property of a device belongs is subject
+    to the design of a product.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9241-410:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9241-410:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9241'
+    partnumber: '410'

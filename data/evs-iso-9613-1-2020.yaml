@@ -1,0 +1,109 @@
+---
+id: EVSISO961312020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Attenuation of sound during propagation outdoors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Calculation of the absorption of sound by the atmosphere (ISO
+    9613-1:1993, identical)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Attenuation of sound during propagation outdoors - Part 1:
+    Calculation of the absorption of sound by the atmosphere (ISO 9613-1:1993, identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-9613-1-2020
+docidentifier:
+- content: EVS-ISO 9613-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of ISO 9613 specifies an analytical method of calculating the
+    attenuation of sound as a result of atmospheric absorption for a variety of meteorological
+    conditions when the sound from any source propagates through the atmosphere outdoors.
+    For pure-tone sounds, attenuation due to atmospheric absorption is specified in
+    terms of an attenuation coefficient as a function of four variables: the frequency
+    of the sound, and the temperature, humidity and pressure of the air. Computed
+    attenuation coefficients are provided in tabular form for ranges of the variables
+    commonly encountered in the prediction of outdoor sound propagation:- frequency
+    from 50 Hz to 10 kHz,- temperature from -20 °C to +50 °C,- relative humidity from
+    10 % to 100 %, and- pressure of 101,325 kPa (one atmosphere).Formulae are also
+    provided for wider ranges suitable for particular uses, for example, at ultrasonic
+    frequencies for acoustical scale modelling, and at lower pressures for propagation
+    from high altitudes to the ground.For wideband sounds analysed by fractional-octave
+    band filters (e.g. one-third-octave band filters), a method is specified for calculating
+    the attenuation due to atmospheric absorption from that specified for pure-tone
+    sounds at the midband frequencies. An alternative spectrum-integration method
+    is described in annex D. The spectrum of the sound may be wideband with no significant
+    discrete-frequency components or it may be a combination of wideband and discrete
+    frequency sounds.This part of ISO 9613 applies to an atmosphere with uniform meteorological
+    conditions. lt may also be used to determine adjustments to be applied to measured
+    sound pressure levels to account for differences between atmospheric absorption
+    losses under different meteorological conditions. Extension of the method to inhomogeneous
+    atmospheres is considered in annex C, in particular to meteorological conditions
+    that vary with height above the ground.This part of ISO 9613 accounts for the
+    principal absorption mechanisms present in an atmosphere devoid of significant
+    fog or atmospheric pollutants. The calculation of sound attenuation by mechanisms
+    other than atmospheric absorption, such as refraction or ground reflection, is
+    described in ISO 9613-2.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9613-1:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9613'
+    partnumber: '1'

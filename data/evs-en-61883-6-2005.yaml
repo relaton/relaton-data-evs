@@ -1,0 +1,85 @@
+---
+id: EVSEN6188362005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer audio/video equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Digital interface Part 6: Audio and music data transmission'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Consumer audio/video equipment - Digital interface Part 6: Audio and music
+    data transmission'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61883-6-2005
+docidentifier:
+- content: EVS-EN 61883-6:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This stanard describes a protocol for the transmission of audio and music
+    data employing IEEE 1394 and specifies essential requirements for the application
+    of the protocol. This protocol can be applied to all modules or devices that have
+    any kind of audio and/or music data processing, generation and conversion function
+    blocks.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61883-6:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-6:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61883'
+    partnumber: '6'

@@ -1,0 +1,94 @@
+---
+id: EVSEN6009992014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surge arresters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Metal-oxide surge arresters without gaps for HVDC converter stations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Surge arresters - Part 9: Metal-oxide surge arresters without gaps for
+    HVDC converter stations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60099-9-2014
+docidentifier:
+- content: EVS-EN 60099-9:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60099-9:2014 applies to non-linear metal-oxide resistor type surge
+    arresters without spark gaps designed to limit overvoltages in HVDC converter
+    stations of two terminal, multiterminal and back-to-back type up to and including
+    an operating voltage of 1 100 kV. The standard applies in general to porcelain-housed
+    and polymer-housed type arresters but also to gas-insulated metal enclosed arresters
+    (GIS-arresters) solely used as d.c. bus and d.c. line/cable arresters. Arresters
+    for voltage source converters are not covered. Arresters applied on the a.c. systems
+    at the converter station and subjected to power-frequency voltage of 50 or 60
+    Hz principally without harmonics are tested as per IEC 60099-4. The arresters
+    on a.c.-filters are tested according to this standard.  Keywords: testing of gapless
+    metal-oxide surge arrestors for HVDC converter stations.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60099-9:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60099-9:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60099'
+    partnumber: '9'

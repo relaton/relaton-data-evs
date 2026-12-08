@@ -1,0 +1,82 @@
+---
+id: EVSEN41921232017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Interface for Secure Elements for Electronic Identification,
+    Authentication and Trusted Services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Device authentication protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application Interface for Secure Elements for Electronic Identification,
+    Authentication and Trusted Services - Part 3: Device authentication protocols'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-419212-3-2017
+docidentifier:
+- content: EVS-EN 419212-3:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part specifies device authentication to be used for QSCDs in various
+    context including  Device authentication protocols  Establishment of a secure
+    channel Data structures CV-certificates Key managementThe device authentication
+    protocols shall apply to sole-control signature mandated by the EU-regulation
+    eIDAS.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419212-3:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '419212'
+    partnumber: '3'

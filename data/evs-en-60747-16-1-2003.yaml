@@ -1,0 +1,82 @@
+---
+id: EVSEN607471612003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 16-1: Microwave integrated circuits -Amplifiers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Part 16-1: Microwave integrated circuits -Amplifiers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60747-16-1-2003
+docidentifier:
+- content: EVS-EN 60747-16-1:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides the terminology, the essential ratings and characteristics, as
+    well as the measuring methods, for integrated circuit microwave power amplifiers.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-16-1:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60747-16-1:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60747'
+    partnumber: 16-1

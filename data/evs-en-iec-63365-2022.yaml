@@ -1,0 +1,91 @@
+---
+id: EVSENIEC633652022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial process measurement, control and automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital nameplate
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial process measurement, control and automation - Digital nameplate
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63365-2022
+docidentifier:
+- content: EVS-EN IEC 63365:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63365:2022 applies to products used in the process measurement, control
+    and automation industry. It establishes a concept and requirements for the digital
+    nameplate and provides alternative electronically readable solutions (e.g. 2D
+    codes, RFID or firmware) to current conventional plain text marking on the nameplate
+    or packaging of products.The digital nameplate information is contained in the
+    electronically readable medium affixed to the product, the packaging or accompanying
+    documents. The digital nameplate information is available offline without Internet
+    connection. After electronic reading, all digital nameplate information is displayed
+    in a human readable text format. The digital nameplate also includes the Identification
+    Link String according to IEC 61406-1 which provides additional online information
+    for the product.This document does not specify the contents of the conventional
+    nameplate, which are subject to regional or national regulations and standards.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63365:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63365:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.080'
+    text: Integrated Services Digital Network (ISDN)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63365'

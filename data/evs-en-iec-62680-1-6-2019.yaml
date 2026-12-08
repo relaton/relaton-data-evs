@@ -1,0 +1,93 @@
+---
+id: EVSENIEC62680162019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal serial bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-6: Common components'
+  type: title-main
+- language: en
+  script: Latn
+  content: USB Audio 3.0 Device Class Definition Basic Functions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power - Part 1-6: Common
+    components - USB Audio 3.0 Device Class Definition Basic Functions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62680-1-6-2019
+docidentifier:
+- content: EVS-EN IEC 62680-1-6:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The USB Audio Device Class Definition for Basic Audio Functions applies
+    to all USB Audio Functions that are based on the Universal Serial Bus Device Class
+    Definition for Audio Devices Release 3.0. It defines baseline audio functionality
+    for all ADC 3.0 compliant Hosts and Devices.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-1-6:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-6:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: '1'

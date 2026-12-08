@@ -1,0 +1,93 @@
+---
+id: EVSEN6226452012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise system integration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Business to manufacturing transactions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise system integration - Part 5: Business to manufacturing transactions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62264-5-2012
+docidentifier:
+- content: EVS-EN 62264-5:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62264 defines transactions in terms of information exchanges
+    between applications performing business and manufacturing activities associated
+    with Levels 3 and 4. The exchanges are intended to enable information collection,
+    retrieval, transfer and storage in support of Enterprise-Control system integration.
+    This part of IEC 62264 is consistent with the IEC 62264-1 models and terminology
+    and IEC 62264-2 object model attributes. This standard also defines transactions
+    that specify how to exchange the objects defined in IEC 62264-1, Clause 7, IEC
+    62264-2 and this standard. Other uses of the transaction model are not defined
+    in this part. The models covered in this standard are: Personnel Model, Equipment
+    Model, Maintenance Model, Material Model, Process Segment Model, Production Capability
+    Model, Product Definition Model, Production Schedule Model, and Production Performance
+    Model.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62264-5:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-5:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.99
+    text: Other industrial automation systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62264'
+    partnumber: '5'

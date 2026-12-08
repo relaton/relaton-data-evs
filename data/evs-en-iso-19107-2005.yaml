@@ -1,0 +1,83 @@
+---
+id: EVSENISO191072005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial schema
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial schema
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19107-2005
+docidentifier:
+- content: EVS-EN ISO 19107:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies conceptual schemas for describing
+    the spatial characteristics of geographic features, and a set of spatial operations
+    consistent with these schemas. It treats vector geometry and topology up to three
+    dimensions. It defines standard spatial operations for use in access, query, management,
+    processing, and data exchange of geographic information for spatial (geometric
+    and topological) objects of up to three topological dimensions embedded in coordinate
+    spaces of up to three axes.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19107:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19107'

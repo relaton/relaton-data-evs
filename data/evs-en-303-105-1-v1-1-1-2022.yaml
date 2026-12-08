@@ -1,0 +1,78 @@
+---
+id: EVSEN3031051V1112022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Digital Video Broadcasting (DVB);\r\nNext Generation broadcasting system to Handheld, physical layer specification (DVB-NGH);\r\nPart 1: Base Profile"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Digital Video Broadcasting (DVB);\r\nNext Generation broadcasting system to Handheld, physical layer specification (DVB-NGH);\r\nPart 1: Base Profile"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-105-1-v1-1-1-2022
+docidentifier:
+- content: EVS-EN 303 105-1 V1.1.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document describes the next generation transmission system
+    for digital terrestrial and hybrid (combination of terrestrial with satellite
+    transmissions) broadcasting to handheld terminals. It specifies the entire physical
+    layer part from the input streams to the transmitted signal. This transmission
+    system is intended for carrying Transport Streams or generic data streams feeding
+    linear and non-linear applications like television, radio and data services. DVB-NGH
+    terminals might also process DVB-T2-lite signals.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 105-1 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 105
+    partnumber: '1'

@@ -1,0 +1,89 @@
+---
+id: EVSENISO25178712017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Surface texture: Areal'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 71: Software measurement standards (ISO 25178-1:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Surface texture: Areal - Part
+    71: Software measurement standards (ISO 25178-1:2017)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-25178-71-2017
+docidentifier:
+- content: EVS-EN ISO 25178-71:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines Type S1 and Type S2 software measurement standards
+    (etalons) for verifying the software of measuring instruments. It also defines
+    the file format of Type S1 software measurement standards for the calibration
+    of instruments for the measurement of surface texture by the areal method as defined
+    in the areal surface texture chain of standards, chain link G.NOTE Throughout
+    this document, the term “softgauge” is used as a substitute for “software measurement
+    standard Type S1”.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 25178-71:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 25178-71:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '25178'
+    partnumber: '71'

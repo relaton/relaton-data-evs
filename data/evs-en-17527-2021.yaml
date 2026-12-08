@@ -1,0 +1,90 @@
+---
+id: EVSEN175272021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helium cryostats
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protection against excessive pressure
+  type: title-main
+- language: en
+  script: Latn
+  content: Helium cryostats - Protection against excessive pressure
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17527-2021
+docidentifier:
+- content: EVS-EN 17527:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the minimum requirements for the protection of
+    helium cryostats against excessive pressure rise, including the specific risks
+    associated with cryostats for superconducting magnets and cryostats for superconducting
+    radio-frequency cavities, coldboxes of helium refrigerators and liquefiers as
+    well as helium distribution systems including valve boxes. It includes information
+    on risk assessment, protection concepts, dimensioning of pressure relief devices,
+    types of pressure relief devices, substance release and operation of helium cryostats.In
+    order to fulfil the aim of this document, the characteristics of pressure relief
+    devices are taken into account.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: DIN SPEC 4683
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17527:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.240'
+    text: Protection against excessive pressure
+  - code: 23.020.40
+    text: Cryogenic vessels
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17527'

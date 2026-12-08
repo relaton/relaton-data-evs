@@ -1,0 +1,83 @@
+---
+id: EVSEN6173312008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measuring relays and protection equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Protection communication interfacing -- Part 1: General'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Measuring relays and protection equipment - Protection communication interfacing
+    -- Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61733-1-2008
+docidentifier:
+- content: EVS-EN 61733-1:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part IEC 1733 applies to standardisation of protection communication
+    interfacing for digital protection equipment and related control and monitoring
+    devices to be used in the same electrical installation.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61733-1:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61733-1:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61733'
+    partnumber: '1'

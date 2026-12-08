@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6083911332021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-33: Electronic access control systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Access control configuration based on web services
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm and electronic security systems - Part 11-33: Electronic access
+    control systems - Access control configuration based on web services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60839-11-33-2021
+docidentifier:
+- content: EVS-EN IEC 60839-11-33:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60839 defines the Web services interface for electronic
+    access control systems. This includes listing electronic access control system
+    components, their logical composition, monitoring their states and controlling
+    them. It also includes a mapping of mandatory and optional requirements in accordance
+    with IEC 60839-11-1:2013, as covered by Annex B.This document applies to physical
+    security only. Physical security prevents unauthorized personnel, attackers or
+    accidental intruders from physically accessing a building, room, etc.Web services
+    usage and device management functionality are outside the scope of this document.
+    Refer to IEC 60839-11-31:2016 for more information.This document does not in any
+    way limit a manufacturer to add other protocols or extend the protocol defined
+    here. For rules on how to accomplish this, refer to IEC 60839-11-31:2016.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60839-11-33:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60839-11-33:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60839'
+    partnumber: '11'

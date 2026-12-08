@@ -1,0 +1,78 @@
+---
+id: EVSEN619542011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Static VAR compensators (SVC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of thyristor valves
+  type: title-main
+- language: en
+  script: Latn
+  content: Static VAR compensators (SVC) - Testing of thyristor valves
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61954-2011
+docidentifier:
+- content: EVS-EN 61954:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines type, production and optional tests
+    on thyristor valves used in thyristor controlled reactors (TCR), thyristor switched
+    reactors (TSR) and thyristor switched capacitors (TSC) forming part of static
+    VAR compensators (SVC) for power system applications. The requirements of the
+    standard apply both to single valve units (one phase) and to multiple valve units
+    (several phases). Clauses 4 to 7 detail the type tests, i.e. tests which are carried
+    out to verify that the valve design meets the requirements specified. Clause 8
+    covers the production tests, i.e. tests which are carried out to verify proper
+    manufacturing. Clauses 9 and 10 detail optional tests, i.e. tests additional to
+    the type and production tests.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61954:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61954:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61954'

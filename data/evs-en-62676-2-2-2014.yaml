@@ -1,0 +1,89 @@
+---
+id: EVSEN62676222014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications -- Part 2-2:
+    Video transmission protocols'
+  type: title-intro
+- language: en
+  script: Latn
+  content: IP interoperability implementation based on HTTP and REST services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications -- Part 2-2:
+    Video transmission protocols - IP interoperability implementation based on HTTP
+    and REST services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62676-2-2-2014
+docidentifier:
+- content: EVS-EN 62676-2-2:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62676-2-2:2013 specifies a compliant IP video protocol based on HTTP
+    and REST services. Video transmission devices are often equipped with web servers
+    that respond to HTTP requests. The HTTP response may contain XML content (for
+    GET actions), XML response information (for SET actions), or various text/binary
+    content (for retrieval of configuration data, etc.). REST is an approach to creating
+    services that expose all information as resources in a uniform way. A video transmission
+    device supporting compliance to the requirements of this standard based on HTTP
+    and REST Services as described in this document is declared as compatible to ´IEC
+    62676-2 HTTP and REST interoperability.´
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62676-2-2:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-2-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62676'
+    partnumber: 2-2

@@ -1,0 +1,105 @@
+---
+id: EVSEN1618632016A12018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Driver's cab
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Design of displays'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Driver''s cab - Part 3: Design of displays'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16186-3-2016-a1-2018-consolidated
+docidentifier:
+- content: EVS-EN 16186-3:2016+A1:2018
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies all necessary design rules and associated
+    assessment criteria as well as guidance concerning the design of information and
+    the corresponding user interfaces of driver’s cabs of EMU, DMU, Railcars, Locomotives
+    and Driving trailers.NOTE 1  This standard applies to rolling stock in the scope
+    of the Directive 2008/57/EC.It considers the tasks the driver has to carry out
+    and human factors. This standard specifies how information is arranged and displayed.
+    It is explicitly applicable to display applications like TRD, ETD, CCD and TDD
+    and may be completed by the CLC/TS 50459 series.This standard is not applicable
+    to legacy ATP systems. If requirements in this standard are in conflict with the
+    ERA DMI document (ERA_ERTMS_015560) the requirements of the ERA DMI document should
+    prevail for the CCD ETCS application. NOTE 2  For resolving any discrepancies
+    (e.g. 5.4.2.3) ERA is expected to harmonize the usage philosophy of the ERA DMI
+    with this standard.All assessments based on the normative requirements of this
+    standard are applicable mainly to-  symbols provided by Annex A,-  arrangement
+    of screen areas conform with Figure 1 (generic organization of information),-  colours,
+    fonts,-  audible information.This standard is applicable to the following aspects:-  legibility
+    and intelligibility of displayed information: general rules concerning the layout
+    of information on the displays, including character size and spacing;-  definition
+    of harmonized colours, symbols, etc.;-  definition of harmonized principles for
+    the command interface (by physical or touchscreen buttons): size, symbols, reaction
+    time, way to give feedback to the driver, etc.;-  general arrangements (dialogue
+    structures, sequences, layout philosophy, colour philosophy), symbols, audible
+    information, data entry arrangements.NOTE 3  If this standard deals with how information
+    can be given for operation and in degraded situations, it does not define operating
+    rules and degraded situations.This standard does not request any safety requirement
+    related with displayed information.This standard specifies minimum requirements
+    and does not prevent more complex solutions.Requirements describing the functions
+    using the display are out of scope of this standard."This standard is not intended
+    to be applicable for tramway, metros and light rail vehicles."'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16186-3:2016+A1:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16186'
+    partnumber: '3'

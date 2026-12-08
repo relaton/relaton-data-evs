@@ -1,0 +1,106 @@
+---
+id: EVSEN5013622013A12023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Requirements for Supervised Premises Transceiver (SPT)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Alarm transmission systems and equipment - Part 2: Requirements
+    for Supervised Premises Transceiver (SPT)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50136-2-2013-a1-2023-consolidated
+docidentifier:
+- content: EVS-EN 50136-2:2013+A1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the general equipment requirements for
+    the performance, reliability, resilience, security and safety characteristics
+    of supervised premises transceiver (SPT) installed in supervised premises and
+    used in alarm transmission systems (ATS). A supervised premises transceiver can
+    be a stand-alone device or an integrated part of an alarm system.These requirements
+    also apply to SPT’s sharing means of interconnection, control, communication and
+    power supplies with other applications. The alarm transmission system requirements
+    and classifications are defined within EN 50136 1. Different types of alarm systems
+    may in addition to alarm messages also send other types of messages, e.g. fault
+    messages and status messages. The term alarm is used in this broad sense throughout
+    the document. Additional requirements for the connection of specific types of
+    alarm systems are given in the relevant European Standards.Because the SPT can
+    be applied in different applications (e.g. I&HAS, fire and social alarm systems),
+    requirements for the SPT, additional to those of this European Standard, may be
+    specified in separate application specific documents. This European Standard specifies
+    the requirements specific to alarm transmission. Application specific requirements
+    for the connection of the SPT to specific types of alarm systems are given in
+    the EN 50131 (all parts) for I&HAS, and EN 54 (all parts) for fire. For other
+    SPT applications, see the relevant National or European standards.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50136-2:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50136-2:2013/A1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50136'
+    partnumber: '2'

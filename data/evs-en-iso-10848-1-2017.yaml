@@ -1,0 +1,108 @@
+---
+id: EVSENISO1084812017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laboratory and field measurement of flanking transmission for airborne,
+    impact and building service equipment sound between adjoining rooms
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Frame document (ISO 10848-1:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Laboratory and field measurement of flanking transmission
+    for airborne, impact and building service equipment sound between adjoining rooms
+    - Part 1: Frame document (ISO 10848-1:2017)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10848-1-2017
+docidentifier:
+- content: EVS-EN ISO 10848-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 10848 (all parts) specifies measurement methods to characterize the
+    flanking transmission of one or several building components. These measurements
+    are performed in a laboratory test facility or in the field.The performance of
+    the building components is expressed either as an overall quantity for the combination
+    of elements and junction (such as the normalized flanking level difference and/or
+    normalized flanking impact sound pressure level) or as the vibration reduction
+    index of a junction or the normalized direction-average vibration level difference
+    of a junction.Two approaches are used for structure-borne sound sources in buildings,
+    a normalized flanking equipment sound pressure level and a transmission function
+    that can be used to estimate sound pressure levels in a receiving room due to
+    structure-borne excitation by service equipment in a source room. The former approach
+    assumes that flanking transmission is limited to one junction (or no junction
+    if the element supporting the equipment is the separating element), and the latter
+    considers the combination of direct (if any) and all flanking transmission paths.ISO
+    10848-1:2017 contains definitions, general requirements for test elements and
+    test rooms, and measurement methods. Guidelines are given for the selection of
+    the quantity to be measured, depending on the junction and the types of building
+    elements involved. Other parts of ISO 10848 specify the application for different
+    types of junction and building elements.The quantities characterizing the flanking
+    transmission can be used to compare different products, or to express a requirement,
+    or as input data for prediction methods, such as ISO 12354‑1 and ISO 12354‑2.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10848-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10848-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10848'
+    partnumber: '1'

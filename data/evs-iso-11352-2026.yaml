@@ -1,0 +1,89 @@
+---
+id: EVSISO113522026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Estimation of measurement uncertainity based on validation and quality
+    control data (ISO 11352:2025, identical)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Estimation of measurement uncertainity based on validation
+    and quality control data (ISO 11352:2025, identical)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-11352-2026
+docidentifier:
+- content: EVS-ISO 11352:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies approaches for the estimation of measurement uncertainty
+    of chemical andphysicochemical methods in single laboratories based on validation
+    data and quality control data obtainedwithin the field of water analysis. However,
+    this approach can also be used in many other areas of chemicalanalysis.NOTE 1
+    The principles of the estimation of uncertainty specified in this document are
+    consistent with the principlesdescribed in ISO/IEC Guide 98-3.In this document,
+    the quantification of measurement uncertainty relies on performance characteristics
+    of ameasurement procedure obtained from validation and the results of internal
+    and external quality control.NOTE 2 The approaches specified in this document
+    are mainly based on Nordtest TR 537[3], but also QUAM[4], andEurolab TR 1/2007[2].NOTE
+    3 This document only addresses the evaluation of measurement uncertainty for results
+    obtained fromquantitative measurement procedures. The uncertainties associated
+    with results obtained from qualitativeprocedures are not considered.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11352:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.45
+    text: Examination of water in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11352'

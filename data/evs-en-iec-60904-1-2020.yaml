@@ -1,0 +1,93 @@
+---
+id: EVSENIEC6090412020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Measurement of photovoltaic current-voltage characteristics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 1: Measurement of photovoltaic current-voltage
+    characteristics'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60904-1-2020
+docidentifier:
+- content: EVS-EN IEC 60904-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60904-1:2020 describes procedures for the measurement of current-voltage
+    characteristics (I-V curves) of photovoltaic (PV) devices in natural or simulated
+    sunlight. These procedures are applicable to a single PV solar cell, a sub-assembly
+    of PV solar cells, or a PV module. This document is applicable to non-concentrating
+    PV devices for use in terrestrial environments, with reference to (usually but
+    not exclusively) the global reference spectral irradiance AM1.5 defined in IEC
+    60904-3. This third edition cancels and replaces the second edition published
+    in 2006. The main changes with respect to the previous edition are as follows:-
+    Updated scope to include all conditions.- Added terms and definitions. - Reorganised
+    document to avoid unnecessary duplication.- Added data analysis clause.- Added
+    informative annexes (area measurement, PV devices with capacitance, dark I-V curves
+    and effect of spatial non-uniformity of irradiance).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: '1'

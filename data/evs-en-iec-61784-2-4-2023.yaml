@@ -1,0 +1,100 @@
+---
+id: EVSENIEC61784242023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-4: Additional real-time fieldbus profiles based on ISO/IEC/IEEE
+    8802-3 -- CPF 4'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 2-4: Additional real-time fieldbus
+    profiles based on ISO/IEC/IEEE 8802-3 -- CPF 4'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61784-2-4-2023
+docidentifier:
+- content: EVS-EN IEC 61784-2-4:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61784-2 defines extensions of Communication Profile Family
+    4 (CPF 4) for Real-Time Ethernet (RTE). CPF 4 specifies a Real-Time Ethernet (RTE)
+    communication profile (CP) and related network components based on the IEC 61158
+    series (Type 4), ISO/IEC/IEEE 8802-3 and other standards. For each RTE communication
+    profile, this document also specifies the relevant RTE performance indicators
+    and the dependencies between these RTE performance indicators.NOTE 1 All CPs are
+    based on standards or draft standards or International Standards published by
+    the IEC or on standards or International Standards established by other standards
+    bodies or open standards processes. NOTE 2 The RTE communication profile uses
+    ISO/IEC/IEEE 8802-3 communication networks and its related network components
+    and in some cases amend those standards to obtain RTE features. NOTE 3 A CP of
+    CPF 4 is specified in IEC 61784-1-4.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-2-4:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-2-4:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: '2'

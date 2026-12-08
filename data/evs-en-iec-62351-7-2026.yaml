@@ -1,0 +1,121 @@
+---
+id: EVSENIEC6235172026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Network and system management (NSM) data object models'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 7: Network and system management (NSM) data object
+    models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62351-7-2026
+docidentifier:
+- content: EVS-EN IEC 62351-7:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62351-7:2025 defines network and system management (NSM) data object
+    models that are specific to power system operations. These NSM data objects will
+    be used to monitor the health of networks and systems, to detect possible security
+    intrusions, and to manage the performance and reliability of the information infrastructure.
+    The goal is to define a set of abstract objects that will allow the remote monitoring
+    of the health and condition of IEDs (Intelligent Electronic Devices), RTUs (Remote
+    Terminal Units), DERs (Distributed Energy Resources) systems and other systems
+    that are important to power system operations.Power systems operations are increasingly
+    reliant on information infrastructures, including communication networks, IEDs,
+    and self-defining communication protocols. Therefore, management of the information
+    infrastructure has become crucial to providing the necessary high levels of security
+    and reliability in power system operations.The telecommunication infrastructure
+    that is in use for the transport of telecontrol and automation protocols is already
+    subject to health and condition monitoring control, using the concepts developed
+    in the IETF Simple Network Management Protocol (SNMP) standards for network management.
+    However, power system specific devices (like teleprotection, telecontrol, substation
+    automation, synchrophasors, inverters and protections) need instead a specific
+    solution for monitoring their health.The NSM objects provide monitoring data for
+    IEC protocols used for power systems (IEC 61850, IEC 60870-5-104) and device specific
+    environmental and security status. As a derivative of IEC 60870-5-104, IEEE 1815
+    DNP3 is also included in the list of monitored protocols. The NSM data objects
+    use the naming conventions developed for IEC 61850, expanded to address NSM issues.
+    For the sake of generality these data objects, and the data types of which they
+    are comprised, are defined as abstract models of data objects.In addition to the
+    abstract model, in order to allow the integration of the monitoring of power system
+    devices within the NSM environment in this part of IEC 62351, a mapping of objects
+    to the SNMP protocol of Management Information Base (MIBs) is provided.The objects
+    that are already covered by existing MIBs are not defined here but are expected
+    to be compliant with existing MIB standards. For example protocols including EST,
+    SCEP, RADIUS, LDAP, GDOI are not in scope.This edition of IEC 62351-7 cancels
+    and replaces IEC 62351-7 published in 2017. This new edition constitutes a technical
+    revision and includes the following significant technical changes with respect
+    to IEC 62351-7:a) Reviewed and enriched the NSM object data model;b) UML model
+    adopted for NSM objects description;c) SNMP protocol MIBs translation included
+    as Code Components
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62351-7:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-7:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62351'
+    partnumber: '7'

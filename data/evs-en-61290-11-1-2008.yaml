@@ -1,0 +1,95 @@
+---
+id: EVSEN612901112008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifier test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-1: Polarization mode dispersion'
+  type: title-main
+- language: en
+  script: Latn
+  content: Jones matrix eigenanalysis method (JME)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifier test methods - Part 11-1: Polarization mode dispersion
+    - Jones matrix eigenanalysis method (JME)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61290-11-1-2008
+docidentifier:
+- content: EVS-EN 61290-11-1:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: his part of IEC 61290 applies to all commercially available optical amplifiers
+    (OAs), including optical fibre amplifiers (OFAs) using active fibres, semiconductor
+    optical amplifiers (SOAs), and planar waveguide optical amplifiers (PWOAs). Polarization-mode
+    dispersion (PMD) causes an optical pulse to spread in the time domain. This dispersion
+    could impair the performance of a telecommunications system. The effect can be
+    related to differential group velocity and corresponding arrival times of different
+    polarization components of the signal. For a narrowband source, the effect can
+    be related to a differential group delay (DGD) between pairs of orthogonally polarized
+    principal states of polarization (PSP). Other information about PMD may be found
+    in IEC 61282-9 in general and in IEC 61292-5 on OAs in particular.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-11-1:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-11-1:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: 11-1

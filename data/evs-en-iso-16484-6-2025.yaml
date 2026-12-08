@@ -1,0 +1,87 @@
+---
+id: EVSENISO1648462025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building automation and control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Data communication conformance testing (ISO 16484-6:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building automation and control systems (BACS) - Part 6: Data communication
+    conformance testing (ISO 16484-6:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16484-6-2025
+docidentifier:
+- content: EVS-EN ISO 16484-6:2025
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard provides a comprehensive set of procedures for verifying
+    the correct implementation of each capability claimed on a BACnet PICS including:(a)
+    support of each claimed BACnet service, either as an initiator, executor, or both,(b)
+    support of each claimed BACnet object-type, including both required properties
+    and each claimed optional property,(c) support of the BACnet network layer protocol,(d)
+    support of each claimed data link option, and(e) support of all claimed special
+    functionality.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16484-6:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-6:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16484'
+    partnumber: '6'

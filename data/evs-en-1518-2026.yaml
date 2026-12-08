@@ -1,0 +1,87 @@
+---
+id: EVSEN15182026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Leak testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Characterization of mass spectrometer leak detectors
+  type: title-part
+- language: en
+  script: Latn
+  content: Non-destructive testing - Leak testing - Characterization of mass spectrometer
+    leak detectors
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1518-2026
+docidentifier:
+- content: EVS-EN 1518:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines terms and specifies procedures for the characterization
+    of mass spectrometer leak detectors (MSLD). This document is not intended to provide
+    a complete set of specifications for acceptance testing, but rather a description
+    of procedures that can be applied without specialized calibration equipment.The
+    methods described in this document are applicable without restrictions to helium
+    as the tracer gas. For other gases, additional precautions might be necessary.These
+    methods are applicable to commonly available MSLD, based on the present level
+    of technology, which might be able to measure leakage rates down to 10−12 Pa m3/s.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1518:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1518'

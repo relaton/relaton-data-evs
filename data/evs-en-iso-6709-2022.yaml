@@ -1,0 +1,88 @@
+---
+id: EVSENISO67092022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates (ISO
+    6709:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates (ISO
+    6709:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-6709-2022
+docidentifier:
+- content: EVS-EN ISO 6709:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the representation of latitude and longitude and
+    optionally height or depth compatible with previous editions of ISO 6709.This
+    document also supports the representations of other coordinate types and time
+    that can be associated with those coordinates as defined through one or more coordinate
+    reference systems (CRS).This document describes a text string of coordinates,
+    suitable for electronic data exchange, for one point, including reference system
+    identification to ensure that the coordinates unambiguously represent the position
+    of that point. Files containing multiple points with a single common reference
+    system identification are out of scope. This document also describes a simpler
+    text string structure for coordinate representation of a point location that is
+    more suitable for human readability.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6709:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6709:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6709'

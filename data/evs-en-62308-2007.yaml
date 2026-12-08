@@ -1,0 +1,88 @@
+---
+id: EVSEN623082007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment reliability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reliability assessment methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Equipment reliability - Reliability assessment methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62308-2007
+docidentifier:
+- content: EVS-EN 62308:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-02-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes early reliability assessment methods
+    for items based on field data and test data for components and modules. It is
+    applicable to mission, safety and business critical, high integrity and complex
+    items. It contains information on why early reliability estimates are required
+    and how and where the assessment would be used. Finally, it details methods for
+    reliability assessment and the data required to support the assessment. To estimate
+    durability (life time or wear-out), the physics-of-failure method is used.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62308:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62308:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62308'

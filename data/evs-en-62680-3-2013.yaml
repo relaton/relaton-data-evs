@@ -1,0 +1,88 @@
+---
+id: EVSEN6268032013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power -- Part 3: USB battery
+    charging specification, Revision 1.2'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power -- Part 3: USB battery
+    charging specification, Revision 1.2'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62680-3-2013
+docidentifier:
+- content: EVS-EN 62680-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62680-3:2013 contains the specifications that define limits as well
+    as detection, control and reporting mechanisms to permit devices to draw current
+    in excess of the USB 2.0 specification for charging and/or powering up from dedicated
+    chargers, hosts, hubs and charging downstream ports. These mechanisms are backward
+    compatible with USB 2.0 compliant hosts and peripherals. The text is based on
+    documents prepared by the USB Implementers Forum (USB-IF). The structure and editorial
+    rules used in this publication reflect the practice of the organization which
+    submitted it.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62680-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.220'
+    text: Galvanic cells and batteries
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: '3'

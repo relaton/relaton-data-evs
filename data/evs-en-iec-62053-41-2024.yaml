@@ -1,0 +1,116 @@
+---
+id: EVSENIEC62053412024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 41: Static meters for DC energy (classes 0,5 and 1)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - Particular requirements - Part 41: Static
+    meters for DC energy (classes 0,5 and 1)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62053-41-2024
+docidentifier:
+- content: EVS-EN IEC 62053-41:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62053 applies only to static watt-hour meters of accuracy
+    classes 0,5 and 1 for the measurement of DC electrical energy in DC systems, and
+    it applies to their type tests only.NOTE 1 For other general requirements, such
+    as safety, dependability, etc., see the relevant parts of IEC 62052 or IEC 62059.This
+    document applies to electricity metering equipment designed to:- measure and control
+    electrical energy on electrical networks with two poles where one of the poles
+    is connected to earth and with voltage up to 1 500 V DC;NOTE 2 There are DC networks
+    with other configurations or with more than 2 poles (for example networks with
+    earth and both a positive and a negative pole).- have all functional elements,
+    including add-on modules, enclosed in, or forming a single meter case with the
+    exception of indicating displays;- operate with integrated or detached indicating
+    displays, or without an indicating display;- be installed in a specified matching
+    socket or rack;- optionally, provide additional functions other than those for
+    measurement of electrical energy.They may be used for measuring DC electrical
+    energy, amongst others, in the following application areas:- in EV (electrical
+    vehicle) charging stations or in EV charging infrastructures, if the measurement
+    is placed on the DC side;- in information technology (IT) server farms;- in DC
+    supply points for communication equipment;- in low voltage DC networks for residential
+    or commercial areas, if the measurement is placed on the DC side;- in solar PV
+    (photovoltaic) systems where DC power generation is measured;- in DC supply points
+    for public transport networks (e.g. trolleybus, etc.).Meters designed for operation
+    with low power instrument transformers, LPITs as defined in the IEC 61869 series,
+    may be tested for compliance with this document only if such meters and their
+    LPITs are tested together and meet the requirements for directly connected meters.NOTE
+    3 Modern electricity meters typically contain additional functions such as measurement
+    of voltage magnitude, current magnitude, power, etc.; measurement of power quality
+    parameters; load control functions; delivery, time, test, accounting, recording
+    functions; data communication interfaces and associated data security functions.
+    The relevant standards for these functions may apply in addition to the requirements
+    of this document. However, the requirements for such functions are outside the
+    scope of this document.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62053-41:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62053-41:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62053'
+    partnumber: '41'

@@ -1,0 +1,105 @@
+---
+id: EVSENISO87692022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of radioactivity
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alpha-, beta- and photon emitting radionuclides
+  type: title-main
+- language: en
+  script: Latn
+  content: Reference measurement standard specifications for the calibration of surface
+    contamination monitors (ISO 8769:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Measurement of radioactivity - Alpha-, beta- and photon emitting radionuclides
+    - Reference measurement standard specifications for the calibration of surface
+    contamination monitors (ISO 8769:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-8769-2022
+docidentifier:
+- content: EVS-EN ISO 8769:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the characteristics of reference measurement standards
+    of radioactivesurface contamination, traceable to national measurement standards,
+    for the calibration of surfacecontamination monitors. This document relates to
+    alpha-emitters, beta-emitters, and photon emittersof maximum photon energy not
+    greater than 1,5 MeV.It does not describe the procedures involved in the use of
+    these reference measurement standardsfor the calibration of surface contamination
+    monitors. Such procedures are specified in IEC 60325[6],IEC 62363[7], and other
+    documents.NOTE Since some of the proposed photon standards include filters, the
+    photon standards are to be regardedas reference measurement standards of photons
+    of a particular energy range and not as reference measurementstandards of a particular
+    radionuclide. For example, a 241Am source with the recommended filtration does
+    notemit from the surface the alpha particles or characteristic low-energy L X-ray
+    photons associated with the decayof the nuclide. It is designed to be a reference
+    measurement standard that emits photons with an average energyof approximately
+    60 keV.This document also specifies preferred reference radiations for the calibration
+    of surface contaminationmonitors. These reference radiations are realized in the
+    form of adequately characterized large areasources specified, without exception,
+    in terms of surface emission rate and activity which are traceableto national
+    standards.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8769:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 8769:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '8769'

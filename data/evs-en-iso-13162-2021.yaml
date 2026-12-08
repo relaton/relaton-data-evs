@@ -1,0 +1,99 @@
+---
+id: EVSENISO131622021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Carbon 14
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting (ISO 13162:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Carbon 14 - Test method using liquid scintillation counting
+    (ISO 13162:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13162-2021
+docidentifier:
+- content: EVS-EN ISO 13162:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method for the measurement of 14C activity concentration
+    in all types of water samples by liquid scintillation counting (LSC) either directly
+    on the test sample or following a chemical separation.The method is applicable
+    to test samples of supply/drinking water, rainwater, surface and ground water,
+    marine water, as well as cooling water, industrial water, domestic, and industrial
+    wastewater.The detection limit depends on the sample volume, the instrument used,
+    the sample counting time, the background count rate, the detection efficiency
+    and the chemical recovery. The method described in this document, using currently
+    available liquid scintillation counters and suitable technical conditions, has
+    a detection limit as low as 1 Bq∙l−1, which is lower than the WHO criteria for
+    safe consumption of drinking water (100 Bq·l-1). 14C activity concentrations can
+    be measured up to 106 Bq∙l-1 without any sample dilution.It is the user’s responsibility
+    to ensure the validity of this test method for the water samples tested.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13162:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13162:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13162'

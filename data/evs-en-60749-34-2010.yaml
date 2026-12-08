@@ -1,0 +1,95 @@
+---
+id: EVSEN60749342010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 34: Power cycling'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 34:
+    Power cycling'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-34-2010
+docidentifier:
+- content: EVS-EN 60749-34:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60749 describes a test method used to determine the resistance
+    of a semiconductor device to thermal and mechanical stresses due to cycling the
+    power dissipation of the internal semiconductor die and internal connectors. This
+    happens when low-voltage operating biases for forward conduction (load currents)
+    are periodically applied and removed, causing rapid changes of temperature. The
+    power cycling test is intended to simulate typical applications in power electronics
+    and is complementary to high temperature operating life (see IEC 60749-23).  Exposure
+    to this test may not induce the same failure mechanisms as exposure to air-to-air
+    temperature cycling, or to rapid change of temperature using the two-fluid-baths
+    method. This test causes wear-out and is considered destructive.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-34:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-34:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '34'

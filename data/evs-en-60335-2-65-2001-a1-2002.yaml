@@ -1,0 +1,82 @@
+---
+id: EVSEN603352652001A12002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-65: Particular requirements for air-cleaning appliances'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of household and similar electrical appliances - Part 2-65: Particular
+    requirements for air-cleaning appliances'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-65-2001-a1-2002
+docidentifier:
+- content: EVS-EN 60335-2-65:2001/A1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the safety of electrical air-cleaning appliances for household
+    and similar purposes, whose rated voltages is not more than 250 V for single-phase
+    appliances and 480 V for other appliances. Is to be used inconjunction with IEC
+    335-1 (third edition).
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-65:1993/A1:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-65:1995/A1:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-65

@@ -1,0 +1,101 @@
+---
+id: EVSEN61158412014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-1: Data-link layer protocol specification -- Type 1 elements (IEC
+    61158-4-1:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-1:
+    Data-link layer protocol specification -- Type 1 elements (IEC 61158-4-1:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61158-4-1-2014
+docidentifier:
+- content: EVS-EN 61158-4-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The data-link layer provides basic time-critical messaging communications
+    between devices in an automation environment. This protocol provides the data-link
+    service by making use of the services available from the physical layer. The relationship
+    between the International Standards for fieldbus data-link service, fieldbus data-link
+    protocol, fieldbus physical service and systems management is described in IEC
+    61158-1. This protocol provides communication opportunities to all participating
+    data-link entities a) in a cyclic asynchronous manner, sequentially to each of
+    those data-link entities, and b) in a synchronous manner, either cyclically or
+    acyclically, according to a pre-established schedule. The specified protocol also
+    provides means of changing the set of participating data-link entities and of
+    modifying the set of scheduled communications opportunities. When the set of scheduled
+    communications opportunities is null, the distribution of communication opportunities
+    to the participating data-link entities is completely asynchronous. Thus this
+    protocol can be characterized as one which provides access asynchronously but
+    with a synchronous overlay.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-4-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: 4-1

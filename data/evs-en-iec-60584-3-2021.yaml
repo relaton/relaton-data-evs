@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6058432021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermocouples
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Extension and compensating cables -- Tolerances and identification
+    system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Thermocouples - Part 3: Extension and compensating cables -- Tolerances
+    and identification system'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60584-3-2021
+docidentifier:
+- content: EVS-EN IEC 60584-3:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60584-3:2021 It is necessary for thermocouple temperature measurement
+    that the electro-motive force (abbreviated as e.m.f. hereafter) of the thermocouple
+    circuit is precisely measured by a measuring instrument. A thermocouple is electrically
+    connected to the instrument by a proper pair of electric cables. IEC 60584-3:2021
+    standardizes these cables. It specifies identification and manufacturing tolerances
+    for extension and compensating cables (mineral insulated extension and compensating
+    cables are not included) provided directly to users of industrial processes. These
+    tolerances are determined with respect to the e.m.f. ver-sus temperature relationship
+    of IEC 60584-1. The requirements for extension and compensating cables for use
+    in industrial process control are specified.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60584-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60584-3:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60584'
+    partnumber: '3'

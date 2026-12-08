@@ -1,0 +1,93 @@
+---
+id: EVSEN30321361V3112019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Advanced Surface Movement Guidance and Control System (A-SMGCS);\r\nPart 6: Harmonised Standard for access to radio spectrum for deployed surface movement radar sensors;\r\nSub-part 1: X-band sensors using pulsed signals and transmitting power up to 100 kW"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Advanced Surface Movement Guidance and Control System (A-SMGCS);\r\nPart 6: Harmonised Standard for access to radio spectrum for deployed surface movement radar sensors;\r\nSub-part 1: X-band sensors using pulsed signals and transmitting power up to 100 kW"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-213-6-1-v3-1-1-2019
+docidentifier:
+- content: EVS-EN 303 213-6-1 V3.1.1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for monostatic X-band radar sensors intended for the surveillance
+    of airport surface movement traffic with the following characteristics:• Operating
+    in one or both of the following frequency ranges:- 9 000 MHz to 9 200 MHz and
+    9 300 MHz to 9 500 MHz utilizing modulated or unmodulated pulses.• Transmitter
+    Peak Envelope Power up to 100 kW.• The transceiver-antenna connection is using
+    a hollow metallic rectangular waveguide.• The antenna is rotating, waveguide-based
+    and passive.• At the transceiver output an RF-circulator is used.NOTE 1: Since
+    transceiver and antenna are hollow metallic rectangular waveguide based the frequency
+    range for measurements that needs to be addressed covers 6,56 GHz to 26 GHz. The
+    lower limit of this frequency range is obtained as cut-off frequency of the combination
+    of WR112/R84 taper section and a WR90/R100 Waveguide IEC 60153-2. The upper limit
+    corresponds to the upper limit stated in table 1 of ERC Recommendation 74-01.NOTE
+    2: Since at the transceiver output an RF circulator is used, it is assumed that
+    the transceiver characteristics remain independent from the antenna.NOTE 3: Aeronautical
+    Surface Movement Radars covered by the present document are expected to use the
+    bands9 000 MHz to 9 200 MHz and/or 9 300 MHz to 9 500 MHz. According article 5
+    of the ITU Radio Regulations the band 9 000 MHz to 9 200 MHz is allocated to the
+    Aeronautical Radionavigation Service on a primary basis and the band 9 300 MHz
+    to 9 500 MHz is allocated to the Radionavigation Service on a primary basis.NOTE
+    4: The relationship between the present document and essential requirements of
+    article 3.2 of Directive 2014/53/EU is given in annex A.'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 213-6-1 V3.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 213
+    partnumber: 6-1

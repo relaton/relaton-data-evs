@@ -1,0 +1,94 @@
+---
+id: EVSEN612901022008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Test methods -- Part 10-2: Multichannel parameters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Pulse method using a gated optical spectrum analyzer
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods -- Part 10-2: Multichannel parameters
+    - Pulse method using a gated optical spectrum analyzer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61290-10-2-2008
+docidentifier:
+- content: EVS-EN 61290-10-2:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61290 applies to optical fibre amplifiers (OFA) using
+    active fibres, containing rare-earth dopants, currently commercially available.
+    The object of this International Standard is to establish uniform requirements
+    for accurate and reliable measurements of the signal-spontaneous noise figure
+    as defined in IEC 61291-1. The test method independently detects amplified signal
+    power and amplified spontaneous emission (ASE) power by launching optical pulses
+    into the OFA under test. The ASE level is measured by synchronously measuring
+    the power on an optical spectrum analyzer (OSA) during the optical pulse off period.
+    The average optical signal level is measured by random sampling in the OSA.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-10-2:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-10-2:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: 10-2

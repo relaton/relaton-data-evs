@@ -1,0 +1,94 @@
+---
+id: EVSEN61557102013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V a.c.
+    and 1 500 V d.c.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Combined measuring equipment for testing, measuring or monitoring
+    of protective measures (IEC 61557-10:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V a.c.
+    and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective
+    measures - Part 10: Combined measuring equipment for testing, measuring or monitoring
+    of protective measures (IEC 61557-10:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61557-10-2013
+docidentifier:
+- content: EVS-EN 61557-10:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61557 specifies the requirements for combined measuring
+    equipment which combines into one piece of apparatus, several measuring functions
+    or methods of testing, measuring or monitoring according to the respective parts
+    of IEC 61557.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-10:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-10:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61557'
+    partnumber: '10'

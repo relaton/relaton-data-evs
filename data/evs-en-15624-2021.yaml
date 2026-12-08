@@ -1,0 +1,89 @@
+---
+id: EVSEN156242021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Empty-loaded changeover devices
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Empty-loaded changeover devices
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15624-2021
+docidentifier:
+- content: EVS-EN 15624:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is applicable to empty-loaded changeover devices. The purpose
+    of such devices is the generation of a load-related signal which causes the brake
+    performance to be adjusted to the current vehicle mass.The manually operated empty-loaded
+    changeover devices change their output signal according to the position of the
+    handles which together with the associated changeover plates serve as interfaces.
+    The changeover plates read the required information for the operation of the empty-loaded
+    changeover devices, i.e. brake weights for each position and the relevant changeover
+    mass of the vehicle.Automatic empty-loaded changeover devices sense a certain
+    load threshold of the vehicle to automatically adjust the output signal when the
+    mass of a vehicle reaches a defined value. This threshold is the changeover mass.
+    Below this mass the vehicle’s brake system provides a reduced brake force. For
+    the changeover mass or more the high brake force applies.This document specifies
+    the requirements for the design, testing and quality assurance of empty-loaded
+    changeover devices.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15624:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.040'
+    text: Materials and components for railway engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15624'

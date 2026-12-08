@@ -1,0 +1,90 @@
+---
+id: EVSENIEC60204112019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical equipment of machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Requirements for equipment for voltages above 1 000 V AC or 1
+    500 V DC and not exceeding 36 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Electrical equipment of machines - Part 11: Requirements
+    for equipment for voltages above 1 000 V AC or 1 500 V DC and not exceeding 36
+    kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60204-11-2019
+docidentifier:
+- content: EVS-EN IEC 60204-11:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60204-11 applies to electrical and electronic equipment and systems to machines. It provides requirements and recommendations relating to the high-voltage electrical equipment (HV equipment) of machines together with its associated low-voltage electrical equipment (LV equipment). IEC 60204-11 includes a group of machines working together in a coordinated manner, which operate at nominal voltages above 1 000 V AC or 1 500 V DC and not exceeding 36 kV AC or DC with nominal frequencies not exceeding 60 Hz.\r\nThe requirements and recommendations help to promote the safety of persons and property, consistency of control response and maintainability.\r\nThis standard has been technically revised and contains significant changes:– aspects of risk assessment, which are mirrored by ISO 12100,– equipotential bonding and earthing,– EMC and power quality,– HV switchgear and controlgear,– creepage distances for conductors and slip-ring assemblies,– a list of machinery using HV equipment, in Annex A.\r\nIEC 60204-11 has been updated and improved to reflect the experience gained with the first edition and the evolution of high-voltage equipment. The text of IEC 60204-11:2018 has been approved in Europe as EN IEC 60204-11:2019 without any modification and it supersedes EN 60204-11:2000."
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60204-11:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60204-11:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60204'
+    partnumber: '11'

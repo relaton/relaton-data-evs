@@ -1,0 +1,89 @@
+---
+id: EVSEN101682004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Iron and steel products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Inspection documents
+  type: title-main
+- language: en
+  script: Latn
+  content: List of information and description
+  type: title-part
+- language: en
+  script: Latn
+  content: Iron and steel products - Inspection documents - List of information and
+    description
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-10168-2004
+docidentifier:
+- content: EVS-EN 10168:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-10-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard lists the information that may be communicated in
+    and includes a brief description of the inspection documents of steel products
+    as described in EN 10204. By laying down standardized designations and definitions
+    for information likely to appear in inspection documents and by introducing code
+    numbers for each of the designated sections, this European Standard intends to
+    contribute to the elimination of communication difficulties in European trade.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10168:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 77.080.20
+    text: Steels
+  - code: 77.140.01
+    text: Iron and steel products in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10168'

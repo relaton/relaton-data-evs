@@ -1,0 +1,105 @@
+---
+id: EVSENISO1854212012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standardized repair and maintenance information (RMI) terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General information and use case definition (ISO 18542-1:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Standardized repair and maintenance information (RMI)
+    terminology - Part 1: General information and use case definition (ISO 18542-1:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-18542-1-2012
+docidentifier:
+- content: EVS-EN ISO 18542-1:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'ISO 18542 is structured in two parts: - This part of ISO 18542 defines
+    a framework and a process for agreeing terms. - Part 2 defines the process implementation
+    requirements for a terminology management system and for a Registration Authority
+    with a digital annex. The basic purpose of ISO 18542 is to facilitate searching
+    of vehicle manufacturer (VM) repair and maintenance information (RMI) websites
+    by independent operators (IOs). This part of ISO 18542 provides a general overview
+    and structure of each part of ISO 18542. It also specifies use cases related to
+    repair and maintenance information (RMI) terminology in order to standardize the
+    access to RMI for IOs. The provision of the agreed automotive RMI terminology
+    itself is outside the remit of ISO 18542 and therefore outside the scope of this
+    part of ISO 18542. Rather, it is foreseen that the agreed automotive RMI terminology
+    will follow a lifecycle beyond the timeframe of ISO 18542. It will be dependent
+    upon the work of a Registration Authority, a Terminology Review Group for its
+    creation and management, and of a digital annex for its publication. For the development
+    of the digital annex, existing standards will be reviewed and elements included
+    where appropriate and practical.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18542-1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18542-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18542'
+    partnumber: '1'

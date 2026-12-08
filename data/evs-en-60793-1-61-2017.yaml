@@ -1,0 +1,95 @@
+---
+id: EVSEN607931612017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-61: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarization crosstalk
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-61: Measurement methods and test procedures -
+    Polarization crosstalk'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60793-1-61-2017
+docidentifier:
+- content: EVS-EN 60793-1-61:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60793-1-61:2017 establishes uniform requirements for measuring the
+    polarization crosstalk of polarization-maintaining (PM) fibres. This document
+    gives two methods for measuring the polarization crosstalk of PM fibres. Method
+    A is the power ratio method, which uses the maximum and minimum values of output
+    power at a specified wavelength, and Method B is the in-line method, which uses
+    an analysis of the Poincaré sphere. Details of each method are described in Clause
+    6. Crosstalk values obtained by Methods A and B are based on different definitions.
+    The crosstalk measured by Method A is defined as an "averaged" value over a measured
+    wavelength range. In contrast, the crosstalk value obtained from Method B shows
+    the "worst case" crosstalk value.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793-1-61:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-61:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60793'
+    partnumber: 1-61

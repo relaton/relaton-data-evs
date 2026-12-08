@@ -1,0 +1,97 @@
+---
+id: EVSEN1683612016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless mesh networking for meter data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Introduction and standardization framework'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Wireless mesh networking for meter
+    data exchange - Part 1: Introduction and standardization framework'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16836-1-2016
+docidentifier:
+- content: EVS-EN 16836-1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard gives the standardization framework of communication
+    systems applicable to the exchange of data from metering devices to other devices
+    within a mesh network.This European Standard specifies how to interpret prEN 16836-2:2015
+    and prEN 16836-3:2015 which give a list of references to the ZigBee documents.
+    This series is applicable to communications systems that involve messages and
+    networking between a meter or multiple meters and other devices in a mesh network,
+    such as in home displays (IHDs) and communications hubs. This European Standard
+    allows routing between devices and also allows channel agility to avoid contention
+    with other networks of the same type, or indeed networks of other types operating
+    in the same frequency bands.This European Standard is designed to support low
+    power communications for devices such as gas and water meters which can make data
+    from such devices available on the mesh network at any time through a proxy capability
+    within a permanently powered device.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ZigBee Specification - 05-3474 Rev 20
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16836-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16836'
+    partnumber: '1'

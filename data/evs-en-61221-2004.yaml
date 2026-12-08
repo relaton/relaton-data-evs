@@ -1,0 +1,84 @@
+---
+id: EVSEN612212004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products and lubricants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Triaryl phosphate ester turbine control fluids (category ISO-L-TCD)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: Petroleum products and lubricants - Triaryl phosphate ester turbine control
+    fluids (category ISO-L-TCD) - Specifications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61221-2004
+docidentifier:
+- content: EVS-EN 61221:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Specifies the characteristics of unused triaryl phosphate ester fluids
+    for turbine governor controls and other hydraulic systems in electrical power
+    stations. Fluids used in this application are classified under category TCD of
+    ISO 6743-5. The major changes with regard to the first edition concern the need
+    to upgrade the report to an International Standard, taking account of changes
+    to the specification. The changes made include: a) introduction of new tests to
+    define fire resistance, namely the Manifold Ignition and Wick flame persistence
+    tests; b) flame persistence tests; c) introduction of a pour point requirement;
+    d) a change to the Sequence II foaming requirement; e) introduction of a cleanliness
+    requirement; f) introduction of an elastomer compatibility requirement; g) use
+    of ISO test methods equivalent ot the original DIN tests.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61221:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61221:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '75.120'
+    text: Hydraulic fluids
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61221'

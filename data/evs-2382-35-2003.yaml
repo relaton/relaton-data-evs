@@ -1,0 +1,86 @@
+---
+id: EVS2382352003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 35: Networking'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Vocabulary - Part 35: Networking'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-2382-35-2003
+docidentifier:
+- content: EVS 2382-35:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The set of techniques involved with establishing, operating, and using
+    computer networks. A network whose nodes consist of computers and data communication
+    equipment, and whose branches are data links. NOTE This entry is a modified version
+    of the entry 01.01.45 in ISO/IEC 2382-1:1993. A computer network located on a
+    user's premises within a limited geographical area. NOTE Communication within
+    a local area network is not subject to external regulations; however, communication
+    across the network boundary may be subject to some form of regulation.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: 'ISO/IEC CD2 2382-35:'
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS

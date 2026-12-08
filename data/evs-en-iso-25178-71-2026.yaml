@@ -1,0 +1,98 @@
+---
+id: EVSENISO25178712026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Surface texture: Areal'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 71: SDF file format (ISO 25178‑71:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Surface texture: Areal - Part
+    71: SDF file format (ISO 25178‑71:2026)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-25178-71-2026
+docidentifier:
+- content: EVS-EN ISO 25178-71:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies Type S1 software measurement standards, reference
+    data, and Type S2 software measurement standards, reference software, for verifying
+    the software of measuring instruments. It also specifies the surface data file
+    (SDF) format of Type S1 software measurement standards for the calibration of
+    instruments for the measurement of surface texture by the profile and areal method
+    as defined in the profile and areal surface texture chain of standards, the chain
+    links F and G.The SDF format applies to profile and areal topography measurement
+    data extracted with an orthogonal grid (see ISO 14406:2010, 5.2) and equidistant
+    sampling intervals, regardless of the measurement principle.NOTE    Throughout
+    this document, the terms “reference data” and “reference software” are used as
+    substitutes for software measurement standards of Type S1 and Type S2, respectively.
+    In practice, “reference data” is sometimes referred to as “software gauge” or
+    “softgauge”.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 25178-71:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 25178-71:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '25178'
+    partnumber: '71'

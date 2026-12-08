@@ -1,0 +1,100 @@
+---
+id: EVSENIEC61326252021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-5: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for field devices with field bus interfaces
+    according to IEC 61784-1'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-5: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for field devices with field bus interfaces
+    according to IEC 61784-1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61326-2-5-2021
+docidentifier:
+- content: EVS-EN IEC 61326-2-5:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61326-2-5:2020 treats the particular features for EMC testing of field
+    devices with field bus interfaces. This part of IEC 61326 covers only the field
+    bus interface of the equipment. This part refers only to field devices intended
+    for use in process control and process measuring. In this document, field devices
+    with interfaces according to IEC 61784-1:2019, CP 3/2 and CP 1/1 as defined in
+    IEC 61784 are covered. Other field bus interfaces may be included in future editions
+    of this document.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-2-5:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-2-5:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: '2'

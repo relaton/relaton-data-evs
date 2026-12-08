@@ -1,0 +1,96 @@
+---
+id: EVSEN16602802018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Software product assurance
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Software product assurance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-80-2018
+docidentifier:
+- content: EVS-EN 16602-80:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines a set of software product assurance requirements
+    to be used for the development and maintenance of software for space systems.
+    Space systems include manned and unmanned spacecraft, launchers, payloads, experiments
+    and their associated ground equipment and facilities. Software includes the software
+    component of firmware.This Standard also applies to the development or reuse of
+    non­deliverable software which affects the quality of the deliverable product
+    or service provided by a space system, if the service is implemented by software.ECSS-Q-ST-80
+    interfaces with space engineering and management, which are addressed in the Engineering
+    (-E) and Management (-M) branches of the ECSS System, and explains how they relate
+    to the software product assurance processes.This standard may be tailored for
+    the specific characteristic and constraints of a space project in conformance
+    with ECSS-S-ST-00.Tailoring of this Standard to a specific business agreement
+    or project, when software product assurance requirements are prepared, is also
+    addressed in clause 4.3.
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-80C Rev.1 DIR1
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-80:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.080'
+    text: Software
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: '80'

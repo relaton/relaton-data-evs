@@ -1,0 +1,91 @@
+---
+id: EVSEN606011112015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-11: General requirements for basic safety and essential performance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Collateral Standard: Requirements for medical electrical equipment and
+    medical electrical systems used in the home healthcare environment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1-11: General requirements for basic
+    safety and essential performance - Collateral Standard: Requirements for medical
+    electrical equipment and medical electrical systems used in the home healthcare
+    environment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-11-2015
+docidentifier:
+- content: EVS-EN 60601-1-11:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 60601-1-11 applies to the basic safety and essential performance of medical electrical equipment and medical electrical systems for use in the home healthcare environment. Medical practice is increasingly using medical electrical equipment and medical electrical systems for monitoring, treatment or diagnosis of patients in the home healthcare environment. The safety of medical electrical equipment can be a cause for concern.\r\nThe potential lack of training for the use of medical electrical equipment or a medical electrical system needs to be addressed in the development of the documents and in the relevant marking on the equipment itself. EN 60601-1-11 gives special guidance on how this should be addressed in the instructions for use.\r\nThe international standard has been approved in Europe as EN 60601-1-11:2015 without any changes and it supersedes EN 60601-1-11:2010.\r\nThe main changes in the new edition are:\r\n— correction of the test method for relative humidity control at temperatures above 35 °C,\r\n— redrafting of subclauses that altered instead of adding to the general standard or other collateral standards,\r\n— harmonizing with the changes to the amendments to the general standard and other collateral standards."
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1-11:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-11:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 1-11

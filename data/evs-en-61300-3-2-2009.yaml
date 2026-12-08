@@ -1,0 +1,96 @@
+---
+id: EVSEN61300322009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Basic test and measurement procedures"
+  type: title-main
+- language: en
+  script: Latn
+  content: " Part 3-2: Examinations and measurements --  Polarization dependent loss in a single-mode fibre optic device"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components -  Basic test
+    and measurement procedures -  Part 3-2: Examinations and measurements --  Polarization
+    dependent loss in a single-mode fibre optic device'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-2-2009
+docidentifier:
+- content: EVS-EN 61300-3-2:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61300 specifies measurement methods to determine the dependence
+    of loss in a single-mode fibre optic device to changes in polarization. This procedure
+    focuses on measurements with a fixed wavelength source; therefore, this procedure
+    is applicable to devices whose properties at a single wavelength can represent
+    those over the broader wavelength band. Typical examples of such devices are single-mode
+    interconnecting devices and passive components, including connectors, splices,
+    branching devices, attenuators, isolators, and switches. The maximum observed
+    variation in transmission loss is referred to as polarization-dependent-loss (PDL).
+    This standard applies to broadband devices and not to narrow-band devices like
+    filters and multiplexers. The reader is referred to IEC 61300-3-29 for such measurements.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-2:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-2:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-2

@@ -1,0 +1,94 @@
+---
+id: EVSEN6262512013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: On board driving data recording system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: System specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - On board driving data recording system
+    - Part 1: System specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62625-1-2013
+docidentifier:
+- content: EVS-EN 62625-1:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62625-1:2013 covers the specification of an on board driving data
+    recording system for the purpose of recording data about the operation of the
+    train. The data refers both to the driver behaviour and the on board systems behaviour
+    to support systematic safety monitoring as a means of preventing incidents and
+    accidents. The data is recorded in a way that is suitable for identifying cause
+    and where possible consequence, such that the data is suitable: - for investigative
+    use in case of accidents and incidents; - to monitor the appropriate actions of
+    drivers. This standard specifies the requirements for a universal recording system
+    that is applicable to all types of rail vehicles.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62625-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62625-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62625'
+    partnumber: '1'

@@ -1,0 +1,94 @@
+---
+id: EVSENIEC62541112020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Historical Access'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 11: Historical Access'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-11-2020
+docidentifier:
+- content: EVS-EN IEC 62541-11:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-11:2020 is part of the OPC Unified Architecture standard series
+    and defines the information model associated with Historical Access (HA). It particularly
+    includes additional and complementary descriptions of the NodeClasses and Attributes
+    needed for Historical Access, additional standard Properties, and other information
+    and behaviour.The complete AddressSpace Model including all NodeClasses and Attributes
+    is specified in IEC 62541-3. The predefined Information Model is defined in IEC
+    62541-5. The Services to detect and access historical data and events, and description
+    of the ExtensibleParameter types are specified in IEC 62541-4. This document includes
+    functionality to compute and return Aggregates like minimum, maximum, average
+    etc. The Information Model and the concrete working of Aggregates are defined
+    in IEC 62541-13. This third edition cancels and replaces the second edition published
+    in 2015. This edition constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:a)
+    a new method for determining the first historical point has been added;b) added
+    clarifications on how to add, insert, modify, and delete annotations.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-11:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-11:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '11'

@@ -1,0 +1,112 @@
+---
+id: EVSENISO2068522023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ergonomics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 3-D scanning methodologies for internationally compatible anthropometric
+    databases
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Evaluation protocol of surface shape and repeatability of relative
+    landmark positions (ISO 20685-2:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Ergonomics - 3-D scanning methodologies for internationally compatible
+    anthropometric databases - Part 2: Evaluation protocol of surface shape and repeatability
+    of relative landmark positions (ISO 20685-2:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-20685-2-2023
+docidentifier:
+- content: EVS-EN ISO 20685-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes protocols for testing of 3-D surface-scanning
+    systems in the acquisition of human body shape data and measurements. It does
+    not apply to instruments that measure the motion of individual landmarks.While
+    mainly concerned with whole-body scanners, this document is also applicable to
+    body-segment scanners (head scanners, hand scanners, foot scanners). It applies
+    to body scanners that measure the human body in a single view. When a hand-held
+    scanner is evaluated, the human operator can contribute to the overall error.
+    When systems are evaluated in which the participant is rotated, movement artefacts
+    can be introduced; these can also contribute to the overall error. This document
+    applies to the landmark positions determined by an anthropometrist. It does not
+    apply to landmark positions automatically calculated by software from the point
+    cloud.The quality of surface shape of the human body and landmark positions is
+    influenced by the performance of scanner systems and humans, including measurers
+    and participants. This document addresses the performance of scanner systems by
+    using artefacts rather than human participants as test objects.Traditional instruments
+    are required to be accurate to the millimetre. Their accuracy can be verified
+    by comparing the instrument with a scale calibrated according to an international
+    standard of length. To verify or specify the accuracy of body scanners, a calibrated
+    test object with known form and size is used.The intended audience is those who
+    use 3-D body scanners to create 3-D anthropometric databases, the users of these
+    data, and body scanner designers and manufacturers. This document intends to provide
+    the basis for agreement on the performance of body scanners between scanner users
+    and scanner providers as well as between 3-D anthropometric database providers
+    and data users.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 20685-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20685-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.180'
+    text: Ergonomics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20685'
+    partnumber: '2'

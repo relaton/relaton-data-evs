@@ -1,0 +1,91 @@
+---
+id: EVSEN169862024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperable application profiles for information exchange between Service
+    Provision and Toll Charging
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Interoperable application profiles for information
+    exchange between Service Provision and Toll Charging
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16986-2024
+docidentifier:
+- content: EVS-EN 16986:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines an application interface definition by selecting
+    suitable options from the base standard EN ISO 12855:2021. Furthermore, it defines
+    transfer mechanisms and supporting functions to ensure the interoperability between
+    Toll Chargers and Toll Service Providers.This document covers:—  exchange of information
+    between the central equipment associated with the two roles service provision
+    and toll charging, e.g.:o  charging related data (exception lists, toll declarations,
+    billing details, payment claims);o  administrative data (trust objects, EFC context
+    data, contact details for enforcement, etc.);o  confirmation data.—  transfer
+    mechanisms and supporting functions;—  semantics of data elements;—  restrictions
+    on parameters and their values—  implementation conformance statement proforma,
+    in an Annex, as a basis for assessment of conformity to this document;—  an Interoperability
+    statement proforma, in an Annex, as a basis for assessment of transactional interoperability
+    of two technical implementations;—  a web service definition, in an Annex, for
+    the use of web services as communication technology.The implementation of the
+    underlying back office systems and their business processes is not covered.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16986:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16986'

@@ -1,0 +1,84 @@
+---
+id: EVSENIEC613732026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Shock and vibration tests
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock equipment - Shock and vibration tests
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61373-2026
+docidentifier:
+- content: EVS-EN IEC 61373:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61373 specifies the requirements for testing items of equipment intended for use on railway vehicles which are subsequently subjected to vibrations and shock owing to the nature of railway operational environment. To gain assurance that the quality of the equipment is acceptable, it is exposed to tests of reasonable duration that simulate the service conditions seen throughout its expected life.\r\nSimulated long-life testing can be achieved in a number of ways each having their associated advantages and disadvantages, the following being the most common:\r\na) amplification: where the amplitudes are increased and the time base decreased, b) time compression: where the amplitude history is retained and the time base is decreased (increase of the frequency),c) decimation: where time slices of the historical data are removed when the amplitudes are below a specified threshold value.\r\nWhilst IEC 61373 is primarily concerned with railway vehicles on fixed rail systems, its wider use is not precluded. For systems operating on pneumatic tyres, or other transportation systems such as trolleybuses, where the level of shock and vibration clearly differ from those obtained on fixed rail systems, specific test levels can be considered. In that case, the frequency spectra and the shock duration and amplitude are computed in compliance with the guidelines in Annex A.\r\nAnnex F provides the functional random vibration load that can be considered by the user for urban vehicles operating on pneumatic tyres.  IEC 61373 applies to single axis testing. However, multi-axis testing is possible.\r\nThis standard is intended to evaluate equipment which is attached to the main structure of the vehicle (and components mounted thereon). It is not intended to test equipment which forms part of the main structure. Main structure in the sense of this document means car body, bogie and axle.\r\nThe following items are out of scope of IEC 61373:\r\n– the traction motors for railway vehicles; – any mechanical substructure not equipped with electrical, electronic or pneumatic component.\r\nIEC 61373:2026 text has been approved in Europe as EN IEC 61373:2026 without any changes."
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61373:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61373:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61373'
