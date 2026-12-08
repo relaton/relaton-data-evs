@@ -32,7 +32,19 @@ module EvsFetcher
         end
 
         item = Relaton::Evs::Scraper.parse_doc(agent.get(url), url: url)
-        next unless item.docidentifier.any?
+        docid = item.docidentifier.find(&:primary) || item.docidentifier.first
+        # The catalogue carries non-publication pages whose heading becomes
+        # a "docidentifier": newsletter issues ("Ilmunud on EVS Teataja …"),
+        # committee registrations, news posts. A record the pubid grammar
+        # cannot parse is invisible to every consumer downstream (the API
+        # and the index-v2 key on parseable identifiers) and only pollutes
+        # the corpus — warn and skip it.
+        begin
+          Relaton::Evs::Bibliography.parse docid&.content
+        rescue Pubid::Errors::Error, TypeError => e
+          warn "skipping #{url}: the printed identifier is not a pubid-evs "                "reference (#{docid&.content.inspect}: #{e.message})"
+          next
+        end
 
         store.write(slug, item.to_yaml)
         written += 1
