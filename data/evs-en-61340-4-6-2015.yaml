@@ -1,0 +1,97 @@
+---
+id: EVSEN61340462015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-6: Standard test methods for specific applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: Wrist straps
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 4-6: Standard test methods for specific applications
+    - Wrist straps'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61340-4-6-2015
+docidentifier:
+- content: EVS-EN 61340-4-6:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61340-4-6:2015 provides electrical and mechanical test methods and
+    performance limits for evaluation, acceptance and periodic verification testing
+    of wrist straps. This standard is intended for testing wrist straps and wrist
+    strap systems used for the grounding of personnel engaged in working with ESD
+    sensitive assemblies and devices. It does not address constant monitoring systems.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:a) editorial comments made during the review of the first
+    edition were reviewed and incorporated where appropriate;b) several changes were
+    made to update the Figures and improve the presentation of metric measurements
+    (Imperial measurements have been removed);c) the option of using an integrated
+    checker for wrist strap system continuity testing has been added;d) the evaluation
+    and acceptance limit for wrist strap resistance has been changed so as to harmonize
+    with IEC 61340-5-1.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-4-6:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-4-6:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: 4-6

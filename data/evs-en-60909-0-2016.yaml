@@ -1,0 +1,118 @@
+---
+id: EVSEN6090902016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short-circuit currents in three-phase a.c. systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 0: Calculation of currents'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Short-circuit currents in three-phase a.c. systems - Part 0: Calculation
+    of currents'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60909-0-2016
+docidentifier:
+- content: EVS-EN 60909-0:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60909 is applicable to the calculation of short-circuit
+    currents• in low-voltage three-phase AC systems, and • in high-voltage three-phase
+    AC systems,operating at a nominal frequency of 50 Hz or 60 Hz.Systems at highest
+    voltages of 550 kV and above with long transmission lines need special consideration.This
+    part of IEC 60909 establishes a general, practicable and concise procedure leading
+    to results which are generally of acceptable accuracy. For this calculation method,
+    an equivalent voltage source at the short-circuit location is introduced. This
+    does not exclude the use of special methods, for example the superposition method,
+    adjusted to particular circumstances, if they give at least the same precision.
+    The superposition method gives the short-circuit current related to the one load
+    flow presupposed. This method, therefore, does not necessarily lead to the maximum
+    short-circuit current.This part of IEC 60909 deals with the calculation of short-circuit
+    currents in the case of balanced or unbalanced short circuits.A single line-to-earth
+    fault is beyond the scope of this part of IEC 60909.For currents during two separate
+    simultaneous single-phase line-to-earth short circuits in an isolated neutral
+    system or a resonance earthed neutral system, see IEC 60909-3.Short-circuit currents
+    and short-circuit impedances may also be determined by system tests, by measurement
+    on a network analyser, or with a digital computer. In existing low-voltagesystems
+    it is possible to determine the short-circuit impedance on the basis of measurements
+    at the location of the prospective short circuit considered.The calculation of
+    the short-circuit impedance is in general based on the rated data of the electrical
+    equipment and the topological arrangement of the system and has the advantage
+    of being possible both for existing systems and for systems at the planning stage.In
+    general, two types short-circuit currents, which differ in their magnitude, are
+    considered:• the maximum short-circuit current which determines the capacity or
+    rating of electrical equipment; and• the minimum short-circuit current which can
+    be a basis, for example, for the selection of fuses, for the setting of protective
+    devices, and for checking the run-up of motors.NOTE The current in a three-phase
+    short circuit is assumed to be made simultaneously in all poles. Investigationsof
+    non-simultaneous short circuits, which may lead to higher aperiodic components
+    of short-circuit current, are beyond the scope of this part of IEC 60909.This
+    part of IEC 60909 does not cover short-circuit currents deliberately created under
+    controlled conditions (short-circuit testing stations).This part of IEC 60909
+    does not deal with the calculation of short-circuit currents ininstallations on
+    board ships and aeroplanes.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60909-0:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60909-0:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60909'
+    partnumber: '0'

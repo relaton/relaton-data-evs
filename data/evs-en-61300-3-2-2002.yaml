@@ -1,0 +1,91 @@
+---
+id: EVSEN61300322002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-2: Examinations and measurements Polarization dependence of attenuation
+    in a single-mode fibre optic device'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-2: Examinations and measurements Polarization
+    dependence of attenuation in a single-mode fibre optic device'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-2-2002
+docidentifier:
+- content: EVS-EN 61300-3-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The object of this part of IEC 1300 is to determine the dependence of single-mode
+    fibre optic devices with regard to changes in polarization. This measurement can
+    be applied to any single-mode interconnectingdevice and passive component, including
+    connectors, splices, couplers, attenuators, isolators and switches. It is used
+    to measure the total range of attenuation, Delta  a, due to changes in polarization
+    of the launch state. For branching devices, it can be used to measure the total
+    range of coupling ratio, Delta  CR(i).
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-2:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-2:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-2

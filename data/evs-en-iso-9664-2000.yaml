@@ -1,0 +1,89 @@
+---
+id: EVSENISO96642000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adhesives
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for fatigue properties of structural adhesives in tensile
+    shear
+  type: title-main
+- language: en
+  script: Latn
+  content: Adhesives - Test methods for fatigue properties of structural adhesives
+    in tensile shear
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-9664-2000
+docidentifier:
+- content: EVS-EN ISO 9664:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The principle of the method specified is cyclically stressing the specimen
+    in a way that may be regarded as the superposition of an alternating stress on
+    a static stress which is the mean stress. The number of cycles at failure of the
+    specimen for a given mean stress and stress amplitude is determined. These values
+    are used to establish SN curves which then permit the estimation of the confidence
+    zone concerning the fatigue resistance of a joint. The fatigue properties are
+    a function of the specimen geometry. The results do not correspond to intrinsic
+    properties of the adhesive and cannot be used for design purposes.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9664:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9664:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '83.180'
+    text: Adhesives
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9664'

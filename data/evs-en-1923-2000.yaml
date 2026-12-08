@@ -1,0 +1,79 @@
+---
+id: EVSEN19232000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European Character Repertoires and their Coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: 8 bit single byte coding
+  type: title-main
+- language: en
+  script: Latn
+  content: European Character Repertoires and their Coding - 8 bit single byte coding
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1923-2000
+docidentifier:
+- content: EVS-EN 1923:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the graphic character repertoires and
+    their single-byte coding, which are available for use for information interchange
+    between information processing systems and for use within such systems, in the
+    scripts that are commonly used by the members of CEN/CENELEC and the Institutions
+    of the European Union and the European Free Trade Association. This European Standard
+    does not specify the interchange of information using a telematic service. The
+    character repertoire and the coding used by a telematic service are defined by
+    the specification of that service.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1923:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1923'

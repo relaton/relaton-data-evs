@@ -1,0 +1,92 @@
+---
+id: EVSEN6251632013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terrestrial digital multimedia broadcasting (T-DMB) receivers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Common API (IEC 62516-3:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Terrestrial digital multimedia broadcasting (T-DMB) receivers - Part 3:
+    Common API (IEC 62516-3:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62516-3-2013
+docidentifier:
+- content: EVS-EN 62516-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62516 describes the T-DMB common application program interface
+    (API). It provides a software platform that, when combined with the T-DMB O/S,
+    forms a universal interface for application programs. This interface allows application
+    programs to be written in such a way that they run on any T-DMB receiver unit,
+    as described in IEC 62516-1:2009, regardless of its manufacturer. This part of
+    IEC 62516 also defines a software environment that allows multiple application
+    programs to be interoperable on a single receiver unit by sharing the fixed resources
+    of the receiver, and it provides a set of interfaces that the T-DMB middleware
+    and the ASIC specific software use.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62516-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62516-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62516'
+    partnumber: '3'

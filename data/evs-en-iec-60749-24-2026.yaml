@@ -1,0 +1,98 @@
+---
+id: EVSENIEC60749242026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Accelerated moisture resistance -- Unbiased hast'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 24:
+    Accelerated moisture resistance -- Unbiased hast'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60749-24-2026
+docidentifier:
+- content: EVS-EN IEC 60749-24:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60749-24:2025 specifies unbiased highly accelerated stress testing
+    (HAST). HAST is performed for the purpose of evaluating the reliability of non-hermetically
+    packaged solid-state devices in humid environments. It is a highly accelerated
+    test which employs temperature and humidity under non-condensing conditions to
+    accelerate the penetration of moisture through the external protective material
+    (encapsulant or seal) or along the interface between the external protective material
+    and the metallic conductors which pass through it. Bias is not applied in this
+    test to ensure that the failure mechanisms potentially overshadowed by bias can
+    be uncovered (e.g. galvanic corrosion).This test is used to identify failure mechanisms
+    internal to the package and is destructive.This edition includes the following
+    significant technical changes with respect to the previous edition:a) rearrangement
+    of clauses to reposition requirements;b) addition of two notes to the post-test
+    electrical procedures.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-24:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-24:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '24'

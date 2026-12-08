@@ -1,0 +1,103 @@
+---
+id: EVSENIEC609422018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sound calibrators
+  type: title-main
+- language: en
+  script: Latn
+  content: Electroacoustics - Sound calibrators
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60942-2018
+docidentifier:
+- content: EVS-EN IEC 60942:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies the performance requirements for three classes
+    of sound calibrator: class LS (Laboratory Standard), class 1 and class 2. Acceptance
+    limits are smallest for class LS and greatest for class 2 instruments. Class LS
+    sound calibrators are normally used only in the laboratory; class 1 and class
+    2 are considered as sound calibrators for field use. A class 1 sound calibrator
+    is primarily intended for use with a class 1 sound level meter and a class 2 sound
+    calibrator primarily with a class 2 sound level meter, as specified in IEC 61672-1.The
+    acceptance limits for class LS sound calibrators are based on the use of a laboratory
+    standard microphone, as specified in IEC 61094-1, for demonstrations of conformance
+    to the requirements of this document. The acceptance limits for class 1 and class
+    2 sound calibrators are based on the use of a working standard microphone, as
+    specified in IEC 61094-4, for demonstrations of conformance to the requirements
+    of this document. To promote consistency of testing of sound calibrators and ease
+    of use, this document contains three normative annexes – Annex A "Pattern evaluation
+    tests", Annex B "Periodic tests", Annex C "Pattern evaluation report", and two
+    informative Annexes – Annex D "Relationship between tolerance interval, corresponding
+    acceptance interval and the maximum-permitted uncertainty of measurement" and
+    Annex E "Example assessments of conformance to specifications of this document".
+    This document does not include requirements for equivalent free-field or random-incidence
+    sound pressure levels, such as can be used in the overall sensitivity adjustment
+    of a sound level meter.A sound calibrator can provide other functions, for exammple,
+    tonebursts. Requirements for these other functions are not included in this document.'
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60942:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60942:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60942'

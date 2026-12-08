@@ -1,0 +1,113 @@
+---
+id: EVSEN6086512012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short-circuit currents
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of effects
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions and calculation methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Short-circuit currents - Calculation of effects - Part 1: Definitions
+    and calculation methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60865-1-2012
+docidentifier:
+- content: EVS-EN 60865-1:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60865 is applicable to the mechanical and thermal effects
+    of short-circuit currents. It contains procedures for the calculation of - the
+    electromagnetic effect on rigid conductors and flexible conductors, - the thermal
+    effect on bare conductors. For cables and insulated conductors, reference is made,
+    for example, to IEC 60949 and IEC 60986. For the electromagnetic and thermal effects
+    in d.c. auxiliary installations of power plants and substations reference is made
+    to IEC 61660-2. Only a.c. systems are dealt with in this standard. The following
+    points should, in particular, be noted: a) The calculation of short-circuit currents
+    should be based on IEC 60909. For the determination of the greatest possible short-circuit
+    current, additional information from other IEC standards may be referred to, e.g.
+    details about the underlying circuitry of the calculation or details about current-limiting
+    devices, if this leads to a reduction of the mechanical stress. b) Short-circuit
+    duration used in this standard depends on the protection concept and should be
+    considered in that sense. c) These standardized procedures are adjusted to practical
+    requirements and contain simplifications which are conservative. Testing or more
+    detailed methods of calculation or both may be used. d) In Clause 5 of this standard,
+    for arrangements with rigid conductors, only the stresses caused by short-circuit
+    currents are calculated. Furthermore, other stresses can exist, e.g. caused by
+    dead-load, wind, ice, operating forces or earthquakes. The combination of these
+    loads with the short-circuit loading should be part of an agreement and/or be
+    given by standards, e.g. erection-codes. The tensile forces in arrangements with
+    flexible conductors include the effects of deadload. With respect to the combination
+    of other loads the considerations given above are valid. e) The calculated loads
+    are design loads and should be used as exceptional loads without any additional
+    partial safety factor according to installation codes of, for example, IEC 61936-1
+    [1]1.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60865-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60865-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60865'
+    partnumber: '1'

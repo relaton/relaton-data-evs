@@ -1,0 +1,99 @@
+---
+id: EVSEN6228231002012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-100: Stationary fuel cell power systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 3-100: Stationary fuel cell power systems
+    - Safety'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62282-3-100-2012
+docidentifier:
+- content: EVS-EN 62282-3-100:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62282 applies to stationary packaged, self-contained fuel
+    cell power systems or fuel cell power systems comprised of factory matched packages
+    of integrated systems which generate electricity through electrochemical reactions.
+    This standard applies to systems - intended for electrical connection to mains
+    direct, or with a transfer switch, or to a standalone power distribution system;
+    - intended to provide AC or DC power; - with or without the ability to recover
+    useful heat; - intended for operation on the following input fuels a) natural
+    gas and other methane rich gases derived from renewable (biomass) or fossil fuel
+    sources, for example, landfill gas, digester gas, coal mine gas; b) fuels derived
+    from oil refining, for example, diesel, gasoline, kerosene, liquefied petroleum
+    gases such as propane and butane; c) alcohols, esters, ethers, aldehydes, ketones,
+    Fischer-Tropsch liquids and other suitable hydrogen-rich organic compounds derived
+    from renewable (biomass) or fossil fuel sources, for example, methanol, ethanol,
+    di-methyl ether, biodiesel; d) hydrogen, gaseous mixtures containing hydrogen
+    gas, for example, synthesis gas, town gas. This standard does not cover:  micro
+    fuel cell power systems; - portable fuel cell power systems; - propulsion fuel
+    cell power systems.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-3-100:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62282-3-100:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: 3-100

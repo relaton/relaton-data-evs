@@ -1,0 +1,102 @@
+---
+id: EVSEN1660360102014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control performances
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Control performances
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-60-10-2014
+docidentifier:
+- content: EVS-EN 16603-60-10:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard deals with control systems developed as part of a space project.
+    It is applicable to all the elements of a space system, including the space segment,
+    the ground segment and the launch service segment.It addresses the issue of control
+    performance, in terms of definition, specification, verification and validation
+    methods and processes. The standard defines a general framework for handling performance
+    indicators, which applies to all disciplines involving control engineering, and
+    which can be applied as well at different levels ranging from equipment to system
+    level. It also focuses on the specific performance indicators applicable to the
+    case of closed-loop control systems – mainly stability and robustness.Rules are
+    provided for combining different error sources in order to build up a performance
+    error budget and use this to assess the compliance with a requirement.NOTE 1  Although
+    designed to be general, one of the major application field for this Standard is
+    spacecraft pointing. This justifies why most of the examples and illustrations
+    are related to AOCS problems. NOTE 2  Indeed the definitions and the normative
+    clauses of this Standard apply to pointing performance; nevertheless fully specific
+    pointing issues are not addressed here in detail (spinning spacecraft cases for
+    example). Complementary material for pointing error budgets can be found in ECSS-E-HB-60-10.NOTE
+    3  For their own specific purpose, each entity (ESA, national agencies, primes)
+    can further elaborate internal documents, deriving appropriate guidelines and
+    summation rules based on the top level clauses gathered in this ECSS-E-ST-60-10
+    standard.This standard may be tailored for the specific characteristic and constrains
+    of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-60-10C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-60-10:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 60-10

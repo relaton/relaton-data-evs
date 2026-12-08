@@ -1,0 +1,98 @@
+---
+id: EVSEN613003282012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-28: Examinations and measurements -- Transient loss'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-28: Examinations and measurements -- Transient
+    loss'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-28-2012
+docidentifier:
+- content: EVS-EN 61300-3-28:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61300 describes methods to measure fast variation of
+    attenuation due to mechanical stresses applied on optical fibres and passive optical
+    components during their lifetime. Transient loss measurement shows the effect
+    of fast mechanical disturbances on fibres. These disturbances can be due to several
+    types of action on the device under test (DUT), such as: dropping, vibration,
+    bumping or manipulation of the fibres. Therefore this measurement will usually
+    be performed on devices exposed to mechanical tests. This method is not designed
+    to measure very fast transient losses (with duration less than 1 ms) that could
+    affect the performance of transmission systems. It is optimised to detect transient
+    losses caused by mechanical stresses due to the tests prescribed in the component
+    performance standards, whose duration is generally longer than several tens of
+    milliseconds.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-28:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-28:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-28

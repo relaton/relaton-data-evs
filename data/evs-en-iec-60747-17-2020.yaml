@@ -1,0 +1,101 @@
+---
+id: EVSENIEC60747172020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 17: Magnetic and capacitive coupler for basic and reinforced insulation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Part 17: Magnetic and capacitive coupler for basic
+    and reinforced insulation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60747-17-2020
+docidentifier:
+- content: EVS-EN IEC 60747-17:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-11-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60747-17:2020(E) specifies the terminology, essential ratings, characteristics,
+    safety test and the measuring methods of magnetic coupler and capacitive coupler.
+    It specifies the principles and requirements of insulation and isolation characteristics
+    for magnetic and capacitive couplers for basic insulation and reinforced insulation.
+    This first edition cancels and replaces IEC PAS 60747-17:2011. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to IEC PAS 60747-17:2011: a) introduced lifetime safety factors
+    for improved life time consideration, to comply with widely recognized aging mechanisms
+    of silicone dioxide (TDDB) and thin film polymer isolation layers; b) significantly
+    improved "end of life testing" paragraph and statistical life time consideration
+    by adding detailed description on process, safety factors, methods of generating
+    data points and respective lifetime interpolations as well as being specific on
+    minimum amount of samples required; c) introduced concept of certification by
+    similarity, including Annex A, giving guidance on qualification considerations
+    and required certification process; d) alternative pulse shape allowed for surge
+    pulse testing, to avoid issues due to surge tester availability; e) various improvements
+    throughout the standard: definitions, for example type of coupler have been improved,
+    introduction of surge impulse VIMP rating, usage of glass transition temperature,
+    pre-conditioning have been redefined for improved usability and better compatibility
+    with today’s design and functionality of couplers, available mold compounds, etc.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60747-17:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-17:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60747'
+    partnumber: '17'

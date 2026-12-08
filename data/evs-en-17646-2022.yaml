@@ -1,0 +1,94 @@
+---
+id: EVSEN176462022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Secure storage units
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classification for high security locks according to their resistance to
+    unauthorized opening
+  type: title-main
+- language: en
+  script: Latn
+  content: distributed systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Secure storage units - Classification for high security locks according
+    to their resistance to unauthorized opening - distributed systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17646-2022
+docidentifier:
+- content: EVS-EN 17646:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is applicable to Distributed Systems (DS), i.e. high security
+    locks with components which have a wired or wireless connection via a transmission
+    system in order to execute fixed operating conditions using different individually
+    fixed access possibilities.Products which are to be tested on the basis of this
+    document comply with the generally recognized state of the art at the time of
+    testing. Due to the short innovation cycles in the field of electronic and, in
+    particular, information technology applications, the technical possibilities available
+    at the time of product development should also be taken into account during implementation.Distributed
+    systems can be used, for example, to operate high security locks of secure storage
+    units (safes and strongrooms).High security locks (HSL) are used in DS as locking
+    unit.This document does not apply for stand-alone HSL, which are not part of a
+    distributed system. For these stand-alone HSL EN 1300 is applicable only.The document
+    will be revised with a frequency of 3 years as the research in the area of cryptography
+    and relevant attacks evolve with high speed as well as the referenced standards.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17646:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17646'

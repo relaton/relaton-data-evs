@@ -1,0 +1,76 @@
+---
+id: EVSEN625012009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for high-voltage direct curent (HVDC)
+    power transmission
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for high-voltage direct curent (HVDC)
+    power transmission - Electrical testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62501-2009
+docidentifier:
+- content: EVS-EN 62501:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to self-commutated converter valves,
+    for use in a three-phase bridge voltage sourced converter (VSC) for high voltage
+    d.c. power transmission or as part of a back-to-back link. It is restricted to
+    electrical type and production tests.  The tests specified in this standard are
+    based on air insulated valves. For other types of valves, the test requirements
+    and acceptance criteria must be agreed.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62501:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62501:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62501'

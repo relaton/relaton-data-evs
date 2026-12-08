@@ -1,0 +1,85 @@
+---
+id: EVSEN180292025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Animal health diagnostic analyses
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic data exchange in laboratory analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Animal health diagnostic analyses - Electronic data exchange in laboratory
+    analysis
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18029-2025
+docidentifier:
+- content: EVS-EN 18029:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a common data exchange format (i.e. format of the
+    messages and the dictionary of all the items that compose the message) between
+    the prescribers and the laboratories in the animal health sector.This document
+    is intended for prescribers (purchasers) and service providers in charge of collecting
+    samples and conducting analyses (including laboratories) who are interested in
+    computerizing and standardizing their data exchanges, particularly in the animal
+    health sector.This document excludes the code lists that are required for unambiguous
+    data exchange.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18029:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '11.220'
+    text: Veterinary medicine
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18029'

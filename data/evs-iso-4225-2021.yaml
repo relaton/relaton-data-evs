@@ -1,0 +1,89 @@
+---
+id: EVSISO42252021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: General aspects
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary (ISO 4225:2020, identical)
+  type: title-part
+- language: en
+  script: Latn
+  content: Air quality - General aspects - Vocabulary (ISO 4225:2020, identical)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-4225-2021
+docidentifier:
+- content: EVS-ISO 4225:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies terms and definitions that are related to air quality
+    (see 3.1.1.1). These are either general terms or are used in connection with the
+    sampling (see 3.3.3.1) and measurement of gases, vapours (see 3.1.5.8) and airborne
+    particles (see 3.2.2.1) for the determination of air quality.The terms included
+    are those that have been identified as being fundamental because their definition
+    is necessary to avoid ambiguity and ensure consistency of use.An alphabetical
+    index of the terms is provided in Annex A.This document is applicable to all International
+    Standards, ISO Technical Reports, ISO Technical Specifications, and ISO Guides
+    related to air quality.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4225:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.13
+    text: Environment. Health protection. Safety (Vocabularies)
+  - code: 13.040.01
+    text: Air quality in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4225'

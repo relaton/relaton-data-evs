@@ -1,0 +1,75 @@
+---
+id: EVSEN6193612010AC2013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power installations exceeding 1 kV a.c.
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Common rules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power installations exceeding 1 kV a.c. - Part 1: Common rules'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61936-1-2010-ac-2013
+docidentifier:
+- content: EVS-EN 61936-1:2010/AC:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum to EVS-EN 61936-1:2010.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61936-1:2010/AC:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.080.01
+    text: Electrical insulation in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61936'
+    partnumber: '1'

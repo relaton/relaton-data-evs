@@ -1,0 +1,106 @@
+---
+id: EVSENIEC6254122026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Security model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 2: Security model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-2-2026
+docidentifier:
+- content: EVS-EN IEC 62541-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-2:2026 describes the OPC Unified Architecture (OPC UA) security
+    model. It describes the security threats of the physical, hardware, and software
+    environments in which OPC UA is expected to run. It describes how OPC UA relies
+    upon other standards for security. It provides definition of common security terms
+    that are used in this and other parts of the IEC 62541 series. It gives an overview
+    and concept of the security features that are specified in other parts of the
+    series. It references services, mappings, and Profiles that are specified normatively
+    in other parts of the 62541 series. It provides suggestions or best practice guidelines
+    on implementing security. Any seeming ambiguity between this document and one
+    of the other normative parts does not remove or reduce the requirement specified
+    in the other normative part.There are many different aspects of security that
+    are addressed when developing applications. However, since OPC UA specifies a
+    communication protocol, the focus is on securing the data exchanged between applications.
+    This does not mean that an application developer can ignore the other aspects
+    of security like protecting persistent data against tampering. It is important
+    that the developers look into all aspects of security and decide how they can
+    be addressed in the application. Common security features for industrial Controls
+    are defined in IEC 62443-4-2 and OPC UA defined a relationship to them in Annex
+    A.This document is directed to readers who will develop OPC UA applications. It
+    is also for end Users that wish to understand the various security features and
+    functionality provided by OPC UA. It also offers some recommendations that can
+    be applied when deploying systems. These recommendations are generic in nature
+    since the details would depend on the actual implementation of the OPC UA applications
+    and the choices made for the site security.This edition cancels and replaces the
+    third edition of IEC TR 62541-2, published in 2020.This edition constitutes a
+    technical revision.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-2:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '2'

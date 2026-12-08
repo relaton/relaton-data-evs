@@ -1,0 +1,84 @@
+---
+id: EVSEN1991112002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Eurocode 1: Actions on structures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-1: General actions'
+  type: title-main
+- language: en
+  script: Latn
+  content: Densities, self-weight, imposed loads for buildings
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 1: Actions on structures - Part 1-1: General actions - Densities,
+    self-weight, imposed loads for buildings'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1991-1-1-2002
+docidentifier:
+- content: EVS-EN 1991-1-1:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'EN 1991-1-1 gives design guidance and actions for the structural design
+    of buildings and civil engineering works including some geotechnical aspects for
+    the following subjects: Densities of construction materials and stored materials;
+    Self-weight of construction works; Imposed loads for buildings.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-1-1:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1991'
+    partnumber: 1-1

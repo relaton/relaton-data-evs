@@ -1,0 +1,98 @@
+---
+id: EVSEN93001252023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR
+  type: title-main
+- language: en
+  script: Latn
+  content: 'LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data -- Part 125: Explicit CAD assembly structure with
+    Graphic Product and Manufacturing Information (PMI)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR - LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data -- Part 125: Explicit
+    CAD assembly structure with Graphic Product and Manufacturing Information (PMI)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9300-125-2023
+docidentifier:
+- content: EVS-EN 9300-125:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1 IntroductionThis document defines the requirements for the long-term
+    digital preservation of the presentation of Product and Manufacturing Information
+    (PMI) with their possible links to the 3D explicit shape and geometry of CAD assembly
+    structure. The goal is to preserve this 3D information, without loss, with respect
+    to the geometry produced by the original CAD system, following the principles
+    laid down in EN 9300 003 “Fundamentals and Concepts”.This will allow the retrieval
+    of the assembly structure including the placement information.This standard extends
+    EN 9300-115 “Explicit CAD Assembly Structure” by including assembly level PMI.PMI
+    for the assembly structure can be recorded in the same file as the geometry, can
+    be in a nested assembly structure or the PMI will be contained in its own separate
+    file (Side-Car).The PMI elements shall be presented on the graphic level only
+    (i.e. polyline, tessellated).1.2 Out of scopeThe following is outside the scope:-
+    The archiving of assembly Form Features.- Semantic PMI representation is out of
+    scope for this document.- The geometry defined at assembly level is out of scope
+    for this document.(This document covers PMI at the assembly level only.)
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300-125:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9300'
+    partnumber: '125'

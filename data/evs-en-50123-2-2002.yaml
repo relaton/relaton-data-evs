@@ -1,0 +1,84 @@
+---
+id: EVSEN5012322002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'D.C. switchgear -- Part 2: D.C. circuit breakers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - D.C. switchgear -- Part 2:
+    D.C. circuit breakers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50123-2-2002
+docidentifier:
+- content: EVS-EN 50123-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Part of EN 50123 specifies requirements for d.c. circuit breakers
+    for use in stationary installations of traction systems. NOTE 1: EN 50123-6 specifies
+    requirements for d.c. switchgear assemblies. NOTE 2: EN 50121-5 specifies requirements
+    for electromagnetic compatibility (EMC). NOTE 3: EN 50126 specifies requirements
+    for dependability.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50123-2:1995+A1:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50123'
+    partnumber: '2'

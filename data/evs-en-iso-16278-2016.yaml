@@ -1,0 +1,100 @@
+---
+id: EVSENISO162782016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Categorial structure for terminological systems of human anatomy (ISO 16278:2016)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Categorial structure for terminological systems of
+    human anatomy (ISO 16278:2016)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16278-2016
+docidentifier:
+- content: EVS-EN ISO 16278:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The proposed work item will aim to develop an International Standard to
+    define the characteristics of a categorial structure for human anatomy to be used
+    by the healthcare terminological systems with the minimal domain constraints they
+    shall be conformant with for binding these terminologies to the information model
+    of EHR,in order to support the exchange of meaningful information between different
+    EHR using different healthcare terminological systems using human anatomy and
+    different national languages.Categorial Structures supports interoperability by
+    providing common frameworks with which toa) develop terminological systems that
+    are able to be related to each other andb) to analyse the properties of different
+    terminological systems to establish the relationship between them.This standard
+    is applicable to:— organisations involved with the development or maintenance
+    of terminological systems as defined in ISO 17115 2007 and based on human anatomy
+    namely for multipurpose coding systems on a national or international level— organisations
+    developing and maintaining software tools allowing natural clinical language expressions
+    analysis,generation and mapping to the main existing healthcare terminological
+    systems.The European standard EN 15521 2007 will be used as a starting document
+    in relation with his revision within CEN TC 251. It is intended for use as an
+    integrated part of computer applications and for the electronic healthcare record.The
+    standard itself is not suitable for or intended for use by, the individual clinician
+    or hospital administrator.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16278:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16278:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16278'

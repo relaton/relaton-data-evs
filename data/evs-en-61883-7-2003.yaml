@@ -1,0 +1,89 @@
+---
+id: EVSEN6188372003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer audio/video equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Transmission of ITU-R BO.1294 System B'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Consumer audio/video equipment - Digital interface - Part 7: Transmission
+    of ITU-R BO.1294 System B'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61883-7-2003
+docidentifier:
+- content: EVS-EN 61883-7:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: defines packetization and transmission for transport streams of ITU-R BO.1294
+    system B (DirecTV system/DSS) over the IEEE 1394 Serial Bus
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61883-7:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-7:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61883'
+    partnumber: '7'

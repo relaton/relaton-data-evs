@@ -1,0 +1,93 @@
+---
+id: EVSEN61169402011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 40: Sectional specification for 2.4 series RF connectors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 40: Sectional specification for 2.4
+    series RF connectors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-40-2011
+docidentifier:
+- content: EVS-EN 61169-40:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61169 provides information and rules for preparation of
+    detail specification of 2.4 series R.F connectors together with the pro-forma
+    blank detail specification. The 2.4 series thread mated connectors with characteristic
+    impedance 50 Ω are used for millimeter wave applications, connecting with RF cables
+    or microstrips. The operating frequency limit is up to 50 GHz. These connectors
+    can be intermated with 1,85 mm (IEC 61169-32 and IEEE 287-2007) connectors. It
+    also prescribes mating face dimensions for high performance connectors grade 1,
+    dimensional detail of standard test connectors grade 0, gauging information and
+    tests selected from IEC 61169-1 applicable to all detail specifications relating
+    to 2.4 series RF connectors. This specification indicates recommended performance
+    characteristics to be considered when writing a detail specification and it covers
+    test schedules and inspection requirements for assessment levels M and H.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-40:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-40:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '40'

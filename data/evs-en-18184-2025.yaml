@@ -1,0 +1,84 @@
+---
+id: EVSEN181842025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of QR codes for mobile initiated (instant) credit transfers
+  type: title-main
+- language: en
+  script: Latn
+  content: Financial services - Specification of QR codes for mobile initiated (instant)
+    credit transfers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18184-2025
+docidentifier:
+- content: EVS-EN 18184:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides a specification for QR codes for mobile (instant)
+    credit transfers (MCTs) whereby the payer uses a mobile device to initiate the
+    payment transaction. The QR code is used to exchange data between the payer and
+    the payee to enable the initiation of the (instant) credit transfer by the payer.This
+    document is applicable to both cases where the QR code is presented by the payee
+    or by the payer.This document excludes the following from its scope:—  The details
+    of technical requirements and the supporting infrastructure to achieve interoperability
+    amongst mobile (instant) credit transfer (MCT) service providers;—  The detailed
+    implementation specification of the payload included in the QR code.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18184:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.40
+    text: IT applications in banking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18184'

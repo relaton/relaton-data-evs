@@ -1,0 +1,92 @@
+---
+id: EVSEN1660240122014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fault tree analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Adoption notice ECSS/IEC 61025
+  type: title-part
+- language: en
+  script: Latn
+  content: Space product assurance - Fault tree analysis - Adoption notice ECSS/IEC
+    61025
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-40-12-2014
+docidentifier:
+- content: EVS-EN 16602-40-12:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines requirements for the performance of Fault Tree Analysis
+    (FTA) on space projects and incorporates the IEC 61025 standard into the ECSS
+    system.With effect from the date of approval, this Standard announces the adoption
+    of the external document on a restricted basis for use in the European Cooperation
+    for Space Standardization (ECSS) system.This standard may be tailored for the
+    specific characteristic and constraints of a space project in conformance with
+    ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-40-12C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-40-12:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 40-12

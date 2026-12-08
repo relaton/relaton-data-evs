@@ -1,0 +1,96 @@
+---
+id: EVSEN3191321V1212022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nXAdES digital signatures;\r\nPart 1: Building blocks and XAdES baseline signatures"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nXAdES digital signatures;\r\nPart 1: Building blocks and XAdES baseline signatures"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-132-1-v1-2-1-2022
+docidentifier:
+- content: EVS-EN 319 132-1 V1.2.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies XAdES digital signatures. XAdES signatures
+    build on XML digital signatures, by incorporation of signed and unsigned qualifying
+    properties, which fulfil certain common requirements (such as the long term validity
+    of digital signatures, for instance) in a number of use cases.The present document
+    specifies XML Schema definitions for the aforementioned qualifying properties
+    as well as mechanisms for incorporating them into XAdES signatures.The present
+    document specifies formats for XAdES baseline signatures, which provide the basic
+    features necessary for a wide range of business and governmental use cases for
+    electronic procedures and communications to be applicable to a wide range of communities
+    when there is a clear need for interoperability of digital signatures used in
+    electronic documents.The present document defines four levels of XAdES baseline
+    signatures addressing incremental requirements to maintain the validity of the
+    signatures over the long term, in a way that a certain level always addresses
+    all the requirements addressed at levels that are below it. Each level requires
+    the presence of certain XAdES qualifying properties, suitably profiled for reducing
+    the optionality as much as possible.Procedures for creation, augmentation, and
+    validation of XAdES digital signatures are out of scope and specified in ETSI
+    EN 319 102-1. Guidance on creation, augmentation and validation of XAdES digital
+    signatures including the usage of the different properties defined in the present
+    document is provided in ETSI TR 119 100.The present document aims at supporting
+    electronic signatures in different regulatory frameworks.NOTE: Specifically but
+    not exclusively, XAdES digital signatures specified in the present document aim
+    at supporting electronic signatures, advanced electronic signatures, qualified
+    electronic signatures, electronic seals, advanced electronic seals, and qualified
+    electronic seals as per Regulation (EU) No 910/2014.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 132-1 V1.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 132
+    partnumber: '1'

@@ -1,0 +1,91 @@
+---
+id: EVSENISO1481922021A12026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traffic and travel information messages via traffic message coding
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Event and information codes for Radio Data System-Traffic Message
+    Channel (RDS-TMC) using ALERT-C -- Amendment 1 (ISO 14819-2:2021/Amd 1:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Traffic and travel information messages
+    via traffic message coding - Part 2: Event and information codes for Radio Data
+    System-Traffic Message Channel (RDS-TMC) using ALERT-C -- Amendment 1 (ISO 14819-2:2021/Amd
+    1:2026)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14819-2-2021-a1-2026
+docidentifier:
+- content: EVS-EN ISO 14819-2:2021/A1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EN ISO 14819-2:2021
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14819-2:2021/Amd 1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14819-2:2021/A1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14819'
+    partnumber: '2'

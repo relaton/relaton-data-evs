@@ -1,0 +1,89 @@
+---
+id: EVSEN622892003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video recording
+  type: title-intro
+- language: en
+  script: Latn
+  content: Helical-scan digital video cassette recording format using 12,65 mm magnetic
+    tape and incorporating MPEG-2 compression
+  type: title-main
+- language: en
+  script: Latn
+  content: Format D-10
+  type: title-part
+- language: en
+  script: Latn
+  content: Video recording - Helical-scan digital video cassette recording format
+    using 12,65 mm magnetic tape and incorporating MPEG-2 compression - Format D-10
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62289-2003
+docidentifier:
+- content: EVS-EN 62289:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-01-21'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the formatting for the recording of data blocks containing MPEG-2
+    compressed video, multiple channels of AES3 audio and associated data which form
+    helical records on 12,65 mm tape in cassettes. Also defines the helical track
+    record parameters, t
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62289:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62289:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62289'

@@ -1,0 +1,104 @@
+---
+id: EVSISOIEC250122014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Software engineering -- Software product Quality Requirements and Evaluation
+    (SQuaRE) -- Data quality model (ISO/IEC 25012:2008)
+  type: title-main
+- language: en
+  script: Latn
+  content: Software engineering -- Software product Quality Requirements and Evaluation
+    (SQuaRE) -- Data quality model (ISO/IEC 25012:2008)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-25012-2014
+docidentifier:
+- content: EVS-ISO/IEC 25012:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard defines a general data quality model for data
+    retained in a structured format withina computer system.This International Standard
+    focuses on the quality of the data as part of a computer system and defines qualitycharacteristics
+    for target data used by humans and systems.Target data are those that the organization
+    decides to analyse and validate through the model; the term nontargetdata covers
+    two cases: the first refers to data that are not persistent such as data handled
+    by anoperating system; the second refers to data that could be within the scope
+    of the standard, but an organizationchooses to not apply the standard to them.In
+    Figure 2 the structure of a general system is displayed in a diagram: this can
+    include information systemswhich in turn can include one or more computer systems.This
+    International Standard can be used with other standards in the SQuaRE series to
+    establish data qualityrequirements, define data quality measures, or plan and
+    perform data quality evaluations.Data quality requirements and data quality measures
+    can be categorized with the data quality characteristicsin 5.2 and used by an
+    evaluation process to analyse data independently from other computer system''scomponents.This
+    International Standard aims to support the implementation of system''s life cycle
+    processes, such asthose defined in ISO/IEC 15288.This International Standard takes
+    into account all data types (e.g. character strings, texts, dates, numbers,images,
+    sounds, etc.), assigned data values and relationships between data (e.g. consistency
+    between data inthe same or in different entities); the scope does not include
+    data produced by embedded devices or real timesensors that are not retained for
+    further processing or historical purposes.This International Standard does not
+    dictate physical organization of data (i.e. data base managementsystems); moreover
+    the activities of conceptual, logical and physical schema design are outside the
+    scope ofthis International Standard; all processes and deliverables related to
+    such data benefit from the application ofthis International Standard.Conformance
+    of data to the data design is included within the scope of this International
+    Standard.The definition of metadata is addressed by ISO/IEC 11179 and is outside
+    the scope of this InternationalStandard, even if it refers to metadata to evaluate
+    data quality.The relationship of this International Standard to industry- and
+    domain-specific data quality standards and itsprecedence over these standards
+    are determined by the user in a specific context of use.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 25012:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '25012'

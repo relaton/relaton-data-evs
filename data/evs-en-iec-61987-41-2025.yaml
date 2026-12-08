@@ -1,0 +1,97 @@
+---
+id: EVSENIEC61987412025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process measurement and control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data structures and elements in process equipment catalogues
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 41: Lists of properties (LOPs) of process analysers for electronic
+    data exchange -- Generic structures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process measurement and control - Data structures and elements
+    in process equipment catalogues - Part 41: Lists of properties (LOPs) of process
+    analysers for electronic data exchange -- Generic structures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61987-41-2025
+docidentifier:
+- content: EVS-EN IEC 61987-41:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61987-41: 2025 provides:• a characterization for the integration of
+    process analysers in the Common Data Dictionary (CDD),• generic structures for
+    operating lists of properties (OLOP) and device lists of properties (DLOP) of
+    measuring equipment in conformance with IEC 61987-10,• generic structures for
+    Dynamic Data, e.g. for condition monitoring of process analysers.The generic structures
+    for the OLOP and DLOP contain the most important blocks for process analysers.
+    Blocks pertaining to a specific equipment type will be described in the corresponding
+    part of the IEC 61987 standard series. Similarly, equipment properties are not
+    part of this document. Thus, OLOP, DLOPs and LOPDs for selected process analysers
+    families will be found in the IEC CDD.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61987-41:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61987-41:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.140.30
+    text: Documents in administration, commerce and industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61987'
+    partnumber: '41'

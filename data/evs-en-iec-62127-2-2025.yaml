@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6212722025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultrasonics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hydrophones
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Calibration for ultrasonic fields'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Ultrasonics - Hydrophones - Part 2: Calibration for ultrasonic fields'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62127-2-2025
+docidentifier:
+- content: EVS-EN IEC 62127-2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62127-2:2025 specifies:- absolute hydrophone calibration methods;-
+    relative (comparative) hydrophone calibration methods.Recommendations and references
+    to accepted literature are made for the various relative and absolute calibration
+    methods in the frequency range covered by this document.This document is applicable
+    to- hydrophones used for measurements made in water and in the ultrasonic frequency
+    range 50 kHz to 100 MHz;- hydrophones employing piezoelectric sensor elements,
+    designed to measure the pulsed wave and continuous wave ultrasonic fields generated
+    by ultrasonic equipment;- hydrophones with or without a hydrophone pre-amplifier.IEC
+    62127-2:2025 cancels and replaces the first edition published in 2007, Amendment
+    1:2013 and Amendment 2:2017. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) the upper frequency limit of 40 MHz has been removed;b) hydrophone
+    sensitivity definitions have been changed to recognize sensitivities as complex-valued
+    quantities;c) directional response measurement and effective size determination
+    procedures have been updated in 12.5.1 to align with recent changes in IEC 62127-3;d)
+    Annex F has been amended to comprise a calibration technique for high-frequency
+    complex-valued calibration;e) the reciprocity method description in Annex K was
+    extended to also comprise focusing transducers.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62127-2:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62127-2:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62127'
+    partnumber: '2'

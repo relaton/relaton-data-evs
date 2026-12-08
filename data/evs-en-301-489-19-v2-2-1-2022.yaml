@@ -1,0 +1,107 @@
+---
+id: EVSEN30148919V2212022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services;\r\nPart 19: Specific conditions for Receive Only Mobile Earth Stations (ROMES) operating in the 1,5 GHz band providing data communications and GNSS receivers operating in the RNSS band providing positioning, navigation, and timing data;\r\nHarmonised Standard for ElectroMagnetic Compatibility"
+  type: title-main
+- language: en
+  script: Latn
+  content: "ElectroMagnetic Compatibility (EMC) standard for radio equipment and services;\r\nPart 19: Specific conditions for Receive Only Mobile Earth Stations (ROMES) operating in the 1,5 GHz band providing data communications and GNSS receivers operating in the RNSS band providing positioning, navigation, and timing data;\r\nHarmonised Standard for ElectroMagnetic Compatibility"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-301-489-19-v2-2-1-2022
+docidentifier:
+- content: EVS-EN 301 489-19 V2.2.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document covers the assessment of Receive Only Mobile Earth
+    Stations (ROMES) and Global Navigation Satellite System (GNSS) receivers in respect
+    of electromagnetic compatibility.ROMES operate in the Land Mobile Satellite Service
+    (LMSS) space to earth bands, 1 518 MHz to 1 559 MHz, allocated by the ITU Radio
+    Regulations. ROMES operate as part of a satellite system providing one way data
+    communications. Global Navigation Satellite System (GNSS) receivers operate in
+    either or both of the space to earth RNSS frequency bands of 1 164 MHz to 1 300
+    MHz and 1 559 MHz to 1 610 MHz defined as "A radiodetermination-satellite service
+    used for the purpose of radionavigation" (article 1.43 of ITU Radio Regulations)
+    with the ability to receive any GNSS (e.g. Galileo, Global Positioning System
+    (GPS), BeiDou (BDS), GLObal NAvigation Satellite System (GLONASS), Space Based
+    Augmentation Systems (SBAS)).Technical specifications related to the antenna port
+    and emissions from the enclosure port of ROMES and GNSS are not included in the
+    present document. Such technical specifications are found in the relevant product
+    standards for the effective use of the radio spectrum in table 1.Table 1: Radio
+    Technologies in Scope of the present documentTechnology; ETSI StandardROMES; ETSI
+    EN 300 487: "Satellite Earth Stations and Systems (SES); Harmonised Standard for
+    Receive-Only Mobile Earth Stations (ROMES) providing data communications operating
+    in the 1,5 GHz frequency band; Radio Frequency (RF) specifications covering the
+    essential requirements of article 3.2 of the Directive 2014/53/EU".GNSS; ETSI
+    EN 303 413: "Satellite Earth Stations and Systems (SES);Global Navigation Satellite
+    System (GNSS) receivers; Radio equipment operating in the 1 164 MHz to 1 300 MHz
+    and 1 559 MHz to 1 610 MHz frequency bands; Harmonised Standard covering the essential
+    requirements of article 3.2 of Directive 2014/53/EU".Emissions requirements in
+    the present document are specified for frequencies above 9 kHz.The present document
+    specifies the applicable test conditions, performance assessment and performance
+    criteria for ROMES, GNSS and associated ancillary equipment.ROMESs and GNSS can
+    have several configurations, including:• vehicular equipment;• portable equipment;•
+    fixed equipment;• a number of modules including a display/control interface to
+    the user.The performance criteria used in the present document require that the
+    satellite communications system of which the ROMES and GNSS is a part provides
+    reliable delivery of data or messages.The environmental classification and the
+    emission and immunity requirements used in the present document are as stated
+    in ETSI EN 301 489-1 [1], except for any special conditions included in the present
+    document.NOTE: The relationship between the present document and essential requirements
+    of article 3.1(b) of Directive 2014/53/EU is given in annex A.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 301 489-19 V2.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 301 489
+    partnumber: '19'

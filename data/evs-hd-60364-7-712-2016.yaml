@@ -1,0 +1,103 @@
+---
+id: EVSHD6036477122016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-712: Requirements for special installations or locations'
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) systems
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 7-712: Requirements for special
+    installations or locations - Photovoltaic (PV) systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-7-712-2016
+docidentifier:
+- content: EVS-HD 60364-7-712:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section applies to the electrical installation of PV generator intended
+    to supply all or part of aninstallation and feeding of electricity into the public
+    grid or local distribution.In this section, the electrical equipment of a PV generator,
+    like any other item of electrical equipment,is dealt with only so far as its selection
+    and application in the installation is concerned.The electrical installation of
+    a PV generator starts from a PV module or a set of PV modulesconnected in series
+    with their cables, provided by the PV module manufacturer, up to the userinstallation
+    or the utility supply point.Requirements of this document apply to– PV generators
+    for supply to an installation which is not connected to a system for distribution
+    ofelectricity to the public,– PV generators for supply to an installation in parallel
+    with a system for distribution of electricity tothe public,– PV generators for
+    supply to an installation as an alternative to a system for distribution ofelectricity
+    to the public,– appropriate combination of the above.Requirements for PV generators
+    with batteries or other energy storage methods are underconsideration.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-712:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-HD 60364-7-712:2016/AC:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 7-712

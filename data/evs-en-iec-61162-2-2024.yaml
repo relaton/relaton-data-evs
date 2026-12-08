@@ -1,0 +1,97 @@
+---
+id: EVSENIEC6116222024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Single talker and multiple listeners, high-speed transmission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 2: Single talker and multiple listeners, high-speed transmission'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61162-2-2024
+docidentifier:
+- content: EVS-EN IEC 61162-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61162-2:2024 contains the requirements for data communication between
+    maritime electronic instruments, navigation and radiocommunication equipment when
+    interconnected via an appropriate interface. This document is intended to support
+    one-way serial data transmission from a single talker to one or more listeners.
+    This data is in printable ASCII form and can include any information as specified
+    by approved sentences or information coded according to the rules for proprietary
+    sentences. Typical messages can be from 11 to a maximum of 79 characters in length
+    and generally require repetition rates up to once per 20 ms. The electrical definitions
+    in this document are intended to accommodate higher data rates than are specified
+    in IEC 61162-1. Since there is no provision for guaranteed delivery of messages
+    and only limited error-checking capability, it is important this document is used
+    with caution in all safety applications.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61162-2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61162-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61162'
+    partnumber: '2'

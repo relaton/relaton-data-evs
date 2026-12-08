@@ -1,0 +1,115 @@
+---
+id: EVSEN61557152014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V a.c.
+    and 1 500 V d.c.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Functional safety requirements for insulation monitoring devices
+    in IT systems and equipment for insulation fault location in IT systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V a.c.
+    and 1 500 V d.c. - Equipment for testing, measuring or monitoring of protective
+    measures - Part 15: Functional safety requirements for insulation monitoring devices
+    in IT systems and equipment for insulation fault location in IT systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61557-15-2014
+docidentifier:
+- content: EVS-EN 61557-15:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61557-15:2014 specifies requirements related to functional safety and
+    is based on the IEC 61508 standard series for the realization of Insulation Monitoring
+    Devices (IMD) as specified in IEC 61557-8 and for Insulation Fault Location Systems
+    (IFLS) according to IEC 61557-9, according to phase 10 of the IEC 61508-1 lifecycle.
+    These devices provide safety related functions for IT systems. This part of IEC
+    61557 is  - concerned only with functional safety requirements intended to reduce
+    the functional risk during the use of IMDs and IFLSs;  - restricted to risks arising
+    directly from the device itself or from several IMDs or IFLSs working together
+    in a system; and  - intended to define the basic safety functions provided by
+    the devices. This part of IEC 61557 does not  - deal with electrical safety according
+    to IEC 61010-1 and the requirements of IEC 61557-8 and IEC 61557-9;  - cover the
+    hazard and risk analysis of a particular use of the IMD or IFLS;  - identify all
+    the safety functions for the application in which the IMD or IFLS is used; and  -
+    cover the IMD or IFLS manufacturing process. This part of IEC 61557 is to be used
+    in conjunction with Part 8 and Part 9. Functional safety requirements depend on
+    the application and should be considered as part of the overall risk assessment
+    of the specific application. The supplier of IMDs and IFLSs is not responsible
+    for the application. The application designer is responsible for the risk assessment
+    and for specifying the overall functional safety requirements of the complete
+    IT system and he should select the functional safety level (SIL) of the IMD and/or
+    IFLS when their safety function is part of the functional safety assessment in
+    the IT system.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-15:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-15:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61557'
+    partnumber: '15'

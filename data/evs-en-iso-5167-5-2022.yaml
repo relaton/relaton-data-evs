@@ -1,0 +1,105 @@
+---
+id: EVSENISO516752022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of fluid flow by means of pressure differential devices inserted
+    in circular cross-section conduits running full
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Cone meters (ISO 5167-5:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of fluid flow by means of pressure differential devices inserted
+    in circular cross-section conduits running full - Part 5: Cone meters (ISO 5167-5:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-5167-5-2022
+docidentifier:
+- content: EVS-EN ISO 5167-5:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the geometry and method of use (installation and
+    operating conditions) of cone meters when they are inserted in a conduit running
+    full to determine the flow rate of the fluid flowing in the conduit.As the uncertainty
+    of an uncalibrated cone meter might be too high for a particular application,
+    it might be deemed essential to calibrate the flow meter in accordance with Clause 7.This
+    document also provides background information for calculating the flow rate and
+    is applicable in conjunction with the requirements given in ISO 5167‑1.This document
+    is applicable only to cone meters in which the flow remains subsonic throughout
+    the measuring section and where the fluid can be considered as single-phase. Uncalibrated
+    cone meters can only be used within specified limits of pipe size, roughness,
+    β, and Reynolds number, Re. This document is not applicable to the measurement
+    of pulsating flow. It does not cover the use of uncalibrated cone meters in pipes
+    sized less than 50 mm or more than 500 mm, or where the pipe Reynolds numbers
+    are below 8 × 104 or greater than 1,2 × 107.A cone meter is a primary device which
+    consists of a cone-shaped restriction held concentrically in the centre of the
+    pipe with the nose of the cone upstream. The design of cone meter defined in this
+    document has one or more upstream pressure tappings in the wall, and a downstream
+    pressure tapping positioned in the back face of the cone with the connection to
+    a differential pressure transmitter being a hole through the cone to the support
+    bar, and then up through the support bar.Alternative designs of cone meters are
+    available; however, at the time of writing, there is insufficient data to fully
+    characterize these devices, and therefore, these meters shall be calibrated in
+    accordance with Clause 7.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5167-5:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5167-5:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.120.10
+    text: Flow in closed conduits
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '5167'
+    partnumber: '5'

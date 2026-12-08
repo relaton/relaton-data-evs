@@ -1,0 +1,107 @@
+---
+id: EVSENISO2453432016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic registration identification (ERI) for vehicles -- Part 3: Vehicle
+    data (ISO 24534-3:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Automatic vehicle and equipment identification
+    - Electronic registration identification (ERI) for vehicles -- Part 3: Vehicle
+    data (ISO 24534-3:2016)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-24534-3-2016
+docidentifier:
+- content: EVS-EN ISO 24534-3:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 24534-3:2016 provides the requirements for an electronic registration
+    identification (ERI) that is based on an identifier assigned to a vehicle (e.g.
+    for recognition by national authorities) suitable to be used for the following:-
+    electronic identification of local and foreign vehicles by national authorities;-
+    vehicle manufacturing, in-life-maintenance, and end-of-life identification (vehicle
+    life cycle management);- adaptation of vehicle data, e.g. in case of international
+    re-sales;- safety-related purposes;- crime reduction;- commercial services;- adhering
+    to privacy and data protection regulations.ISO 24534-3:2016 defines the vehicle
+    identification data. This data is called the ERI data and includes the following:-
+    the vehicle identifier;- possible additional vehicle-related information (as typically
+    included in a vehicle registration certificate).All additional vehicle data elements
+    are defined as optional. It is left to local legislation and/or the discretion
+    of a registration authority to use or not to use a particular data element. If
+    used, the value is assumed to be the one registered by the registration authority
+    in accordance with local legislation. This part of ISO 24534 only provides the
+    syntax for all these data elements.NOTE The secure application layer interfaces
+    for the exchange of ERI data with an ERI reader or writer are specified in ISO
+    24534‑4 and in ISO 24534‑5.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24534-3:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24534-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24534'
+    partnumber: '3'

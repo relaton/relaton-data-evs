@@ -1,0 +1,86 @@
+---
+id: EVSEN60512212003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment  Tests and measurements
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Electrical continuity and contact resistance tests  Test 2a:
+    Contact resistance   Millivolt level method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment  Tests and measurements - Part 2-1:
+    Electrical continuity and contact resistance tests  Test 2a: Contact resistance   Millivolt
+    level method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-2-1-2003
+docidentifier:
+- content: EVS-EN 60512-2-1:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines a standard test method to measure the electrical resistance across
+    a pair of mated contacts or a contact with a measuring gauge. Measurements may
+    be carried out with direct current or alternating current.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-2-1:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-2-1:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 2-1

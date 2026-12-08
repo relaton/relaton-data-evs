@@ -1,0 +1,92 @@
+---
+id: EVSISOIEC1994412021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cloud computing and distributed platforms
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data flow, data categories and data use
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fundamentals (ISO/IEC 19944-1:2020, identical)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cloud computing and distributed platforms - Data flow, data categories
+    and data use - Part 1: Fundamentals (ISO/IEC 19944-1:2020, identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-19944-1-2021
+docidentifier:
+- content: EVS-ISO/IEC 19944-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document— extends the existing cloud computing vocabulary and reference
+    architecture in ISO/IEC 17788 and ISO/IEC 17789 to describe an ecosystem involving
+    devices using cloud services,— describes the various types of data flowing within
+    the devices and cloud computing ecosystem,— describes the impact of connected
+    devices on the data that flow within the cloud computing ecosystem,— describes
+    flows of data between cloud services, cloud service customers and cloud service
+    users,— provides foundational concepts, including a data taxonomy, and— identifies
+    the categories of data that flow across the cloud service customer devices and
+    cloud services.This document is applicable primarily to cloud service providers,
+    cloud service customers and cloud service users, but also to any person or organisation
+    involved in legal, policy, technical or other implications of data flows between
+    devices and cloud services.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19944-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.210'
+    text: Cloud computing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19944'
+    partnumber: '1'

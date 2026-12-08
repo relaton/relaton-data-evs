@@ -1,0 +1,94 @@
+---
+id: EVSENIEC6248832021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power line communication systems for power utility applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Digital Power Line Carrier (DPLC) terminals and hybrid ADPLC terminals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power line communication systems for power utility applications - Part
+    3: Digital Power Line Carrier (DPLC) terminals and hybrid ADPLC terminals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62488-3-2021
+docidentifier:
+- content: EVS-EN IEC 62488-3:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62488 applies to power line carrier terminals and networks
+    used to transmit information over power networks including extra high, high and
+    medium voltage (EHV/HV/MV) power lines using both digital and optionally analogue
+    modulation systems in a frequency range between 16 kHz and 1 MHz (see also IEC
+    62488-1).In many countries, power line carrier (PLC) channels represent a significant
+    part of the utilityowned telecommunication system. A circuit normally routed via
+    a PLC channel can also be routed via a channel using a different transmission
+    medium such as point to point radio, optical fibre or open wire circuit.It is
+    therefore important that the input and output interfaces that are used between
+    terminals in the communication system are standardised.The issues requiring consideration
+    of DPLC and/or APLC devices as parts of a telecommunication network can be found
+    in IEC 62488-1.Figure 1 shows the correspondence between the elements needed to
+    implement PLC systems and the related International Standards.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62488-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62488-3:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62488'
+    partnumber: '3'

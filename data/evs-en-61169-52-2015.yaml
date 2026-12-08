@@ -1,0 +1,93 @@
+---
+id: EVSEN61169522015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 52: Sectional specification for series MMCX RF coaxial connectors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 52: Sectional specification for series
+    MMCX RF coaxial connectors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-52-2015
+docidentifier:
+- content: EVS-EN 61169-52:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61169-52:2015(E), which is a sectional specification (SS), provides
+    information and rules for the preparation of detail specifications (DS) for RF
+    coaxial connectors with snap-on coupling, typically for use in 50 Ohms cable networks
+    (MMCX). It prescribes mating face dimensions for general purpose connectors grade
+    2, dimensional details of standard test connectors-grade 0, gauging information
+    and tests selected from IEC 61169-1, applicable to all detail specifications relating
+    to series MMCX RF connectors. This specification indicates recommended performance
+    characteristics to be considered when writing a detail specification and it covers
+    test schedules and inspection requirements for assessment levels M and H.The MMCX
+    miniature snap-on coupling structure series R.F. coaxial connector with the characteristic
+    of normative impedance 50 Ohms are used with various kinds of R.F cables and strips.
+    The operating frequency limit is up to 6 GHz.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-52:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-52:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '52'

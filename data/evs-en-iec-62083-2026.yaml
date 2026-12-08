@@ -1,0 +1,95 @@
+---
+id: EVSENIEC620832026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical device software
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for the safety of radiotherapy treatment planning systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical device software - Requirements for the safety of radiotherapy treatment
+    planning systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62083-2026
+docidentifier:
+- content: EVS-EN IEC 62083:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard, with the inclusion of type test (3.2.70) and site test (3.2.58),
+    applies to the design, manufacture, installation, and maintenance of the radiotherapy
+    treatment planning system (RTPS) (3.1.14) as well as communication of the radiotherapy
+    treatment planning system (RTPS) (3.1.14) with other devices:  - used in medical
+    practice;- that imports data either through input by the operator (3.2.39) or
+    from other devices;- that outputs data to other devices; and- that is intended
+    to be - for normal use (3.2.36) , under the authority of appropriately qualified
+    person (3.1.12), by operator (3.2.39) having the required skills and training;
+    - used and maintained in accordance with the recommendations given in the instructions
+    for use (3.2.23) , and - used within the environmental conditions specified (3.2.61)
+    in the technical description.This standard applies to any software application
+    that is used for the development, evaluation, or approval of a treatment plan
+    (3.1.18) , whether stand-alone or part of another system.Such software applications
+    include prescribing systems, contouring systems, quality assurance (3.2.45) systems,
+    plan analysis systems, or plan review systems.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62083:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62083:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.60
+    text: Therapy equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62083'

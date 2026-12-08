@@ -1,0 +1,97 @@
+---
+id: EVSENISO2154952023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Patient healthcard data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Identification data (ISO 21549-5:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Patient healthcard data - Part 5: Identification
+    data (ISO 21549-5:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-21549-5-2023
+docidentifier:
+- content: EVS-EN ISO 21549-5:2023
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes and defines the basic structure of the identification
+    data objects held on healthcare data cards, but it does not specify particular
+    data sets for storage on devices.This document does not apply to the detailed
+    functions and mechanisms of the following services (although its structures can
+    accommodate suitable data objects elsewhere specified):—    security functions
+    and related services that are likely to be specified by users for data cards depending
+    on their specific application, e.g. confidentiality protection, data integrity
+    protection and authentication of persons and devices related to these functions;—   
+    access control services;—    the initialization and issuing process (which begins
+    the operating lifetime of an individual data card, and by which the data card
+    is prepared for the data to be subsequently communicated to it according to this
+    document).Therefore, this document does not cover:—    physical or logical solutions
+    for the practical functioning of particular types of data card;—    the forms
+    that data take for use outside the data card, or the way in which such data are
+    visibly represented on the data card or elsewhere.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21549-5:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21549-5:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '21549'
+    partnumber: '5'

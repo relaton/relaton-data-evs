@@ -1,0 +1,96 @@
+---
+id: EVSENIEC60034232024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Specific test methods for determining losses and efficiency
+    of converter-fed AC motors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 2-3: Specific test methods for determining
+    losses and efficiency of converter-fed AC motors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60034-2-3-2024
+docidentifier:
+- content: EVS-EN IEC 60034-2-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60034-2-3:2024 specifies test methods and an interpolation procedure
+    for determining losses and efficiencies of converter-fed motors. The motor is
+    then part of a variable frequency power drive system (PDS) as defined in IEC 61800‑9‑2.
+    This document also specifies procedures to determine motor losses at any load
+    point (torque, speed) within the constant flux range (constant torque range, base
+    speed range), the field weakening range and the overload range based on determination
+    of losses at seven standardized load points. This procedure is applicable to any
+    variable speed AC motor (induction and synchronous) rated according to IEC 60034-1
+    for operation on a variable frequency and variable voltage power supply. This
+    second edition cancels and replaces the first edition of IEC 60034-2-3 published
+    in 2020. This edition includes the following significant technical changes with
+    respect to the previous edition:- Harmonization of requirements and procedures
+    with IEC 60034-2-1.- Extension of the interpolation procedure to the field weakening
+    range.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-2-3:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-2-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '2'

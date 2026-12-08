@@ -1,0 +1,93 @@
+---
+id: EVSEN5037012005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product family standard for machine tools
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Emission'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Product family standard for machine
+    tools - Part 1: Emission'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50370-1-2005
+docidentifier:
+- content: EVS-EN 50370-1:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard deals with the electromagnetic emission (radio frequency
+    protection) of machine tools, excluding electrodischarge machines (EDM), designed
+    exclusively for industrial and similar purposes that use electricity, the rated
+    voltage of the machine tool not exceeding 1 000 V AC or 1 500 V DC between lines.
+    Machine tools may incorporate motors, heating elements or their combination, may
+    contain electric or electronic circuitry, and may be powered by the mains, or
+    any other electrical power source. This standard does not cover fixed installations
+    as defined in the Guide to the Application of Directive 89/336/EEC, published
+    by the European Commission. Emission requirements in the frequency range 9 kHz
+    to 400 GHz are covered. No measurements need to be performed at frequencies where
+    no requirements are specified.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50370-1:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50370'
+    partnumber: '1'

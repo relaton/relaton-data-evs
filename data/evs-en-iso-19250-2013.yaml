@@ -1,0 +1,86 @@
+---
+id: EVSENISO192502013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Detection of Salmonella spp. (ISO 19250:2010)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Detection of Salmonella spp. (ISO 19250:2010)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19250-2013
+docidentifier:
+- content: EVS-EN ISO 19250:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a method for the detection of  Salmonella
+    spp. (presumptive or confirmed) in water samples. It is possible that, for epidemiological
+    purposes or during outbreak investigations, other media are also required. WARNING
+    - It is possible that the method does not recover all  Salmonella  ser.  Typhi
+    and ser. Paratyphi. NOTE For a semi-quantitative approach, most probable number
+    (MPN) tests can be performed using appropriate sample volumes. For these cases,
+    the volume of the buffered peptone water is adjusted accordingly.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19250:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19250:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19250'

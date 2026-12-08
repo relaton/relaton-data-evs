@@ -1,0 +1,98 @@
+---
+id: EVSEN6136012010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard data elements types with associated classification scheme for
+    electric items
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions -- Principles and methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standard data elements types with associated classification scheme for
+    electric items - Part 1: Definitions -- Principles and methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61360-1-2010
+docidentifier:
+- content: EVS-EN 61360-1:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61360 provides a firm basis for the clear and unambiguous
+    definition of characteristic properties (data element types) of all elements of
+    electrotechnical systems from basic components to sub-assemblies and full systems.
+    Although originally conceived in the context of providing a basis for the exchange
+    of information on electric/electronic components, the principles and methods of
+    this standard may be used in areas outside the original conception such as assemblies
+    of components and electrotechnical systems and subsystems. In addition, this standard
+    provides for establishing a classification hierarchy and the allocation of applicable
+    and relevant properties to each of the classes so established in order to describe
+    fully the characteristics of objects belonging to that class. Use of this standard
+    facilitates the exchange of data describing electrotechnical systems through a
+    defined structure for the information to be exchanged in a computer-sensible form.
+    Each property to be exchanged will have an unambiguously defined meaning and consistent
+    naming, where relevant a defined value list, a prescribed format and defined units
+    of measure for all quantitative values. There is also provision for: – control
+    of changes to definitions of the properties through version and revision numbers;
+    – inclusion of notes and remarks to clarify and help in the application of the
+    definitions; – indication of the sources of definitions and value lists; – associated
+    figures and formulae.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61360-1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61360'
+    partnumber: '1'

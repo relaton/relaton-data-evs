@@ -1,0 +1,81 @@
+---
+id: EVSEN245062000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hardmetals
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compression test
+  type: title-main
+- language: en
+  script: Latn
+  content: Hardmetals - Compression test
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-24506-2000
+docidentifier:
+- content: EVS-EN 24506:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Specifies a method of determining the ultimate strength and proof stress
+    of hardmetals under uniaxial compressive loads: a test piece, placed between two
+    hardmetal bearing blocks, is axial loaded, until the intended deformation occurs
+    or until the test apparatus, test piece, procedure, expression of results and
+    test report.'
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4506:1979
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 24506:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '77.160'
+    text: Powder metallurgy
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24506'

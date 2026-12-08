@@ -1,0 +1,106 @@
+---
+id: EVSENIEC60749282022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 28: Electrostatic discharge (ESD) sensitivity testing -- Charged
+    device model (CDM) -- device level'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 28:
+    Electrostatic discharge (ESD) sensitivity testing -- Charged device model (CDM)
+    -- device level'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60749-28-2022
+docidentifier:
+- content: EVS-EN IEC 60749-28:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60749-28:2022 establishes the procedure for testing, evaluating, and
+    classifying devices and microcircuits according to their susceptibility (sensitivity)
+    to damage or degradation by exposure to a defined field-induced charged device
+    model (CDM) electrostatic discharge (ESD). All packaged semiconductor devices,
+    thin film circuits, surface acoustic wave (SAW) devices, opto-electronic devices,
+    hybrid integrated circuits (HICs), and multi-chip modules (MCMs) containing any
+    of these devices are to be evaluated according to this document. To perform the
+    tests, the devices are assembled into a package similar to that expected in the
+    final application. This CDM document does not apply to socketed discharge model
+    testers. This document describes the field-induced (FI) method. An alternative,
+    the direct contact (DC) method, is described in Annex J. The purpose of this document
+    is to establish a test method that will replicate CDM failures and provide reliable,
+    repeatable CDM ESD test results from tester to tester, regardless of device type.
+    Repeatable data will allow accurate classifications and comparisons of CDM ESD
+    sensitivity levels. This edition includes the following significant technical
+    changes with respect to the previous edition:- a new subclause and annex relating
+    to the problems associated with CDM testing of integrated circuits and discrete
+    semiconductors in very small packages;- changes to clarify cleaning of devices
+    and testers.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-28:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-28:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '28'

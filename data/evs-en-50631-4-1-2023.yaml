@@ -1,0 +1,88 @@
+---
+id: EVSENIEC63510412026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household appliances network and grid connectivity
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1: Communication Protocol Specific Aspects: SPINE, SPINE-IoT and
+    SHIP'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Household appliances network and grid connectivity - Part 4-1: Communication
+    Protocol Specific Aspects: SPINE, SPINE-IoT and SHIP'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50631-4-1-2023
+docidentifier:
+- content: EVS-EN IEC 63510-4-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the application of relevant transport protocols
+    for Home and Wide Area Networks as well as cloud connectivity; in this case, SPINE
+    (Smart Premises Interoperable Neutral-Message Exchange), SPINE-IoT, and SHIP (Smart
+    Home IP).This document is part of the EN 50631 series, which defines the information
+    exchange between Smart Appliances and management systems in homes and buildings
+    including energy management.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50631-4-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63510-4-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63510'
+    partnumber: '4'

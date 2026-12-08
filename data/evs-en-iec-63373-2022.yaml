@@ -1,0 +1,90 @@
+---
+id: EVSENIEC633732022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dynamic on-resistance test method guidelines for GaN HEMT based power conversion
+    devices
+  type: title-main
+- language: en
+  script: Latn
+  content: Dynamic on-resistance test method guidelines for GaN HEMT based power conversion
+    devices
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63373-2022
+docidentifier:
+- content: EVS-EN IEC 63373:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: In general, dynamic ON-resistance testing is a measure of charge trapping
+    phenomena in GaN power transistors. This publication describes the guidelines
+    for testing dynamic ON-resistance of GaN lateral power transistor solutions. The
+    test methods can be applied to the following:a) GaN enhancement and depletion-mode
+    discrete power devices [1]b) GaN integrated power solutionsc) the above in wafer
+    and package levelsWafer level tests are recommended to minimize parasitic effects
+    when performing high precision measurements. For package level tests, the impact
+    of package thermal characteristics should be considered so as to minimize any
+    device under test (DUT) self-heating implications.The prescribed test methods
+    may be used for device characterization, production testing, reliability evaluations
+    and application assessments of GaN power conversion devices. This document is
+    not intended to cover the underlying mechanisms of dynamic ON-resistance and its
+    symbolic representation for product specifications.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63373:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63373:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63373'

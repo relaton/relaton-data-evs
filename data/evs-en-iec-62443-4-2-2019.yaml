@@ -1,0 +1,99 @@
+---
+id: EVSENIEC62443422019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Technical security requirements for IACS components'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 4-2: Technical
+    security requirements for IACS components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62443-4-2-2019
+docidentifier:
+- content: EVS-EN IEC 62443-4-2:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62443 provides detailed technical control system component
+    requirements (CRs) associated with the seven foundational requirements (FRs) described
+    in IEC TS 62443-1-1 including defining the requirements for control system capability
+    security levels and their components, SL-C(component).As defined in IEC TS 62443-1-1
+    there are a total of seven foundational requirements (FRs):a) identification and
+    authentication control (IAC),b) use control (UC),c) system integrity (SI),d) data
+    confidentiality (DC),e) restricted data flow (RDF),f) timely response to events
+    (TRE), andg) resource availability (RA).These seven FRs are the foundation for
+    defining control system security capability levels.Defining security capability
+    levels for the control system component is the goal and objective of this document
+    as opposed to SL-T or achieved SLs (SL-A), which are out of scope.NOTE 1 Refer
+    to IEC 62443-2-1 [1] for an equivalent set of non-technical, program-related,
+    capability requirements necessary for fully achieving a SL-T(control system).NOTE
+    2 The trademarks and trade names mentioned in this document are given for the
+    convenience of users of this document. This information does not constitute an
+    endorsement by IEC of the products named.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62443-4-2:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-4-2:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62443'
+    partnumber: '4'

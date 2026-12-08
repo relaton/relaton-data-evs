@@ -1,0 +1,97 @@
+---
+id: EVSEN617473012012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Liquid crystal display devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 30-1: Measuring methods for liquid crystal display modules'
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmissive type
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Liquid crystal display devices - Part 30-1: Measuring methods for liquid
+    crystal display modules - Transmissive type'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61747-30-1-2012
+docidentifier:
+- content: EVS-EN 61747-30-1:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61747 is restricted to transmissive liquid crystal display-modules
+    using either segment, passive or active matrix and achromatic or colour type LCDs.
+    Furthermore, the transmissive modes of transflective LCD modules with backlights
+    ON are comprised in this document. An LCD module in combination with a touch-panel
+    or a front-light-unit is excluded from the scope because measurements are frequently
+    inaccurate. Touch-panels or front-lightunits are removed before measurement. Throughout
+    the main body of this standard, an integrated backlight is assumed to provide
+    the illumination for the measurements. Deviations from this (e.g. segmented displays
+    without integrated backlights) may usually be handled in the same way as display
+    modules with integrated backlight, if an external backlight is provided. However,
+    in the case where one of the two situations should be handled differently, this
+    will be specifically stated.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61747-30-1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61747-30-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.120'
+    text: Electronic display devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61747'
+    partnumber: 30-1

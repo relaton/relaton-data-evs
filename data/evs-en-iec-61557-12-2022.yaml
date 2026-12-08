@@ -1,0 +1,117 @@
+---
+id: EVSENIEC61557122022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Power metering and monitoring devices (PMD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 V AC
+    and 1 500 V DC - Equipment for testing, measuring or monitoring of protective
+    measures - Part 12: Power metering and monitoring devices (PMD)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61557-12-2022
+docidentifier:
+- content: EVS-EN IEC 61557-12:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61557-12:2018 specifies requirements for power metering and monitoring
+    devices (PMD) that measure and monitor the electrical quantities within electrical
+    distribution systems, and optionally other external signals. These requirements
+    also define the performance in single- and three-phase AC or DC systems having
+    rated voltages up to 1 000 V AC or up to 1 500 V DC. These devices are fixed or
+    portable. They are intended to be used indoors and/or outdoors. Power metering
+    and monitoring devices (PMD), as defined in this document, give additional safety
+    information, which aids the verification of the installation and enhances the
+    performance of the distribution systems. The power metering and monitoring devices
+    (PMD) for electrical parameters described in this document are used for general
+    industrial and commercial applications. This document does not address functional
+    safety and cyber security aspects. This document is not applicable for:– electricity
+    metering equipment that complies with IEC 62053-21, IEC 62053-22, IEC 62053-23
+    and IEC 62053-24. Nevertheless, uncertainties defined in this document for active
+    and reactive energy measurement are derived from those defined in IEC 62053 (all
+    parts);– the measurement and monitoring of electrical parameters defined in IEC
+    61557-2 to IEC 61557-9 and IEC 61557-13 or in IEC 62020;– power quality instrument
+    (PQI) according IEC 62586 (all parts);– devices covered by IEC 60051 (all parts)
+    (direct acting analogue electrical measuring  instrument). IEC 61557-12:2018 cancels
+    and replaces the first edition published in 2007. This edition constitutes a technical
+    revision. This edition includes the following significant technical changes with
+    respect to the previous edition:a) PMD-A has been withdrawn due the fact these
+    devices are now mainly covered by the IEC 62586 series of standards.b) Three categories
+    of PMD have been created with a list of minimum required functions for each category.c)
+    Added a new Annex A explaining the different applications linked to the relevant
+    standards and devices, and another new Annex C about the power factor conventions.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-12:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61557-12:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61557'
+    partnumber: '12'

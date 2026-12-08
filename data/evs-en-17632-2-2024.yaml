@@ -1,0 +1,98 @@
+---
+id: EVSEN1763222024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling (BIM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Semantic modelling and linking (SML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Domain-specific modelling patterns'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building information modelling (BIM) - Semantic modelling and linking
+    (SML) - Part 2: Domain-specific modelling patterns'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17632-2-2024
+docidentifier:
+- content: EVS-EN 17632-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document (part 2) provides extended standard semantic modelling patterns
+    for (at least) the following domain-specific asset aspects:-  support for distinction
+    between two subtypes of physical objects: spatial regions and real ("tangible")
+    objects; the latter being discrete or continuous ("bulk matter");-  support for
+    the materialization of physical objects, adding generic chemistry aspects directly
+    relevant for the built environment dealing with materials like concrete, steel,
+    wood and asphalt;-  support for the interaction between objects including connections,
+    interfaces and ports. Interactions being defined as activities where material,
+    information, energy or forces are transferred;-  support for the definition of
+    unstructured, human-interpretable, requirements, coming from appointing party
+    needs, laws and regulations or sector recommendations;-  support for implicit
+    groups having no explicit members (to model situations like "all main girders
+    of some steel bridge");-  support for the explicit modelling of measurements reusing
+    the existing W3C SOSA ontology (as a lightweight but self-contained SSN core ontology);-  support
+    for spatial geometry (location/shape) reusing OGC GeoSPARQL (GML/WKT) and the
+    WGS84_pos ontology (GPS).'
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17632-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17632'
+    partnumber: '2'

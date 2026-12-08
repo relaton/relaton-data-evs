@@ -1,0 +1,89 @@
+---
+id: EVSENIEC6338012025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard interface for connecting charging stations to local energy management
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements, use cases and abstract messages'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standard interface for connecting charging stations to local energy management
+    systems - Part 1: General requirements, use cases and abstract messages'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63380-1-2025
+docidentifier:
+- content: EVS-EN IEC 63380-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63380-1:2025 defines the secure information exchange between local
+    energy management systems and electric vehicle charging stations. The local energy
+    management systems communicate to the charging station controllers via the resource
+    manager.This document specifies use cases, the sequences of information exchange
+    and generic data models.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63380-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63380-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63380'
+    partnumber: '1'

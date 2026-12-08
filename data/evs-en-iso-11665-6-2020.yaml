@@ -1,0 +1,99 @@
+---
+id: EVSENISO1166562020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of radioactivity in the environment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Air: radon-222'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Spot measurement methods of the activity concentration (ISO 11665-6:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of radioactivity in the environment - Air: radon-222 - Part
+    6: Spot measurement methods of the activity concentration (ISO 11665-6:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11665-6-2020
+docidentifier:
+- content: EVS-EN ISO 11665-6:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes radon-222 spot measurement methods. It gives indications
+    for carrying out spot measurements, at the scale of a few minutes at a given place,
+    of the radon activity concentration in open and confined atmospheres.This measurement
+    method is intended for rapid assessment of the radon activity concentration in
+    the air. The result cannot be extrapolated to an annual estimate of the radon
+    activity concentration. This type of measurement is therefore not applicable for
+    assessment of the annual exposure or for determining whether or not to mitigate
+    citizen exposures to radon or radon decay products.The measurement method described
+    is applicable to air samples with radon activity concentration greater than 50
+    Bq·m−3.NOTE For example, using an appropriate device, the radon activity concentration
+    can be spot measured in the soil and at the interface of a material with the atmosphere
+    (see also ISO 11665-7[8]).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11665-6:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11665-6:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11665'
+    partnumber: '6'

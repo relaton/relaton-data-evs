@@ -1,0 +1,98 @@
+---
+id: EVSEN3191421V1312026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Trust Infrastructures (ESI);\r\nPAdES digital signatures;\r\nPart 1: Building blocks and PAdES baseline signatures"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Trust Infrastructures (ESI);\r\nPAdES digital signatures;\r\nPart 1: Building blocks and PAdES baseline signatures"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-142-1-v1-3-1-2026
+docidentifier:
+- content: EVS-EN 319 142-1 V1.3.1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies PAdES digital signatures. PAdES signatures
+    build on PDF signature mechanisms defined in the ISO 32000 series. For documents
+    conforming to ISO 32000-1 PAdES utilizes an extended, alternative signature encoding.
+    For documents conforming to ISO 32000-2, these signature structures are incorporated
+    natively by default within the core standard. Both approaches support digital
+    signature formats equivalent to the signature format CAdES as specified in ETSI EN 319 122-1,
+    by incorporation of signed and unsigned attributes, which fulfil certain common
+    requirements (such as the long term validity of digital signatures) in a number
+    of use cases.The present document specifies formats for PAdES baseline signatures,
+    which provide the basic features necessary for a wide range of business and governmental
+    use cases for electronic procedures and communications to be applicable to a wide
+    range of communities when there is a clear need for interoperability of digital
+    signatures used in electronic documents.The present document defines four levels
+    of PAdES baseline signatures addressing incremental requirements to maintain the
+    validity of the signatures over the long term, in a way that a certain level always
+    addresses all the requirements addressed at levels that are below it. Each level
+    requires the presence of certain PAdES attributes, suitably profiled for reducing
+    the optionality as much as possible.Procedures for creation, augmentation, and
+    validation of PAdES digital signatures are out of scope and specified in ETSI EN 319 102-1.
+    Guidance on creation, augmentation and validation of PAdES digital signatures
+    including the usage of the different attributes defined in the present document
+    is provided in ETSI TR 119 100. The present document aims at supporting electronic
+    signatures in different regulatory frameworks.NOTE: Specifically but not exclusively,
+    PAdES digital signatures specified in the present document aim at supporting electronic
+    signatures, advanced electronic signatures, qualified electronic signatures, electronic
+    seals, advanced electronic seals, and qualified electronic seals as per Regulation
+    (EU) No 910/2014.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 142-1 V1.3.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 142
+    partnumber: '1'

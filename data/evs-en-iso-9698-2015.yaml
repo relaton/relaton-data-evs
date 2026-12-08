@@ -1,0 +1,98 @@
+---
+id: EVSENISO96982015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of tritium activity concentration
+  type: title-main
+- language: en
+  script: Latn
+  content: Liquid scintillation counting method (ISO 9698:2010)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Determination of tritium activity concentration - Liquid
+    scintillation counting method (ISO 9698:2010)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-9698-2015
+docidentifier:
+- content: EVS-EN ISO 9698:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the conditions for the determination
+    of tritium activity concentration in samples of environmental water or of tritiated
+    water using liquid scintillation counting. The choice of the analytical procedure,
+    either with or without distillation of the water sample prior to determination,
+    depends on the aim of the measurement and the sample characteristics. Direct measurement
+    of a raw watersample using liquid scintillation counting has to consider the potential
+    presence of other beta emitter radionuclides. To avoid interference with these
+    radionuclides when they are detected, the quantification of tritium will be performed
+    following the sample treatment by distillation. The Annexes B, D and E describe
+    three distillation procedures. The method is not applicable to the analysis of
+    organically bound tritium; itsdetermination requires additional chemical processing
+    (such as chemical oxidation or combustion). With suitable technical conditions,
+    the detection limit may be as low as 1 Bq/l. Tritium activity concentrations below
+    106 Bq/l can be determined without any sample dilution. A prior enrichment step
+    can significantly lower the limit of detection.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9698:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9698:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '13.080'
+    text: Soil quality. Pedology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9698'

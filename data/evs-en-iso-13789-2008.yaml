@@ -1,0 +1,89 @@
+---
+id: EVSENISO137892008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transmission and ventilation heat transfer coefficients
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation method
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal performance of buildings - Transmission and ventilation heat transfer
+    coefficients - Calculation method
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13789-2008
+docidentifier:
+- content: EVS-EN ISO 13789:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a method and provides conventions
+    for the calculation of the steadystate transmission and ventilation heat transfer
+    coefficients of whole buildings and parts of buildings. It is applicable both
+    to heat loss (internal temperature higher than external temperature) and to heat
+    gain (internal temperature lower than external temperature). For the purpose of
+    this International Standard, the heated or cooled space is assumed to be at uniform
+    temperature. Annex A provides a steady-state method to calculate the temperature
+    in unconditioned spaces adjacent to conditioned spaces.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13789:2007)
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13789:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13789'

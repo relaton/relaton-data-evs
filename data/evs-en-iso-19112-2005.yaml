@@ -1,0 +1,86 @@
+---
+id: EVSENISO191122005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by geographic identifiers
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial referencing by geographic identifiers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19112-2005
+docidentifier:
+- content: EVS-EN ISO 19112:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the conceptual schema for spatial references
+    based on geographic identifiers. It establishes a general model for spatial referencing
+    using geographic identifiers, defines the components of a spatial reference system
+    and defines the essential components of a gazetteer. Spatial referencing by coordinates
+    is addressed in ISO 19111. However, a mechanism for recording complementary coordinate
+    references is included. This International Standard enables producers of data
+    to define spatial reference systems using geographic identifiers and assists users
+    in understanding the spatial references used in datasets. It enables gazetteers
+    to be constructed in a consistent manner and supports the development of other
+    standards in the field of geographic information.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19112:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19112:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19112'

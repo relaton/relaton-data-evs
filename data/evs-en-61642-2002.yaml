@@ -1,0 +1,87 @@
+---
+id: EVSEN616422002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial a.c. networks affected by harmonics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application of filters and shunt capacitors.
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial a.c. networks affected by harmonics - Application of filters
+    and shunt capacitors.
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61642-2002
+docidentifier:
+- content: EVS-EN 61642:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard gives guidance for the use of passive a.c.
+    harmonic filters and shunt capacitors for the limitation of harmonics and power
+    factor correction intended to be used in industrial applications, at low and high
+    voltages. The measures proposed in this standard are applicable to harmonic orders
+    greater than 1 and up to and including 25.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61642:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61642:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.060.99
+    text: Other capacitors
+  - code: '31.160'
+    text: Electric filters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61642'

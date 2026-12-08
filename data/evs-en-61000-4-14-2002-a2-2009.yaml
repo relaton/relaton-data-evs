@@ -1,0 +1,90 @@
+---
+id: EVSEN610004142002A22009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-14: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: " Voltage fluctuation immunity test for equipment  with input current not exceeding 16 A per phase"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-14: Testing and measurement
+    techniques -  Voltage fluctuation immunity test for equipment  with input current
+    not exceeding 16 A per phase'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-14-2002-a2-2009
+docidentifier:
+- content: EVS-EN 61000-4-14:2002/A2:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 is a basic EMC (Electromagnetic Compatibility) publication.
+    It consideres immunity tests for electrical and/or electronic equipment in its
+    electromagnetic environment. Only conducted phenomena are considered, including
+    immunity tests for equipment connected to public and industrial networks.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-14:1999/A2:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-14:1999/A2:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-14

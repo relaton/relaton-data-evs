@@ -1,0 +1,94 @@
+---
+id: EVSENIEC6265732022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coexistence of wireless systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Formal description of the automated coexistence management and
+    application guidance'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Coexistence of wireless systems - Part 3: Formal
+    description of the automated coexistence management and application guidance'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62657-3-2022
+docidentifier:
+- content: EVS-EN IEC 62657-3:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part 3 of IEC 62657 specifies a general model approach for automated
+    coexistence management and provides application guidance. This document provides
+    the usage of related parameters and interfaces to establish and to maintain functions
+    for automatic coexistence management. This document specifies an abstract description
+    of the system elements, properties, interfaces and relationships between influencing
+    parameters and characteristic parameters specified in IEC 62657-1 and IEC 62657-2.NOTE
+    IEC 62657-4 specifies the central coordination point approach as one example of
+    the usage of the formal description of this document.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62657-3:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62657-3:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62657'
+    partnumber: '3'

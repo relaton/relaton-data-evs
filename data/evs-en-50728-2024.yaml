@@ -1,0 +1,101 @@
+---
+id: EVSEN507282024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Testing for electromagnetic compatibility with track circuits
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Testing for electromagnetic compatibility
+    with track circuits
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50728-2024
+docidentifier:
+- content: EVS-EN 50728:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the measurement and evaluation methods of rolling
+    stock interference current emissions to demonstrate compatibility with track circuits.
+    This includes rolling stock with or without traction equipment. The established
+    limits for compatibility are defined in ERA/ERTMS/033281, PD CLC/TS 50238-2 or
+    NNTRs as current flowing between the vehicle and the electric traction power supply
+    system that can disturb the track circuit receiver, as part of the track circuit
+    system. Additionally, the referred documents can define a minimum rolling stock
+    impedance in order to guarantee compatibility between the electric traction power
+    supply system and track circuits.This document is relevant to the interference
+    current limits defined in the "frequency management" for track circuits as defined
+    in ERA/ERTMS/033281. It is also applicable to the demonstration of compatibility
+    with all other types of track circuits which have established compatibility according
+    to EN 50617-1. Finally, the methodology defined in this document can also be applied
+    to other track circuit types, including those for which the only requirements
+    are defined in NNTRs.NOTE 1  Interface parameters between rolling stock and track
+    circuits other than interference currents and impedance are out of the scope of
+    this document.NOTE 2  For track circuits prone to wrong side failures additional
+    precautions might be needed to mitigate safety risks. The necessary precautions
+    and safety considerations are outside the scope of this document, but can be found
+    in NNTRs.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50728:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50728'

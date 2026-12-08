@@ -1,0 +1,94 @@
+---
+id: EVSEN6258622017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power quality measurement in power supply systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Functional tests and uncertainty requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power quality measurement in power supply systems - Part 2: Functional
+    tests and uncertainty requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62586-2-2017
+docidentifier:
+- content: EVS-EN 62586-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62586-2:2017(E) specifies functional tests and uncertainty requirements
+    for instruments whose functions include measuring, recording, and possibly monitoring
+    power quality parameters in power supply systems, and whose measuring methods
+    (class A or class S) are defined in IEC 61000-4-30.This document applies to power
+    quality instruments complying with IEC 62586-1.This document can also be referred
+    to by other product standards (e.g. digital fault recorders, revenue meters, MV
+    or HV protection relays) specifying devices embedding class A or class S power
+    quality functions according to IEC 61000-4-30.These requirements are applicable
+    in single-, dual- (split phase) and 3-phase AC power supply systems at 50 Hz or
+    60 Hz.This second edition cancels and replaces the first edition published in
+    2013. This edition constitutes a technical revision. This edition includes the
+    following significant technical changes with respect to the previous edition:-
+    test procedures for RVC and current have been added;- mistakes have been fixed.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62586-2:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62586-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62586'
+    partnumber: '2'

@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6186992019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrument Transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Digital interface for instrument transformers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instrument Transformers - Part 9: Digital interface for instrument transformers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61869-9-2019
+docidentifier:
+- content: EVS-EN IEC 61869-9:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61869-9:2016(E) is a product family standard applicable to instrument
+    transformers with digital output. The product standard is composed of IEC 61869-1
+    and IEC 61869-6, in addition to this standard and the relevant product specific
+    standards in the IEC 61869 series (Part 7, Part 8, Part 12, Part 13, Part 14,
+    and Part 15). This standard defines requirements for digital communications of
+    instrument transformer measurements. It is based on the IEC 61850 series, UCA
+    international users group document Implementation guideline for digital interface
+    to instrument transformers using IEC 61850-9-2, and the relevant parts of IEC
+    60044-8 that are replaced by this standard. It includes additional improvements
+    including the IEC 61588 network based time synchronization. This first edition
+    replaces the corresponding specific requirements previously contained in IEC 60044-8,
+    published in 2002. This International Standard contains specific requirements
+    for electronic low power instrument transformers (LPIT) having a digital output.
+    However, the reader is encouraged to use its most recent edition. This publication
+    contains an attached file in the form of a .xml file. This file is intended to
+    be used as a complement and does not form an integral part of the publication.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61869-9:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61869-9:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61869'
+    partnumber: '9'

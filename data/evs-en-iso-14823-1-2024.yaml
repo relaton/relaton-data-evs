@@ -1,0 +1,91 @@
+---
+id: EVSENISO1482312024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Graphic data dictionary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Specification (ISO 14823-1:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - Graphic data dictionary - Part 1: Specification
+    (ISO 14823-1:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14823-1-2024
+docidentifier:
+- content: EVS-EN ISO 14823-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a graphic data dictionary (GDD), a system of standardized
+    codes for existing road traffic signs and pictograms used to deliver traffic and
+    traveller information (TTI). The coding system can be used in the formation of
+    messages within intelligent transport systems (ITS).
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14823-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14823-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14823'
+    partnumber: '1'

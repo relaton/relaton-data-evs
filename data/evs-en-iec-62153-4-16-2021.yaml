@@ -1,0 +1,97 @@
+---
+id: EVSENIEC621534162021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic cables and other passive components test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-16: Electromagnetic compatibility (EMC)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Extension of the frequency range to higher frequencies for transfer impedance
+    and to lower frequencies for screening attenuation measurements using the triaxial
+    set-up
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic cables and other passive components test methods - Part 4-16:
+    Electromagnetic compatibility (EMC) - Extension of the frequency range to higher
+    frequencies for transfer impedance and to lower frequencies for screening attenuation
+    measurements using the triaxial set-up'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62153-4-16-2021
+docidentifier:
+- content: EVS-EN IEC 62153-4-16:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62153 specifies a method to extrapolate the test results
+    of transfer impedance to higher frequencies and the test results of screening
+    attenuation to lower frequencies when measured with the triaxial set-up in accordance
+    with IEC 62153-4-3, IEC 62153‑4‑4 [1]1 and IEC 62153-4-15. This method is applicable
+    for homogenous screens, i.e. screens having a transfer impedance directly proportional
+    to length. The transfer impedance can have any frequency behaviour, i.e. it could
+    have a behaviour where it does not increase with 20 dB per decade as observed
+    for screens made of a foil and a braid.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62153-4-16:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62153-4-16:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62153'
+    partnumber: '4'

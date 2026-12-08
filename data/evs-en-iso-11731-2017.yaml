@@ -1,0 +1,85 @@
+---
+id: EVSENISO117312017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Enumeration of Legionella (ISO 11731:2017)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Enumeration of Legionella (ISO 11731:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11731-2017
+docidentifier:
+- content: EVS-EN ISO 11731:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 11731:2017 specifies culture methods for the isolation of Legionella
+    and estimation of their numbers in water samples.These methods are applicable
+    to all kinds of water samples including potable, industrial, waste and natural
+    waters. These methods can be used for water related matrices, e.g. biofilms, sediments,
+    etc.Not all Legionella species are culturable; therefore, the methods described
+    in this document do not recover all species of Legionella.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11731:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11731:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11731'

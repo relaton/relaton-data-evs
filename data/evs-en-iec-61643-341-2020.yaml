@@ -1,0 +1,97 @@
+---
+id: EVSENIEC616433412020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Components for low-voltage surge protection
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 341: Performance requirements and test circuits for thyristor surge
+    suppressors (TSS)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Components for low-voltage surge protection - Part 341: Performance requirements
+    and test circuits for thyristor surge suppressors (TSS)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61643-341-2020
+docidentifier:
+- content: EVS-EN IEC 61643-341:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'EVS-EN IEC 61643-341:2020 specifies standard test circuits and methods
+    for thyristor surge suppressor (TSS) components. These surge protective components,
+    SPCs, are specially formulated thyristors designed to limit overvoltages and divert
+    surge currents by clamping and switching actions. These SPCs are used in the construction
+    of surge protective devices (SPDs) and equipment used in Information & Communications
+    Technologies (ICT) networks with voltages up to AC 1 000 V and DC 1 500 V. This
+    document is applicable to gated or non-gated TSS components with third quadrant
+    (-v and –i) characteristics of blocking, conducting or switching. This document
+    contains information on- terminology;- letter symbols;- essential ratings and
+    characteristics;- rating verification and characteristic measurement;This document
+    does not apply to the conventional three-terminal thyristors as covered by IEC
+    60747-6. This second edition of IEC 61643-341 cancels and replaces the first edition
+    published in 2001. This edition constitutes a technical revision.This edition
+    includes the following significant technical changes with respect to the previous
+    edition: Addition of performance values.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-341:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-341:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.10
+    text: Diodes
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '341'

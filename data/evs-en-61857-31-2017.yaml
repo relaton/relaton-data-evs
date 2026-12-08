@@ -1,0 +1,88 @@
+---
+id: EVSEN61857312017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Procedures for thermal evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Applications with a designed life of 5 000 h or less'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulation systems - Procedures for thermal evaluation - Part
+    31: Applications with a designed life of 5 000 h or less'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61857-31-2017
+docidentifier:
+- content: EVS-EN 61857-31:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61857-31:2017(E) establishes an EIS evaluation for applications with
+    a designed life of 5 000 h or less. This test method follows the procedures of
+    IEC 60505 and is modified based on the range of designed life.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61857-31:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61857-31:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61857'
+    partnumber: '31'

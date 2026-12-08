@@ -1,0 +1,93 @@
+---
+id: EVSEN606011112015A12021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: "Part 1-11: General requirements for basic safety and essential performance\r\n- Collateral Standard: Requirements for medical electrical equipment and medical electrical systems used in the home healthcare environment (IEC 60601-1-11:2015 + IEC 60601-1-11:2015/A1:2020)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Medical electrical equipment - Part 1-11: General requirements for basic safety and essential performance\r\n- Collateral Standard: Requirements for medical electrical equipment and medical electrical systems used in the home healthcare environment (IEC 60601-1-11:2015 + IEC 60601-1-11:2015/A1:2020)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-11-2015-a1-2021-consolidated
+docidentifier:
+- content: EVS-EN 60601-1-11:2015+A1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 60601-1-11 applies to the basic safety and essential performance of medical electrical equipment and medical electrical systems for use in the home healthcare environment. Medical practice is increasingly using medical electrical equipment and medical electrical systems for monitoring, treatment or diagnosis of patients in the home healthcare environment.\r\nThe safety of medical electrical equipment can be a cause for concern. The potential lack of training for the use of medical electrical equipment or a medical electrical system needs to be addressed in the development of the documents and in the relevant marking on the equipment itself. EN 60601-1-11 gives special guidance on how this should be addressed in the instructions for use.\r\nThe main changes in the new edition are:\r\n— correction of the test method for relative humidity control at temperatures above 35 °C,\r\n— redrafting of subclauses that altered instead of adding to the general standard or other collateral standards,\r\n— harmonizing with the changes to the amendments to the general standard and other collateral standards.\r\nSince the publication of the main text, the IEC Subcommittee has been collecting issues from a variety of sources including comments from national committees. The subcommittee initiated a process to identify high-priority issues that need to be considered in an amendment and should not wait until the third edition. These issues are covered in this standard. The main text and the amendment of this standard can be found in the standard’s history.\r\nThe international standard has been approved in Europe as EN 60601-1-11:2015 without any changes and it supersedes EN 60601-1-11:2010."
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1-11:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-11:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1-11:2015/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-11:2015/A1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 1-11

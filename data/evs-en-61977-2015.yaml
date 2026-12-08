@@ -1,0 +1,92 @@
+---
+id: EVSEN619772015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fibre optic filters
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic specification
+  type: title-part
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components - Fibre optic
+    filters - Generic specification
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61977-2015
+docidentifier:
+- content: EVS-EN 61977:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61977:2015 applies to the family of fibre optic filters. These components
+    have all of the following general features:- they are passive for the reason that
+    they contain no optoelectronic or other transducing elements which can process
+    the optical signal launched into the input port;- they modify the spectral intensity
+    distribution in order to select some wavelengths and inhibit others;- they are
+    fixed, i.e. the modification of the spectral intensity distribution is fixed and
+    cannot be tuned;- they have input and output ports or a common port (having both
+    functions of input and output) for the transmission of optical power; - the ports
+    are optical fibre or optical fibre connectors;- they differ according to their
+    characteristics.They can be divided into the following categories:- short-wave
+    pass (only wavelengths lower than or equal to a specified value are passed);-
+    long-wave pass (only wavelengths greater than or equal to a specified value are
+    passed);- band-pass (only an optical window is allowed);- notch (only an optical
+    window is inhibited).It is also possible to have a combination of the above categories.
+    This standard establishes uniform requirements for the following: optical, mechanical
+    and environmental properties. This third edition cancels and replaces the second
+    edition published in 2010. It constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:-
+    harmonization of a number of terms and definitions with other generic specifications;-
+    deletion of the quality assessment level clause. Keywords: fibre optic filters
+    generic specification'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61977:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61977:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61977'

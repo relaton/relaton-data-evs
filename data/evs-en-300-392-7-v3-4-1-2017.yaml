@@ -1,0 +1,97 @@
+---
+id: EVSEN3003927V3412017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 7: Security"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 7: Security"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-7-v3-4-1-2017
+docidentifier:
+- content: EVS-EN 300 392-7 V3.4.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines the Terrestrial Trunked Radio system (TETRA)
+    supporting Voice plus Data (V+D). It specifies the air interface, the inter-working
+    between TETRA systems and to other systems via gateways, the terminal equipment
+    interface on the mobile station, the connection of line stations to the infrastructure,
+    the security aspects in TETRA networks, the management services offered to the
+    operator, the performance objectives, and the supplementary services that come
+    in addition to the basic and teleservices.The present part describes the security
+    mechanisms in TETRA V+D. It provides mechanisms for confidentiality ofcontrol
+    signalling and user speech and data at the air interface, authentication and key
+    management mechanisms for theair interface and for the Inter-System Interface
+    (ISI).Clause 4 describes the authentication and key management mechanisms for
+    the TETRA air interface. The following two authentication services have been specified
+    for the air-interface in ETSI ETR 086-3 [i.3], based on a threat analysis:• authentication
+    of an MS by the TETRA infrastructure;• authentication of the TETRA infrastructure
+    by an MS.Clause 5 describes the mechanisms and protocol for enable and disable
+    of both the mobile station equipment and themobile station user's subscription.Air
+    interface encryption may be provided as an option in TETRA. Where employed, clause
+    6 describes theconfidentiality mechanisms using encryption on the air interface,
+    for circuit mode speech, circuit mode data, packet data and control information.
+    Clause 6 describes both encryption mechanisms and mobility procedures. It also
+    details the protocol concerning control of encryption at the air interface.The
+    present document does not address the detail handling of protocol errors or any
+    protocol mechanisms when TETRAis operating in a degraded mode. These issues are
+    implementation specific and therefore fall outside the scope of theTETRA standardization
+    effort.The detail description of the Authentication Centre is outside the scope
+    of the present document.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 392-7 V3.4.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: '7'

@@ -1,0 +1,106 @@
+---
+id: EVSENIEC6129012022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Power and gain parameters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods - Part 1: Power and gain parameters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61290-1-2022
+docidentifier:
+- content: EVS-EN IEC 61290-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61290-1:2022 applies to all commercially available optical amplifiers
+    (OAs) and optically amplified subsystems. It applies to OAs using optically pumped
+    fibres (optical fibre amplifiers (OFAs) based on either rare-earth doped fibres
+    or on the Raman effect), semiconductors (semiconductor optical amplifiers (SOAs)),
+    and aveguides (planar optical waveguide amplifiers (POWAs)). It is specifically
+    directed to single-channel amplifiers. Test methods for multichannel amplifiers
+    are defined in the IEC 61290-10 series. This document establishes uniform requirements
+    for accurate and reliable measurements of the following OA parameters, as defined
+    in IEC 61291-1:2018, Clause 3:a) nominal output signal power;b) gain;c) reverse
+    gain;d) maximum gain;e) maximum gain wavelength;f) maximum gain variation with
+    temperature;g) gain wavelength band;h) gain wavelength variation;i) gain stability;j)
+    polarization-dependent gain;k) gain ripple (SOA only);l) large-signal output stability;m)
+    saturation output power;n) maximum output signal power;o) maximum total output
+    power.NOTE 1 The applicability of the test methods described in this document
+    to distributed Raman amplifiers is still under study. NOTE 2 All numerical values
+    followed by (‡) are suggested values for which the measurement is assured. Other
+    values are acceptable if verified. This second edition cancels and replaces the
+    first edition published in 2014. This edition constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:- specification of gain ripple as a new parameter;- specification
+    of test method and test report for gain ripple measurements;- use of the term
+    “measurement uncertainty” instead of “measurement accuracy”.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61290-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: '1'

@@ -1,0 +1,71 @@
+---
+id: EVSEN627902015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Junction boxes for photovoltaic modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements and tests
+  type: title-main
+- language: en
+  script: Latn
+  content: Junction boxes for photovoltaic modules - Safety requirements and tests
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62790-2015
+docidentifier:
+- content: EVS-EN 62790:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62790:2014 describes safety requirements, constructional requirements
+    and tests for junction boxes up to 1 500 V dc for use on photovoltaic modules
+    according to class II of IEC 61140:2001. This standard applies also to enclosures
+    mounted on PV-modules containing electronic circuits for converting, controlling,
+    monitoring or similar operations.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62790:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62790:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62790'

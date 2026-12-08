@@ -1,0 +1,91 @@
+---
+id: EVSEN128952015A12019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial trucks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial trucks - Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12895-2015-a1-2019-consolidated
+docidentifier:
+- content: EVS-EN 12895:2015+A1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is applicable to industrial trucks, regardless of
+    the power source (called only trucks) as defined in ISO/DIS 5053 1, and their
+    electrical/electronic systems when used in residential, commercial, light industry
+    and industrial environments (specified in EN 61000-6-3:2007 and EN 61000-6-2:2005).This
+    European Standard specifies:-  the requirements and the limit values for electromagnetic
+    emission and immunity to external electromagnetic fields;-  the procedure and
+    criteria for testing trucks and their electrical/electronic systems.This European
+    Standard is not applicable to:-  non-stacking low-lift straddle carriers;-  stacking
+    high-lift straddle carriers;-  any pedestrian propelled trucks, excepted those
+    which are equipped with load handling devices which have electrical powered lifting
+    devices;-  trucks intended for use in the public domain ) with maximum speed exceeding
+    30 km/h;-  positioning system of driverless industrial trucks;-  interaction between
+    systems on the trucks;-  interference to on-board radio equipment;-  equipment
+    connected to AC-mains which is only used when the truck is not being operated
+    (e.g. on board charger).
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12895:2015+A1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  - code: '53.060'
+    text: Industrial trucks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12895'

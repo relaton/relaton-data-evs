@@ -1,0 +1,81 @@
+---
+id: EVSEN621382009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Software aspects for computer-based systems performing category B or C
+    functions
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control systems important to
+    safety - Software aspects for computer-based systems performing category B or
+    C functions
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62138-2009
+docidentifier:
+- content: EVS-EN 62138:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard provides requirements for the software of
+    computer-based I&C systems performing functions of safety category B or C as defined
+    by IEC 61226. It complements IEC 60880 and IEC 60880-2, which provide requirements
+    for the software of computer-based I&C systems performing functions of safety
+    category A. It is also consistent with, and complementary to, IEC 61513. Activities
+    that are mainly system level activities (for example, integration, validation
+    and installation) are not addressed exhaustively by this standard: requirements
+    that are not specific to software are deferred to IEC 61513.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62138:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62138:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62138'

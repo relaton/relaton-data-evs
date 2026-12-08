@@ -1,0 +1,96 @@
+---
+id: EVSEN6175310132008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Performance standard -- Part 101-3: Fibre management systems for category
+    U'
+  type: title-main
+- language: en
+  script: Latn
+  content: Uncontrolled environment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Performance
+    standard -- Part 101-3: Fibre management systems for category U - Uncontrolled
+    environment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61753-101-3-2008
+docidentifier:
+- content: EVS-EN 61753-101-3:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61753 deals with performance standards for parts of fibre
+    management systems. It defines those tests and severities which form the performance
+    or general operating service environment, and identifies those tests which are
+    considered to be product specific. Test and severity details are given.  This
+    part of IEC 61753 contains the minimum test and measurement severities which a
+    specific product must satisfy in order to be categorised as meeting the IEC standard,
+    Category U – Uncontrolled environment, as defined in Annex A of IEC 61753-1. More
+    severe requirements may be agreed between the customer and the supplier. A product
+    performance standard will contain a combination of those tests and measurements
+    that are common to all products, for a particular service environment or performance
+    category, and those that are considered specific to that particular product in
+    that environment.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61753-101-3:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61753-101-3:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61753'
+    partnumber: 101-3

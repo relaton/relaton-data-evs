@@ -1,0 +1,95 @@
+---
+id: EVSEN6228222012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Fuel cell modules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 2: Fuel cell modules'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62282-2-2012
+docidentifier:
+- content: EVS-EN 62282-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62282 provides the minimum requirements for safety and
+    performance of fuel cell modules and applies to fuel cell modules with the following
+    electrolyte chemistry: - alkaline; - polymer electrolyte (including direct methanol
+    fuel cells) 1; - phosphoric acid; - molten carbonate; - solid oxide; - aqueous
+    solution of salts. Fuel cell modules can be provided with or without an enclosure
+    and can be operated at significant pressurization levels or close to ambient pressure.
+    This standard deals with conditions that can yield hazards to persons and cause
+    damage outside the fuel cell modules. Protection against damage inside the fuel
+    cell modules is not addressed in this standard, provided it does not lead to hazards
+    outside the module. These requirements may be superseded by other standards for
+    equipment containing fuel cell modules as required for particular applications.
+    This standard does not cover road vehicle applications. This standard is not intended
+    to limit or inhibit technological advancement. An appliance employing materials
+    or having forms of construction differing from those detailed in the requirements
+    of this standard may be examined and tested according to the purpose of these
+    requirements and, if found to be substantially equivalent, may be considered to
+    comply with this standard. The fuel cell modules are components of final products.
+    These products require evaluation to appropriate end-product safety requirements.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-2:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62282-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: '2'

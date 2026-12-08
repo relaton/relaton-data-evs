@@ -1,0 +1,82 @@
+---
+id: EVSEN62059412006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Dependability Part 41: Reliability prediction'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - Dependability Part 41: Reliability prediction'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62059-41-2006
+docidentifier:
+- content: EVS-EN 62059-41:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62059-41 is applicable to all types of static metering
+    equipment for energy measurement and load control.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62059-41:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62059-41:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62059'
+    partnumber: '41'

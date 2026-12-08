@@ -1,0 +1,67 @@
+---
+id: EVSEN623142008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid-state relays
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid-state relays
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62314-2008
+docidentifier:
+- content: EVS-EN 62314:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to particular all-or-nothing electrical
+    relays denominated solid-state relays intended for performing electrical operations
+    by single step function changes to the state of electric circuits between the
+    OFF-state and the ON-state and vice versa. It is applicable to solid-state relays
+    with rated voltages up to 750 V and with a.c. Output current up to 160 A.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62314:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62314:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62314'

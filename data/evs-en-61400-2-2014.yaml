@@ -1,0 +1,95 @@
+---
+id: EVSEN6140022014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Small wind turbines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 2: Small wind turbines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-2-2014
+docidentifier:
+- content: EVS-EN 61400-2:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-2:2013 deals with safety philosophy, quality assurance, and engineering
+    integrity and specifies requirements for the safety of small wind turbines (SWTs)
+    including design, installation, maintenance and operation under specified external
+    conditions. It provides the appropriate level of protection against damage from
+    hazards from these systems during their planned lifetime. This standard is concerned
+    with all subsystems of SWTs such as protection mechanisms, internal electrical
+    systems, mechanical systems, support structures, foundations and the electrical
+    interconnection with the load. While this standard is similar to IEC 61400-1,
+    it does simplify and make significant changes in order to be applicable to small
+    wind turbines. The main changes with respect to the previous edition are as follows:  -
+    the title has been modified to better reflect the scope;  - restructured into
+    a part Design evaluation and a part Type testing to harmonise use with IEC 61400-22
+    conformity testing and certification;  - caution provided regarding the use of
+    simplified equations;  - added various annexes (wind conditions, tropical storms,
+    extreme environmental conditions, EMC testing, dynamic behavior, etc.).
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-2:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '2'

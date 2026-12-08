@@ -1,0 +1,99 @@
+---
+id: EVSENISO137862008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of building components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dynamic thermal characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation methods
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal performance of building components - Dynamic thermal characteristics
+    - Calculation methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13786-2008
+docidentifier:
+- content: EVS-EN ISO 13786:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the characteristics related to the
+    dynamic thermal behaviour of a complete building component and provides methods
+    for their calculation. It also specifies the information on building materials
+    required for the use of the building component. Since the characteristics depend
+    on the way materials are combined to form building components, this International
+    Standard is not applicable to building materials or to unfinished building components.
+    The definitions given in this International Standard are applicable to any building
+    component. A simplified calculation method is provided for plane components consisting
+    of plane layers of substantially homogeneous building materials. Annex A specifies
+    simpler methods for the estimation of the heat capacities in some limited cases.
+    These methods are suitable for the determination of dynamic thermal properties
+    required for the estimation of energy use. These approximations are not appropriate,
+    however, for product characterization. Annex B gives the basic principle and examples
+    of applications of the dynamic thermal characteristics defined in this International
+    Standard. Annex C provides information for programming the calculation method.
+    Annex D gives examples of calculation for a building component.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13786:2007)
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13786:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.060.01
+    text: Elements of buildings in general
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13786'

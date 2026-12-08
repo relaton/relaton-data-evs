@@ -1,0 +1,92 @@
+---
+id: EVSENISO137882001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Internal surface temperature to avoid critical surface humidity and interstitial
+    condensation
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation methods
+  type: title-part
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building components and building elements -
+    Internal surface temperature to avoid critical surface humidity and interstitial
+    condensation - Calculation methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13788-2001
+docidentifier:
+- content: EVS-EN ISO 13788:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard gives calculation  methods for: a) The internal surface
+    temperature of building component or building element below which mould growth
+    is likely, given the internal temperature and relative humidity - the method can
+    also be used to assess the risk of other surface condensation problems. b) The
+    assessment of the risk of interstitial condensation due to water vapour diffusion.
+    The method used assumes built-in water has dried out and does not take account
+    of a number of important physical phenomena.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13788:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13788:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  - code: 91.120.30
+    text: Waterproofing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13788'

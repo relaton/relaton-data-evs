@@ -1,0 +1,75 @@
+---
+id: EVSEN5052322010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household appliances interworking
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Data structures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household appliances interworking - Part 2: Data structures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50523-2-2010
+docidentifier:
+- content: EVS-EN 50523-2:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the message Data structures used for communication
+    between devices that comply with the Household Appliances Interworking standard.
+    It is a companion document to EN 50523-1, Functional specification.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50523-2:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50523'
+    partnumber: '2'

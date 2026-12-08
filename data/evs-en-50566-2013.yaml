@@ -1,0 +1,85 @@
+---
+id: EVSEN505662013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Product standard to demonstrate compliance of radio frequency fields from
+    handheld and body-mounted wireless communication devices used by the general public
+    (30 MHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 6 GHz)
+  type: title-main
+- language: en
+  script: Latn
+  content: Product standard to demonstrate compliance of radio frequency fields from
+    handheld and body-mounted wireless communication devices used by the general public
+    (30 MHz - 6 GHz)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50566-2013
+docidentifier:
+- content: EVS-EN 50566:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to any wireless communication devices intended
+    to be used with the radiating part in close proximity to the human body (i.e.
+    less than 200 mm) including devices operated in front of the face. The frequency
+    range covered is 30 MHz to 6 GHz. The objective of this product standard is to
+    demonstrate the compliance of such devices with the basic restrictions related
+    to general public exposure to radio frequency electromagnetic fields. Devices
+    used next to the ear are covered by EN 50360. Low power exclusion criteria are
+    specified in EN 62479.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50566:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  - code: 33.070.01
+    text: Mobile services in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50566'

@@ -1,0 +1,87 @@
+---
+id: EVSEN48752020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surface treatments
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method for measurement of electrical contact resistance
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Surface treatments - Test method for measurement of
+    electrical contact resistance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4875-2020
+docidentifier:
+- content: EVS-EN 4875:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes the electrical contact resistance testing method
+    applicable to conductive and non-conductive coatings applied on test specimens
+    made of conductive materials (unless otherwise specified) for aerospace applications.
+    An objective of this practice is to define and control many of the known variables
+    in such a way that valid comparisons of the contact properties of materials can
+    be made.This test may be locally destructive depending on the process tested.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4875:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.220.99
+    text: Other treatments and coatings
+  - code: '49.040'
+    text: Coatings and related processes used in aerospace industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4875'

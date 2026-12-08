@@ -1,0 +1,93 @@
+---
+id: EVSENIEC6033521082026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-108: Particular requirements for electrolysers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety - Part 2-108: Particular
+    requirements for electrolysers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60335-2-108-2026
+docidentifier:
+- content: EVS-EN IEC 60335-2-108:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standards Deals with the safety of electrolysers that produce
+    low viscosity, ionized liquids intended for use as detergent free wash water in
+    appliances for household and similar purposes and which conform with the standards
+    applicable to such appliances. It applies to electrolysers tested separately,
+    under the most severe conditions that may be expected to occur in normal use,
+    their rated voltage being not more than 250 V.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-108:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60335-2-108:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: '97.060'
+    text: Laundry appliances
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: '2'

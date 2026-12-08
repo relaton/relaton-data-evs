@@ -1,0 +1,83 @@
+---
+id: EVSEN60510252006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement for radio equipment used in satellite earth stations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Measurements for sub-systems -- Section five: Frequency modulators'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Methods of measurement for radio equipment used in satellite earth stations
+    - Part 2: Measurements for sub-systems -- Section five: Frequency modulators'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60510-2-5-2006
+docidentifier:
+- content: EVS-EN 60510-2-5:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Methods are given for the measurement of the electrical characteristics
+    of frequency modulators. Furthermore, where possible, only measurements involving
+    the basic modulator are considered, excluding the baseband section comprising
+    the pre-emphasis network and the networks associated with sound sub-carrier signals,
+    pilot signals and auxiliary signals.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60510-2-5:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60510-2-5:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60510'
+    partnumber: 2-5

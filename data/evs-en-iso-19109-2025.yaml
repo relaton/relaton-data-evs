@@ -1,0 +1,97 @@
+---
+id: EVSENISO191092025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: General feature model and rules for application schema (ISO 19109:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - General feature model and rules for application
+    schema (ISO 19109:2025)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19109-2025
+docidentifier:
+- content: EVS-EN ISO 19109:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the General Feature Model (GFM) as the metamodel
+    for creating application schemas in the context of geo-information modelling.
+    The GFM is explained and implemented as rules for creating and documenting application
+    schemas, including principles for the definition of features.This document is
+    applicable to:—     conceptual modelling of features and their properties from
+    a universe of discourse;—     definition of application schemas;—     general
+    rules for using a conceptual schema language for application schemas;—     rules
+    for application schemas using UML as the conceptual schema language;—     transition
+    from the concepts in the conceptual model to the data types in the application
+    schema;—     integration of standardized schemas from other ISO geographic information
+    standards with the application schema.This document does not apply to:—     choice
+    of one particular conceptual schema language for application schemas;—     definition
+    of any particular application schemas;—     representation of feature types and
+    their properties in a feature catalogue;—     representation of metadata;—    
+    rules for mapping one application schema to another;—     implementation of the
+    application schema in a computer environment;—     computer system and application
+    software design;—     programming.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19109:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19109:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19109'

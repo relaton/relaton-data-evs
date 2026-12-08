@@ -1,0 +1,86 @@
+---
+id: EVSENIEC61000462023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-6: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Immunity to conducted disturbances, induced by radio-frequency fields
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-6: Testing and measurement
+    techniques - Immunity to conducted disturbances, induced by radio-frequency fields'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-4-6-2023
+docidentifier:
+- content: EVS-EN IEC 61000-4-6:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-4-6 relates to the conducted immunity requirements of electrical and electronic equipment to electromagnetic disturbances coming from intended radio-frequency (RF) transmitters in the frequency range of 150 kHz up to 80 MHz. Equipment not having at least one conducting wire or cable (such as mains supply, signal line or earth connection) that can couple the equipment to the disturbing RF fields is excluded from the scope of IEC 61000-4-6.\r\nTest methods are specified in IEC 61000-4-6 to assess the effect that conducted disturbing signals, induced by electromagnetic radiation, have on the equipment concerned. The simulation and measurement of these conducted disturbances are not adequately exact for the quantitative determination of effects. The test methods specified are structured for the primary objective of establishing adequate repeatability of results at various facilities for quantitative analysis of effects.\r\nThe object of IEC 61000-4-6 is to establish a common reference for evaluating the functional immunity of electrical and electronic equipment when subjected to conducted disturbances induced by RF fields. The test method documented in IEC 61000-4-6 describes a consistent method to assess the immunity of equipment or systems against a specified phenomenon.\r\nThe text of IEC 61000-4-6:2023 has been approved in Europe as EN IEC 61000-4-6:2023 without any changes."
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-6:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-6:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '4'

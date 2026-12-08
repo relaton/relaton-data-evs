@@ -1,0 +1,105 @@
+---
+id: EVSEN300392312V1412026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 12: Transport layer independent\r\nAdditional Network Feature Individual Call (ANF-ISIIC)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 12: Transport layer independent\r\nAdditional Network Feature Individual Call (ANF-ISIIC)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-3-12-v1-4-1-2026
+docidentifier:
+- content: EVS-EN 300 392-3-12 V1.4.1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document defines the Terrestrial Trunked Radio (TETRA) system
+    supporting Voice plus Data (V+D). It specifies:• the interworking of individual
+    calls between TETRA networks;• the supplementary services interaction with individual
+    calls between TETRA networks.The TETRA V+D interworking - basic operation part
+    defines the interworking between TETRA networks over the corresponding interface:
+    the Inter-System Interface (ISI). It comprises the following sub-parts:• Transport
+    layer independent General design;• General Design, PSS1 over E.1;• General Design,
+    SIP/IP;• Transport layer independent Additional Network Feature - ISI Individual
+    Call (ANF-ISIIC) (the present document);• Transport layer independent Additional
+    Network Feature - ISI Group Call (ANF-ISIGC);• Transport layer independent Additional
+    Network Feature - ISI Short Data service (ANF-ISISDS);• Transport layer independent
+    Additional Network Feature - ISI Mobility Management (ANF-ISIMM);• Generic Speech
+    Format Implementation.The present document is the ANF-ISIIC sub-part.Like all
+    other Additional Network Feature (ANF) specifications, those of ANF-ISIIC are
+    produced in three stages, according to the method described in Recommendation
+    ITU-T I.130. The present document contains the stage 1 and 2 descriptions of ANF-ISIIC,
+    and stage 3 description. The stage 1 description specifies the ANF as seen by
+    its users, which are essentially the individual call control entities in both
+    TETRA networks. The stage 2 description identifies the functional entities involved
+    in the ANF and the information flows between them. And the stage 3 description
+    of ANF-ISIIC specifies its protocol.NOTE 1: According to Recommendation ITU-T
+    I.130, the stage 3 description of a bearer or tele-service addresses the network
+    implementation aspects. Consequently, it comprises two steps: the specifications
+    of all protocols at the various reference points involved in any of the service
+    procedures (notably the service operation) are the first step of the stage 3 description,
+    and the specifications of the functions of the corresponding network entities
+    are its second step.NOTE 2: The SDL diagrams have not been provided since they
+    can be derived from the specification of the functional entity actions in the
+    stage 2 description.The present document applies to TETRA networks which support
+    inter-TETRA individual calls. More specifically, it applies to their Circuit Mode
+    Control Entities (CMCE), as defined in clause 14.2 of ETSI EN 300 392-2, and to
+    their ANF-ISIIC entities defined in the stage 2 description.The relation between
+    the ANF-ISIIC and the transport layer protocol is described in the General Design
+    documents.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 392-3-12 V1.4.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: 3-12
