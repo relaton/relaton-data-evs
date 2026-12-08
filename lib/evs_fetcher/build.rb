@@ -36,14 +36,20 @@ module EvsFetcher
         # The catalogue carries non-publication pages whose heading becomes
         # a "docidentifier": newsletter issues ("Ilmunud on EVS Teataja …"),
         # committee registrations, news posts. A record the pubid grammar
-        # cannot parse is invisible to every consumer downstream (the API
-        # and the index-v2 key on parseable identifiers) and only pollutes
-        # the corpus — warn and skip it.
+        # cannot parse AND that lacks the product regions (no title, no
+        # ICS) is invisible to every consumer downstream and only pollutes
+        # the corpus — warn and skip it. A page with product data stays
+        # even when its id is unparseable: the grammar's gaps (EVS-ETS
+        # adoptions, EVS/TS) are reported, not a reason to drop real
+        # standards.
         begin
           Relaton::Evs::Bibliography.parse docid&.content
         rescue Pubid::Errors::Error, TypeError => e
-          warn "skipping #{url}: the printed identifier is not a pubid-evs "                "reference (#{docid&.content.inspect}: #{e.message})"
-          next
+          if item.title.empty? || Array(item.ext&.ics).empty?
+            warn "skipping #{url}: not a publication (#{docid&.content.inspect}: #{e.message})"
+            next
+          end
+          warn "keeping #{url}: unparseable identifier, but the page carries product data"
         end
 
         store.write(slug, item.to_yaml)
