@@ -68,6 +68,20 @@ RSpec.describe EvsFetcher::Build do
     expect(store.exist?(slug)).to be(false)
   end
 
+  # The catalogue carries non-publication pages (newsletter issues,
+  # committee registrations, news posts) whose heading becomes a docid a
+  # consumer cannot key on: the record is warned about and skipped.
+  it "skips a page whose printed identifier is not a pubid-evs reference" do
+    news = page_html.sub(/<h1 itemprop="name"[^>]*>.*?<\/h1>/m,
+                         "<h1>EVS Teataja jaanuarikuu 2026 esimene number on ilmumisas</h1>")
+    stub_request(:get, url).to_return(body: news, headers: { "Content-Type" => "text/html" })
+
+    expect do
+      described_class.run(store: store, urls: [[url, "2026-11-20", slug]], delay: 0)
+    end.to output(/not a pubid-evs reference/).to_stderr
+    expect(store.exist?(slug)).to be(false)
+  end
+
   it "caps a run at the page limit" do
     stub_request(:get, url).to_return(serve_page)
     other_url = "https://www.evs.ee/en/evs-922-2019"
