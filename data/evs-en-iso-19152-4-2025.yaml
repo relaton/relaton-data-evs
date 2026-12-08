@@ -1,0 +1,99 @@
+---
+id: EVSENISO1915242025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Land Administration Domain Model (LADM)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Valuation information (ISO 19152-4:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Land Administration Domain Model (LADM) - Part
+    4: Valuation information (ISO 19152-4:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19152-4-2025
+docidentifier:
+- content: EVS-EN ISO 19152-4:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document:a) builds on the models established in ISO 19152-1 and ISO
+    19152-2 to cover the valuation aspect of the Land Administration Domain Model
+    (LADM);b) provides an abstract conceptual model covering:1) values (assessed values,
+    valuation procedures, mass valuation);2) transaction prices;3) sales statistics;4)
+    valuation units (parcel (legal space parcel), building, condominium unit, valuation
+    unit group).c) provides terminology for the valuation component of land administration/georegulation,
+    based on various national and international systems, that is as simple as possible
+    in order to be useful in practice. The terminology allows a shared description
+    of different formal or informal practices and procedures in various jurisdictions;d)
+    specifies a content model independent of encoding that can be employed as a basis
+    for local, national and regional profiles for valuation processes; ande) enables
+    the combining of valuation information from different sources in a coherent manner.NOTE
+    This document does not interfere with national property valuation-related regulations
+    with potential legal implications.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19152-4:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19152-4:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19152'
+    partnumber: '4'

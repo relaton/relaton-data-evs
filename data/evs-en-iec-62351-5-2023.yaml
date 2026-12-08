@@ -1,0 +1,107 @@
+---
+id: EVSENIEC6235152023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Security for IEC 60870-5 and derivatives'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 5: Security for IEC 60870-5 and derivatives'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62351-5-2023
+docidentifier:
+- content: EVS-EN IEC 62351-5:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62351 defines the application authentication mechanism
+    (A-profile) specifying messages, procedures and algorithms for securing the operation
+    of all protocols based on or derived from IEC 60870-5: Telecontrol Equipment and
+    Systems - Transmission Protocols.This Standard applies to at least those protocols
+    listed in Table 1.[Table 1]The initial audience for this International Standard
+    is intended to be the members of the working groups developing the protocols listed
+    in Table 1.For the measures described in this standard to take effect, they must
+    be accepted and referenced by the specifications for the protocols themselves.
+    This document is written to enable that process. The working groups in charge
+    of take this standard to the specific protocols listed in Table 1 may choose not
+    to do so.The subsequent audience for this specification is intended to be the
+    developers of products that implement these protocols.Portions of this standard
+    may also be of use to managers and executives in order to understand the purpose
+    and requirements of the work.This document is organized working from the general
+    to the specific, as follows:- Clauses 2 through 4 provide background terms, definitions,
+    and references.- Clause 5 describes the problems this specification is intended
+    to address.- Clause 6 describes the mechanism generically without reference to
+    a specific protocol.- Clauses 7 and 8 describe the mechanism more precisely and
+    are the primary normative part of this specification.- Clause 9 define the interoperability
+    requirements for this authentication mechanism.- Clause 10 describes the requirements
+    for other standards referencing this specificationUnless specifically labelled
+    as informative or optional, all clauses of this specification are normative.'
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62351-5:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62351-5:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62351'
+    partnumber: '5'

@@ -1,0 +1,88 @@
+---
+id: EVSENIEC60947512025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Control circuit devices and switching elements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical control circuit devices
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 5-1: Control circuit devices
+    and switching elements - Electromechanical control circuit devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-5-1-2025
+docidentifier:
+- content: EVS-EN IEC 60947-5-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60947-5-1 applies to control circuit devices and switching elements intended for controlling, signalling, interlocking, etc., of switchgear and controlgear. It applies to control circuit devices having a rated voltage not exceeding 1 000 V AC (at a frequency not exceeding 1 000 Hz) or 600 V DC.\r\nThis edition of IEC 60947-5-1 includes the following significant technical changes:\r\na) update of the scope structure and exclusions,b) requirements for control circuits,c) update of the normal service conditions (e.g. shock and vibration),d) update of information and marking requirements including environmental information requirements referencing IEC TS 63058:2021,e) update of the constructional requirements and the corresponding tests considering safety aspects (e.g. artificial optical radiation, security aspects, limited energy source, stored charge energy circuit),f) update of the EMC requirements according to the generic documents,g) new requirements for reed contact magnetic switches in Annex D,h) requirements for class II circuit devices achieved by double or reinforced insulation in Annex F,i) update of pull-out tests in Annex G,j) information requirements for audible signalling device in Annex J,k) insertion of new Annex O.\r\nIEC 60947-5-1:2024 text has been approved in Europe as EN IEC 60947-5-1:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-5-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-5-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '5'

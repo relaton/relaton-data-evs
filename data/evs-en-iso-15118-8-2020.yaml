@@ -1,0 +1,96 @@
+---
+id: EVSENISO1511882020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Physical layer and data link layer requirements for wireless communication
+    (ISO 15118-8:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid communication interface - Part 8: Physical
+    layer and data link layer requirements for wireless communication (ISO 15118-8:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15118-8-2020
+docidentifier:
+- content: EVS-EN ISO 15118-8:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the requirements of the physical and data link
+    layer of a wireless High Level Communication (HLC) between Electric Vehicles (EV)
+    and the Electric Vehicle Supply Equipment (EVSE). The wireless communication technology
+    is used as an alternative to the wired communication technology as defined in
+    ISO 15118‑3.It covers the overall information exchange between all actors involved
+    in the electrical energy exchange. ISO 15118 (all parts) are applicable for conductive
+    charging as well as Wireless Power Transfer (WPT).For conductive charging, only
+    EVSEs compliant with "IEC 61851‑1 modes 3 and 4" and supporting HLC are covered
+    by this document. For WPT, charging sites according to IEC 61980 (all parts) and
+    vehicles according to ISO 19363 are covered by this document.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-8:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-8:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15118'
+    partnumber: '8'

@@ -1,0 +1,84 @@
+---
+id: EVSENIEC634742023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of networked standby power consumption of edge equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment - Measurement
+    of networked standby power consumption of edge equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63474-2023
+docidentifier:
+- content: EVS-EN IEC 63474:2023
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63474:2023 specifies methods of measurement of electrical power consumption
+    in networked standby and the reporting of the results for edge equipment.Power
+    consumption in standby (other than networked standby) is covered by EN 50564,
+    including the input voltage range.This document also provides a method to test
+    power management and to test whether it is possible to deactivate wireless network
+    connection(s).This document does not apply to the measurement of electrical power
+    consumption in networked standby for interconnecting equipment.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63474:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63474:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63474'

@@ -1,0 +1,74 @@
+---
+id: EVSTBR0262001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Satellite Earth Stations and Systems (SES)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Low data rate Land Mobile satellite Earth Stations (LMES) operating in
+    the 1,5/1,6 GHz frequency bands
+  type: title-main
+- language: en
+  script: Latn
+  content: Satellite Earth Stations and Systems (SES) - Low data rate Land Mobile
+    satellite Earth Stations (LMES) operating in the 1,5/1,6 GHz frequency bands
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-tbr-026-2001
+docidentifier:
+- content: EVS-TBR 026:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This final draft Technical Basis for Regulation (TBR) specifies the technical
+    requirements that apply to Land Mobile Earth Stations (LMESs) for compliance with
+    Articles 4.1 and 4.3 of Council Directive 93/97/EEC [1]. These LMESs have the
+    following characteristics: - The LMESs are operating in one or more frequency
+    ranges of the Land Mobile Satellite Service (LMSS): - 1 525,0 MHz to 1 544,0 MHz
+    (Space - Earth); - 1 555,0 MHz to 1 559,0 MHz (Space - Earth); - 1 626,5 MHz to
+    1 645,5 MHz (Earth - Space); - 1 656,5 MHz to 1 660,5 MHz (Earth - Space); - The
+    LMESs could be either vehicle mounted or portable equipment; - The LMESs could
+    consist of a number of modules including a keyboard interface to the user; - The
+    LMESs are operating as part of a satellite network used for the distribution and/or
+    exchange of information between  users; - The LMESs are controlled and monitored
+    by a Network Control Facility (NCF). The NCF is outside the scope of this TBR.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: TBR 26
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

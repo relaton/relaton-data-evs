@@ -1,0 +1,94 @@
+---
+id: EVSENISOIEC1978822026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology for learning, education and training
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata for learning resources
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Dublin Core properties (ISO/IEC 19788-2:2026)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology for learning, education and training - Metadata
+    for learning resources - Part 2: Dublin Core properties (ISO/IEC 19788-2:2026)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-19788-2-2026
+docidentifier:
+- content: EVS-EN ISO/IEC 19788-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides a set of properties for the description of learning
+    resources from ISO 15836-1 and ISO 15836-2 using the framework provided in ISO/IEC 19788-1.
+    This document specifies properties whose codomain is "literal" (as considered
+    in early Dublin Core) and properties whose codomain is a resource class; the ISO 15836
+    series implicitly allowing both. This provides full interoperability at the time
+    of expressing existing Dublin Core records with MLR, while allowing a linked data
+    approach for the description of learning resources.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19788-2:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19788-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19788'
+    partnumber: '2'

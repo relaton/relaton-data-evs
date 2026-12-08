@@ -1,0 +1,82 @@
+---
+id: EVSEN6172412017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic system performance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Monitoring'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic system performance - Part 1: Monitoring'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61724-1-2017
+docidentifier:
+- content: EVS-EN 61724-1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61724-1:2017(E) outlines equipment, methods, and terminology for performance
+    monitoring and analysis of photovoltaic (PV) systems. It addresses sensors, installation,
+    and accuracy for monitoring equipment in addition to measured parameter data acquisition
+    and quality checks, calculated parameters, and performance metrics. In addition,
+    it serves as a basis for other standards which rely upon the data collected.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61724-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61724-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61724'
+    partnumber: '1'

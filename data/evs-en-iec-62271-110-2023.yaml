@@ -1,0 +1,91 @@
+---
+id: EVSENIEC622711102023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 110: Inductive load switching'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 110: Inductive load switching'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62271-110-2023
+docidentifier:
+- content: EVS-EN IEC 62271-110:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62271-110:2023 is applicable to AC switching devices designed for
+    indoor or outdoor installation, for operation at frequencies of 50 Hz and 60 Hz
+    on systems having voltages above 1 000 V and applied for inductive current switching.
+    It is applicable to switching devices (including circuit-breakers in accordance
+    with IEC 62271-100) that are used to switch high‑voltage motor currents and shunt
+    reactor currents and also to high-voltage contactors used to switch high-voltage
+    motor currents as covered by IEC 62271-106. This fifth edition cancels and replaces
+    the fourth edition published in 2017. This edition constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition: references to IEC 62271-100 and IEC 62271-106 have been
+    updated to the latest editions.'
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-110:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-110:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '110'

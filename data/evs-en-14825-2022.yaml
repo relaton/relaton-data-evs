@@ -1,0 +1,96 @@
+---
+id: EVSEN148252022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air conditioners, liquid chilling packages and heat pumps, with electrically
+    driven compressors, for space heating and cooling, commercial and process cooling
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing and rating at part load conditions and calculation of seasonal
+    performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Air conditioners, liquid chilling packages and heat pumps, with electrically
+    driven compressors, for space heating and cooling, commercial and process cooling
+    - Testing and rating at part load conditions and calculation of seasonal performance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14825-2022
+docidentifier:
+- content: EVS-EN 14825:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is applicable to air conditioners, heat pumps and liquid
+    chilling packages, includingcomfort and process chillers. It applies to factory
+    made units defined in EN 14511-1, except single duct,double duct, control cabinet
+    and close control units. It also covers direct exchange-to-water(brine) heatpumps
+    (DX-to-water(brine)) as defined in EN 15879-1.This document also applies to hybrid
+    units as defined in this standard.This document specifies the temperatures, part
+    load conditions and the calculation methods for thedetermination of seasonal energy
+    efficiency SEER and SEERon, seasonal space cooling energy efficiencyηs,c, seasonal
+    coefficient of performance SCOP, SCOPon and SCOPnet, seasonal space heating energyefficiency
+    ηs,h and seasonal energy performance ratio SEPR.Such calculation methods can be
+    based on calculated or measured values.In case of measured values, this document
+    specifies the test methods for determination of capacities, EERand COP values
+    during active mode at part load conditions. It also establishes test methods for
+    powerinput during thermostat-off mode, standby mode, off mode and crankcase heater
+    mode.NOTE 1 The word “unit” is used instead of the full terms of the products.NOTE
+    2 The word “heating” is used to refer to space heating.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14825:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.080'
+    text: Heat pumps
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14825'

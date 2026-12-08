@@ -1,0 +1,91 @@
+---
+id: EVSEN61291612008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Opticial amplifiers -- Part 6-1: Interfaces'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Command set
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Opticial amplifiers -- Part 6-1: Interfaces - Command set'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61291-6-1-2008
+docidentifier:
+- content: EVS-EN 61291-6-1:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61291 describes the optical amplifier command set (OACS)
+    for use in communicating with and controlling intelligent optical amplifiers.
+    These amplifiers can receive and possibly respond to such commands by using resident
+    firmware or may be optical amplifiers controlled by a microprocessor.  This standard
+    addresses the structure and content of the command set to control optical amplifiers.
+    It does not cover the physical or hardware interface, which is assumed to exist
+    for communication of this command set to the optical amplifier. The specification
+    of a physical interface will be the subject of a separate Part to be developed
+    in the IEC 61291-6 series.  The command set described in this standard is intended
+    to enable a user or host to retrieve the amplifier module’s status and/or adjust
+    its settings.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61291-6-1:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61291-6-1:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61291'
+    partnumber: 6-1

@@ -1,0 +1,77 @@
+---
+id: EVSEN1803112024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Common security requirements for radio equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Internet connected radio equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Common security requirements for radio equipment - Part 1: Internet connected
+    radio equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18031-1-2024
+docidentifier:
+- content: EVS-EN 18031-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 18031-1 specifies common security requirements for internet-connected radio equipment. This standard provides technical specifications for radio equipment, which concerns electrical or electronic products that can communicate over the internet, regardless of whether these products communicate directly or via any other equipment.\r\nVigilance is required from manufacturers to improve the overall resilience against cybersecurity threats caused by the increased connectivity of radio equipment and the growing ability of malicious threat actors to cause harm to users, organizations, and society. The security requirements presented in EN 18031-1 are developed to improve the ability of radio equipment to protect its security assets and network assets against common cybersecurity threats and to mitigate publicly known exploitable vulnerabilities.\r\nIt is important to note that to achieve the overall cybersecurity of radio equipment, defence in depth best practices will be needed by both the manufacturer and user. In particular, no single measure will suffice to achieve the given objectives; achieving even a single security objective will usually require a suite of mechanisms and measures.\r\nThroughout EN 18031-1, the guidance material includes lists of examples. These examples given are only indicative possibilities, as other possibilities are not listed, and even using the examples given will not be sufficient unless the mechanisms and measures chosen are implemented in a coordinated fashion.\r\nThis standards address key cybersecurity requirements outlined in the Radio Equipment Directive (RED).\r\nCommon security requirements for radio equipment series consist of three standards:\r\nEN 18031-1:2024 — Defines common security requirements for internet-connected radio equipment.\r\nEN 18031-2:2024 — Specifies technical requirements for radio equipment processing data, namely Internet connected radio equipment, childcare radio equipment, toys radio equipment and wearable radio equipment\r\nEN 18031-3:2024 — Outlines cybersecurity requirements Internet connected radio equipment processing virtual money or monetary value."
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18031-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18031'
+    partnumber: '1'

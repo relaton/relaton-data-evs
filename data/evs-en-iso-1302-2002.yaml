@@ -1,0 +1,82 @@
+---
+id: EVSENISO13022002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical Product Specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indication of surface texture in technical product documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical Product Specifications (GPS) - Indication of surface texture
+    in technical product documentation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-1302-2002
+docidentifier:
+- content: EVS-EN ISO 1302:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies rules for indication of surface texture in technical
+    product documentation (eg. drawings, specifications, contracts, reports) by the
+    application of graphical symbols and textual indications.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1302:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1302:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1302'

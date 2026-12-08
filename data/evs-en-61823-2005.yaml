@@ -1,0 +1,91 @@
+---
+id: EVSEN618232005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes
+  type: title-intro
+- language: en
+  script: Latn
+  content: AGL series transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes - AGL
+    series transformers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61823-2005
+docidentifier:
+- content: EVS-EN 61823:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies the characteristics of aeronautical ground lighting
+    series trans-formers (AGLST) used in aeronautical ground lighting for 6,6 A series
+    circuits, at a service voltage of up to 5 kV, supplied by constant current regulators
+    up to 30 kVA in rating.   AGL series transformers provide power to airport lighting
+    luminaires or other loads (resistive) from their secondary circuits. The AGL series
+    transformers provide continuity of the series circuit in the event of a loss of
+    the load on the transformer, and electrical isolation between the primary circuit
+    supplied by a constant current regulator, and the secondary circuit connected
+    to the load under conditions defined in this standard
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61823:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61823:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61823'

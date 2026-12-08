@@ -1,0 +1,90 @@
+---
+id: EVSEN1660270122016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design rules for printed circuit boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Design rules for printed circuit boards
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-12-2016
+docidentifier:
+- content: EVS-EN 16602-70-12:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies the requirements for the supplier and PCB manufacturer
+    for PCB design.This standard is applicable for all types of PCBs, including sequential,
+    rigid and flexible PCBs, HDI and RF PCBs.This standard can be made applicable
+    for other products combining mechanical and electrical functionality using additive
+    or reductive manufacturing processes, as used in PCB manufacturing. Examples of
+    such products are slip rings and bus bars.This standard may be tailored for the
+    specific characteristics and constraints of a space project in conformance with
+    ECSS-S-ST-00.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-12C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-12:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-12

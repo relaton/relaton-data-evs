@@ -1,0 +1,99 @@
+---
+id: EVSENISO1652622020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement and evaluation of the X-ray tube voltage
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Constancy check by the thick filter method (ISO 16526-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Non-destructive testing - Measurement and evaluation of the X-ray tube
+    voltage - Part 2: Constancy check by the thick filter method (ISO 16526-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16526-2-2020
+docidentifier:
+- content: EVS-EN ISO 16526-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-03-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 16526-2:2011 specifies a constancy check of a X-ray system where mainly
+    the X-ray voltage is checked and also the tube current and the constitution of
+    the target which can be changing due to ageing of the tube.The thick filter method
+    is based on a measurement of the dose rate behind a defined thick filter using
+    defined distances between the X-ray tube, the filter and the measuring device.This
+    method is very sensitive to changes of the voltage, but it does not provide an
+    absolute value for the X-ray tube voltage. Therefore, a reference value is needed
+    and, it is recommended to find this reference, for example, within the acceptance
+    test of the system.The thick filter method is a rather simple technique and may
+    be applied by the operator of an X-ray system to perform regularly a constancy
+    check of the system.The method can also be applied for consistency checks after
+    changing components which may affect the X-ray tube voltage.This method can be
+    applied for all types of X-ray systems, i. e. for constant potential, half wave
+    and impulse wave generators with a tube current larger than 1 mA.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16526-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16526-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16526'
+    partnumber: '2'

@@ -1,0 +1,84 @@
+---
+id: EVSEN6185062010A22025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Configuration description language for communication in in power
+    utility automation systems related to IEDs'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    6: Configuration description language for communication in in power utility automation
+    systems related to IEDs'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-6-2010-a2-2025
+docidentifier:
+- content: EVS-EN 61850-6:2010/A2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EN 61850-6:2010
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-6:2009/AMD2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-6:2010/A2:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: '6'

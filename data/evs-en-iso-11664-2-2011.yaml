@@ -1,0 +1,93 @@
+---
+id: EVSENISO1166422011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: CIE standard illuminants (ISO 11664-2:2007)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 2: CIE standard illuminants (ISO 11664-2:2007)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11664-2-2011
+docidentifier:
+- content: EVS-EN ISO 11664-2:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies two illuminants for use in colorimetry.
+    The illuminants, which are defined in clauses 4 and 5 of this International Standard,
+    are as follows: a) CIE standard illuminant A This is intended to represent typical,
+    domestic, tungsten-filament lighting. Its relative spectral power distribution
+    is that of a Planckian radiator at a temperature of approximately 2 856 K. CIE
+    standard illuminant A should be used in all applications of colorimetry involving
+    the use of incandescent lighting, unless there are specific reasons for using
+    a different illuminant. b) CIE standard illuminant D65 This is intended to represent
+    average daylight and has a correlated colour temperature of approximately 6 500
+    K. CIE standard illuminant D65 should be used in all colorimetric calculations
+    requiring representative daylight, unless there are specific reasons for using
+    a different illuminant. Variations in the relative spectral power distribution
+    of daylight are known to occur, particularly in the ultraviolet spectral region,
+    as a function of season, time of day, and geographic location. However, CIE standard
+    illuminant D65 should be used pending the availability of additional information
+    on these variations.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11664-2:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11664-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11664'
+    partnumber: '2'

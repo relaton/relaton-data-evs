@@ -1,0 +1,79 @@
+---
+id: EVSEN600522003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Voltage measurement by means of standard air gaps
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage measurement by means of standard air gaps
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60052-2003
+docidentifier:
+- content: EVS-EN 60052:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applies to the construction and use of sphere-gaps for measuring the peak
+    value of alternating, direct and both full standard and longer tail impulse voltages.
+    Peak values of the disruptive voltages in air are given in tabular form.  Note:
+    - For high-voltage test techniques, see IEC 60.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60052:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60052:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60052'

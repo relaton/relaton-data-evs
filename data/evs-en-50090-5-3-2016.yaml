@@ -1,0 +1,97 @@
+---
+id: EVSEN50090532016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Media and media dependent layers'
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio Frequency for HBES Class 1
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Home and Building Electronic Systems (HBES) - Part 5-3: Media and media
+    dependent layers - Radio Frequency for HBES Class 1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50090-5-3-2016
+docidentifier:
+- content: EVS-EN 50090-5-3:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard defines the mandatory and optional requirements
+    for the medium specific Physical and Data Link Layer of HBES Radio Frequency.Data
+    Link Layer interfaces and general definitions that are medium independent are
+    given in EN 50090 4 1.This European standard defines the requirements for HBES
+    RF Ready and HBES RF Multi devices. HBES RF Ready is a single RF channel system.
+    HBES RF Multi is an RF multichannel evolution of HBES RF Ready system with 2 additional
+    RF channels for fast reaction time products and 2 RF channels for slow reaction
+    time products.HBES RF Multi, specified below provides the following features:-  more
+    reliability in Frame transmissions in presence of interferers.-  more efficiency
+    when more HBES RF products are installed at the same location.-  mixing of permanent
+    and non-permanent receiving products.-  mixing of fast and slow reaction time
+    devices.-  Listen Before Talk.Fast RF channels are mainly intended to be used
+    with human controlled applications like for example lights, shutters… Slow RF
+    channels are mainly intended to be used with non-permanent receivers for automatic
+    applications like sensors (smoke, temperature, wind, etc.), heating control, etc.Compatibility
+    issues with products in compliance with the former HBES RF specification (HBES
+    RF 1.1) and the new versions are considered in Clause 7 at the end of this document.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50090-5-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50090'
+    partnumber: 5-3

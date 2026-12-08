@@ -1,0 +1,87 @@
+---
+id: EVSENISO38952000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference zero for the calibration of audiometric equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Reference equivalent threshold sound pressure levels for pure
+    tones in the frequency range 8 kHz to 16 kHz (ISO/TR 389-5:1998)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Reference zero for the calibration of audiometric equipment
+    - Part 5: Reference equivalent threshold sound pressure levels for pure tones
+    in the frequency range 8 kHz to 16 kHz (ISO/TR 389-5:1998)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-389-5-2000
+docidentifier:
+- content: EVS-EN ISO 389-5:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies reference equivalent threshold sound pressure levels
+    (RETSLs) of pure tones in the frequency range from 8 kHz to 16 kHz, applicable
+    to calibration of air conduction audiometers for specific earphones.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/TR 389-5:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 389-5:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.140'
+    text: Noise with respect to human beings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '389'
+    partnumber: '5'

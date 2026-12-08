@@ -1,0 +1,83 @@
+---
+id: EVSENISO54551999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Scales
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical drawings - Scales
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-5455-1999
+docidentifier:
+- content: EVS-EN ISO 5455:1999
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Indicates recommended scales and their designation for use in any field
+    of engineering. Gives definitions for the scale types and relevant terms. The
+    complete designation shall consists of the word "SCALE" (or its equivalent in
+    the language used in the drawing) followed by the indication of its ratio.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5455:1979
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5455:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '5455'

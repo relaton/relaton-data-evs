@@ -1,0 +1,91 @@
+---
+id: EVSEN179972025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Braking
+  type: title-main
+- language: en
+  script: Latn
+  content: Definition of ETCS brake curve parameters for Gamma trains
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Braking - Definition of ETCS brake curve parameters
+    for Gamma trains
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17997-2025
+docidentifier:
+- content: EVS-EN 17997:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the methodology to define the train related braking
+    model and required emergency and service brake on-board parameters to enable speed
+    and distance monitoring for trains equipped and operated on railway lines using
+    ETCS Baseline 3. This document is only applicable for ETCS Gamma braking model
+    trains (i.e. the train is said to be a “gamma” train). This document does not
+    specify the way these parameters are transferred to and can be used by the ETCS
+    on-board system (e.g. during start of mission - SoM). The ETCS “conversion models”
+    are not covered by this document and are described in EN 16834:2019, Annex F.
+    The ETCS “conversion models” are intended for use with trains where the braking
+    performance is expressed using braked weight percentages (“lambda” train). Any
+    trackside related input parameters, including national values, are not covered
+    in this document. Information can be found in the SUBSET-026 (see [11]).
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17997:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17997'

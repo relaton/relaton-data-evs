@@ -1,0 +1,95 @@
+---
+id: EVSEN1660270182014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Preparation, assembly and mounting of RF coaxial cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Preparation, assembly and mounting of RF coaxial
+    cables
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-18-2014
+docidentifier:
+- content: EVS-EN 16602-70-18:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines the technical requirements and quality assurance
+    provisions for the assembly and mounting of high­reliability, radio­frequency
+    (RF) coaxial­cable interconnections for use as transmission lines in spacecraft
+    and associated equipment.In general, these assemblies are designed for low­loss,
+    stable operation from the relatively low frequencies through the higher frequenciesin
+    the microwave regions.These transmission­line cables should not be confused with
+    low­frequency cables with conductive sheaths (usually copper braid), which are
+    used in applications where shielding of the centre conductors from the surrounding
+    electrical ambient is required. The interconnection ofthose shielded cables, not
+    covered by the present standard, is covered in ECSS-Q-ST-70-08.This standard may
+    be tailored for the specific characteristics and constrains of a space project
+    in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-18C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-18:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-18

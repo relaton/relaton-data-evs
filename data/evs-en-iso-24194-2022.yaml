@@ -1,0 +1,90 @@
+---
+id: EVSENISO241942022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solar energy
+  type: title-intro
+- language: en
+  script: Latn
+  content: Collector fields
+  type: title-main
+- language: en
+  script: Latn
+  content: Check of performance (ISO 24194:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Solar energy - Collector fields - Check of performance (ISO 24194:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-24194-2022
+docidentifier:
+- content: EVS-EN ISO 24194:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies two procedures to check the performance of solar
+    thermal collector fields. This document is applicable to glazed flat plate collectors,
+    evacuated tube collectors and/or tracking, concentrating collectors used as collectors
+    in fields.The check can be done on the thermal power output of the collector field
+    and also be on the daily yield of the collector field.The document specifies for
+    the two procedures how to compare a measured output with a calculated one.The
+    document applies for all sizes of collector fields.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24194:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24194:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24194'

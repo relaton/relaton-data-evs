@@ -1,0 +1,89 @@
+---
+id: EVSEN6221532013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Measurement of impulse immunity -- Part 3: Non-synchronous transient injection
+    method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Integrated circuits - Measurement of impulse immunity -- Part 3: Non-synchronous
+    transient injection method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62215-3-2013
+docidentifier:
+- content: EVS-EN 62215-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62215-3:2013 specifies a method for measuring the immunity of an integrated
+    circuit (IC) to standardized conducted electrical transient disturbances. The
+    disturbances, not necessarily synchronized to the operation of the device under
+    test (DUT), are applied to the IC pins via coupling networks. This method enables
+    understanding and classification of interaction between conducted transient disturbances
+    and performance degradation induced in ICs regardless of transients within or
+    beyond the specified operating voltage range.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62215-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62215-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62215'
+    partnumber: '3'

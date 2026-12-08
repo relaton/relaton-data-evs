@@ -1,0 +1,91 @@
+---
+id: EVSENISOCIE1166412019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: CIE standard colorimetric observers (ISO/CIE 11664-1:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 1: CIE standard colorimetric observers (ISO/CIE 11664-1:2019)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-cie-11664-1-2019
+docidentifier:
+- content: EVS-EN ISO/CIE 11664-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies colour-matching functions for use in colorimetry.
+    Two sets of colour-matching functions are specified.— Colour-matching functions
+    for the CIE 1931 standard colorimetric observer.This set of colour-matching functions
+    is representative of the colour-matching properties of observers with normal colour
+    vision for visual field sizes of angular subtense from about 1° to about 4°, for
+    vision at photopic levels of adaptation.— Colour-matching functions for the CIE
+    1964 standard colorimetric observer.This set of colour-matching functions is representative
+    of the colour-matching properties of observers with normal colour vision for visual
+    field sizes of angular subtense greater than about 4°, for vision at sufficiently
+    high photopic levels and with spectral power distributions such that no participation
+    of the rod receptors of the retina is to be expected.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/CIE 11664-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/CIE 11664-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11664'
+    partnumber: '1'

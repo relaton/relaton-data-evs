@@ -1,0 +1,86 @@
+---
+id: EVSEN178992024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spectrophotometric determination of chlorophyll-a content by ethanol extraction
+    for the routine monitoring of water quality
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Spectrophotometric determination of chlorophyll-a content
+    by ethanol extraction for the routine monitoring of water quality
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17899-2024
+docidentifier:
+- content: EVS-EN 17899:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes a spectrophotometric method for determining the
+    chlorophyll-a content corrected for phaeopigments as a measure of the amount of
+    phytoplankton for all types of surface water including marine water. The determination
+    limit is usually 2 µg/l to 5 µg/l and is calculated by each laboratory individually.
+    It can be as low as 0,5 µg/l using 2 l of sample (or even more) and a 50 mm cuvette.NOTE  In
+    some measurement programs like marine studies on time series data and ecological
+    status/classification no correction for phaeopigments is used and acidification
+    is omitted, e.g. as recommended by OSPAR.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17899:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  - code: 71.040.50
+    text: Physicochemical methods of analysis
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17899'

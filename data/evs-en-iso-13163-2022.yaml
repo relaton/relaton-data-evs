@@ -1,0 +1,106 @@
+---
+id: EVSENISO131632022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lead-210
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting (ISO 13163:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Lead-210 - Test method using liquid scintillation counting
+    (ISO 13163:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13163-2022
+docidentifier:
+- content: EVS-EN ISO 13163:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method for the measurement of 210Pb in all types
+    of waters by liquid scintillation counting (LSC).The method is applicable to test
+    samples of supply/drinking water, rainwater, surface and ground water, as well
+    as cooling water, industrial water, domestic, and industrial wastewater after
+    proper sampling and handling, and test sample preparation. Filtration of the test
+    sample is necessary. Lead‑210 activity concentration in the environment can vary
+    and usually ranges from 2 mBq l-1 to 300 mBq l-1 [27][28].Using currently available
+    liquid scintillation counters, the limit of detection of this method for 210Pb
+    is generally of the order of 20 mBq l-1 to 50 mBq l-1, which is lower than the
+    WHO criteria for safe consumption of drinking water (100 mBq l−1).[4][6] These
+    values can be achieved with a counting time between 180 min and 720 min for a
+    sample volume from 0,5 l to 1,5 l. Higher activity concentrations can be measured
+    by either diluting the sample or using smaller sample aliquots or both. The method
+    presented in this document is not intended for the determination of an ultra-trace
+    amount of 210Pb.The range of application depends on the amount of dissolved material
+    in the water and on the performance characteristics of the measurement equipment
+    (background count rate and counting efficiency).The method described in this document
+    is applicable to an emergency situation.The analysis of Pb adsorbed to suspended
+    matter is not covered by this method.It is the user’s responsibility to ensure
+    the validity of this test method for the water samples tested.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13163:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13163:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13163'

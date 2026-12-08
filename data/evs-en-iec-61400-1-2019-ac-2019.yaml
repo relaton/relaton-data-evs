@@ -1,0 +1,81 @@
+---
+id: EVSENIEC6140012019AC2019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Design requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 1: Design requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-1-2019-ac-2019
+docidentifier:
+- content: EVS-EN IEC 61400-1:2019/AC:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum for EN IEC 61400-1:2019
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-1:2019/COR1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-1:2019/AC:2019-10
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '1'

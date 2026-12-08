@@ -1,0 +1,81 @@
+---
+id: EVSEN6149922005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Function blocks Part 2: Software tools requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Function blocks Part 2: Software tools requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61499-2-2005
+docidentifier:
+- content: EVS-EN 61499-2:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'defines requirements for software tools to support the following systems
+    engineering tasks enumerated in Clause 1 of IEC 61499-1: -the functional specification
+    of resource types and device types; -the configuration, implementation, operation,
+    and maintenance of distributed IPMCSs; - the specification of function block types;
+    -the specification, analysis, and validation of distributed IPMCSs; -the exchange
+    of information among software tools.'
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61499-2:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61499-2:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61499'
+    partnumber: '2'

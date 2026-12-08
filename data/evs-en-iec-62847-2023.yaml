@@ -1,0 +1,106 @@
+---
+id: EVSENIEC628472023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical connectors -- Requirements and test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Electrical connectors -- Requirements
+    and test methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62847-2023
+docidentifier:
+- content: EVS-EN IEC 62847:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard retains IEC 61984:2008 as the minimum performance
+    requirements for railway rolling stock electrical connectors.It identifies additional
+    terms, test methods and performance requirements for single-pole and multipole
+    connectors with rated voltages up to 1 000 V, rated currents up to 125 A per contact
+    and frequencies below 3 MHz used for indoor and outdoor applications in railway
+    rolling stock.This International Standard does not cover:- connectors with breaking
+    capacity (CBCs) as defined in IEC 61984:2008, 3.2, because on board rolling stock
+    connectors are not intended to be operated (i.e. mated and unmated) under load
+    or when live, either by means of procedures or by the presence of interlocks,
+    as required by IEC 61991; - non-rewirable connectors as defined in IEC 61984:2008,
+    3.5; - automatic couplers, due to their additional mechanical complexity and the
+    need for more specific requirements and testing; - inter-vehicle jumpers, as they
+    are connector and cable assemblies whose characteristics depend on those of both
+    elements. Inter-vehicle connectors within the limits set in the scope of this
+    International Standard are therefore covered by the agreed choice of suitable
+    mechanical and environmental characteristics as defined by Annex B, and suggested
+    by Annex C. This International Standard identifies the application levels for
+    electrical connectors based on a) the severity of the service conditions in different
+    rolling stock technologies,b) the intended use of the rolling stock,c) the location
+    of the connector in the rolling stock system.This International Standard is not
+    applicable to internal connections of electronic devices such as connectors for
+    printed boards and rack-and-panel connectors.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62847:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62847:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62847'

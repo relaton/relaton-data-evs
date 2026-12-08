@@ -1,0 +1,86 @@
+---
+id: EVSEN600682382009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-38: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test Z/AD: Composite temperature/humidity cyclic test'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-38: Tests - Test Z/AD: Composite temperature/humidity
+    cyclic test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60068-2-38-2009
+docidentifier:
+- content: EVS-EN 60068-2-38:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60068-2-38 provides a composite test procedure, primarily intended
+    for component type specimens, to determine, in an accelerated manner, the resistance
+    of specimens to the deteriorative effects of high temperature/humidity and cold
+    conditions.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-38:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-38:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: 2-38

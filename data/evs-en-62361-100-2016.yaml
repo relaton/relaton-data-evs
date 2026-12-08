@@ -1,0 +1,89 @@
+---
+id: EVSEN623611002016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability in the long term
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: CIM profiles to XML schema mapping'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Interoperability
+    in the long term - Part 100: CIM profiles to XML schema mapping'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62361-100-2016
+docidentifier:
+- content: EVS-EN 62361-100:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62361-100:2016 describes a mapping from CIM profiles to W3C XML Schemas,
+    intended to facilitate the exchange of information in the form of XML documents
+    whose semantics are defined by the IEC CIM and whose syntax is defined by a W3C
+    XML schema.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62361-100:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62361-100:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62361'
+    partnumber: '100'

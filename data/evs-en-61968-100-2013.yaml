@@ -1,0 +1,87 @@
+---
+id: EVSEN619681002013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'System interfaces for distribution management -- Part 100: Implementation
+    profiles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management -- Part 100: Implementation profiles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61968-100-2013
+docidentifier:
+- content: EVS-EN 61968-100:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61968-100:2013 specifies an implementation profile for the application
+    of the other parts of IEC 61968 using common integration technologies, including
+    JMS and web services. This International Standard also provides guidance with
+    respect to the use of Enterprise Service Bus (ESB) technologies. This provides
+    a means to derive interoperable implementations of IEC 61968-3 to IEC 61968-9.
+    At the same time, this International Standard can be leveraged beyond information
+    exchanges defined by IEC 61968, such as for the integration of market systems
+    or general enterprise integration.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61968-100:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-100:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61968'
+    partnumber: '100'

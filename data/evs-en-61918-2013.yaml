@@ -1,0 +1,83 @@
+---
+id: EVSEN619182013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Installation of communication networks in industrial premises
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial communication networks - Installation of communication networks
+    in industrial premises
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61918-2013
+docidentifier:
+- content: EVS-EN 61918:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61918:2013 specifies basic requirements for the installation of media
+    for communication networks in industrial premises and within and between the automation
+    islands, of industrial sites. This standard covers balanced and optical fibre
+    cabling. It also covers the cabling infrastructure for wireless media, but not
+    the wireless media itself. Additional media are covered in the IEC 61784-5 series.
+    This third edition cancels and replaces the second edition published in 2010 and
+    constitutes a technical revision. It includes the following changes: - some terms
+    and abbreviated terms have been added to Clause 3; - Subclauses 4.4.3.4.1 and
+    4.4.7.3 have been updated; - Subclause 8.1 has been updated; - Figure 13, Figure
+    29, Figure H.1, Table 3, Table 6, Table 7 and Table B.5 have been updated; - Annex
+    D and Annex M have been extended to cover additional communication profile families;
+    - A new informative Annex O has been added.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61918:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61918:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.020'
+    text: Telecommunications in general
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61918'

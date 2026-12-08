@@ -1,0 +1,102 @@
+---
+id: EVSEN6107631102016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-110: detail specification for free and fixed connectors for data
+    transmission with frequencies up to 3 000 MHz.'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Product requirements - Part 3-110:
+    detail specification for free and fixed connectors for data transmission with
+    frequencies up to 3 000 MHz.'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61076-3-110-2016
+docidentifier:
+- content: EVS-EN 61076-3-110:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61076-3-110:2016 This detail specification covers mechanical, electrical
+    and environmental requirements and electrical transmission requirements for frequencies
+    up to 3 000 MHz. These connector's transmission requirements are specifically
+    intended for specific pairs of contacts, which are separated from the other pairs
+    of contacts, such as by means of individual pair shields within the connector.
+    These connectors are similar to, intermateable with, and intended to be used with
+    the IEC 60603-7 series connectors. The IEC 60603-7 series connectors are typically
+    used in ISO/IEC 11801 balanced cabling systems. The ISO/IEC 11801 balanced cabling
+    systems are organized by categories according to frequency range and by basic
+    cabling component types, e.g. according to shielding configurations. A primary
+    common feature among the IEC 60603-7 series connectors is backward compatibility
+    to lower frequency categories. The IEC 61076-3-110 series connectors are backward
+    compatible with IEC 60603-7-7, IEC 60603-7-71 and IEC 60603-7-82 connectors. The
+    IEC 61076-3-110 series connectors are not backward compatible with some IEC 60603-7
+    series connectors.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-3-110:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-3-110:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: 3-110

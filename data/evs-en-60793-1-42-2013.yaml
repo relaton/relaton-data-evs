@@ -1,0 +1,119 @@
+---
+id: EVSEN607931422013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-42: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Chromatic dispersion (IEC 60793-1-42:2013)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-42: Measurement methods and test procedures -
+    Chromatic dispersion (IEC 60793-1-42:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60793-1-42-2013
+docidentifier:
+- content: EVS-EN 60793-1-42:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60793 establishes uniform requirements for measuring
+    the chromatic dispersion of optical fibre, thereby assisting in the inspection
+    of fibres and cables for commercial purposes. Chromatic dispersion varies with
+    wavelength. Some methods and implementations measure the group delay as a function
+    of wavelength and the chromatic dispersion and dispersion slope are deduced from
+    the derivatives (with respect to wavelength) of this data. This differentiation
+    is most often done after the data are fitted to a mathematical model. Other implementations
+    can allow direct measurement (of the chromatic dispersion) at each of the required
+    wavelengths. For some (sub-) categories of fibre, the chromatic dispersion attributes
+    are specified with the parameters of a specific model. In these cases, the relevant
+    Recommendation or Standard defines the model appropriate for the definition of
+    the specified parameters. For other fibre (sub-) categories, the dispersion is
+    specified to be within a given range for one or more specified wavelength intervals.
+    In the latter case, either direct measurements may be made at the wavelength extremes
+    or some fitting model may be used to either allow group delay measurement methods
+    or implementations, or to allow storage of a reduced set of parameters that may
+    be used to calculate the interpolated dispersion for particular wavelengths which
+    may not have actual direct measurement values. Annex D gives a general description
+    of chromatic dispersion fitting and outlines a number of fitting equations suitable
+    for use with any of the measurement methods or fibre categories. This standard
+    gives three methods for measuring chromatic dispersion: – method A: phase shift;
+    – method B: spectral group delay in the time domain; – method C: differential
+    phase shift. Methods A, B, and C apply to the measurement of chromatic dispersion
+    of the following fibres from IEC 60793-2 over a specified wavelength range: –
+    category A1 graded-index multimode fibres; – sub-category A4f, A4g and A4h multimode
+    fibres; – category B1, B2, B4, B5 and sub-categories B6_a1 and B6_a2 single-mode
+    fibres. The methods can be applied to laboratory, factory and field measurements
+    of chromatic dispersion, and the wavelength range of the measurements can be tailored
+    as required. Measurements are made at temperature as stated in Table 1 of IEC
+    60793-1-1:2008, Standard range of atmospheric conditions. The methods are suitable
+    for fibre or cable lengths greater than 1 km. They may also be applied to shorter
+    lengths, but accuracy and repeatability may be compromised. Information common
+    to all methods is contained in Clauses 1 to 8, and information pertaining to each
+    individual method appears in Annexes A, B and C, respectively.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793-1-42:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-42:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60793'
+    partnumber: 1-42

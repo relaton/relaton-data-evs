@@ -1,0 +1,103 @@
+---
+id: EVSEN163122013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic Vehicle and Equipment Registration (AVI/AEI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperable application profile for AVI/AEI and Electronic Register Identification
+    using dedicated short range communication
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic Vehicle and Equipment Registration
+    (AVI/AEI) - Interoperable application profile for AVI/AEI and Electronic Register
+    Identification using dedicated short range communication
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16312-2013
+docidentifier:
+- content: EVS-EN 16312:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-03-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The scope for this European Standard is limited to: - physical systems:
+    ERT, ERR and the DSRC interface between them (all functions and information flows
+    related to these parts); - DSRC-link requirements; - ERI session over the DSRC
+    interface; - data elements to be used by ERT and ERR used in ERI session; - security
+    mechanisms for ERT and ERR used in ERI session. It is outside the scope of this
+    European Standard to define: contractual and procedural interoperability requirements;
+    provisions for electronic payments such as EFC; conformance procedures and test
+    specification; setting-up of operating organisations (e.g. application service
+    provider, issuing, trusted third party etc.);  legal issues; use of other communication
+    technologies (e.g. RFID such as ISO 18000 series); and other interfaces or functions
+    in ERI-systems than those specified above (i.e. information flows and data exchange
+    between ERI Application providers or personalisation, initialisation and customisation
+    of the OBU). Some of these issues are subject to separate standards prepared by
+    CEN/TC 278, ISO/TC 204 or ETSI ERM. NOTE For interlayer management, see EN 15509:2007,
+    Annex G. This European Standard defines an Application Profile based on the ISP-concept.
+    The base standards that this Application Profile is based upon are: EN ISO 14906:2011
+    and ISO 17264:2009 on ERI application interface definition for DSRC (this implies
+    indirect references to EN ISO 14816 on Numbering and data structures); EN 12834:
+    on DSRC application layer (L7); EN 13372 on DSRC profiles (this implies indirect
+    references to the DSRC L1, L2 and L7 standards: EN 12253, EN 12795 and EN 12834);
+    EN 15509:2007: Interoperable Application Profile for EFC using CEN DSRC; ISO 24534
+    on ERI application.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16312:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16312'

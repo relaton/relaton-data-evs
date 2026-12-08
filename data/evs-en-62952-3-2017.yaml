@@ -1,0 +1,86 @@
+---
+id: EVSEN6295232017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power sources for a wireless communication device
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Generic energy harvesting adaptor module'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power sources for a wireless communication device - Part 3: Generic energy
+    harvesting adaptor module'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62952-3-2017
+docidentifier:
+- content: EVS-EN 62952-3:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62952-3:2017 specifies requirements and a profile for a power source
+    containing a generic energy harvesting adapter module (GEHAM) used as power source
+    for wireless communication devices (WCD).
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62952-3:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62952-3:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.10
+    text: Primary cells and batteries
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62952'
+    partnumber: '3'

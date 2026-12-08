@@ -1,0 +1,94 @@
+---
+id: EVSEN622672010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automated urban guided transport (AUGT)
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Automated urban guided transport (AUGT) - Safety
+    requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62267-2010
+docidentifier:
+- content: EVS-EN 62267:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard covers high-level safety requirements applicable
+    to automated urban guided transport systems, with driverless or unattended self-propelled
+    trains, operating on an exclusive guideway. This standard only deals with the
+    safety requirements needed to compensate for the absence of a driver or attendant
+    staff who would otherwise be responsible for some or all of train operation functions
+    (see Table 1), depending on the level of automation of the system (see shaded
+    areas in Table 1 and see 3.1 for a definition of the different grades of automation).
+    The requirements of this standard are restricted to transports systems as defined
+    in Clause  5 and to DTO and UTO as defined in  3.1.4 and 3.1.20, respectively
+    (see the shaded areas in Table 1).
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62267:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62267:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62267'

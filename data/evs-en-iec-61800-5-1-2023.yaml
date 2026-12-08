@@ -1,0 +1,95 @@
+---
+id: EVSENIEC61800512023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Safety requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical, thermal and energy
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 5-1: Safety requirements
+    - Electrical, thermal and energy'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61800-5-1-2023
+docidentifier:
+- content: EVS-EN IEC 61800-5-1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61800-5-1 specifies requirements for adjustable speed electrical power drive systems (PDS) or their elements, concerning electrical, thermal, fire, mechanical, energy and other relevant hazards. It does not cover the driven equipment except for interface requirements. It applies to adjustable speed electrical PDS which includes the power conversion, basic drive module (BDM)/complete drive module (CDM) control, and a motor or motors. Excluded are traction and electric vehicle BDM/CDM.It applies to low-voltage adjustable speed electrical PDS intended to feed a motor or motors from a BDM/CDM connected to phase-to-phase voltages of up to and including 1,0 kV AC (50 Hz or 60 Hz) and up to and including 1,5 kV DC. It also applies to high-voltage adjustable speed electrical PDS intended to feed a motor or motors from a BDM/CDM connected to phase-to-phase voltages of up to and including 35 kV AC (50 Hz or 60 Hz) and up to and including 52 kV DC. IEC 61800-5-1 also applies to PDS which intentionally emits or receives radio waves for radio communication.\r\nThis edition includes the following significant technical changes:\r\n— harmonization with IEC 62477-1:2022,— harmonization with UL 61800-5-1 and CSA C22.2 No. 274, including an annex with a list of national deviations which was considered not possible to harmonize within a reasonable timeframe,— more detailed information about the evaluation of components according to this document and relevant safety component standards,— an updated requirement for mechanical hazards including multiple IP ratings.\r\nThe text of IEC 61800-5-1:2022 has been approved in Europe as EN IEC 61800-5-1:2023 without any changes."
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-5-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61800-5-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-5-1:2022/Corr1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61800'
+    partnumber: '5'

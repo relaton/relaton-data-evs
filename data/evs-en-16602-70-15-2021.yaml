@@ -1,0 +1,96 @@
+---
+id: EVSEN1660270152021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Non-destructive testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-15-2021
+docidentifier:
+- content: EVS-EN 16602-70-15:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies NDI requirements for flight parts, components and
+    structures used for space missions. It covers the NDI methods and stipulates the
+    certification levels for personnel. The qualification of such processes are also
+    specified for non-standard NDI techniques or where complex components are concerned.
+    This standard also identifies the best practice across the large range of international
+    and national standards.Visual inspection included in this standard is not intended
+    to include incoming inspection of, for example, raw materials, damage during transport,
+    storage and handling and parts procurement verification.The minimum requirements
+    for NDI documentation are specified in the DRDs of the Annexes.This standard does
+    not cover the acceptance criteria of components, structures and parts submitted
+    to this examination; it is expected that these criteria are identified on specific
+    program application documentation.This Standard does not apply to EEE components.This
+    standard may be tailored for the specific characteristic and constrains of a space
+    project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-15C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-15:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-15

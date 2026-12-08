@@ -1,0 +1,96 @@
+---
+id: EVSENIEC614001212022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 12-1: Power performance measurements of electricity producing wind
+    turbines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 12-1: Power performance measurements
+    of electricity producing wind turbines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-12-1-2022
+docidentifier:
+- content: EVS-EN IEC 61400-12-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-12-1:2022 specifies a procedure for measuring the power performance
+    characteristics of a single wind turbine and applies to the testing of wind turbines
+    of all types and sizes connected to the electrical power network. In addition,
+    this document defines a procedure to be used to determine the power performance
+    characteristics of small wind turbines (as defined in IEC 61400-2) when connected
+    to either the electric power network or a battery bank. This document defines
+    a measurement methodology that requires the measured power curve and derived energy
+    production figures to be supplemented by an assessment of uncertainty sources
+    and their combined effects. This third edition of IEC 61400-12-1 is part of a
+    structural revision that cancels and replaces the performance standards IEC 61400-12-1:2017
+    and IEC 61400-12-2:2013. The structural revision contains no technical changes
+    with respect to IEC 61400-12-1:2017 and IEC 61400‑12‑2:2013, but the parts that
+    relate to wind measurements, measurement of site calibration and assessment of
+    obstacle and terrain have been extracted into separate standards.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-12-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-12-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '12'

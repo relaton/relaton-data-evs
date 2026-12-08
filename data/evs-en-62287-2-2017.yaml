@@ -1,0 +1,94 @@
+---
+id: EVSEN6228722017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Class B shipborne equipment of the automatic identification system (AIS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Self-organising time division multiple access (SOTDMA) techniques'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Class
+    B shipborne equipment of the automatic identification system (AIS) - Part 2: Self-organising
+    time division multiple access (SOTDMA) techniques'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62287-2-2017
+docidentifier:
+- content: EVS-EN 62287-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62287-2:2017(E) specifies operational and performance requirements,
+    methods of testing and required test results for Class B "SO" shipborne automatic
+    identifications system (AIS) equipment using self-organising time division multiple
+    access (SOTDMA) techniques as described in Recommendation ITU-R M.1371. This document
+    takes into account other associated IEC International Standards and existing national
+    standards, as applicable.This edition includes the following significant technical
+    change with respect to the previous edition: the introduction of transmission
+    of Message 27 on channels 75 and 76 for the long range application by broadcast.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62287-2:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62287-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62287'
+    partnumber: '2'

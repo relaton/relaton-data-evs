@@ -1,0 +1,95 @@
+---
+id: EVSENISO1511832016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid Communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Physical and data link layer requirements (ISO 15118-3:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid Communication interface - Part 3: Physical
+    and data link layer requirements (ISO 15118-3:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15118-3-2016
+docidentifier:
+- content: EVS-EN ISO 15118-3:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 15118-3:2015 specifies the requirements of the physical and data link
+    layer for a high-level communication, directly between battery electric vehicles
+    (BEV) or plug-in hybrid electric vehicles (PHEV), termed as EV (electric vehicle)
+    [ISO-1], based on a wired communication technology and the fixed electrical charging
+    installation [Electric Vehicle Supply Equipment (EVSE)] used in addition to the
+    basic signalling, as defined in [IEC-1].It covers the overall information exchange
+    between all actors involved in the electrical energy exchange. ISO 15118 (all
+    parts) is applicable for manually connected conductive charging.Only "[IEC-1]
+    modes 3 and 4" EVSEs, with a high-level communication module, are covered by this
+    part of ISO 15118.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15118'
+    partnumber: '3'

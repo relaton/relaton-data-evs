@@ -1,0 +1,95 @@
+---
+id: EVSEN613772016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Combined test method for traction Systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Combined test method for traction
+    Systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61377-2016
+docidentifier:
+- content: EVS-EN 61377:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61377:2016 applies to the traction system consisting of traction motor(s),
+    converter(s), traction control equipment including software, transformer, input
+    filters, brake resistors, main circuit-breaker, cooling equipment, transducers,
+    contactors, etc. Types of motors applicable in this standard are asynchronous,
+    or synchronous including permanent magnet (PMM), or direct current (DC). The objective
+    of this standard is to specify the type test of a traction system, mainly comprising
+    of: - test of performance characteristics; - test methods of verifying these performance
+    characteristics. This new edition includes the following main technical changes
+    with regard to the previous editions: it includes updates as necessary in order
+    to meet the current technical state of the art, to improve clarity and to create
+    an edition that considers all types of motors part of a traction system.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61377:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61377:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61377'

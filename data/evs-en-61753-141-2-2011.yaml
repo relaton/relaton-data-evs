@@ -1,0 +1,97 @@
+---
+id: EVSEN6175314122011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance standard
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 141-2: Fibre optic passive chromatic dispersion compensator using
+    single-mode dispersion compensating fibre for category C -- Controlled environments'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Performance
+    standard - Part 141-2: Fibre optic passive chromatic dispersion compensator using
+    single-mode dispersion compensating fibre for category C -- Controlled environments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61753-141-2-2011
+docidentifier:
+- content: EVS-EN 61753-141-2:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61753 contains the minimum test and measurement requirements
+    and severity levels that a fibre optic passive chromatic dispersion compensator
+    (PCDC) using single-mode dispersion compensating fibre (DCF) must satisfy in order
+    to be categorised as meeting the IEC standard, Category C – Controlled Environments.
+    Generally, PCDCs are used to reduce the magnitude of chromatic dispersion (CD)
+    between regenerators by adding CD to the span that has a sign opposite to the
+    total CD of the cabled fibre and components. The requirements cover non-connectorised
+    PCDCs with single-mode fibre at both ends used in single-channel transmission
+    and wavelength division multiplexing (WDM) transmission in single mode fibres
+    (SMF) (IEC60793-2-50, B1/B2/B4).
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61753-141-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61753-141-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61753'
+    partnumber: 141-2

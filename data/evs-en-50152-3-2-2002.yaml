@@ -1,0 +1,86 @@
+---
+id: EVSEN50152322002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particular requirements for a.c. switchgear --  Part 3-2: Measurement,
+    control and protection devices for specific use in a.c. traction systems -- Single-phase
+    current transformers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Particular requirements for
+    a.c. switchgear --  Part 3-2: Measurement, control and protection devices for
+    specific use in a.c. traction systems -- Single-phase current transformers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50152-3-2-2002
+docidentifier:
+- content: EVS-EN 50152-3-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'EN 50152-3-2 gives particular requirements for single-phase current transformers
+    used in a.c. railway applications, fixed installations. This standard refers to
+    single-phase current transformers for railway applications on 15 kV, 16 2/3 Hz
+    and 25 kV, 50 Hz overhead lines, these voltages and frequencies being defined
+    in accordance with EN 50163. The main use of these current transformers are: Measurement
+    and protection.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152-3-2:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50152'
+    partnumber: 3-2

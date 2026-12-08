@@ -1,0 +1,81 @@
+---
+id: EVSEN6021412003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tap-changers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Performance requirements and test methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Tap-changers - Part 1: Performance requirements and test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60214-1-2003
+docidentifier:
+- content: EVS-EN 60214-1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to on-load tap-changers of both resistor and reactor types, off-circuit
+    tap-changers, and their motor drive mechanisms. Applies mainly to tap-changers
+    immersed in transformer oil according to IEC 60296 but may also be used for tap-changers
+    with gas insulation or immersed in other insulating liquids
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60214-1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60214-1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60214'
+    partnumber: '1'

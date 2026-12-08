@@ -1,0 +1,95 @@
+---
+id: EVSENISO48711999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Declaration and verification of noise emission values of machinery and
+    equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics - Declaration and verification of noise emission values of machinery
+    and equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-4871-1999
+docidentifier:
+- content: EVS-EN ISO 4871:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard  - gives information on the declaration of
+    noise emission values, - describes acoustical and product information to be presented
+    in technical   documents for the purposes of noise emission declaration, and -
+    specifies a method for verifying the noise emission declaration.  It is applicable
+    to machinery and equipment.  The values to be used for the purposes of noise emission
+    declaration are either declared single-number noise emission values,  Ld, or declared
+    dual-number noise emission values, L and K. L is a noise emission value determined
+    directly from measurements and K is the uncertainty associated with those measurements.
+    Ld is the sum of L and K represents an upper limit which values from repeated
+    measurements are unlikely to exceed at a given confidence level ; Ld corresponds
+    to the stated or labelled value, Lc, defined in ISO 7574-1.  The two forms of
+    noise declaration are alternative means of representing any or all of the A-weighted
+    sound power level, LWA, the A-weighted emission sound pressure level at specified
+    positions, LpA,  and the C-weighted peak emission sound pressure level at specified
+    positions,LpC,peak. The choice as to which of the two forms is used in a particular
+    case depends upon the requirements to be fulfilled. This selection is made, and
+    guidance on the values of K is given, in the appropriate noise test code.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4871:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4871:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4871'

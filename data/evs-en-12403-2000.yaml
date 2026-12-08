@@ -1,0 +1,74 @@
+---
+id: EVSEN124032000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bar coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Structured Data Files
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar coding - Structured Data Files
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12403-2000
+docidentifier:
+- content: EVS-EN 12403:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standard specifies a method of representing several items
+    of structured information as an encoded and printed message using a two-dimensional
+    symbology.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12403:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12403'

@@ -1,0 +1,91 @@
+---
+id: EVSEN626982013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia home server systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rights information interoperability for IPTV (IEC 62698:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimedia home server systems - Rights information interoperability for
+    IPTV (IEC 62698:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62698-2013
+docidentifier:
+- content: EVS-EN 62698:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the common semantics and core elements
+    on rights information interoperability for IPTV systems/equipments that is subject
+    to multimedia content to be used across different platforms legally. The rights
+    information includes rights and security related metadata that is described in
+    ITU-T H.750 "High-level Standard of Metadata for IPTV services". Rights related
+    information such as content id, permission issuer id and permission receiver id
+    which is used to bridge between rights related metadata is considered in this
+    standard. On the other hand, rights management and content protection technology
+    are beyond the scope of this standard.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62698:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62698:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62698'

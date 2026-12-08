@@ -1,0 +1,98 @@
+---
+id: EVSENIEC600682832025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-83: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test tf: Solderability testing of electronic components for surface mounting
+    devices (SMD) by the wetting balance method using solder paste'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-83: Tests - Test tf: Solderability testing
+    of electronic components for surface mounting devices (SMD) by the wetting balance
+    method using solder paste'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60068-2-83-2025
+docidentifier:
+- content: EVS-EN IEC 60068-2-83:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60068-2-83:2025 provides methods for comparative investigation of the
+    wettability of the metallic terminations or metallized terminations of SMDs with
+    solder paste. Data obtained by these methods are not intended to be used as absolute
+    quantitative data for pass/fail purposes.NOTE Different solderability test methods
+    for SMD are described in IEC 60068‑2‑58 and IEC 60068‑2‑69. IEC 60068‑2‑58 specifies
+    visual evaluation using solder bath and reflow method, IEC 60068‑2‑69 specifies
+    wetting balance evaluation using solder bath and solder globule method.This edition
+    includes the following significant technical change with respect to the previous
+    edition:a) revise Clause 5 to align with that in IEC 60068‑2‑20:2021.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-83:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-83:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: '2'

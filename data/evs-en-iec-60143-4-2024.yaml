@@ -1,0 +1,94 @@
+---
+id: EVSENIEC6014342024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Series capacitors for power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Thyristor controlled series capacitors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Series capacitors for power systems - Part 4: Thyristor controlled series
+    capacitors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60143-4-2024
+docidentifier:
+- content: EVS-EN IEC 60143-4:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60143-4:2023 specifies the testing of thyristor controlled series capacitor
+    (TCSC) installations used in series with transmission lines. This document also
+    addresses issues that consider ratings for TCSC thyristor valve assemblies, capacitors,
+    and reactors as well as TCSC control characteristics, protective features, cooling
+    system and system operation.IEC 60143-4:2023 cancels and replaces the first edition
+    published in 2010. This edition constitutes a technical revision.This edition
+    includes the following significant technical changes with respect to the previous
+    edition:a) thyristor valve testing requirements refer to IEC 62823;b) Formula
+    (1) in Subclause 4.2 has been corrected;c) Hardware-in-the-loop (HIL) tests, Subclause
+    7.5.4, replaces previously specified real time protection and control system test
+    with network simulator.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60143-4:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60143-4:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60143'
+    partnumber: '4'

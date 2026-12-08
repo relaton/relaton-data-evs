@@ -1,0 +1,124 @@
+---
+id: EVSEN1680322020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport Systems (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Assessment of basic performances of GNSS-based positioning terminals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space - Use of GNSS-based positioning for road Intelligent Transport Systems
+    (ITS) - Part 2: Assessment of basic performances of GNSS-based positioning terminals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16803-2-2020
+docidentifier:
+- content: EVS-EN 16803-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Like the other ENs of the whole series, this EN deals with the use of GNSS-based
+    positioning terminals (GBPT) in road Intelligent Transport Systems (ITS). GNSS-based
+    positioning means that the system providing position data, more precisely Position,
+    Velocity and Time (PVT) data, comprises at least a GNSS receiver and, potentially,
+    for performance improvement, other additional sensor data or sources of information
+    that can be hybridized with GNSS data.This new EN proposes testing procedures,
+    based on the replay of data recorded during field tests, to assess the basic performances
+    of any GBPT for a given use case described by an operational scenario. These tests
+    address the basic performance features Availability, Continuity, Accuracy and
+    Integrity of the PVT information, but also the Time-To-First-Fix (TTFF) performance
+    feature, as they are described in EN 16803-1, considering that there is no particular
+    security attack affecting the SIS during the operation. This EN does not cover
+    the assessment tests of the timing performances other than TTFF, which do not
+    need field data and can preferably be executed in the lab with current instruments."Record
+    and Replay" (R&R) tests consist in replaying in a laboratory environment GNSS
+    SIS data, and potentially additional sensor data, recorded in specific operational
+    conditions thanks to a specific test vehicle. The dataset comprising GNSS SIS
+    data and potential sensor data resulting from these field tests, together with
+    the corresponding metadata description file, is called a "test scenario". A dataset
+    is composed of several data files.This EN 16803-3 addresses the "Replay" part
+    of the test scenario data set. It does not address the "Record" part, although
+    it describes as informative information the whole R&R process. This "Record" part
+    will be covered by EN 16803-4 under preparation.Although the EN 16803 series concerns
+    the GNSS-based positioning terminals and not only the GNSS receivers, the present
+    release of this EN addresses only the replay process of GNSS only terminals. The
+    reason is that the process of replaying in the lab additional sensor data, especially
+    when these sensors are capturing the vehicle’s motion, is generally very complex
+    and not mature enough to be standardized today. It would need open standardized
+    interfaces in the GBPT as well as standardized sensor error models and is not
+    ready to be standardized. But, the procedure described in the present EN has been
+    designed to be extended to GBPT hybridizing GNSS and vehicle sensors in the future.This
+    EN 16803-3 does not address R&R tests when specific radio frequency signals simulating
+    security attacks are added to the SIS. This case is specifically the topic of
+    EN 16803-3.Once standardized assessment tests procedures have been established,
+    it is possible to set minimum performance requirements for various intelligent
+    transport applications but it makes sense to separate the assessment tests issue
+    from minimum performance requirements, because the same test procedure may be
+    applicable to many applications, but the minimum performance requirements typically
+    vary from one application to another. So, this EN does not set minimum performance
+    requirements for any application.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16803'
+    partnumber: '2'

@@ -1,0 +1,89 @@
+---
+id: EVSEN61400242010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Lightning protection'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 24: Lightning protection'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-24-2010
+docidentifier:
+- content: EVS-EN 61400-24:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to lightning protection of wind turbine
+    generators and wind power systems. Normative references are made to generic standards
+    for lightning protection, low-voltage systems and high-voltage systems for machinery
+    and installations and electromagnetic compatibility (EMC). This standard defines
+    the lightning environment for wind turbines and application of the environment
+    for risk assessment for the wind turbine. It defines requirements for protection
+    of blades, other structural components and electrical and control systems against
+    both direct and indirect effects of lightning. Test methods to validate compliance
+    are recommended.  Guidance on the use of applicable lightning protection, industrial
+    electrical and EMC standards including earthing is provided. Guidance regarding
+    personal safety is provided. Guidelines for damage statistics and reporting are
+    provided.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-24:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-24:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '24'

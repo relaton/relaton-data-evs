@@ -1,0 +1,84 @@
+---
+id: EVSEN3191622V1112016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI); Associated Signature
+    Containers (ASiC); Part 2: Additional ASiC containers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI); Associated Signature
+    Containers (ASiC); Part 2: Additional ASiC containers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-162-2-v1-1-1-2016
+docidentifier:
+- content: EVS-EN 319 162-2 V1.1.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: To produce an European Norm that will specify formats for Associated Signature
+    Containers (ASiC). These are containers that bind together a collection of signed
+    data objects with Advanced Electronic signatures (XAdES or CAdES) applied to them,
+    or with time-stamps computed on them. It will extended containers. ASiC core specification
+    part will evolve the latest version of ETSI TS 102 918; ASiC Baseline Profile
+    part will evolve the latest version of ETSI TS 103 174. The work will include
+    the identification and agreement of relevant issues to deal with during the evolution
+    of the aforementioned TSs to EN parts. It will also include the specification
+    of a new profle of ASiC for e-Invoicing Part 2 specifies a profile identifying
+    a common set of options that are appropriate for maximizing interoperability between
+    ASiC containers.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 319 162-2 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 162
+    partnumber: '2'

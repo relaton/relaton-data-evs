@@ -1,0 +1,70 @@
+---
+id: EVSEN627522016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: In-Cable Control and Protection Device for mode 2 charging of electric
+    road vehicles (IC-CPD)
+  type: title-main
+- language: en
+  script: Latn
+  content: In-Cable Control and Protection Device for mode 2 charging of electric
+    road vehicles (IC-CPD)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62752-2016
+docidentifier:
+- content: EVS-EN 62752:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62752:2016 applies to in-cable control and protection devices (IC-CPDs)
+    for mode 2 charging of electric road vehicles, hereafter referred to as IC-CPD
+    including control and safety functions. This standard applies to portable devices
+    performing simultaneously the functions of detection of the residual current,
+    of comparison of the value of this current with the residual operating value and
+    of opening of the protected circuit when the residual current exceeds this value.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62752:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62752:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62752'

@@ -1,0 +1,88 @@
+---
+id: EVSEN507422026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Protection against corruption
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety of machinery - Protection against corruption
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50742-2026
+docidentifier:
+- content: EVS-EN 50742:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides requirements and recommendations for protection
+    against corruption of machinery, related products, and partly completed machinery,
+    hereafter referred to as ‘machinery’, where such corruption can influence the
+    safety of the machinery, resulting in hazardous situations.This document applies
+    to-  hardware components, including interfaces to remote devices and control systems,
+    that can transmit signals or data;-  software and data;if they can influence the
+    safety of the machinery.NOTE 1  Topics can overlap with the domain of cybersecurity
+    but are not necessarily identical in their coverage.NOTE 2  This document does
+    not describe functional safety requirements of control systems in machinery.Machinery
+    interfaces to external systems and services are in the scope of this document.
+    External systems and services are out of the scope of this document. This document
+    is not applicable to machinery manufactured before the date of its publication.
+    This document specifies requirements related to protection against corruption
+    related risks in all lifecycle steps such as-  development;-  manufacturing;-  commissioning;-  operation;-  maintenance;-  decommissioning.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50742:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50742'

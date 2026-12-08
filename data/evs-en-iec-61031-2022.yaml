@@ -1,0 +1,108 @@
+---
+id: EVSENIEC610312022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear facilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Design, location and application criteria for installed area gamma radiation
+    dose rate monitoring equipment for use during normal operation and anticipated
+    operational occurrences
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear facilities - Instrumentation and control systems - Design, location
+    and application criteria for installed area gamma radiation dose rate monitoring
+    equipment for use during normal operation and anticipated operational occurrences
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61031-2022
+docidentifier:
+- content: EVS-EN IEC 61031:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to the design, location and application of installed
+    equipment for monitoring local gamma radiation dose rates within nuclear facilities
+    during normal operation and anticipated operational occurrences. High range area
+    gamma radiation dose rate monitoring equipment for accident conditions currently
+    addressed by IEC 60951-1 and IEC 60951-3 is not within the scope of this document.
+    This document does not apply to the measurement of neutron dose rate. Additional
+    equipment for neutron monitoring may be required, depending on the plant design,
+    if the neutron dose rate makes a substantial contribution to the total dose equivalent
+    to personnel.This document provides guidelines for the design principles, the
+    location, the application, the calibration, the operation, and the testing of
+    installed equipment for continuously monitoring local gamma radiation dose rates
+    in nuclear facilities under normal operation conditions and anticipated operational
+    occurrences. These instruments are normally referred to as area radiation monitors.
+    Portable instruments are also used for this purpose but are not covered by this
+    document. Radiation monitors utilized in area radiation monitoring equipment are
+    addressed in IEC 60532. As discussed in IEC 60532, measurement of gamma radiation
+    may be expressed by a number of alternative quantities depending on national regulations.
+    However, for thistype of instrument, the most likely quantity to be measured is
+    the air kerma (Gy), or the ambient dose equivalent H*(10)(Sv).
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61031:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61031:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: 27.120.10
+    text: Reactor engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61031'

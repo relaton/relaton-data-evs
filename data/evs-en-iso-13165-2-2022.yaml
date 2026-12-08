@@ -1,0 +1,93 @@
+---
+id: EVSENISO1316522022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radium-226
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test method using emanometry (ISO 13165-2:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radium-226 - Part 2: Test method using emanometry (ISO
+    13165-2:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13165-2-2022
+docidentifier:
+- content: EVS-EN ISO 13165-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a test method to determine radium-226 (226Ra) activity
+    concentration in all types of water by emanometry.The test method specified is
+    suitable for the determination of the soluble, suspended and total 226Ra activity
+    concentration in all types of water with soluble 226Ra activity concentrations
+    greater than 0,02 Bq l−1.The decay chains of 238U and 232Th are given in Annex A.
+    Figure A.1 shows the 238U and its decay chain.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13165-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13165-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13165'
+    partnumber: '2'

@@ -1,0 +1,73 @@
+---
+id: EVSEN615662002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of exposure to radio-frequency electromagnetic fields
+  type: title-intro
+- language: en
+  script: Latn
+  content: Field strength in the frequency range 100 kHz to 1 GHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of exposure to radio-frequency electromagnetic fields - Field
+    strength in the frequency range 100 kHz to 1 GHz
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61566-2002
+docidentifier:
+- content: EVS-EN 61566:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to measurements of electromagnetic
+    fields from operational transmitting equipment to ensure that the transmissions
+    do not constitute a potential hazard to workers or to the general public. The
+    purpose of this standard is to promote a common understanding of technical requirements
+    and precautions necessary for the accurate measurement of electromagnetic fields
+    carried out in conjunction with relevant national exposure regulations.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61566:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61566:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61566'

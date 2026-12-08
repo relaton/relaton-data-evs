@@ -1,0 +1,83 @@
+---
+id: EVSEN619862003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equivalent loading  and super-position techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Indirect testing to  determine temperature rise
+  type: title-part
+- language: en
+  script: Latn
+  content: Rotating electrical machines - Equivalent loading  and super-position techniques
+    - Indirect testing to  determine temperature rise
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61986-2003
+docidentifier:
+- content: EVS-EN 61986:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to machines covered by IEC 34-1 when they cannot
+    be loaded to a specific condition (rated or otherwise) for whatever reason. The
+    methods are not suitable for machines of and below 1 kW. The object of this standard
+    is to provide descriptions of various indirect load tests, the purpose of which
+    is to determine the temperature rise of rotating electrical machines, including
+    ac induction machines, ac synchronous machines and ds machines; both motors and
+    generators are covered within the scope of the standard. The test methods in some
+    cases provide in addition a means of measuring or estimating other parameters
+    such as losses and vibration, but the methods are not designed specifically to
+    provide such data. The proposed methods of test are considered equivalent, the
+    choice of them relying only on the location, the testing apparatus and the kind
+    of machine and the test result accuracy.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61986:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61986:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61986'

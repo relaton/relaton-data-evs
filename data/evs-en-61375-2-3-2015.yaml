@@ -1,0 +1,93 @@
+---
+id: EVSEN61375232015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Train Communication Network (TCN)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-3: TCN communication profile'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - Train Communication Network (TCN) - Part
+    2-3: TCN communication profile'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61375-2-3-2015
+docidentifier:
+- content: EVS-EN 61375-2-3:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61375-2-3:2015 specifies rules for the data exchange between consists
+    in trains. The aggregation of these rules defines the TCN communication profile.
+    The objective of the communication profile is to ensure interoperability between
+    consists of the said trains with respect to the exchange of information. For this
+    purpose it defines all items which are necessary for communication interoperability:-
+    an architecture with defined train directions related to different train views;-
+    a common functional addressing concept;- common communication protocol for data
+    exchange between functions;- a set of services for train communication control.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61375-2-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-2-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61375'
+    partnumber: 2-3

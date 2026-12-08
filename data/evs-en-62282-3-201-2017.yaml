@@ -1,0 +1,98 @@
+---
+id: EVSEN6228232012017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-201: Stationary fuel cell power systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance test methods for small fuel cell power systems
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 3-201: Stationary fuel cell power systems
+    - Performance test methods for small fuel cell power systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62282-3-201-2017
+docidentifier:
+- content: EVS-EN 62282-3-201:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62282-3-201:2017 provides test methods for the electrical, thermal
+    and environmental performance of small stationary fuel cell power systems that
+    meet the following criteria:- rated electric power output of less than 10 kW;-
+    grid-connected/independent operation or stand-alone operation with single-phase
+    AC output or 3-phase AC output not exceeding 1 000 V, or DC output not exceeding
+    1 500 V;- maximum allowable working pressure of less than 0,1 MPa (gauge) for
+    the fuel and oxidant passages;- gaseous fuel (natural gas, liquefied petroleum
+    gas, propane, butane, hydrogen, etc.) or liquid fuel (kerosene, methanol, etc.);-
+    air as oxidant.This document describes type tests and their test methods only.
+    This document covers fuel cell power systems whose primary purpose is the production
+    of electric power.This new edition includes the following significant technical
+    changes with respect to the previous edition: revision of test set-up, revision
+    of measurement instruments, introduction of ramp-up test, introduction of rated
+    operation cycle efficiency, introduction of electromagnetic compatibility (EMC)
+    test, revision of exhaust gas test, introduction of typical durations of operation
+    cycles.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-3-201:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62282-3-201:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: 3-201

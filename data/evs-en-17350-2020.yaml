@@ -1,0 +1,90 @@
+---
+id: EVSEN173502020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: SCM
+  type: title-intro
+- language: en
+  script: Latn
+  content: Scheduling and Commanding Message
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard
+  type: title-part
+- language: en
+  script: Latn
+  content: SCM - Scheduling and Commanding Message - Standard
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17350-2020
+docidentifier:
+- content: EVS-EN 17350:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1  Purpose:The "Scheduling and Commanding Messages" (SCM) specifies a
+    standard format for observing system commanding and scheduling. This document
+    aims to ease the planning and operation processes and to reduce the effors from
+    researchers that use several different observing systems and/or simulation software
+    products.The SCM establishes a common language for exchanging information on planning,
+    scheduling, and executing observations of celestial objects. In the end this will:a)  Facilitate
+    interoperability and enable consistent warning between data originators who supply
+    celestial observations and the entities or researchers who use it; andb)  Facilitate
+    the automation of observation processes.1.2  Applicability:The SCM is applicable
+    to ground-based activities related to the planning, scheduling, and execution
+    of the observations of celestial objects. It is used by planning software, scheduling
+    software, telescope commanding software. It is applicable for optical telescopes.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17350:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17350'

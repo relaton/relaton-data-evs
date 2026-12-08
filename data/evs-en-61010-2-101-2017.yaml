@@ -1,0 +1,93 @@
+---
+id: EVSEN6101021012017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control and
+    laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-101: Particular requirements for laboratory equipment for in vitro
+    diagnostic (IVD) medical equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control
+    and laboratory use - Part 2-101: Particular requirements for laboratory equipment
+    for in vitro diagnostic (IVD) medical equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61010-2-101-2017
+docidentifier:
+- content: EVS-EN 61010-2-101:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part 2 applies to equipment intended for in vitro diagnostic (IVD)
+    medical purposes, including self-test IVD medical purposes. IVD medical equipment,
+    whether used alone or in combination, is intended by the manufacturer to be used
+    in vitro for the examination of specimens, including blood and tissue samples,
+    derived from the human body, solely or principally for the purpose of providing
+    information concerning one or more of the following: - a physiological or pathological
+    state; or - a congenital abnormality; - the determination of safety and compatibility
+    with potential recipients; - the monitoring of therapeutic measures. Self-test
+    IVD medical equipment is intended by the manufacturer for use by lay persons in
+    a home environment.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-2-101:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-2-101:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61010'
+    partnumber: 2-101

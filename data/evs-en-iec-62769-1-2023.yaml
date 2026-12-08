@@ -1,0 +1,86 @@
+---
+id: EVSENIEC6276912023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Device Integration (FDI®)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field Device Integration (FDI®) - Part 1: Overview'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62769-1-2023
+docidentifier:
+- content: EVS-EN IEC 62769-1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62769 describes the concepts and overview of the Field
+    Device Integration (FDI®1) specifications. The detailed motivation for the creation
+    of this technology is also described (see 4.1). Reading this document is helpful
+    to understand the other parts of this multi-part standard.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62769-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62769'
+    partnumber: '1'

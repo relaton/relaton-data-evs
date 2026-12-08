@@ -1,0 +1,93 @@
+---
+id: EVSEN163302013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Winter and road service area equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Power system and related controls
+  type: title-main
+- language: en
+  script: Latn
+  content: Power hydraulic system and electric
+  type: title-part
+- language: en
+  script: Latn
+  content: Winter and road service area equipment - Power system and related controls
+    - Power hydraulic system and electric
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16330-2013
+docidentifier:
+- content: EVS-EN 16330:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-06-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard applies to power systems equipped for the operation
+    and to drive implements and attachments such as hydraulic driven front sweepers,
+    mowers or suction sweepers on winter service vehicles or road service vehicles
+    equipped with front mounting plates according to EN 15432-1. The purpose of this
+    standard is to ensure interchangeability of vehicles and implements. The minimum
+    requirements on the performance and the components of the hydraulic system as
+    well as the kind and the size of the connecting elements between the vehicle and
+    the implement are specified in the standard. Clause 3 of this standard does not
+    cover applications, where the implements need a continuous hydraulic oil flow
+    less than 45 l/min. Clause 4 is dealing with the electrical connection between
+    vehicle and implement to drive an electrical driven hydraulic pump, used in trucks
+    without hydraulic system. Clause 5 is dealing with an universal electrical connection
+    used for front mounted mowers, spreaders and other road service area equipments
+    with the following functions: power supply and transmitting CAN BUS signals.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16330:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16330'

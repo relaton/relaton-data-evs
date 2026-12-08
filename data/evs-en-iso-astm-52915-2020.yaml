@@ -1,0 +1,92 @@
+---
+id: EVSENISOASTM529152020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for additive manufacturing file format (AMF) Version 1.2
+    (ISO/ASTM 52915:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for additive manufacturing file format (AMF) Version 1.2
+    (ISO/ASTM 52915:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-astm-52915-2020
+docidentifier:
+- content: EVS-EN ISO/ASTM 52915:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides the specification for the Additive Manufacturing
+    File Format (AMF), an interchange format to address the current and future needs
+    of additive manufacturing technology.This document specifies the requirements
+    for the preparation, display and transmission for the AMF. When prepared in a
+    structured electronic format, strict adherence to an extensible markup language
+    (XML)[1] schema supports standards-compliant interoperability.NOTE A W3C XML schema
+    definition (XSD) for the AMF is available from ISO from http://standards.iso.org/iso/52915
+    and from ASTM from www.astm.org/MEETINGS/images/amf.xsd. An implementation guide
+    for such an XML schema is provided in Annex A.It is recognized that there is additional
+    information relevant to the final part that is not covered by the current version
+    of this document. Suggested future features are listed in Annex B.This document
+    does not specify any explicit mechanisms for ensuring data integrity, electronic
+    signatures and encryptions.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52915:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/ASTM 52915:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '52915'

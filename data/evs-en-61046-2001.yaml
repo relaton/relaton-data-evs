@@ -1,0 +1,70 @@
+---
+id: EVSEN610462001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: D.c. or a.c. supplied electronic step-down convertors for filament lamps
+  type: title-intro
+- language: en
+  script: Latn
+  content: General and safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: D.c. or a.c. supplied electronic step-down convertors for filament lamps
+    - General and safety requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61046-2001
+docidentifier:
+- content: EVS-EN 61046:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies general and safety requirements for electronic step-down convertors
+    for use on d.c. supplies up to 250 V or a.c. supplies up to 1000 V at 50 Hz or
+    60 Hz.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1046:1993+A1:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61046:1994+A1:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.20
+    text: Incandescent lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61046'

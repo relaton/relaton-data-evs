@@ -1,0 +1,80 @@
+---
+id: EVSEN18331999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EDI
+  type: title-intro
+- language: en
+  script: Latn
+  content: Message
+  type: title-main
+- language: en
+  script: Latn
+  content: Syntax and service report message (CONTRL)
+  type: title-part
+- language: en
+  script: Latn
+  content: EDI - Message - Syntax and service report message (CONTRL)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1833-1999
+docidentifier:
+- content: EVS-EN 1833:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification provides the definition of the Syntax and Service Report
+    Message (CONTRL) to be used in electronic data interchange between partners involved
+    in administration, commerce and transport. CONTRL is a message syntactically acknowledging
+    or rejecting, with error indication, a received interchange, functional group
+    or message.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1833:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1833'

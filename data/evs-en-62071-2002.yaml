@@ -1,0 +1,71 @@
+---
+id: EVSEN620712002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical-scan compressed digital video cassette recording system using 6,35
+    mm magnetic tape
+  type: title-intro
+- language: en
+  script: Latn
+  content: Format D-7
+  type: title-main
+- language: en
+  script: Latn
+  content: Helical-scan compressed digital video cassette recording system using 6,35
+    mm magnetic tape - Format D-7
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62071-2002
+docidentifier:
+- content: EVS-EN 62071:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the content, format and recording method of the data blocks containing
+    video, audio and associated data which form the helical records on 6.35 mm tape
+    in cassettes as given in SMPTE 306M.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62071:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62071:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62071'

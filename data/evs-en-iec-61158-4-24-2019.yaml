@@ -1,0 +1,100 @@
+---
+id: EVSENIEC611584242019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-24: Data-link layer protocol specification -- Type 24 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-24:
+    Data-link layer protocol specification -- Type 24 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61158-4-24-2019
+docidentifier:
+- content: EVS-EN IEC 61158-4-24:2019
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifiesa) procedures for the timely transfer of data and
+    control information from one data-link user entity to a peer user entity, and
+    among the data-link entities forming the distributed datalink service provider;b)
+    procedures for giving communications opportunities to all participating DL-entities
+    (DLEs), sequentially and in a cyclic manner for deterministic and synchronized
+    transfer at cyclic intervals up to 64 ms;c) procedures for giving communication
+    opportunities available for time-critical data transmission together with non-time-critical
+    data transmission without prejudice to the time-critical data transmission;d)
+    procedures for giving cyclic and acyclic communication opportunities for time-critical
+    data transmission with prioritized access;e) procedures for giving communication
+    opportunities based on ISO/IEC/IEEE 8802-3 medium access control, with provisions
+    for nodes to be added or removed during normal operation;f) the structure of the
+    fieldbus DLPDUs used for the transfer of data and control information by the protocol
+    of this document, and their representation as physical interface data units.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-4-24:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-24:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: '4'

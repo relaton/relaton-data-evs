@@ -1,0 +1,82 @@
+---
+id: EVSEN182192026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital product passport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unique identifiers
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital product passport - Unique identifiers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18219-2026
+docidentifier:
+- content: EVS-EN 18219:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document defines the principles and specifies the requirements and
+    guidelines for unique product identifiers, unique economic operator identifiers,
+    and unique facility identifiers used in digital product passports. It covers the
+    following areas:a)  global uniqueness;b)  persistence;c)  syntax;d)  granularity;e)  interoperability;f)  openness.This
+    document accommodates unique product identifiers at three granularity levels of
+    specificity: model, batch, or individual item, to support various operational
+    needs.This document describes identification (ID) schemes that use issuing agencies,
+    self-issuing systems, or a combination of both.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18219:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18219'

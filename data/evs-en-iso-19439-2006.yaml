@@ -1,0 +1,83 @@
+---
+id: EVSENISO194392006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise integration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Framework for enterprise modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: Enterprise integration - Framework for enterprise modelling
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19439-2006
+docidentifier:
+- content: EVS-EN ISO 19439:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a framework conforming to requirements
+    of ISO 15704, which serves as a common basis to identify and coordinate standards
+    development for modelling of enterprises, emphasising, but not restricted to,
+    computer integrated manufacturing.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19439:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19439:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19439'

@@ -1,0 +1,90 @@
+---
+id: EVSEN16602202020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality assurance
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Quality assurance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-20-2020
+docidentifier:
+- content: EVS-EN 16602-20:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines the quality assurance (QA) requirements for the establishment
+    and implementation of a Quality Assuranceprogramme for products of space projects.
+    Discipline related qualification activities are complemented in standards specific
+    to thosedisciplines (e.g. ECSS-E-ST-32-01 for fracture control).For software quality
+    assurance, the software product assurance standard, ECSS-Q-ST-80 is applicable.This
+    Standard is applicable to all space projects.This standard may be tailored for
+    the specific characteristic and constrains of a space project in conformance with
+    ECSS-S-ST-00.For the tailoring of this standard the following information is provided:-
+    A table providing the pre-tailoring per "Product types" in clause 6- A table providing
+    the pre-tailoring per "Project phase" in Annex J
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-20C Rev.2 DFR1
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-20:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: '20'

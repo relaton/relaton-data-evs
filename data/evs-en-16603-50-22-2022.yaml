@@ -1,0 +1,87 @@
+---
+id: EVSEN1660350222022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Adoption Notice of CCSDS 132.0-B-2, TM Space Data Link Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Adoption Notice of CCSDS 132.0-B-2, TM Space Data Link
+    Protocol
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-50-22-2022
+docidentifier:
+- content: EVS-EN 16603-50-22:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'In the standard CCSDS 132.0-B-2, TM Space Data Link Protocol, CCSDS specifies
+    a data link layer protocol for the efficient transfer of space application data
+    of various types and characteristics over space links.This Adoption Notice adopts
+    and applies CCSDS 132.0-B-2 with a minimum set of modifications, identified in
+    the present document, to allow for reference and for a consistent integration
+    in the ECSS system of standards.The TM Transfer Frame specified in CCSDS 132.0-B-2
+    is similar to the TM Transfer Frame specified in the EN 16603-50-03:2014 (ECSS-E-ST-50-03),
+    that is superseded by the following two Adoption Notices: EN 16603-50-22 (ECSS-E-AS-50-22)
+    and EN 16603-50-23 (ECSS-E-AS-50-23).Differences between these two standards that
+    are not covered by the normative modifications in clause 4 are described in the
+    informative Annex A.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-22:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 50-22

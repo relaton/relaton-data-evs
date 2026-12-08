@@ -1,0 +1,78 @@
+---
+id: EVSENIEC623012026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of standby power for appliances and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of standby power for appliances and equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62301-2026
+docidentifier:
+- content: EVS-EN IEC 62301:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62301 specifies methods of measurement of electrical power in standby mode(s) and other non-active modes (such as off mode) and the reporting of the results. The measurement of power and energy use in networked standby mode, is covered by IEC 63474.\r\nIEC 62301 applies to electronic and electrical equipment powered by:\r\n— low voltage AC power (LV ≤ 1 000 V AC), or— low voltage DC power (LV ≤ 1 500 V DC) that is ripple-free, measured between conductors or between a conductor and earth, or— extra low voltage AC power (ELV ≤ 50 V AC), or— extra low voltage DC power (ELV ≤ 120 V DC) that is ripple-free, measured between conductors or between a conductor and earth, or— an external power supply that provides low voltage or extra low voltage AC or DC power, or – a separate source of extra low voltage DC power, or— an internal main battery.\r\nConditions that are out of scope:\r\n— active modes (primary function)— networked standby mode (which is covered by IEC 63474:2026)— conditions where main batteries are being charged other than in maintenance mode— disconnected condition of the equipment.\r\nIEC 62301 applies to the following product groups where a non-active mode is present:\r\n— household appliances, electrical and electronic equipment such as information technology equipment, audio, video and multimedia systems and equipment,— gas burning equipment with electrical components.\r\nThe measurement of power, energy use and performance of products during their intended use (when performing their primary functions) are generally specified in product standards and are not covered by this standard. Where this document is referenced by performance standards or procedures, these are to define and name the relevant non-active mode to which this test procedure is applied.\r\nIEC 62301 does not specify safety requirements. It does not specify minimum performance requirements nor does it set maximum limits on power or energy use. This group energy efficiency publication is primarily intended to be used as an energy efficiency standard for the products mentioned in the scope, but is also intended to be used by TCs in the preparation of publications for products which are included in the boundary mentioned in the scope of this document.\r\nIEC 62301:2026 text has been approved in Europe as EN IEC 62301:2026 without any changes."
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62301:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62301:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62301'

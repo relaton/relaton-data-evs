@@ -1,0 +1,86 @@
+---
+id: EVSEN6188322005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer audio/video equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Digital interface Part 2: SD-DVCR data transmission'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Consumer audio/video equipment - Digital interface Part 2: SD-DVCR data
+    transmission'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61883-2-2005
+docidentifier:
+- content: EVS-EN 61883-2:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies the packet format and the transmission timing for SD-DVCR data.
+    It describes the specifications for the IEEE 1394 packet, the CIP header for 525-60
+    and 625-50 television systems, and the transmission timing.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61883-2:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61883-2:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61883'
+    partnumber: '2'

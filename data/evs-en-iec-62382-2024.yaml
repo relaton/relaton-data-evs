@@ -1,0 +1,103 @@
+---
+id: EVSENIEC623822024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control systems in the process industry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical and instrumentation loop check
+  type: title-main
+- language: en
+  script: Latn
+  content: Control systems in the process industry - Electrical and instrumentation
+    loop check
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62382-2024
+docidentifier:
+- content: EVS-EN IEC 62382:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62382:2024 defines procedures and specifications for loop check, which
+    comprises the activities between the completion of the loop construction (including
+    installation and point-to-point checks) and the beginning of cold commissioning.
+    This document is applicable for the construction of new plants and for expansion
+    or retrofits (i.e. revamping) of electrical and instrument (E&I) installations
+    in existing plants (including PLC, DCS, panel-mounted and field instrumentation).
+    It does not include a detailed checkout of power distribution systems, except
+    as they relate to the loops being checked (i.e. a motor starter or a power supply
+    to a four-wire transmitter). Loop checks can be performed throughout the lifecycle
+    of the plant. This document is also applicable when loop checks are performed
+    after commissioning. This document describes what is intended to be tested but
+    not how the test is performed, due to the wide range of technologies and equipment
+    available.The intent of this document is to provide a means for all parties, including
+    the owner, the installer and the vendor, to clearly establish and agree on the
+    scope of activities and responsibilities involved in performing these tests in
+    order to achieve a timely delivery and acceptance of the automation system. The
+    activities described in this document can be taken as a guideline and adapted
+    to the specific requirements of the process, plant or equipment.This edition includes
+    the following significant technical changes with respect to the previous edition:a)
+    general re-organization of the content of the previous edition, moving informative
+    content to the annexes;b) replacing the forms based on I/O type in IEC 62382:2012,
+    Annex A to Annex E with an example of a generic loop check form;c) providing additional
+    references to other applicable standards.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62382:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62382:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62382'

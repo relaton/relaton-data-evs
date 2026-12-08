@@ -1,0 +1,102 @@
+---
+id: EVSEN93002102026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: LOTAR -LOng Term Archiving and Retrieval of digital technical product documentation
+    such as 3D, CAD and PDM data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 210: Product management data in an "as designed" view'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - LOTAR -LOng Term Archiving and Retrieval of digital
+    technical product documentation such as 3D, CAD and PDM data - Part 210: Product
+    management data in an "as designed" view'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9300-210-2026
+docidentifier:
+- content: EVS-EN 9300-210:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: '1.1  In ScopeFrom Clause 8 to Clause 15, the scope includes:-  Management
+    Information;-  Product Design;-  Change Management;-  Documents;-  Application
+    of PDM-specific metadata (see EN 9300-21);-  Definition of PDM-specific metadata
+    for Archive Information Packages (AIP).Common Meta Data archive package requirements
+    defined in EN 9300-21.A visual representation of the scope of this document can
+    be seen in Figure 1. An overview of the various parts in the EN 9300-200 series
+    is provided in Table 1.[Figure 1 - Scope of EN 9300-210 As Designed][Table 1 -
+    EN 9300 Part 200 series]This document does not attempt to specify how to create
+    an OAIS/LOTAR information package. Nor does it address common issues in the archive
+    domain, such as: snapshot vs. incremental archival methods (which are determined
+    as part of the implementation of an archive system), or package-to-package linkages
+    (Meta Data WG) or how to identify metadata for an archival package (Meta Data
+    WG). Integration of PDM metadata with other domain and common metadata will be
+    in EN 9300-021.The scope of EN 9300-210 is same as the EN 9300-001.1.2  Out of
+    scopeThis document does not attempt to describe how to create an OAIS/LOTAR information
+    package. Nor does it address common issues in the archive domain, such as: snapshot
+    vs. incremental archival methods (which are determined as part of the implementation
+    of an archive system), or package-to-package linkages (Meta Data WG) or how to
+    identify metadata for an archival package (Meta Data WG). For integration of PDM
+    metadata with other domain and common metadata, see EN 9300-21.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9300-210:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9300'
+    partnumber: '210'

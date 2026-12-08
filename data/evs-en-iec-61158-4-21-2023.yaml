@@ -1,0 +1,102 @@
+---
+id: EVSENIEC611584212023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-21: Data-link layer protocol specification -- Type 21 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-21:
+    Data-link layer protocol specification -- Type 21 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61158-4-21-2023
+docidentifier:
+- content: EVS-EN IEC 61158-4-21:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1 GeneralThe DLL provides basic time-critical data communications between
+    devices in an automated environment. Type 21 provides priority-based cyclic and
+    acyclic data communication using an internal collision-free, full-duplex dual-port
+    Ethernet switch technology. For wide application in various automation applications,
+    Type 21 does not restrict the cyclic/acyclic scheduling policy in the DLL.1.2
+    SpecificationsThis part of IEC 61158 describes:a) procedures for the timely transfer
+    of data and control information from one data link user entity to a peer user
+    entity, and among the data link entities forming the distributed data link service
+    provider;b) procedures for giving communication opportunities based on ISO/IEC/IEEE
+    8802-3 MAC, with provisions for nodes to be added or removed during normal operation;c)
+    structure of the fieldbus data link protocol data units (DLPDUs) used for the
+    transfer of data and control information by the protocol of this document, and
+    their representation as physical interface data units.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-4-21:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-4-21:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: '4'

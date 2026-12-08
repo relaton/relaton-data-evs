@@ -1,0 +1,107 @@
+---
+id: EVSEN6183732015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Surface mounted piezoelectric devices for frequency control and selection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard outlines and terminal lead connections
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Metal enclosures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Surface mounted piezoelectric devices for frequency control and selection
+    - Standard outlines and terminal lead connections - Part 3: Metal enclosures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61837-3-2015
+docidentifier:
+- content: EVS-EN 61837-3:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61837-3:2015 deals with standard outlines and terminal lead connections
+    as they apply to SMDs for frequency control and selection in metal enclosures
+    and is based on IEC 61240 which standardized layout rules of outline drawings
+    of the surface-mounted devices. This edition includes the following significant
+    technical changes with respect to the previous edition:- The outline drawing is
+    defined as one set of drawings consisting of four views, which are the view from
+    above, the front view, the view from the right, and the view from below; the view
+    from the right was drawn optionally in the previous edition.- The height of package
+    (G1) is eliminated, instead total height is expressed by the symbol letter G or
+    with a subscript number.- The dimensions of terminal lead spacing are shown by
+    the centre position of the terminal leads and its basic value e is 2.54 x n mm
+    (n is an integer) and 1,27 x n mm for package dimensions smaller than 6 mm (See
+    IEC 61240:2012, 5.5). If the terminal lead spacing is not a multiple of the basic
+    value, a subscript number such as e1, e2 is attached, e.g. e1, e2, etc. If there
+    are plural spacing values, the subscript number is followed by a hyphen and numbers
+    such as e1-1, e1-2 , etc. - In terminal land areas, the lengths of each terminal
+    pad are now expressed with maximum values for consumer's convenience. They were
+    expressed as minimum values in the previous edition of IEC 61837-3.- If there
+    are plural identical enclosures with different height, each enclosure was expressed
+    by a dash (/) and a two-digit number after the basic type name. The identity references
+    are given in the table of the sheet. - The configurations of the enclosures were
+    revised as shown in Table 1.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61837-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61837-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61837'
+    partnumber: '3'

@@ -1,0 +1,96 @@
+---
+id: EVSENISO11012017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Tolerances of form, orientation, location and run-out (ISO 1101:2017)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Geometrical tolerancing - Tolerances
+    of form, orientation, location and run-out (ISO 1101:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-1101-2017
+docidentifier:
+- content: EVS-EN ISO 1101:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the symbol language for geometrical specification
+    of workpieces and the rulesfor its interpretation.It provides the foundation for
+    geometrical specification.The illustrations in this document are intended to illustrate
+    how a specification can be fully indicated with visible annotation (including
+    e.g. TEDs).NOTE 1 Other International Standards referenced in Clause 2 and in
+    Tables 3 and 4 provide more detailed information on geometrical tolerancing.NOTE
+    2 This document gives rules for explicit and direct indications of geometrical
+    specifications. Alternatively, the same specifications can be indicated indirectly
+    in accordance with ISO 16792 by attaching them to a 3D CAD model. In this case,
+    it is possible that some elements of the specification are available through a
+    query function or other interrogation of information on the model instead of being
+    indicated using visible annotation.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1101:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1101:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1101'

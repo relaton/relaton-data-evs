@@ -1,0 +1,95 @@
+---
+id: EVSISOIEC2703332013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Network security -- Part 3: Reference networking scenarios -- Threats,
+    design techniques and control issues'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Security techniques - Network security -- Part
+    3: Reference networking scenarios -- Threats, design techniques and control issues'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-27033-3-2013
+docidentifier:
+- content: EVS-ISO/IEC 27033-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 27033-3:2010 describes the threats, design techniques and control
+    issues associated with reference network scenarios. For each scenario, it provides
+    detailed guidance on the security threats and the security design techniques and
+    controls required to mitigate the associated risks. Where relevant, it includes
+    references to ISO/IEC 27033-4 to ISO/IEC 27033-6 to avoid duplicating the content
+    of those documents. The information in ISO/IEC 27033-3:2010 is for use when reviewing
+    technical security architecture/design options and when selecting and documenting
+    the preferred technical security architecture/design and related security controls,
+    in accordance with ISO/IEC 27033-2. The particular information selected (together
+    with information selected from ISO/IEC 27033-4 to ISO/IEC 27033-6) will depend
+    on the characteristics of the network environment under review, i.e. the particular
+    network scenario(s) and 'technology' topic(s) concerned. Overall, ISO/IEC 27033
+    will aid considerably the comprehensive definition and implementation of security
+    for any organization's network environment.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27033-3:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27033'
+    partnumber: '3'

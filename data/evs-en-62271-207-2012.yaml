@@ -1,0 +1,89 @@
+---
+id: EVSEN622712072012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 207: Seismic qualification for gas-insulated switchgear assemblies
+    for rated voltages above 52 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 207: Seismic qualification
+    for gas-insulated switchgear assemblies for rated voltages above 52 kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-207-2012
+docidentifier:
+- content: EVS-EN 62271-207:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62271 applies to gas-insulated switchgear assemblies for
+    alternating current of rated voltages above 52 kV for indoor and outdoor installations,
+    including their supporting structure. For switchgear devices, e.g. live tank circuit
+    breakers, IEC/TR 62271-300 is applicable. Guidance on interactions between the
+    supporting structure and the soil / foundations is provided in Annex B. The seismic
+    qualification of the switchgear assemblies takes into account testing of typical
+    switchgear assemblies combined with methods of analysis. Mutual interaction between
+    directly mounted auxiliary and control equipment and switchgear assemblies are
+    covered. The seismic qualification of switchgear assemblies is only performed
+    upon request.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-207:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-207:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '207'

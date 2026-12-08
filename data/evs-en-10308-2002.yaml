@@ -1,0 +1,79 @@
+---
+id: EVSEN103082002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ultrasonic testing of steel bars
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-destructive testing - Ultrasonic testing of steel bars
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-10308-2002
+docidentifier:
+- content: EVS-EN 10308:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard describes the techniques to be used for the manual,
+    pulse-echo, ultrasonic testing of steel bars of diameter or equivalent thickness
+    less or equal to 400 mm or equivalent section.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 10308:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 77.040.20
+    text: Non-destructive testing of metals
+  - code: 77.140.60
+    text: Steel bars and rods
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10308'

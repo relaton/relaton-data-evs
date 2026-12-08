@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6317312021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data Interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: S-421 Route Plan Based on S-100'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Data
+    Interface - Part 1: S-421 Route Plan Based on S-100'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63173-1-2021
+docidentifier:
+- content: EVS-EN IEC 63173-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63173 specifies an S-100 compliant product specification
+    for route plan intended for exchange of information. It specifies the content,
+    structure, and metadata needed for creating fully S-100 compliant route plan information
+    and its portrayal within an S-100-based application. The IHO manages all numbers
+    for S-100 compliant product specifications and has assigned S-421 for this route
+    plan IEC standard.This document specifies only a data format for the route plan
+    exchange. This document does not specify a data format of vessel monitoring and
+    logging information. This information can be provided by other mechanisms or be
+    specified in other standards.The format of the route plan exchange includes some
+    limited vessel static information. When more static information is required, it
+    can be obtained by other methods such as AIS.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63173-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63173-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63173'
+    partnumber: '1'

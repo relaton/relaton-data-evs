@@ -1,0 +1,92 @@
+---
+id: EVSEN507002023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Premises distribution access network (PDAN) cabling to support deployment
+    of optical broadband networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology - Premises distribution access network (PDAN) cabling
+    to support deployment of optical broadband networks
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50700-2023
+docidentifier:
+- content: EVS-EN 50700:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the optical fibre access network cabling within
+    multi-subscriber premises termed the premises distribution access network (PDAN).
+    The premises may comprise single or multiple buildings.The cabling specified is
+    intended to be pre-installed, in readiness for subsequent connection of the multi-subscriber
+    premises to an access providers infrastructure to support deployment of optical
+    broadband networks.This document does not specify either the access network cabling
+    external to the premises or the cabling within the subscriber space for onward
+    distribution of services beyond the customer premises equipment.This document
+    specifies:a)  the structure and configuration of the optical fibre cabling;b)  cabling
+    performance requirements;c)  implementation options.Safety practices in relation
+    to optical power hazard are specified in EN 60825-2. Optical powers higher than
+    the hazard levels specified in EN 60825-2 are not considered in this document.Safety
+    (electrical safety, fire, etc.) and electromagnetic compatibility (EMC) requirements
+    are outside the scope of this document and are covered by other standards and
+    regulations. However, information given in this document may be of assistance
+    in meeting these standards and regulations.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50700:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50700'

@@ -1,0 +1,85 @@
+---
+id: EVSEN505362011A12012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection against lightning
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thunderstorm warning systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against lightning - Thunderstorm warning systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50536-2011-a1-2012
+docidentifier:
+- content: EVS-EN 50536:2011/A1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard provides the basic requirements of sensors and
+    networks collecting accurate data of the relevant parameters informing in real-time
+    about lightning tracking and range. It describes the application of the data collected
+    by these sensors and networks in the form of warnings and historical data. This
+    European Standard applies to the use of information from thunderstorm warning
+    systems (which are systems or equipment which provide real-time information) on
+    atmospheric electrical activity in order to monitor for preventive means. The
+    scope of this document is providing: - a general description of the available
+    lightning and storm electrification hazard warning systems; - a classification
+    of thunderstorm detection devices and properties; - guidelines for alarming methods;
+    - a procedure to determine the thunderstorm information usefulness; - some examples
+    of possible preventive actions (only for information).'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50536:2011/A1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50536'

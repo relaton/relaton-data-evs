@@ -1,0 +1,86 @@
+---
+id: EVSEN60950232006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Safety Part 23: Large data storage equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology equipment - Safety Part 23: Large data storage
+    equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60950-23-2006
+docidentifier:
+- content: EVS-EN 60950-23:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60950 specifies requirements for information technology
+    equipment (ITE) with self contained data storage systems that contain hazardous
+    moving parts. These data storage systems are typically large enough to permit
+    a person to enter completely, however, the systems also include similar large
+    equipment permitting complete limb or head access to the area containing hazardous
+    moving parts.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60950-23:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60950-23:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60950'
+    partnumber: '23'

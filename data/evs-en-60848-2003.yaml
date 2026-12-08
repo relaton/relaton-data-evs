@@ -1,0 +1,67 @@
+---
+id: EVSEN608482003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: GRAFCET specification language for sequential function charts
+  type: title-main
+- language: en
+  script: Latn
+  content: GRAFCET specification language for sequential function charts
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60848-2003
+docidentifier:
+- content: EVS-EN 60848:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines the GRAFCET specification language for the functional description
+    of the behaviour of the sequential part of a control system.Specifies the symbols
+    and the rules for the graphical representation of this language, as well as for
+    its interpretation. This standard has been prepared for automated production systems
+    of industrial applications.However no particular area of application is excluded.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60848:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60848:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60848'

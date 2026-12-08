@@ -1,0 +1,90 @@
+---
+id: EVSEN607471652013A12020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 16-5: Microwave integrated circuits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Oscillators
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Part 16-5: Microwave integrated circuits - Oscillators'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60747-16-5-2013-a1-2020
+docidentifier:
+- content: EVS-EN 60747-16-5:2013/A1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment for EN 60747-16-5:2013
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60747-16-5:2013/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-16-5:2013/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-16-5:2013/A1:2020/COR1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60747'
+    partnumber: 16-5

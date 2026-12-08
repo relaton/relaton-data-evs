@@ -1,0 +1,85 @@
+---
+id: EVSETS30039662000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Direct Mode Operation (DMO); Part 6:
+    Security'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Direct Mode Operation (DMO); Part 6:
+    Security'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-396-6-2000
+docidentifier:
+- content: EVS-ETS 300 396-6:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This ETS defines the Terrestrial Trunked Radio system (TETRA) Direct Mode
+    of operation. It specifies the basic Air Interface (AI), the interworking between
+    Direct Mode Groups via Repeaters, and interworking with the TETRA trunked system
+    via Gateways. It also specifies the security aspects in TETRA Direct Mode, and
+    the intrinsic services that are supported in addition to the basic bearer and
+    teleservices. This part describes the security mechanisms in TETRA Direct Mode.
+    It provides mechanisms for confidentiality of control signalling and user speech
+    and data at the AI. - Clause 4 describes the general condition for which security
+    of calls at the AI can be met. This introduces conditions that all other clauses
+    must follow. - Clause 5 describes authentication mechanisms for direct mode. The
+    differences between peer-to-peer authentication mechanisms and client-server authentication
+    mechanisms are covered by this clause as are the principles of operation in gateway
+    mode. - Clause 6 describes the confidentiality mechanisms using encryption on
+    the AI, for circuit mode
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300 396-6
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

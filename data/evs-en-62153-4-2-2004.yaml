@@ -1,0 +1,91 @@
+---
+id: EVSEN62153422004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic communication cable test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Electromagnetic compatibility (EMC)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Screening and coupling attenuation -- Injection clamp method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic communication cable test methods - Part 4-2: Electromagnetic
+    compatibility (EMC) - Screening and coupling attenuation -- Injection clamp method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62153-4-2-2004
+docidentifier:
+- content: EVS-EN 62153-4-2:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: describes the injection clamp test method which determines the screening
+    attenuation (as) of coaxial cables and the coupling attenuation (ac) of balanced
+    shielded or unshielded data cables in a frequency range from 30 MHz up to 1 000
+    MHz and in a dynamic range up to 130 dB.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62153-4-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62153-4-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62153'
+    partnumber: 4-2

@@ -1,0 +1,96 @@
+---
+id: EVSEN6083911312017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-31: Electronic access control systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Core interoperability protocol based on Web services
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm and electronic security systems - Part 11-31: Electronic access
+    control systems - Core interoperability protocol based on Web services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60839-11-31-2017
+docidentifier:
+- content: EVS-EN 60839-11-31:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60839-11-31:2016 defines procedures for communication between network
+    clients and devices. This series of interoperability standards makes it possible
+    to build an alarm and electronic security system with clients and devices from
+    different manufacturers using common and well defined interfaces. The functions
+    defined in this document covers discovery, device management and event framework.
+    Supplementary dedicated services are defined in separate documents. The management
+    and control interfaces defined in this document are described as Web services.
+    This document also contains full XML schema and Web Service Description Language
+    (WSDL) definitions. In order to offer full plug-and-play interoperability, this
+    document defines procedures for device discovery. The device discovery mechanisms
+    in this document are based on the WS-Discovery specification with extensions.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60839-11-31:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-31:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60839'
+    partnumber: 11-31

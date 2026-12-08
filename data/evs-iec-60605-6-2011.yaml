@@ -1,0 +1,94 @@
+---
+id: EVSIEC6060562011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment reliability testing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Tests for the validity and estimation of the constant failure
+    rate and constant failure intensity'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Equipment reliability testing - Part 6: Tests for the validity and estimation
+    of the constant failure rate and constant failure intensity'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60605-6-2011
+docidentifier:
+- content: EVS-IEC 60605-6:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies procedures to verify the assumption of a constant
+    failure rate or constant failure intensity, as defined in IEC 60050(191), and
+    to identify patterns in the failure rate or intensity. These procedures are applicable
+    whenever it is necessary to verify such assumptions. This may be due to a requirement
+    or for the purpose of assessing any variation with time of the failure rate or
+    failure intensity.The objectives of the methods specified in this standard are
+    as follows:– to test whether the times to failure of non-repaired items are exponentially
+    distributed, i.e. the failure rate is constant;– to test whether the times between
+    failures of repaired item(s) have any time trend, i.e. the failure intensity does
+    not exhibit an increasing or decreasing trend;– to construct graphs that allow
+    the patterns in the failure rate or failure intensity to be displayed, with a
+    view to verifying whether they can be assumed constant, to estimate their values
+    or to identify the nature of any departure from constancy.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60605-6:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60605'
+    partnumber: '6'

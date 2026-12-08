@@ -1,0 +1,88 @@
+---
+id: EVSHD603644432023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-43: Protection for safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against overcurrent (IEC 60364-4-43:2023)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 4-43: Protection for safety
+    - Protection against overcurrent (IEC 60364-4-43:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-4-43-2023
+docidentifier:
+- content: EVS-HD 60364-4-43:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60364-4-43 provides requirements for:\r\n– protection of live conductors, PEN conductors, PEM conductors, and PEL conductors against the harmful effects caused by overcurrent,– coordination of measures for protection against overcurrent.\r\nThe requirements of IEC 60364-4-43 do not take into account external influences. Protection of conductors according to IEC 60364-4-43 does not necessarily protect the equipment connected to the conductors. Flexible cables connecting equipment by plugs and socket-outlet to fixed installations are not part of this standard and for this reason, are not necessarily protected against the harmful effects caused by overcurrent.\r\nThe text of IEC 60364-4-43 has been approved in Europe as HD 60364-4-43:2023 without any changes."
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-43:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-43:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 4-43

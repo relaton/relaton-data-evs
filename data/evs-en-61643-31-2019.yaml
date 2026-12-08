@@ -1,0 +1,98 @@
+---
+id: EVSEN61643312019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Requirements and test methods for SPDs for photovoltaic installations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Part 31: Requirements and test
+    methods for SPDs for photovoltaic installations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61643-31-2019
+docidentifier:
+- content: EVS-EN 61643-31:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61643-31:2018 is applicable to Surge Protective Devices (SPDs), intended
+    for surge protection against indirect and direct effects of lightning or other
+    transient overvoltages. These devices are designed to be connected to the DC side
+    of photovoltaic installations rated up to 1 500 V DC. These devices contain at
+    least one non-linear component and are intended to limit surge voltages and divert
+    surge currents. Performance characteristics, safety requirements, standard methods
+    for testing and ratings are established.  SPDs complying with this standard are
+    exclusively dedicated to be installed on the DC side of photovoltaic generators
+    and the DC side of inverters. SPDs for PV systems with energy storage (e.g. batteries,
+    capacitor banks) are not covered. SPDs with separate input and output terminals
+    that contain specific series impedance between these terminal(s) (so called two-port
+    SPDs according to IEC 61643-11:2011) are not covered. SPDs compliant with this
+    standard are designed to be permanently connected where connection and disconnection
+    of fixed SPDs can only be done using a tool. This standard does not apply to portable
+    SPDs
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-31:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-31:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '31'

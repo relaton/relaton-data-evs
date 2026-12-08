@@ -1,0 +1,91 @@
+---
+id: EVSEN62052312016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (AC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements, tests and test conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Product safety requirements and tests'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (AC) - General requirements, tests and
+    test conditions - Part 31: Product safety requirements and tests'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62052-31-2016
+docidentifier:
+- content: EVS-EN 62052-31:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62052-31:2015(E) specifies product safety requirements for equipment
+    for electrical energy measurement and control. It applies to newly manufactured
+    metering equipment designed to measure and control electrical energy on 50 Hz
+    or 60 Hz networks with a voltage up to 600 V, where all functional elements, including
+    add-on modules are enclosed in or form a single. It also applies to metering equipment
+    containing supply and load control switches, but only those which are electromechanical
+    in operation and is applicable to auxiliary input and output circuits.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62052-31:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-31:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62052'
+    partnumber: '31'

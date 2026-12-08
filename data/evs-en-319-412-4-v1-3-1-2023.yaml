@@ -1,0 +1,83 @@
+---
+id: EVSEN3194124V1312023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nCertificate Profiles;\r\nPart 4: Certificate profile for web site certificates"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nCertificate Profiles;\r\nPart 4: Certificate profile for web site certificates"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-412-4-v1-3-1-2023
+docidentifier:
+- content: EVS-EN 319 412-4 V1.3.1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document specifies a certificate profile for web site certificates
+    that are accessed by the TLS protocol. The profile defined in the present document
+    builds on the CA/Browser Forum Baseline requirements, Extended validation guidelines
+    and other parts of the present multi-part deliverable.The present document focuses
+    on requirements on certificate content. Requirements on decoding and processing
+    rules are limited to aspects required to process certificate content defined in
+    the present document. Further processing requirements are only specified for cases
+    where it adds information that is necessary for the sake of interoperability.This
+    profile can be used for legal and natural persons. For certificates issued to
+    legal persons, the profile builds on the CAB Forum EV Profile or baseline requirements.
+    For certificates issued to natural persons, the profile builds only on CAB Forum
+    baseline requirements.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 412-4 V1.3.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 412
+    partnumber: '4'
