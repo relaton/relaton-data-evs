@@ -36,8 +36,10 @@ shards served by the shared `relaton/support` data-deploy workflow).
 
 ## Crawl budget
 
-The catalogue is about 34,000 pages at roughly a second each (fetch + the
-0.4 s politeness delay). The shared crawler workflow commits only after the
-fetch command returns, so the first full crawl runs one sitemap shard per
-dispatch (`--shard 1` … `--shard 7`, about 5,000 pages each); afterwards the
-daily crawl fetches only the pages whose `lastmod` moved.
+The catalogue is about 34,000 pages at roughly 2.5 seconds each (the shop
+answers slowly; the 0.4 s politeness delay is the smaller part), so a full
+first crawl is about a day of fetching. The shared crawler workflow commits
+only after the fetch command returns and a job may run six hours, so the
+first crawl runs one sitemap shard per dispatch (`--shard 1` … `--shard 7`,
+4,800–6,600 pages each, three to five hours); afterwards the daily crawl
+fetches only the pages whose `lastmod` moved.
