@@ -1,0 +1,88 @@
+---
+id: EVSENIEC631032020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lighting equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Non-active mode power measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Lighting equipment - Non-active mode power measurement
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63103-2020
+docidentifier:
+- content: EVS-EN IEC 63103:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63103:2020(E) specifies methods of measurement of electrical power
+    consumption in non-active mode(s), as applicable for electrical lighting equipment.
+    This includes electrical lighting equipment incorporating non-illumination components.
+    This document specifies neither performance requirements nor limits on power consumption.
+    This document applies to lighting equipment connected to a supply voltage up to
+    1 500 V DC or up to 1 000 V AC. This document is intended to be referenced by
+    lighting equipment product standards for the measurement of non-active mode power
+    consumption. Details for the non-active mode power consumption measurement and
+    data presentation are specified in the product standards.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63103:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63103:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63103'

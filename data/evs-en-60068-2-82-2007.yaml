@@ -1,0 +1,89 @@
+---
+id: EVSEN600682822007
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Environmental testing -- Part 2-82: Tests'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Test Tx: Whisker test methods for electronic and electric components'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Environmental testing -- Part 2-82: Tests - Test Tx: Whisker test methods
+    for electronic and electric components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60068-2-82-2007
+docidentifier:
+- content: EVS-EN 60068-2-82:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60068 specifies whisker tests for electric or electronic
+    components representing the finished stage, with tin or tin-alloy finish. However,
+    the standard does not specify tests for whiskers that may grow as a result of
+    external mechanical stress. This test method is employed by a relevant specification
+    (international component or application specification) with transfer of the test
+    severities to be applied and with defined acceptance criteria. Where tests described
+    in this standard are considered for other components, e.g. Mechanical parts as
+    used in electrical or electronic equipment, it should be ensured that the material
+    system and whisker growth mechanisms are comparable.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-82:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-82:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: 2-82

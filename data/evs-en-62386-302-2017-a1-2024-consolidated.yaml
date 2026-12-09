@@ -1,0 +1,98 @@
+---
+id: EVSEN623863022017A12024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 302: Particular requirements -- Input devices -- Absolute input devices
+    (IEC 62386-302:2017 + IEC 62386-302:2017/AMD1:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 302: Particular requirements
+    -- Input devices -- Absolute input devices (IEC 62386-302:2017 + IEC 62386-302:2017/AMD1:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62386-302-2017-a1-2024-consolidated
+docidentifier:
+- content: EVS-EN 62386-302:2017+A1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62386 is applicable to input devices that provide the
+    lighting control system with absolute switch, slider or rotary switch information,
+    such as a position between start and end points. This document is only applicable
+    to input devices complying with IEC 62386-103:2022.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-302:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-302:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-302:2017/AMD1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-302:2017/A1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62386'
+    partnumber: '302'

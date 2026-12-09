@@ -1,0 +1,105 @@
+---
+id: EVSENIEC6107631242019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-124: Rectangular connectors -- Detail specification for 10-way,
+    shielded, free and fixed connectors for I/O and data transmission with frequencies
+    up to 500 MHz'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment - Product requirements
+    - Part 3-124: Rectangular connectors -- Detail specification for 10-way, shielded,
+    free and fixed connectors for I/O and data transmission with frequencies up to
+    500 MHz'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61076-3-124-2019
+docidentifier:
+- content: EVS-EN IEC 61076-3-124:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61076 covers 10-way, shielded, free and fixed rectangular
+    connectors for data transmission with frequencies up to 500 MHz and specifies
+    the common dimensions, mechanical, electrical and transmission characteristics
+    and environmental requirements as well as test specifications respectively.Connectors
+    covered in this document are provided in three codings that differ only for the
+    position of the polarization key and keyway, in view of their differently intended
+    use:- Connectors Type A and C are intended for 10/100 Mbit/s as well as for 1/
+    2,5 / 5 /10 Gbit/s Ethernet communication.- Connectors Type B are intended for
+    all other non-Ethernet applications such as signalling, serial or other industrial
+    bus communication systems.A-coding: The 45° cut corner used as polarization key
+    and keyway system is located on the lower left corner of the male fixed connector
+    (viewed from mating face) (Figures 5a, 5b).B-coding: The 45° cut corner is located
+    on the upper left corner of the male fixed connector (Figures 5c, 5d).C-coding:
+    There are two 45° corners located at the upper left and lower left corner (Figures
+    5e, 5f).In this document, the three codings, A, B, and C are designated as "Type
+    A", "Type B" and .Type C".'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-3-124:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61076-3-124:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: '3'

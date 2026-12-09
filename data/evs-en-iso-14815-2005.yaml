@@ -1,0 +1,90 @@
+---
+id: EVSENISO148152005
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: System specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Automatic vehicle and equipment
+    identification - System specifications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14815-2005
+docidentifier:
+- content: EVS-EN ISO 14815:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines a generic AVI/AEI System specification
+    for nominal AVI/AEI to provide an enabling International Standard, which, whilst
+    allowing the system specifier to determine the performance levels and operating
+    conditions, provides a framework for nominal interoperability.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14815:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14815:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14815'

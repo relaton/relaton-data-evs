@@ -1,0 +1,89 @@
+---
+id: EVSEN61850812004
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-1: Specific Communication Service Mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Mappings to MMS (ISO 9506-1 and ISO 9506-2) and to ISO/IEC 8802-3
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 8-1: Specific
+    Communication Service Mapping (SCSM) - Mappings to MMS (ISO 9506-1 and ISO 9506-2)
+    and to ISO/IEC 8802-3'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-8-1-2004
+docidentifier:
+- content: EVS-EN 61850-8-1:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a method of exchanging time-critical and non-time-critical data
+    through local-area networks by mapping ACSI to MMS and ISO/IEC 8802-3 frames.
+    MMS services and protocol are specified to operate over full OSI and TCP compliant
+    communications profiles. The use of MMS allows provisions for supporting both
+    centralized and distributed architectures. This standard includes the exchange
+    of real-time data indications, control operations, report notification.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-8-1:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-8-1:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: 8-1

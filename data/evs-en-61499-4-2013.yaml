@@ -1,0 +1,95 @@
+---
+id: EVSEN6149942013
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Function blocks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Rules for compliance profiles (IEC 61499-4:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Function blocks - Part 4: Rules for compliance profiles (IEC 61499-4:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61499-4-2013
+docidentifier:
+- content: EVS-EN 61499-4:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-07-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61499 defines rules for the development of compliance
+    profiles, which specify the features of IEC 61499-1 and 61499-2 to be implemented
+    in order to promote the following attributes of IEC 61499-based systems, devices
+    and software tools: - interoperability of devices from multiple suppliers; - portability
+    of software between software tools of multiple suppliers; and - configurability
+    of devices from multiple vendors by software tools of multiple suppliers. NOTE
+    1 The sensor/actuator links designated #1 and #2 in Figure 1 may be non-interoperable.
+    However, it is intended that systems complying with a particular profile may show
+    the transfer of events and data from sensors on one link to actuators on another
+    link using appropriately configured and interconnected service interface function
+    blocks. NOTE 2 Compliance profiles may extend their scope beyond that shown in
+    Figure 1 to include interoperability of sensors and actuators. NOTE 3 Suppliers
+    of software tools ensure that their products conform to the requirements of IEC
+    61499-2 as well as any specific requirements defined in compliance profiles applicable
+    to their particular software tools.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61499-4:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61499-4:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61499'
+    partnumber: '4'

@@ -1,0 +1,83 @@
+---
+id: EVSEN624212007
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronics assembly technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic modules
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronics assembly technology - Electronic modules
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62421-2007
+docidentifier:
+- content: EVS-EN 62421:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-01-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides a generic standard of electronic modules
+    on which their sectional standards are based. This standard provides a definition,
+    business model, interface between the trading partners, and related areas of standardization
+    of electronic modules. In addition a generic set of test method is provided.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62421:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62421:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62421'

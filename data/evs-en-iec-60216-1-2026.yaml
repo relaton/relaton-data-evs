@@ -1,0 +1,101 @@
+---
+id: EVSENIEC6021612026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal endurance properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Ageing procedures and evaluation of test results'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties - Part
+    1: Ageing procedures and evaluation of test results'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60216-1-2026
+docidentifier:
+- content: EVS-EN IEC 60216-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60216 specifies general ageing conditions and the methods
+    to be used to derive thermal endurance characteristics from them, and gives recommendations
+    for the use of the detailed instructions and guidelines in other parts of the
+    standard.Although originally developed for use on electrical insulating materials
+    and simple combinations of such materials, these methods are considered to be
+    more generally applicable and are widely used to test materials not intended for
+    use as electrical insulators.In the application of this standard, it is assumed
+    that a substantially linear relationship exists between the logarithm of the time
+    required to produce the predetermined change in the property, and the reciprocal
+    of the corresponding absolute temperature (the Arrhenius relationship).For the
+    standard to be valid, there should be no transitions, particularly first-order
+    transitions, within the temperature range under consideration.In the remainder
+    of the text of this standard, the term "insulating materials" is always taken
+    to mean "insulating materials and simple combinations of such materials".
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60216-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60216-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60216'
+    partnumber: '1'

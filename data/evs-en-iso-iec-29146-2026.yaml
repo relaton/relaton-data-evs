@@ -1,0 +1,94 @@
+---
+id: EVSENISOIEC291462026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: A framework for access management (ISO/IEC 29146:2024)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - A framework for access management
+    (ISO/IEC 29146:2024)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-29146-2026
+docidentifier:
+- content: EVS-EN ISO/IEC 29146:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines and establishes a framework for access management (AM)
+    and the secure management of the process to access information and information
+    and communications technologies (ICT) resources, associated with the accountability
+    of a subject within some contexts.This document provides concepts, terms and definitions
+    applicable to distributed access management techniques in network environments.This
+    document also provides explanations about related architecture, components and
+    management functions.The subjects involved in access management can be uniquely
+    recognized to access information systems, as defined in the ISO/IEC 24760 series.The
+    nature and qualities of physical access control involved in access management
+    systems are outside the scope of this document.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 29146:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 29146:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '29146'

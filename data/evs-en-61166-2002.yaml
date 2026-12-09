@@ -1,0 +1,70 @@
+---
+id: EVSEN611662002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage alternating current circuit-breakers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide for seismic qualification of high-voltage alternating current circuit-breakers
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage alternating current circuit-breakers - Guide for seismic qualification
+    of high-voltage alternating current circuit-breakers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61166-2002
+docidentifier:
+- content: EVS-EN 61166:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies seismic severity levels and gives a choice
+    of methods that can be applied to demonstrate the performance of HV circuit breakers
+    for which seismic qualification is required.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61166:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61166:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61166'

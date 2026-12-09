@@ -1,0 +1,87 @@
+---
+id: EVSEN6150812010
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety of electrical/electronic/programmable electronic safety-related
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety of electrical/electronic/programmable electronic safety-related
+    systems - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61508-1-2010
+docidentifier:
+- content: EVS-EN 61508-1:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 61508-1 covers those aspects to be considered when electrical/electronic/programmable electronic systems are used to carry out safety functions. Electrical and electronic systems have long been utilized to carry out safety functions across various industries. However, to harness the full potential of computer system technology while ensuring safety, decision-makers must be equipped with clear guidance on the associated safety considerations.\r\nThe main goal of EN 61508-1 is to simplify the creation of international standards for products and application sectors. This will be accomplished by the technical committees responsible for each specific sector, ensuring that all relevant aspects associated with the product or application are thoroughly considered. In doing so, the specific requirements and preferences of users within those sectors can be met effectively.\r\nAdditionally, another objective of EN 61508-1 is to facilitate the development of safety-related systems involving electrical, electronic, or programmable electronic components in cases where there are no existing international standards for the respective product or application sector."
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61508'
+    partnumber: '1'

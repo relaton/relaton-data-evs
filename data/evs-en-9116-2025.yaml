@@ -1,0 +1,120 @@
+---
+id: EVSEN91162025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Notice of change (NOC)
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series - Notice of change (NOC)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9116-2025
+docidentifier:
+- content: EVS-EN 9116:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1  GeneralThe aviation, space, and defence industries rely on the development
+    and manufacture of complex products comprised of multiple systems, subsystems,
+    and components each designed by individual designers (design activities) at various
+    levels within the supply chain. Each design or manufacturing activity controls
+    various aspects of the configuration and specifications related to the product.
+    When a change to design or process is requested or required, the change is typically
+    required to be evaluated against the impacts to the entire system.Proposed changes
+    to design data/information that the design activity identifies to be minor and
+    have no effect on the product requirements or specifications, have the potential
+    to be implemented and approved, where authorized to do so, but requires notification.
+    Changes that affect customer mandated requirements or specifications shall be
+    approved prior to implementation. In many cases, the design activity is not conducted
+    by the DAH or design authority. The design activity may be several layers below
+    the design approval. Irrespective of where the design activity is conducted in
+    the supply chain, notification is required. The typical change notification flow
+    is presented in Figure 1.Submitting NOC data either electronically or conventionally
+    on paper is subject to the terms and conditions of the customer’s contract. This
+    also includes, where applicable, data access under the regulations of export control.The
+    process of exchanging, coordinating, and approving NOC data varies with the multiple
+    relationships and agreements among all organizations concerned. An objective of
+    this document is to provide the definition of a data set that can be integrated
+    into any form of communication (e.g. electronic data interchange, submission of
+    conventional paper forms). A sample form can be found in the Supply Chain Management
+    Handbook (SCMH).If all or part of this document is contractually invoked, design
+    organizations and design holders (i.e. the organization responsible for the product
+    end item design) that have responsibility for change management of products used
+    on other higher-level designs shall use the information and processes defined
+    in this document for submitting change notifications.1.2  ApplicationThis document
+    defines the common NOC requirements for aviation, space, and defence organizations.
+    The requirements that a design organization are to use when submitting a NOC to
+    the customer for either change authorization or notification are included herein.
+    A NOC informs the customer of physical or functional (e.g. design, material, software,
+    maintenance) changes or any associated process changes to an established baseline
+    configuration.Retention of the NOC establishes a means of configuration control
+    and captures the evolution of the part. This requirement is of utmost importance
+    in commercial/civil aviation products where changes to type certificated products
+    are mandated by regulations; however, these same concepts are also required in
+    defence and space applications per contractual requirements.Where there are changes
+    to items which the organization does not have design input or is not permitted
+    to make any changes to the design [e.g. build to print, Technical Standard Order
+    (TSO) articles] then change requests are to be formally submitted to the customer
+    and approved via the customer’s change request process.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9116:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.50
+    text: Production. Production management
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9116'

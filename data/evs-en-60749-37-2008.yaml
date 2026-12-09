@@ -1,0 +1,98 @@
+---
+id: EVSEN60749372008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Mechanical and climatic test methods -- Part 37: Board level drop test
+    method using an accelerometer'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods -- Part 37:
+    Board level drop test method using an accelerometer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-37-2008
+docidentifier:
+- content: EVS-EN 60749-37:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60749 provides a test method that is intended to evaluate
+    and compare drop performance of surface mount electronic components for handheld
+    electronic product applications in an accelerated test environment, where excessive
+    flexure of a circuit board causes product failure. The purpose is to standardize
+    the test board and test methodology to provide a reproducible assessment of the
+    drop test performance of surface-mounted components while producing the same failure
+    modes normally observed during product level test. The purpose of this standard
+    is to prescribe a standardized test method and reporting procedure. This is not
+    a component qualification test and is not meant to replace any system level drop
+    test that may be needed to qualify a specific handheld electronic product. The
+    standard is not meant to cover the drop test required to simulate shipping and
+    handling-related shock of electronic components or PCB assemblies. These requirements
+    are already addressed in test methods such as IEC 60749-10. The method is applicable
+    to both area array and perimeter-leaded surface mounted packages. This test method
+    uses an accelerometer to measure the mechanical shock duration and magnitude applied
+    which is proportional to the stress on a given component mounted on a standard
+    board. The test method described in the future IEC 60749-401 uses strain gauge
+    to measure the strain and strain rate of a board in the vicinity of a component.
+    The detailed specification states which test method is to be used.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-37:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-37:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '37'

@@ -1,0 +1,86 @@
+---
+id: EVSEN624552011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Internet protocol (IP) and transport stream (TS) based service access
+  type: title-main
+- language: en
+  script: Latn
+  content: Internet protocol (IP) and transport stream (TS) based service access
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62455-2011
+docidentifier:
+- content: EVS-EN 62455:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the terminal for a service purchase
+    and protection system for digital broadcasts, called the 18Crypt system. It is
+    applicable in all countries and regions with suitably compliant broadcasting and
+    multimedia distribution systems. Guidelines for compatible broadcast services
+    are given in this standard. The service purchase and protection functions operate
+    in a pure broadcast environment that may be combined with a bidirectional interactivity
+    channel.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62455:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62455:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62455'

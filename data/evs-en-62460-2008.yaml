@@ -1,0 +1,94 @@
+---
+id: EVSEN624602008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Temperature
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromotive force (EMF) tables for pure-element thermocouple combinations
+  type: title-main
+- language: en
+  script: Latn
+  content: Temperature - Electromotive force (EMF) tables for pure-element thermocouple
+    combinations
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62460-2008
+docidentifier:
+- content: EVS-EN 62460:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International  Standard specifies the equations and reference tables
+    relating temperature to EMF (electro-motive force) for Gold versus Platinum and
+    Platinum versus Palladium thermocouples. For information and convenience of use
+    it also provides the approximate equations for temperature as functions of EMF.  The
+    tables and equations in this standard are intended for use with thermocouples
+    made from elements of purity not less than 99.999 % for Platinum and Gold and
+    of 99.99 % for Palladium, by weight. Tolerances on initial values of EMF versus
+    temperature have not been established for the thermocouples in this standard.
+    Where required, these tolerances should be agreed between the wire manufacturer
+    and the user. Temperatures in this standard are based on the International Temperature
+    Scale of 1990 (ITS-90). They are expressed in degrees Celsius, symbol  t90. Values
+    of EMF, symbol E/μV, are given in microvolts.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62460:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62460:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.200.20
+    text: Temperature-measuring instruments
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62460'

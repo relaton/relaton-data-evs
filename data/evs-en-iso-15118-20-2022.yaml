@@ -1,0 +1,99 @@
+---
+id: EVSENISO15118202022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 20: 2nd generation network layer and application layer requirements
+    (ISO 15118-20:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid communication interface - Part 20: 2nd
+    generation network layer and application layer requirements (ISO 15118-20:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15118-20-2022
+docidentifier:
+- content: EVS-EN ISO 15118-20:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the communication between the electric vehicle
+    (EV), including battery electric vehicle (BEV) and plug-in hybrid electric vehicle
+    (PHEV), and the electric vehicle supply equipment (EVSE). The application layer
+    messages defined in this document are designed to support the electricity power
+    transfer between an EV and an EVSE.This document defines the communication messages
+    and sequence requirements for bidirectional power transfer.This document furthermore
+    defines requirements of wireless communication for both conductive charging and
+    wireless charging as well as communication requirements for automatic connection
+    device and information services about charging and control status.The purpose
+    of this document is to detail the communication between an electric vehicle communication
+    controller (EVCC) and a supply equipment communication controller (SECC). Aspects
+    are specified to detect a vehicle in a communication network and enable an Internet
+    Protocol (IP) based communication between the EVCC and the SECC.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-20:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-20:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15118'
+    partnumber: '20'

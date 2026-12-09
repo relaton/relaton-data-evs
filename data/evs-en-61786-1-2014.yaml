@@ -1,0 +1,96 @@
+---
+id: EVSEN6178612014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Measurement of DC magnetic, AC magnetic and AC electric fields from 1
+    Hz to 100 kHz with regard to exposure of human beings -- Part 1: Requirements
+    for measuring instruments'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Measurement of DC magnetic, AC magnetic and AC electric fields from 1
+    Hz to 100 kHz with regard to exposure of human beings -- Part 1: Requirements
+    for measuring instruments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61786-1-2014
+docidentifier:
+- content: EVS-EN 61786-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61786-1:2013 provides guidance for measuring instruments used to measure
+    the field strength of quasi-static magnetic and electric fields that have a frequency
+    content in the range 1 Hz to 100 kHz and with DC magnetic fields to evaluate the
+    exposure levels of the human body to these fields. Sources of fields include devices
+    that operate at power frequencies and produce power frequency and power frequency
+    harmonic fields, as well as devices that produce fields within the frequency range
+    of this document, including devices that produce static fields, and the earth's
+    static magnetic field. The magnitude ranges covered by this standard are 0,1 μT
+    to 200 mT in AC (1 μT to 10 T in DC) and 1 V/m to 50 kV/m for magnetic fields
+    and electric fields, respectively. When measurements outside this range are performed,
+    most of the provisions of this standard will still apply, but special attention
+    should be paid to specified uncertainty and calibration procedures. The first
+    editions of IEC 61786-1 and IEC 61786-2 replace IEC 61786:1998. Part 1 deals with
+    measuring instruments, and Part 2 deals with measurement procedures. The content
+    of the standard was revised in order to give up-to-date and practical information
+    to the user.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61786-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61786-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61786'
+    partnumber: '1'

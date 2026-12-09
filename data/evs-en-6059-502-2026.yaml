@@ -1,0 +1,94 @@
+---
+id: EVSEN60595022026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical cables, installation
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection sleeves - Test methods - Part 502: Resistance to electrical
+    arcs
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Electrical cables, installation - Protection sleeves -
+    Test methods - Part 502: Resistance to electrical arcs
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-6059-502-2026
+docidentifier:
+- content: EVS-EN 6059-502:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method of assessing the behaviour of protection
+    sleeves or conduits subject to an external electric arc at 115 VAC, 800 Hz.This
+    document is used in conjunction with EN 6059-100.The primary aim of this test
+    is to produce, in a controlled fashion, electric arcs at the immediate vicinity
+    of a protection sleeve or conduit and to examine possible consequences on the
+    protected cables bundle, which supposed to be maintained in a safe condition.These
+    electric arcs are representative of those which may occur in service when a typical
+    adjacent cable bundle is severely damaged and leading to an electrical arc default.In
+    order to optimize thickness and mass of such protection, it is necessary to associate
+    a nominal current limit In to each sleeves or conduits construction.Two levels
+    of prospective fault current are specified for all protection sizes.NOTE  This
+    test requires specifics attentions and protections toward operator and personnel
+    applying this test, refer to 6.2 for further details.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 6059-502:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6059'
+    partnumber: '502'

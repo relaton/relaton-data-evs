@@ -1,0 +1,100 @@
+---
+id: EVSENISO2795322011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Individual case safety reports (ICSRs) in pharmacovigilance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Human pharmaceutical reporting requirements for ICSR (ISO 27953-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Individual case safety reports (ICSRs) in pharmacovigilance
+    - Part 2: Human pharmaceutical reporting requirements for ICSR (ISO 27953-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-27953-2-2011
+docidentifier:
+- content: EVS-EN ISO 27953-2:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 27593, which contains material drawn from ISO 27593-1,
+    seeks to create a standardized framework for international regulatory reporting
+    and information sharing by providing a common set of data elements and a messaging
+    format for transmission of ICSRs for adverse drug reactions (ADR), adverse events
+    (AE), infections, and incidents that can occur upon the administration of one
+    or more human pharmaceutical products to a patient, regardless of source and destination.
+    This International Standard provides a structure where reports can be exchanged
+    in a clear and unambiguous manner such that the nature of the case, the circumstances
+    in which it arose, and particularly the identity of the medicinal product(s) in
+    question, can be communicated with certainty. Requirements for this use case were
+    initially based upon ICH; conformance for this part of ISO 27953 includes parallel
+    adoption of the ISO vocabulary work items Data Elements and Structures for the
+    Exchange of Regulated Product Information for Drug Dictionaries (see ISO 11615,
+    ISO 11616, ISO 11238, ISO 11239 and ISO 11240) and Structures and Controlled Vocabularies
+    for Laboratory Test Units for the Reporting of Laboratory Results (see ISO 11595).
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 27953-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 27953-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27953'
+    partnumber: '2'

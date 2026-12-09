@@ -1,0 +1,88 @@
+---
+id: EVSEN3191621V1112016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI); Associated Signature
+    Containers (ASiC); Part 1: Building blocks and ASiC baseline containers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI); Associated Signature
+    Containers (ASiC); Part 1: Building blocks and ASiC baseline containers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-162-1-v1-1-1-2016
+docidentifier:
+- content: EVS-EN 319 162-1 V1.1.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'To produce an European Norm that will specify formats for Associated Signature
+    Containers (ASiC). These are containers that bind together a collection of signed
+    data objects with Advanced Electronic signatures (XAdES or CAdES) applied to them,
+    or with time-stamps computed on them. It will include an ASiC building blocks
+    and the ASiC Baseline containers. ASiC core specification part will evolve the
+    latest version of ETSI TS 102 918; ASiC Baseline Profile part will evolve the
+    latest version of ETSI TS 103 174. The work will include the identification and
+    agreement of relevant issues to deal with during the evolution of the aforementioned
+    TSs to EN parts. Part 1 specifies the core specification with the format for a
+    single container binding together a number of signed objects (e.g. documents,
+    XML structured data, spreadsheet, multimedia content) with either Advanced Electronic
+    Signatures or time-stamps. This uses package formats based on ZIP and supports
+    the following signature and time-stamp token formats: CAdES signature(s) as specified
+    in EN 19 122, XAdES detached signature(s) as specified in EN 19 132; and RFC 3161
+    time-stamp tokens.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 319 162-1 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 162
+    partnumber: '1'

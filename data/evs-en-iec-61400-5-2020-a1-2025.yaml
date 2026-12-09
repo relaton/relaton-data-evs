@@ -1,0 +1,81 @@
+---
+id: EVSENIEC6140052020A12025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Wind turbine blades'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 5: Wind turbine blades'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-5-2020-a1-2025
+docidentifier:
+- content: EVS-EN IEC 61400-5:2020/A1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-11-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EN IEC 61400-5:2020
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-5:2020/AMD1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-5:2020/A1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '5'

@@ -1,0 +1,88 @@
+---
+id: EVSEN6248152014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Digital living network alliance (DLNA) home networked device interoperability
+    guidelines -- Part 5: DLNA Device Profile guidelines'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital living network alliance (DLNA) home networked device interoperability
+    guidelines -- Part 5: DLNA Device Profile guidelines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62481-5-2014
+docidentifier:
+- content: EVS-EN 62481-5:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62481-5:2013(E) specifies guidelines that define various DLNA Device
+    Profiles. A particular type of the DLNA Device Profile is the Commercial Video
+    Profile (CVP). A CVP Device Profile is an extension of the DLNA guidelines that
+    allows content from service providers and multichannel video programming distributers
+    to be distributed on the DLNA network. DLNA Commercial Video Profiles (CVPs) are
+    defined as Device Profiles that consistently enable commercial content that enters
+    the home network through a gateway device via an interface to a commercial content
+    service provider. Since different regions of the world have different requirements
+    for commercial content, multiple CVPs are defined.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62481-5:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62481-5:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62481'
+    partnumber: '5'

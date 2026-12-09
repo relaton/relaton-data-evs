@@ -1,0 +1,92 @@
+---
+id: EVSENISO1360652010
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic Health Record Communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Interface specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health Informatics - Electronic Health Record Communication - Part 5:
+    Interface specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13606-5-2010
+docidentifier:
+- content: EVS-EN ISO 13606-5:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 13606 specifies the information architecture required
+    for interoperable communications between systems and services that need or provide
+    EHR data. This part of ISO 13606 is not intended to specify the internal architecture
+    or database design of such systems. The subject of the record or record extract
+    to be communicated is an individual person, and the scope of the communication
+    is predominantly with respect to that person's care. Uses of healthcare records
+    for other purposes such as administration, management, research and epidemiology,
+    which require aggregations of individual people's records, are not the focus of
+    this part of ISO 13606, but such secondary uses could also find this document
+    useful.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13606-5:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-5:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13606'
+    partnumber: '5'

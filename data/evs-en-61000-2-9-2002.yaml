@@ -1,0 +1,82 @@
+---
+id: EVSEN61000292002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Environment -- Section 9:Description of HEMP environment -- Radiated
+    disturbance -- Basic EMC publication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 2: Environment -- Section 9:Description
+    of HEMP environment -- Radiated disturbance -- Basic EMC publication'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-2-9-2002
+docidentifier:
+- content: EVS-EN 61000-2-9:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section of IEC 1000-2 defines the high-altitude electromagnetic pulse
+    (HEMP) environment that is one of the consequences of a high-altitude nuclear
+    explosion.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-2-9:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-2-9:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 2-9

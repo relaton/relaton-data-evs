@@ -1,0 +1,91 @@
+---
+id: EVSEN168402017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Inland navigation vessels
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical shore connection, three-phase current 400 V, 50 Hz, at least
+    250 A
+  type: title-main
+- language: en
+  script: Latn
+  content: Inland navigation vessels - Electrical shore connection, three-phase current
+    400 V, 50 Hz, at least 250 A
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16840-2017
+docidentifier:
+- content: EVS-EN 16840:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies requirements relating to electrical installations
+    for the supply of electrical power (three-phase AC - 400 V, 50 Hz and with a rated
+    current of at least 250 A) to vessels in port.Annex A stipulates general and safety
+    requirements relating to the shore-based section of the electrical shore connection.Annex
+    B stipulates general and safety requirements relating to the shore-based connecting
+    cables and to the on-board section of the electrical shore connection.Annex C
+    contains information concerning the dimensioning of shore-based connecting cables.The
+    requirements according to the HD 60364 and HD 384 series of standards generally
+    apply to shore-based low-voltage equipment.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16840:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  - code: '47.060'
+    text: Inland navigation vessels
+  - code: '93.140'
+    text: Construction of waterways, ports and dykes
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16840'

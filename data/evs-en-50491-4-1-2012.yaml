@@ -1,0 +1,88 @@
+---
+id: EVSEN50491412012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-1:  General functional safety requirements for products intended
+    to be integrated in Building Electronic Systems (HBES) and Building Automation
+    and Control Systems (BACS)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'General requirements for Home and Building Electronic Systems (HBES) and
+    Building Automation and Control Systems (BACS) - Part 4-1:  General functional
+    safety requirements for products intended to be integrated in Building Electronic
+    Systems (HBES) and Building Automation and Control Systems (BACS)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50491-4-1-2012
+docidentifier:
+- content: EVS-EN 50491-4-1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard sets the requirements for functional safety for
+    HBES/BACS products and systems, a multi-application bus system where the functions
+    are decentralised, distributed and linked through a common communication process.
+    The requirements may also apply to the distributed functions of any equipment
+    connected in a home or building control system if no specific functional safety
+    standard exists for this equipment or system. The functional safety requirements
+    of this European Standard apply together with the relevant product standard for
+    the device if any. This European Standard is part of the EN 50491 series of standards.
+    This European Standard does not provide functional safety requirements for safety-related
+    systems.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50491-4-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50491'
+    partnumber: 4-1

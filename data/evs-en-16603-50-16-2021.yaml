@@ -1,0 +1,85 @@
+---
+id: EVSEN1660350162021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Time triggered Ethernet
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Time triggered Ethernet
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-50-16-2021
+docidentifier:
+- content: EVS-EN 16603-50-16:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Using standard communication protocols for spacecraft communication links
+    can provide interface compatibility between communication devices and components.
+    Thus, it can improve the design and development process as well as integration
+    and test activities at all levels and provide the potential of reusability across
+    projects.The aim of this space engineering standard is to define the interface
+    services and to specify their corresponding network protocol elements for spacecraft
+    using the Time-Triggered Ethernet data network. It also aims at defining requirements
+    for the harmonisation of the physical interfaces and usage of the [IEEE 802.3]
+    and [SAE AS6802] layer features.This standard may be tailored for the specific
+    characteristic and constraints of a space project in conformance with ECSS‐S‐ST‐00.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-16:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 50-16

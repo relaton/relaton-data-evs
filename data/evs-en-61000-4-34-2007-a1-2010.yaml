@@ -1,0 +1,100 @@
+---
+id: EVSEN610004342007A12010
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 4-34: Testing and measurement techniques"
+  type: title-main
+- language: en
+  script: Latn
+  content: " Voltage dips, short interruptions and voltage variations immunity tests  for equipment with mains current more than 16 A per phase"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) -  Part 4-34: Testing and measurement
+    techniques -  Voltage dips, short interruptions and voltage variations immunity
+    tests  for equipment with mains current more than 16 A per phase'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-34-2007-a1-2010
+docidentifier:
+- content: EVS-EN 61000-4-34:2007/A1:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 defines the immunity test methods and range of preferred
+    test levels for electrical and electronic equipment connected to low-voltage power
+    supply networks for voltage dips, short interruptions, and voltage variations.
+    This standard applies to electrical and electronic equipment having a rated input
+    current exceeding 16 A per phase. It covers equipment installed in residential
+    areas as well as industrial machinery, specifically voltage dips and short interruptions
+    for equipment connected to either 50 Hz or 60 Hz a.c. networks, including 1-phase
+    and 3-phase mains. NOTE 1 Equipment with a rated input current of 16 A or less
+    per phase is covered by publication IEC 61000-4-11. NOTE 2 There is no upper limit
+    on rated input current in this publication. However, in some countries, the rated
+    input current may be limited to some upper value, for example 75 A or 250 A, because
+    of mandatory safety standards. It does not apply to electrical and electronic
+    equipment for connection to 400 Hz a.c. networks. Tests for equipment connected
+    to these networks will be covered by future IEC standards.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-34:2005/A1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-34:2007/A1:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-34

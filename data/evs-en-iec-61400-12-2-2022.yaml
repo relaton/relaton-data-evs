@@ -1,0 +1,99 @@
+---
+id: EVSENIEC614001222022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 12-2: Power performance of electricity producing wind turbines based
+    on nacelle anemometry'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 12-2: Power performance of electricity
+    producing wind turbines based on nacelle anemometry'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-12-2-2022
+docidentifier:
+- content: EVS-EN IEC 61400-12-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-12-2:2022 specifies a procedure for verifying the power performance
+    characteristics of a single electricity-producing, horizontal axis wind turbine
+    that is not considered to be a small wind turbine per IEC 61400-2. It is expected
+    that this document be used when the specific operational or contractual specifications
+    do not comply with the requirements set out in IEC 61400-12-1. The purpose of
+    this document is to provide a uniform methodology of measurement, analysis, and
+    reporting of power performance characteristics for individual electricity producing
+    wind turbines utilising nacelle-anemometry methods. This document is intended
+    to be applied only to horizontal axis wind turbines of sufficient size that the
+    nacelle-mounted anemometer does not significantly affect the flow through the
+    turbine’s rotor and around the nacelle and hence does not affect the wind turbine’s
+    performance. This second edition of IEC 61400-12-2 is part of a structural revision
+    that cancels and replaces the performance standards IEC 61400-12-1:2017 and IEC
+    61400-12-2:2013. The structural revision contains no technical changes with respect
+    to IEC 61400-12-1:2017 and IEC 61400‑12‑2:2013, but the parts that relate to wind
+    measurements, measurement of site calibration and assessment of obstacle and terrain
+    have been extracted into separate standards.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-12-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-12-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '12'

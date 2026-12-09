@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6202422020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High frequency inductive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical characteristics and measuring methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Rated current of inductors for DC-to-DC converters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High frequency inductive components - Electrical characteristics and measuring
+    methods - Part 2: Rated current of inductors for DC-to-DC converters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62024-2-2020
+docidentifier:
+- content: EVS-EN IEC 62024-2:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62024-2:2020 specifies the measuring methods of the rated direct current
+    limits for small inductors. Standardized measuring methods for the determination
+    of ratings enable users to accurately compare the current ratings given in various
+    manufacturers’ data books. This document is applicable to leaded and surface mount
+    inductors with dimensions according to IEC 62025-1 and generally with rated current
+    less than 22 A, although inductors with rated current greater than 22 A are available
+    that fall within the dimension restrictions of this document (no larger than a
+    12 mm x 12 mm footprint approximately). These inductors are typically used in
+    DC-to-DC converters built on PCBs, for electric and telecommunication equipment,
+    and small size switching power supply units. The measuring methods are defined
+    by the saturation and temperature rise limitations induced solely by direct current.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:- addition of Table 2 and Figure 2 b).
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62024-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62024-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62024'
+    partnumber: '2'

@@ -1,0 +1,98 @@
+---
+id: EVSENISOASTM529512026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data
+  type: title-main
+- language: en
+  script: Latn
+  content: Data packages for AM parts (ISO/ASTM 52951:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing - Data - Data packages for AM parts (ISO/ASTM 52951:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-astm-52951-2026
+docidentifier:
+- content: EVS-EN ISO/ASTM 52951:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the methods, parameter sets and models to develop
+    and utilize a data package for a part created using AM technologies (AM part).
+    This document is applicable to the information requirements associated with workflow
+    of the fabrication of an AM part, from design to acceptance. Peripheral information
+    related to entities such as organization, facility, operator, security, and others
+    is addressed for sake of completeness; but is not the focus of this document and
+    can be defined elsewhere. This document provides the means to develop an organizational
+    or application-specific data package for the communication between and amongst
+    the designer, the manufacturer, and all acceptance authorities, among other potential
+    stakeholders.This document does not impose a plan of execution to produce an AM
+    part, though a digital thread is provided to establish a referenceable information
+    workflow.The requirements set forth in this document are based on the fabrication
+    of a part using the PBF-LB/M (powder bed fusion-laser based/metal) process. While
+    specific details directly relate to PBF-LB/M, generalized workflow requirements
+    can be related to any AM process.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52951:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/ASTM 52951:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '52951'

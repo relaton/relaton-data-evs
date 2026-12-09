@@ -1,0 +1,94 @@
+---
+id: EVSENIEC624533022023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 302: Communication profile integration -- IEC 61784 CPF 2'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 302: Communication
+    profile integration -- IEC 61784 CPF 2'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62453-302-2023
+docidentifier:
+- content: EVS-EN IEC 62453-302:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Communication Profile Family 2 (commonly known as CIPTM1) defines communication
+    profiles based on IEC 61158-2 Type 2, IEC 61158-3-2, IEC 61158-4-2, IEC 61158-5-2,
+    IEC 61158-6-2, and IEC 62026-3. The basic profiles CP 2/1 (ControlNetTM2), CP
+    2/2 (EtherNet/IPTM3), and CP 2/3 (DeviceNetTM1) are defined in IEC 61784-1 and
+    IEC 61784-2. An additional communication profile (CompoNetTM1), also based on
+    CIPTM, is defined in [15].This part of IEC 62453 provides information for integrating
+    the CIPTM technology into the FDT interface specification (IEC 62453-2).This part
+    of IEC 62453 specifies communication and other services.This specification neither
+    contains the FDT specification nor modifies it.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62453-302:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62453-302:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62453'
+    partnumber: '302'

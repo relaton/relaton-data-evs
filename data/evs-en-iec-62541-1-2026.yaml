@@ -1,0 +1,85 @@
+---
+id: EVSENIEC6254112026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview and concepts'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 1: Overview and concepts'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-1-2026
+docidentifier:
+- content: EVS-EN IEC 62541-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-1:2025 presents the concepts and overview of the OPC Unified
+    Architecture (OPC UA). Reading this document is helpful to understand the remaining
+    parts of the IEC 62541 series. Each of the other parts is briefly explained along
+    with a suggested reading order. This first edition cancels and replaces IEC TR
+    62541-1 published in 2020
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '1'

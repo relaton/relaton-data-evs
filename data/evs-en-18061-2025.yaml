@@ -1,0 +1,91 @@
+---
+id: EVSEN180612025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rechargeable batteries with internal energy storage
+  type: title-main
+- language: en
+  script: Latn
+  content: Steps, conditions and protocols for the safe repair and re-use and preparation
+    for repurposing of modules and batteries designed for EV applications
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles - Rechargeable batteries with internal energy storage - Steps,
+    conditions and protocols for the safe repair and re-use and preparation for repurposing
+    of modules and batteries designed for EV applications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18061-2025
+docidentifier:
+- content: EVS-EN 18061:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes steps, conditions and protocols for safe maintenance
+    and repair to facilitate remanufacturing, re-use and preparation for repurposing
+    of battery systems, battery packs and battery modules designed for EV applications
+    for alkali-ion (Li-ion, Na-ion), Pb, NiMH and combined chemistries.This document
+    also includes an informative guidance on design and assembly techniques that facilitate
+    the maintenance, repair, re-use and preparation for repurposing of EV battery
+    systems, battery packs and battery modules (Annex B).NOTE  Individual cell is
+    replaced when it is allowed and described by the EV battery systems, battery packs
+    and battery modules manufacturer. In this case, battery modules manufacturer provides
+    the necessary instructions for cell replacement.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18061:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18061'

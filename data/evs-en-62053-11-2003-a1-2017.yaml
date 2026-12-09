@@ -1,0 +1,92 @@
+---
+id: EVSEN62053112003A12017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (a.c.)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Electromechanical meters for active energy (classes 0,5, 1 and
+    2)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (a.c.) - Particular requirements - Part
+    11: Electromechanical meters for active energy (classes 0,5, 1 and 2)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62053-11-2003-a1-2017
+docidentifier:
+- content: EVS-EN 62053-11:2003/A1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies only to newly manufactured electromechanical watt-hour meters of
+    accuracy classes 0,5, 1 and 2, for the measurement of alternating current electrical
+    active energy in 50 Hz or 60 Hz networks and it applies to their type tests only.
+    It applies only to electromechanical watt-hour meters for indoor and outdoor application
+    consisting of a measuring element and register(s) enclosed together in a meter
+    case. It also applies to operation indicator(s) and test output(s).
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62053-11:2003/A1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-11:2003/A1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62053'
+    partnumber: '11'

@@ -1,0 +1,121 @@
+---
+id: EVSENIEC61000322019A1A22024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits for harmonic current emissions (equipment input current ≤16 A per
+    phase) (IEC 61000-3-2:2018 + IEC 61000-3-2:2018/A1:2020 + IEC 61000-3-2:2018/AMD2:2024)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic
+    current emissions (equipment input current ≤16 A per phase) (IEC 61000-3-2:2018
+    + IEC 61000-3-2:2018/A1:2020 + IEC 61000-3-2:2018/AMD2:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-3-2-2019-a1-a2-2024-consolidated
+docidentifier:
+- content: EVS-EN IEC 61000-3-2:2019+A1+A2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 deals with the limitation of harmonic currents injected
+    into the public supply system.It specifies limits of harmonic components of the
+    input current which can be produced by equipment tested under specified conditions.This
+    part of IEC 61000 is applicable to electrical and electronic equipment having
+    a rated input current up to and including 16 A per phase, and intended to be connected
+    to public low voltage distribution systems.Arc welding equipment, which is not
+    professional equipment, with a rated input current up to and including 16 A per
+    phase, is included in the scope of this document. All other arc welding equipment
+    is excluded from the scope of this document; however, the harmonics emission can
+    be evaluated using IEC 61000-3-12 and relevant installation restrictions.For systems
+    with nominal voltages less than 220 V (line-to-neutral), limits have not yet been
+    considered.NOTE The words apparatus, appliance, device and equipment are used
+    throughout this document. They have the same meaning for the purposes of this
+    document.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-2:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-2:2018/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019/A1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019/A2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-2:2018/AMD2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '3'

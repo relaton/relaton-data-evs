@@ -1,0 +1,88 @@
+---
+id: EVSEN143432025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal energy meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Data exchange and interfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Thermal energy meters - Part 3: Data exchange and interfaces'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1434-3-2025
+docidentifier:
+- content: EVS-EN 1434-3:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the general requirements of data exchange and interfaces
+    for thermal energy meters.This document is applicable to unidirectionally and
+    bidirectionally transmitting thermal energy meters.This document applies also
+    to networks with up to 250 meters, for which a master unit with AC mains supply
+    is necessary to control the M-Bus. In these cases, the document is only applicable
+    in conjunction with EN 13757-2 (physical and link layer) and EN 13757-3 (application
+    layer).For wireless thermal energy meter communications, this document is only
+    applicable in conjunction with EN 13757-4, which describes several alternatives
+    of walk/drive-by readout via a mobile station or by using stationary receivers
+    or a network.NOTE  Thermal energy meters are instruments intended for measuring
+    the energy which in a heat-exchange circuit is absorbed (cooling) or given up
+    (heating) by a liquid called the heat-conveying liquid. The meter indicates thermal
+    energy in legal units.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1434-3:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.200.10
+    text: Heat. Calorimetry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1434'
+    partnumber: '3'

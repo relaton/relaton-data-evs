@@ -1,0 +1,93 @@
+---
+id: EVSENISO7482021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in open channels
+  type: title-main
+- language: en
+  script: Latn
+  content: Velocity area methods using point velocity measurements (ISO 748:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Hydrometry - Measurement of liquid flow in open channels - Velocity area
+    methods using point velocity measurements (ISO 748:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-748-2021
+docidentifier:
+- content: EVS-EN ISO 748:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies methods for determining the velocity and cross-sectional
+    area of water flowing in open channels and for calculating the discharge employing
+    point velocity measurement devices.It is applicable to methods using rotating-element
+    current meters, acoustic doppler velocimeters (ADVs), acoustic doppler current
+    profiler (ADCP) stationary method, surface velocity measurement including floats
+    and other surface velocity systems.Although some general procedures are discussed,
+    this document does not describe in detail how to use or deploy these systems.NOTE
+    For detailed procedures, refer to guidelines from instrument manufacturers and
+    the appropriate public agencies.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 748:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 748:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '748'

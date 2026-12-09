@@ -1,0 +1,106 @@
+---
+id: EVSEN612901052014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10-5: Multichannel parameters -- Distributed Raman amplifier gain
+    and noise figure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods - Part 10-5: Multichannel parameters
+    -- Distributed Raman amplifier gain and noise figure'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61290-10-5-2014
+docidentifier:
+- content: EVS-EN 61290-10-5:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61290 applies to distributed Raman amplifiers (DRAs).
+    DRAs are based on the process whereby Raman pump power is introduced into the
+    transmission fibre, leading to signal amplification within the transmission fibre
+    through stimulated Raman scattering.A detailed overview of the technology and
+    applications of DRAs can be found inIEC TR 61292-6.A fundamental difference between
+    these amplifiers and discrete amplifiers, such as EDFAs, is that the latter can
+    be described using a black box approach with well-defined input and output ports.
+    On the other hand, a DRA is basically a pump module, with the actual amplificationprocess
+    taking place along the transmission fibre. This difference means that standard
+    methods described in other parts of IEC 61290 for measuring amplifier parameters,
+    such as gain and noise figure, cannot be applied without modification.The object
+    of this standard is to establish uniform requirements for accurate and reliable
+    measurements, using an optical spectrum analyser (OSA), of the following DRA parameters:a)
+    channel on-off gain;b) pump unit insertion loss;c) channel net gain;d) channel
+    signal-spontaneous noise figure.The measurement method is largely based on the
+    interpolated source subtraction (ISS) method using an optical spectrum analyser,
+    as described and elaborated in IEC 61290-10-4, with relevant modifications relating
+    to a DRA.All numerical values followed by (‡) are suggested values for which the
+    measurement is assured. Other values may be acceptable but should be verified.NOTE
+    General aspects of noise figure test methods are reported in IEC 61290-3.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-10-5:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-10-5:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: 10-5

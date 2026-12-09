@@ -1,0 +1,92 @@
+---
+id: EVSEN6107631102012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-110: Detail specification for shielded, free and fixed connectors
+    for data transmission with frequencies up to 1 000 MHz'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Product requirements - Part 3-110:
+    Detail specification for shielded, free and fixed connectors for data transmission
+    with frequencies up to 1 000 MHz'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61076-3-110-2012
+docidentifier:
+- content: EVS-EN 61076-3-110:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61076 is a detail specification for two-part connectors.
+    This detail specification covers mechanical and environmental requirements, and
+    electrical transmission requirements for frequencies up to 1 000 MHz. These connectors
+    can be used as category 7A connectors in class FA cabling systems specified in
+    ISO/IEC 11801.1 The connectors are intermateable with IEC 60603-7 series connectors
+    (see 3.3). The connectors are interoperable with IEC 60603-7-7 and IEC 60603-7-71
+    connectors (see 3.4). The connectors are backward compatible with IEC 60603-7-7
+    and IEC 60603-7-71 connectors (see 3.5).
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-3-110:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-3-110:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: 3-110

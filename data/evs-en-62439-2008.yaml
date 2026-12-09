@@ -1,0 +1,71 @@
+---
+id: EVSEN624392008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62439-2008
+docidentifier:
+- content: EVS-EN 62439:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard is applicable to high-availability automation
+    networks based on the ISO/IEC 8802-3 (Ethernet) technology. This International
+    Standard specifies •  a classification scheme for network characteristics (see
+    Annex A); •  a methodology for estimating network availability (see Annex B);
+    •  a set of communication protocols that realize high availability automation
+    networks via the use of redundancy and that can be used in a variety of applications
+    (see Clauses 5, 6, 7, 8).
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62439:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62439'

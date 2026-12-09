@@ -1,0 +1,87 @@
+---
+id: EVSENIEC61000322019A12021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits for harmonic current emissions (equipment input current ≤16 A per
+    phase) (IEC 61000-3-2:2018/A1:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-2: Limits - Limits for harmonic
+    current emissions (equipment input current ≤16 A per phase) (IEC 61000-3-2:2018/A1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-3-2-2019-a1-2021
+docidentifier:
+- content: EVS-EN IEC 61000-3-2:2019/A1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-3-2 deals with limiting harmonic currents injected into the public supply system. It specifies limits of harmonic components of the input current which can be produced by equipment tested under specified conditions. IEC 61000-3-2 applies to electrical and electronic equipment with a rated input current of up to 16 A per phase and is intended to be connected to public low-voltage distribution systems.\r\nIEC 61000-3-2:2018/A1:2020 modifies the European standard IEC 61000-3-2:2018. The main text and the consolidated version which consists the of main text and the amendment can be found in the standard’s history."
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-2:2018/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-2:2019/A1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '3'

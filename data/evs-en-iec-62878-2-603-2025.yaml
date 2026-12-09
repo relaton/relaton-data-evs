@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6287826032025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Device embedding assembly technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-603: Guideline for stacked electronic module'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method of intra-module electrical connectivity
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Device embedding assembly technology - Part 2-603: Guideline for stacked
+    electronic module - Test method of intra-module electrical connectivity'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62878-2-603-2025
+docidentifier:
+- content: EVS-EN IEC 62878-2-603:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62878-2-603:2025 specifies the electrical test method to detect electrical
+    connectivity defects of the stacked electronic module caused by the stacking assembly
+    process to stack some stackable electronic modules. This method is realized to
+    make use of bidirectional serial communication bus interface applied to the stackable
+    electronic modules which are assured as "known good module" (KGM).
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62878-2-603:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62878-2-603:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62878'
+    partnumber: '2'

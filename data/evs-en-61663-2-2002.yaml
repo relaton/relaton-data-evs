@@ -1,0 +1,92 @@
+---
+id: EVSEN6166322002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lightning protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunication lines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Lines using metallic conductors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Lightning protection - Telecommunication lines - Part 2: Lines using metallic
+    conductors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61663-2-2002
+docidentifier:
+- content: EVS-EN 61663-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of this part of IEC 61663 is protection against lightning of
+    outdoor telecommunication lines using metallic conductors ( e.g. access network,
+    lines between buildings). Its object is to protect telecommunication lines and
+    connected equipment against the direct and indirect influence of lightning by
+    limiting the risk of damage due to overvoltages and overcurrents, liable to occur
+    in these lines, to values which are lower than or equal to tolerable risk of damage.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61663-2:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61663-2:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61663'
+    partnumber: '2'

@@ -1,0 +1,86 @@
+---
+id: EVSENISO122412022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal insulation for building equipment and industrial installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation rules (ISO 12241:2022, Corrected version 2022-11)
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal insulation for building equipment and industrial installations
+    - Calculation rules (ISO 12241:2022, Corrected version 2022-11)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-12241-2022
+docidentifier:
+- content: EVS-EN ISO 12241:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document gives rules for the calculation of heat-transfer-related
+    properties of building equipment and industrial installations, predominantly under
+    steady-state conditions. This document also gives a simplified approach for the
+    calculation of thermal bridges.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12241:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12241:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  - code: 91.140.01
+    text: Installations in buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12241'

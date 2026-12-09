@@ -1,0 +1,106 @@
+---
+id: EVSENIEC6297412024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Monitoring and measuring systems used for data collection, aggregation
+    and analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Device requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Monitoring and measuring systems used for data collection, aggregation
+    and analysis - Part 1: Device requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62974-1-2024
+docidentifier:
+- content: EVS-EN IEC 62974-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62974-1:2024 specifies product and performance requirements for devices
+    that fall under the heading of "monitoring and measuring systems used for data
+    collection, aggregation and analysis", for industrial, commercial, and similar
+    use rated below or equal to 1 kV AC and 1,5 kV DC.These devices are fixed and
+    are intended to be used indoors as panel-mounted devices, or as modular devices
+    fixed on a DIN rail, or as housing devices fixed on a DIN rail, or as devices
+    fixed by other means inside a cabinet.These devices are used to upload or download
+    information (energy measured on loads, power metering and monitoring data, temperature
+    information, etc.), mainly for energy efficiency purposes. These devices are known
+    as energy servers (ESE), energy data loggers (EDL), data gateways (DGW) and I/O
+    data concentrators (IODC) and are grouped together under the family name of Data
+    Management Devices (DMD).This document does not cover:• devices used only in the
+    consumer market (living quarters) or household;• devices used in the smart metering
+    infrastructure (e.g. smart meters);• devices used in the smart grid infrastructure;•
+    devices used as IT servers in the information technology business;• power metering
+    and monitoring devices (PMD);• I/O data concentrators already covered by a specific
+    product standard;• communication protocols and interoperability;• power quality
+    instruments (PQI);• software used for the data collection and analysis of the
+    power quality for the supply side.IEC 62974-1:2024 cancels and replaces the first
+    edition published in 2017. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) the performance criteria have been reviewed;b) EMC and safety
+    requirements have been improved;c) mechanical requirements have been clarified
+    and amended.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62974-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62974-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62974'
+    partnumber: '1'

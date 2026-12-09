@@ -1,0 +1,94 @@
+---
+id: EVSEN6051211002012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-100: General -- Applicable publications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Tests and measurements - Part 1-100:
+    General -- Applicable publications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-1-100-2012
+docidentifier:
+- content: EVS-EN 60512-1-100:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60512 provides a listing of the 60512 series of standards
+    for specific tests that are created for connectors. Further it gives cross-references
+    with the former (60)512 standards, where different test numbers were used. The
+    connector tests as such are mainly identical with the previously published standards;
+    minor changes may be introduced due to technical developments (e.g. other soldering
+    temperatures in soldering tests, resulting from the introduction of lead-free
+    soldering). The former issues were in booklets, with several related tests in
+    one document, while the present issues are leaflets, each featuring one single
+    test.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-1-100:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-1-100:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 1-100

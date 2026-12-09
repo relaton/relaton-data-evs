@@ -1,0 +1,72 @@
+---
+id: EVSTBR014A12001
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Business Tele Communications (BTC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 64 kbit/s digital unrestricted leased line with octet integrity (D64U)
+  type: title-main
+- language: en
+  script: Latn
+  content: Attachment requirements for terminal equipment interface
+  type: title-part
+- language: en
+  script: Latn
+  content: Business Tele Communications (BTC) - 64 kbit/s digital unrestricted leased
+    line with octet integrity (D64U) - Attachment requirements for terminal equipment
+    interface
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-tbr-014-a1-2001
+docidentifier:
+- content: EVS-TBR 014/A1:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This TBR specifies the attachment requirements and corresponding test principles
+    for a terminal equipment interface for connection to the network termination points
+    of ONP 64 kbit/S digital unstructured leased lines with octet integrity. The term
+    "attachment requirements" in the context of this TBR describes the essential requirements
+    for access which have to be fullfilled under the second Phase Directive (91/263/EEC).
+    Conformance to these requirements does not guarantee end-to-end interoperability.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: TBR 014/A1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

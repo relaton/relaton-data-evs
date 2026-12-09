@@ -1,0 +1,93 @@
+---
+id: EVSEN173552020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication device for urban rail
+  type: title-main
+- language: en
+  script: Latn
+  content: System requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Communication device for urban rail - System requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17355-2020
+docidentifier:
+- content: EVS-EN 17355:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the following elements for urban rail rolling stock:-  the
+    functional requirements for a communication device between passengers and driver
+    or operations control centre (OCC);-  the dynamic behaviour of the communication
+    device.This document is applicable to the categories I to III of urban rail rolling
+    stock defined in CEN/CLC Guide 26:-  (I) Metros;-  (II) Trams;-  (III) Light Rail.NOTE
+    1  CEN/CLC Guide 26 defines metro, tram and light rail as public transport systems
+    permanently guided at least by one rail, intended for the operation of local,
+    urban and suburban passenger services with self-propelled vehicles and operated
+    either segregated or not from general road and pedestrian traffic.This document
+    applies to urban rail rolling stock both with and without driver.NOTE 2  The communication
+    device is different from the PAS, but it can share some parts of the PAS to achieve
+    its functionalities.NOTE 3  The PAS is regarded as a safety relevant system whereas
+    communication device is non-safety relevant aid to passengers.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17355:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17355'

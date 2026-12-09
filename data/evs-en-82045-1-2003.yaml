@@ -1,0 +1,92 @@
+---
+id: EVSEN8204512003
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Document management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Principles and methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Document management - Part 1: Principles and methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-82045-1-2003
+docidentifier:
+- content: EVS-EN 82045-1:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies principles and methods to define metadata for the management
+    of documents associated with objects throughout their life cycle; This cycle generally
+    covers a range from the conceptual idea of a document to its deletion. The established
+    principles and methods are basic for all document management systems. This part
+    is intended as a general basic standard in all application fields and provides
+    the framework applicable for part 2.  International Standard 82045 is primarily
+    intended as a resource for the use in computerised systems such as Electronic
+    Document Management Systems (EDMS) or Product Data Management Systems (PDMS) for
+    the management, retrieval, storage and selection and archiving of documents, and
+    as a basis for the exchange of documents.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 82045-1:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 82045-1:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '82045'
+    partnumber: '1'

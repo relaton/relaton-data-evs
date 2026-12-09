@@ -1,0 +1,95 @@
+---
+id: EVSEN502422016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric dishwashers for household use
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for measuring the performance
+  type: title-main
+- language: en
+  script: Latn
+  content: Electric dishwashers for household use - Test methods for measuring the
+    performance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50242-2016
+docidentifier:
+- content: EVS-EN 50242:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Via mandate 481 the European Commission charged Cenelec with the revision
+    of the current test standard to prevent circumvention during energy labelling
+    tests. A dishwasher should not react through the usage of different sensors to
+    a specific test scenario. Due to the fact that a soiled load is used for cleaning
+    performance testing but not for drying performance tests, the test scenarios are
+    not identical. Several solutions were proposed and failed. Finally it was decided
+    to decided to test the applicability of a combined cleaning and drying evaluation
+    (CCD). The method is to be added to the renumbered standard EN60436.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60436:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60436:2004/A1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60436:2004/A2:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50242:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 97.040.40
+    text: Dishwashers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50242'

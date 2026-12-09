@@ -1,0 +1,109 @@
+---
+id: EVSENIEC621382019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Software aspects for computer-based systems performing category B or C
+    functions
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control systems important to
+    safety - Software aspects for computer-based systems performing category B or
+    C functions
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62138-2019
+docidentifier:
+- content: EVS-EN IEC 62138:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies requirements for the software of computer-based
+    instrumentation and control (I&C) systems performing functions of safety category
+    B or C as defined by IEC 61226. It complements IEC 60880 which provides requirements
+    for the software of computer-based I&C systems performing functions of safety
+    category A.It is consistent with, and complementary to, IEC 61513. Activities
+    that are mainly system level activities (for example, integration, validation
+    and installation) are not addressed exhaustively by this document: requirements
+    that are not specific to software are deferred to IEC 61513.The link between functions
+    categories and system classes is given in IEC 61513. Since a given safety-classified
+    I&C system may perform functions of different safety categories andeven non safety-classified
+    functions, the requirements of this document are attached to the safety class
+    of the I&C system (class 2 or class 3).This document is not intended to be used
+    as a general-purpose software engineering guide. It applies to the software of
+    I&C systems of safety classes 2 or 3 for new nuclear power plants as well as to
+    I&C upgrading or back-fitting of existing plants.For existing plants, only a subset
+    of requirements is applicable and this subset has to be identified at the beginning
+    of any project.The purpose of the guidance provided by this document is to reduce,
+    as far as possible, thepotential for latent software faults to cause system failures,
+    either due to single software failures or multiple software failures (i.e. Common
+    Cause Failures due to software).This document does not explicitly address how
+    to protect software against those threats arising from malicious attacks, i.e.
+    cybersecurity, for computer-based systems. IEC 62645 provides requirements for
+    security programmes for computer-based systems.'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62138:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62138:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62138'

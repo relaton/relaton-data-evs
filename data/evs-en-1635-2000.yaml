@@ -1,0 +1,80 @@
+---
+id: EVSEN16352000
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bar coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar code symbols
+  type: title-part
+- language: en
+  script: Latn
+  content: Bar coding - Test specifications - Bar code symbols
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1635-2000
+docidentifier:
+- content: EVS-EN 1635:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the methodology for testing bar code symbols
+    for conformity with the symbology specification and defines a range of quality
+    grades based on the measurement of specific attributes of the symbol. It gives
+    information on possible causes of deviation from optimum grades to enable users
+    to take appropriate corrective action.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1635:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1635'

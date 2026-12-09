@@ -1,0 +1,95 @@
+---
+id: EVSEN622952009
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common communication protocol  for inter-connectivity on heterogeneous
+    networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimedia systems - Common communication protocol  for inter-connectivity
+    on heterogeneous networks
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62295-2009
+docidentifier:
+- content: EVS-EN 62295:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the common communication protocol
+    (CCP) layer that is capable of providing interoperability and interconnectivity
+    between heterogeneous network technologies, as well as the basic data transmission
+    scheme between devices linked to heterogeneous networks through the CCP layer.
+    The standard also specifies the packet structure in the CCP layer and the common
+    addressing scheme that can be understood among heterogeneous devices. Furthermore,
+    there are specifications regarding protocols capable of providing diverse home
+    network applications through the CCP layer such as the home network management
+    protocol (HNMP), universal home control protocol (UHCP), home multimedia service
+    protocol (HMSP) and home data service protocol (HDSP).
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62295:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62295:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62295'

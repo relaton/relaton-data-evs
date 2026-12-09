@@ -1,0 +1,82 @@
+---
+id: EVSEN3191222V1112016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI); CAdES digital signatures;
+    Part 2: Extended CAdES signatures'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI); CAdES digital signatures;
+    Part 2: Extended CAdES signatures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-122-2-v1-1-1-2016
+docidentifier:
+- content: EVS-EN 319 122-2 V1.1.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part specifies CAdES digital signatures. CAdES signatures are built
+    on CMS signatures as specified in [i.7], by incorporation of signed and unsigned
+    attributes, which fulfil certain common requirements (such as the long term validity
+    of digital signatures, for instance) in a number of use cases. The present document
+    specifies a number of CAdES signature levels, each one based on different combinations
+    of attributes, with a higher degree of optionality than the CAdES baseline signatures
+    specified in part 1 of ETSI EN 319 122. CAdES digital signatures specified in
+    the two parts of ETSI EN 319 122 aim at supporting electronic signatures in different
+    regulatory frameworks.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 319 122-2 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 122
+    partnumber: '2'

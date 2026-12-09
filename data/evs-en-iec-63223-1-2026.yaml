@@ -1,0 +1,94 @@
+---
+id: EVSENIEC6322312026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Management of network assets in power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview, principles and terminology'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Management of network assets in power systems - Part 1: Overview, principles
+    and terminology'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63223-1-2026
+docidentifier:
+- content: EVS-EN IEC 63223-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63223 series [2] provides an overview of asset management,
+    its principles and value creation options for the management of network assets
+    in power systems. This document can be applied to all types of network assets
+    and by all types and sizes of power network companies. The term power network
+    company does not necessarily refer to legally structured companies.In this document,
+    network assets refer mainly to the physical assets of the electrical energy network,
+    meaning items, equipment, or systems that have potential or actual value for the
+    electric company and are part of the power lines and substations responsible for
+    the transmission and distribution of electrical energy. Examples of network assets
+    that can be included in the asset portfolio of a power network company are presented
+    in IEC 63223-2:2026 [6], 4.2.2.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63223-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63223-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63223'
+    partnumber: '1'

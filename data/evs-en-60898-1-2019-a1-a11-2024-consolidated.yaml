@@ -1,0 +1,153 @@
+---
+id: EVSEN6089812019A1A112024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Circuit-breakers for overcurrent protection for household and similar installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Circuit-breakers for a.c. operation (IEC 60898-1:2015, modified
+    + IEC 60898-1:2015/AMD1:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical accessories - Circuit-breakers for overcurrent protection for
+    household and similar installations - Part 1: Circuit-breakers for a.c. operation
+    (IEC 60898-1:2015, modified + IEC 60898-1:2015/AMD1:2019)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60898-1-2019-a1-a11-2024-consolidated
+docidentifier:
+- content: EVS-EN 60898-1:2019+A1+A11:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60898 applies to a.c. air-break circuit-breakers for operation
+    at 50 Hz, 60 Hz or 50/60 Hz, having a rated voltage not exceeding 440 V (between
+    phases), a rated current not exceeding 125 A and a rated short-circuit capacity
+    not exceeding 25 000 A.As far as possible, it is in line with the requirements
+    contained in IEC 60947-2.NOTE 1  Additional requirements are necessary for circuit-breakers
+    used in locations having more severe overvoltage conditions.These circuit-breakers
+    are intended for the protection against overcurrents of wiring installations of
+    buildings and similar applications; they are designed for use by uninstructed
+    people and do not require maintenance.They are intended for use in an environment
+    with pollution degree 2 For an environment with a higher pollution degree, enclosures
+    giving the appropriate degree of protection are used.They are suitable for isolation.Circuit-breakers
+    of this standard, with exception of those rated 120 V or 120/240 V (see Table
+    1), are suitable for use in IT systems.This standard also applies to circuit-breakers
+    having more than one rated current, provided that the means for changing from
+    one discrete rating to another is not accessible in normal service and that the
+    rating cannot be changed without the use of a tool.This standard does not apply
+    to–  circuit-breakers intended to protect motors;–  circuit-breakers, the current
+    setting of which is adjustable by means accessible to the user.For circuit-breakers
+    having a degree of protection higher than IP20 according to IEC 60529, for use
+    in locations where arduous environmental conditions prevail (e.g. excessive humidity,
+    heat or cold or deposition of dust) and in hazardous locations (e.g. where explosions
+    are liable to occur), special constructions may be required.This document does
+    not apply to circuit-breakers for DC operation that are covered by IEC 60898-3.This
+    standard does not apply to circuit-breakers for a.c. and d.c. operation,which
+    is covered by IEC 60898-2.This standard does not apply to circuit-breakers which
+    incorporate residual current tripping devices, which is covered by  IEC 61009-1,
+    IEC 61009-2-1, and IEC 61009-2-2.A guide for coordination under short-circuit
+    conditions between a circuit-breaker and another short-circuit protective device
+    (SCPDs) is given in Annex D. For more severe overvoltage conditions, circuit-breakers
+    complying with other standards (e.g. IEC 60947-2) should be used.NOTE 2 Circuit-breakers
+    within the scope of this standard can also be used for protection against electric
+    shock in case of fault, depending on their tripping characteristics and on the
+    characteristics of the installation. The criterion of application for such purposes
+    is dealt with by installation rules.NOTE 3  Recommendations for the dimensional
+    coordination between enclosures and circuit breakers for mounting on rails according
+    to EN 60715 or equivalent means are given in the CENELEC report PD CLC/TR 50473.This
+    standard contains all requirements necessary to ensure compliance with the operational
+    characteristics required for these devices by type tests.It also contains the
+    details relative to test requirements and methods of testing necessary to ensure
+    reproducibility of test results.This standard statesa)  the characteristics of
+    circuit-breakers;b)  the conditions with which circuit-breakers shall comply,
+    with reference to:1)  their operation and behaviour in normal service;2)  their
+    operation and behaviour in case of overload;3)  their operation and behaviour
+    in case of short-circuits up to their rated short-circuit capacity;4)  their dielectric
+    properties;c)  the tests intended for confirming that these conditions have been
+    met and the methods to be adopted for the tests;d)  the data to be marked on the
+    devices;e)  the test sequences to be carried out and the number of samples (see
+    Annex C);f)  the co-ordination under short-circuit conditions with another short-circuit
+    protective device (SCPD) associated in the same circuit (see Annex D);g)  the
+    routine tests to be carried out on each circuit-breaker to reveal unacceptable
+    variations in material or manufacture, likely to affect safety (see Annex I).
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60898-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60898-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60898-1:2015/AMD 1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60898-1:2019/A1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60898-1:2019/A11:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60898'
+    partnumber: '1'

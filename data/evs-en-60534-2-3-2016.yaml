@@ -1,0 +1,98 @@
+---
+id: EVSEN60534232016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Flow capacity'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control valves - Part 2-3: Flow capacity - Test procedures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60534-2-3-2016
+docidentifier:
+- content: EVS-EN 60534-2-3:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60534-2-3:2015(E) is applicable to industrial-process control valves
+    and provides the flow capacity test procedures for determining the following variables
+    used in the equations given in IEC 60534-2-1:a) flow coefficient C;b) liquid pressure
+    recovery factor without attached fittings FL;c) combined liquid pressure recovery
+    factor and piping geometry factor of a control valve with attached fittings FLP;d)
+    piping geometry factor FP;e) pressure differential ratio factors xT and xTP;f)
+    valve style modifier Fd;g) Reynolds number factor FR. This third edition cancels
+    and replaces the second edition published in 1997, of which it constitutes a technical
+    revision. This edition includes the following significant technical changes with
+    respect to the previous edition:a) Addition of informative Annexes B, C, D, E
+    and F.b) Organizational and formatting changes were made to group technically
+    related subject matter.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60534-2-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60534-2-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60534'
+    partnumber: 2-3

@@ -1,0 +1,100 @@
+---
+id: EVSENIEC61169212022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Sectional specification for RF connectors with inner diameter
+    of outer conductor 9,5 mm (0,374 in) with screw coupling -- Characteristic impedance
+    50 ohms (Type SC)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 21: Sectional specification for RF connectors
+    with inner diameter of outer conductor 9,5 mm (0,374 in) with screw coupling --
+    Characteristic impedance 50 ohms (Type SC)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61169-21-2022
+docidentifier:
+- content: EVS-EN IEC 61169-21:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61169, which is a sectional specification (SS), provides
+    information and rules for preparation of detail specification for type SC threaded
+    RF coaxial connectors with 50 Ω characteristic impedance. The connectors are used
+    with flexible and semi-rigid cables. And they are recommended to be utilized in
+    medium power and low reflection applications up to 11 GHz. The dielectric filled
+    interface is especially beneficial in applications involving severe environmental
+    exposure. It prescribes mating face dimensions, dimensional details, gauging information
+    for general connectors - grade 2 and standard test connectors - grade 0 as well
+    as test schedules and inspection requirements selected from IEC 61169-1, applicable
+    to all detail specifications relating to type SC RF connectors. Type SC interface
+    specified in this specification is equivalent to type SC-B interface in IEC 60169-21:
+    1985. This specification indicates recommended performance characteristics to
+    be considered when writing a detail specification and it covers test schedules
+    and inspection requirements for assessment levels M and H. NOTE: For this part,
+    original dimensions are in inches. All undimensioned pictorial configurations
+    are for reference purpose only.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-21:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61169-21:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '21'

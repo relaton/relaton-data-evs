@@ -1,0 +1,89 @@
+---
+id: EVSENISO192992020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security framework (ISO 19299:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Security framework (ISO 19299:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19299-2020
+docidentifier:
+- content: EVS-EN ISO 19299:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines an information security framework for all organizational
+    and technical entities of an EFC scheme and for the related interfaces, based
+    on the system architecture defined in ISO 17573-1. The security framework describes
+    a set of security requirements and associated security measures.Annex D contains
+    a list of potential threats to EFC systems and a possible relation to the defined
+    security requirements. These threats can be used for a threat analysis to identify
+    the relevant security requirements for an EFC system.The relevant security measures
+    to secure EFC systems can then be derived from the identified security requirements.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19299:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19299:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19299'

@@ -1,0 +1,76 @@
+---
+id: EVSEN3003952V1332025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "TETRA and Critical Communications Evolution (TCCE);\r\nSpeech codec for full-rate traffic channel;\r\nPart 2: TETRA codec"
+  type: title-main
+- language: en
+  script: Latn
+  content: "TETRA and Critical Communications Evolution (TCCE);\r\nSpeech codec for full-rate traffic channel;\r\nPart 2: TETRA codec"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-395-2-v1-3-3-2025
+docidentifier:
+- content: EVS-EN 300 395-2 V1.3.3:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document contains the full specification of the speech codecs
+    for use in the Terrestrial Trunked Radio (TETRA) system.The TETRA codec specified
+    in clauses 4 to 8 is mandatory for all TETRA mobiles and networks. The AMR codec
+    specified in clauses 9 to 12 is optional. If the AMR codec is implemented, all
+    clauses from 9 to 12 applies.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 395-2 V1.3.3
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 395
+    partnumber: '2'

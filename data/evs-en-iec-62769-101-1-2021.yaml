@@ -1,0 +1,86 @@
+---
+id: EVSENIEC6276910112021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device Integration (FDI)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 101-1: Profiles'
+  type: title-main
+- language: en
+  script: Latn
+  content: Foundation Fieldbus H1
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device Integration (FDI) - Part 101-1: Profiles - Foundation Fieldbus
+    H1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62769-101-1-2021
+docidentifier:
+- content: EVS-EN IEC 62769-101-1:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62769-101-1:2020 specifies the IEC 62769 profile for IEC 61784 1_CP
+    1/1 (FOUNDATION™ Fieldbus H1).
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-101-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62769-101-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62769'
+    partnumber: '101'

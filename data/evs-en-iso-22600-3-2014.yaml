@@ -1,0 +1,113 @@
+---
+id: EVSENISO2260032014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Privilege management and access control
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Implementations (ISO 22600-3:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Privilege management and access control - Part 3:
+    Implementations (ISO 22600-3:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-22600-3-2014
+docidentifier:
+- content: EVS-EN ISO 22600-3:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This multi part International Standard defines privilege management and
+    access control services required for communication and use of distributed health
+    information over domain and security borders. The document introduces principles
+    and specifies services needed for managing privileges and access control. It specifies
+    the necessary component-based concepts and is intended to support their technical
+    implementation. It does not specify the use of these concepts in particular clinical
+    process pathways nor does it address the safety concerns, if any, associated with
+    their use.While Part 1 is a narrative introduction to the problem of policy bridging
+    in the context of inter-organizational communication and co-operation, Part 2
+    defines a generic development process for analysing, designing, implementing and
+    deploying semantically health information systems. The security services needed
+    due to legal, social, organisational, user-related, functional and technological
+    requirements have to be embedded in the advanced and sustainable system architecture
+    meeting the paradigms for semantic interoperability.This Part 3 of the ISO 26000
+    instantiates requirements for repositories for access control policies and requirements
+    for privilege management infrastructures. It provides implementation examples
+    of the formal models specified in Part 2.This International Standard excludes
+    platform-specific and implementation details. It does not specify technical communication
+    security services, authentication techniques and protocols that have been established
+    in other standards such as, e.g., ISO 7498-2 Information processing systems, Open
+    Systems Interconnection, Basic Reference Model - Part 2: Security Architecture,
+    ISO/IEC 10745 (ITU-T X.803), ISO/IEC 13594 - IT-Lower layers security (ITU-T X.802)
+    and ISO/IEC 10181-1 (ITU-T X.810), ISO/IEC 9594-8 Information technology - Open
+    Systems Interconnection - The Directory – Part 8 – Authentication framework (equiv.
+    to ITU-T/X.509, ISO/IEC 9796 Security techniques, Digital signature scheme giving
+    message recovery, multiple Parts (1-2), ISO/IEC 9797 Security techniques, Message
+    authentication codes, ISO/IEC 9798 Information technology – Security techniques
+    – Entity authentication.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22600-3:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22600-3:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '22600'
+    partnumber: '3'

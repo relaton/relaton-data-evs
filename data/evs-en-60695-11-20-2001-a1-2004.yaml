@@ -1,0 +1,89 @@
+---
+id: EVSEN6069511202001A12004
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-20: Test flames'
+  type: title-main
+- language: en
+  script: Latn
+  content: 500 W flame test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire hazard testing - Part 11-20: Test flames - 500 W flame test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60695-11-20-2001-a1-2004
+docidentifier:
+- content: EVS-EN 60695-11-20:2001/A1:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a small-scale laboratory screening procedure for comparing the
+    relative burning behaviour of specimens made from plastics and other non-metallic
+    materials, as well as their resistance to burn-through when exposed to a flame
+    ignition source of 500 W nominal power. The test method described is intended
+    to characterize material performance, for example for quality control purposes,
+    and is not intended to assess the behaviour to fire of building materials or furnishings.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60695-11-20:1999/A1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-20:1999/A1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60695'
+    partnumber: 11-20

@@ -1,0 +1,106 @@
+---
+id: EVSENIEC614005032022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 50-3: Use of nacelle-mounted lidars for wind measurements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 50-3: Use of nacelle-mounted lidars
+    for wind measurements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-50-3-2022
+docidentifier:
+- content: EVS-EN IEC 61400-50-3:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this part of IEC 61400 is to describe procedures and methods
+    that ensure that wind measurements using nacelle-mounted wind lidars are carried
+    out and reported consistently and according to best practice. This document does
+    not prescribe the purpose or use case of the wind measurements. However, as this
+    document forms part of the IEC 61400 series of standards, it is anticipated that
+    the wind measurements will be used in relation to some form of wind energy test
+    or resource assessment.The scope of this document is limited to forward-looking
+    nacelle-mounted wind lidars (i.e. the measurement volume is located upstream of
+    the turbine rotor).This document aims to be applicable to any type and make of
+    nacelle-mounted wind lidar. The method and requirements provided in this document
+    are independent of the model and type of instrument, and also of the measurement
+    principle and should allow application to new types of nacelle-mounted lidar.This
+    document aims to describe wind measurements using nacelle-mounted wind lidar with
+    sufficient quality for the use case of power performance testing (according to
+    IEC 61400-12-1:2017). Readers of this document should consider that other use
+    cases may have other specific requirements.This document only provides guidance
+    for measurements in flat terrain and offshore as defined in IEC 61400-12-1:2017,
+    Annex B. Application to complex terrain has been excluded from the scope due to
+    limited experience at the time of writing this document.Corrections for induction
+    zone or blockage effects are not included in the scope of this document. However,
+    such correction or uncertainty estimation due to blockage effects may be applied
+    if required by the use case, under the responsibility of the user.The purpose
+    of this document is to provide guidance for wind measurements. HSE requirements
+    (e.g. laser operation) are out of the scope of this document although they are
+    important.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-50-3:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-50-3:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '50'

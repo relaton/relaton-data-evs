@@ -1,0 +1,103 @@
+---
+id: EVSENISO1673912020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industry Foundation Classes (IFC) for data sharing in the construction
+    and facility management industries
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Data schema (ISO 16739-1:2018)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industry Foundation Classes (IFC) for data sharing in the construction
+    and facility management industries - Part 1: Data schema (ISO 16739-1:2018)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16739-1-2020
+docidentifier:
+- content: EVS-EN ISO 16739-1:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Industry Foundation Classes, IFC, are an open international standard
+    for Building Information Model (BIM) data that are exchanged and shared among
+    software applications used by the various participants in the construction or
+    facility management industry sector. The standard includes definitions that cover
+    data required for buildings over their life cycle. This release, and upcoming
+    releases, extend the scope to include data definitions for infrastructure assets
+    over their life cycle as well.The Industry Foundation Classes specify a data schema
+    and an exchange file format structure. The data schema is defined in- EXPRESS
+    data specification language, defined in ISO 10303-11,- XML Schema definition language
+    (XSD), defined in XML Schema W3C Recommendation,whereas the EXPRESS schema definition
+    is the source and the XML schema definition is generated from the EXPRESS schema
+    according to the mapping rules defined in ISO 10303-28. The exchange file formats
+    for exchanging and sharing data according to the conceptual schema are- Clear
+    text encoding of the exchange structure, defined in ISO 10303-21,- Extensible
+    Markup Language (XML), defined in XML W3C Recommendation.Alternative exchange
+    file formats may be used if they conform to the data schemas.ISO 16739-1:2017
+    of IFC consists of the data schemas, represented as an EXPRESS schema and an XML
+    schema, and reference data, represented as definitions of property and quantity
+    names, and formal and informative descriptions.A subset of the data schema and
+    referenced data is referred to as a Model View Definition (MVD). A particular
+    MVD is defined to support one or many recognized workflows in the construction
+    and facility management industry sector. Each workflow identifies data exchange
+    requirements for software applications. Conforming software applications need
+    to identity the model view definition they conform to.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16739-1:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16739-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16739'
+    partnumber: '1'

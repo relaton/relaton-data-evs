@@ -1,0 +1,93 @@
+---
+id: EVSEN61169472012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 47: Sectional specification -- Radio-frequency coaxial connectors
+    with clamp coupling, typically for use in 75 Ω cable networks (type F-Quick) (IEC
+    61169-47:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 47: Sectional specification -- Radio-frequency
+    coaxial connectors with clamp coupling, typically for use in 75 Ω cable networks
+    (type F-Quick) (IEC 61169-47:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-47-2012
+docidentifier:
+- content: EVS-EN 61169-47:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61169, which is a sectional specification (SS), provides
+    information and rules for the preparation of detail specifications (DS) for RF
+    coaxial connectors with clamp coupling, typically for use in 75 Ω cable networks
+    (type F-Quick). It describes the interface dimensions with gauging information,
+    electrical and mechanical performance including the mandatory tests selected from
+    IEC 61169-1, applicable to all DS relating to type F-Quick connectors. This specification
+    indicates the recommended performance characteristics to be considered when writing
+    a DS and covers test schedules and inspection requirements. NOTE This interface
+    is typically used for indoor connections, which are easily disconnected and reconnected.
+    The typical application is for F-type coaxial receiver leads or F-type coaxial
+    patch cables. The interface may also be known as a Push – On connector. It is
+    preferred to use the fixed (screwed) connectors type F according to IEC 61169-24:2009.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-47:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-47:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '47'

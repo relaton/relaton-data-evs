@@ -1,0 +1,95 @@
+---
+id: EVSENIEC622711012021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 101: Synthetic testing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 101: Synthetic testing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62271-101-2021
+docidentifier:
+- content: EVS-EN IEC 62271-101:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62271-101:2021 mainly applies to AC circuit-breakers within the scope
+    of IEC 62271-100. It provides the general rules for testing AC circuit-breakers,
+    for making and breaking capacities over the range of test duties described in
+    7.102 to 7.111 of IEC 62271-100:2021, by synthetic methods.It has been proven
+    that synthetic testing is an economical and technically correct way to test high-voltage
+    AC circuit-breakers according to the requirements of IEC 62271-100 and that it
+    is equivalent to direct testing.The methods and techniques described are those
+    in general use. The purpose of this document is to establish criteria for synthetic
+    testing and for the proper evaluation of results. Such criteria will establish
+    the validity of the test method without imposing restraints on innovation of test
+    circuitry.This third edition cancels and replaces the second edition published
+    in 2012 and Amendment 1:2017. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    second edition:a) alignment with the third edition of IEC 62271-100:2021;b) update
+    this document with the last methods and techniques used for synthetic tests.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-101:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-101:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '101'

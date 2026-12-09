@@ -1,0 +1,89 @@
+---
+id: EVSEN46600032011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modular and Open Avionics Architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 003: Communications/Network'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Modular and Open Avionics Architectures - Part 003:
+    Communications/Network'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4660-003-2011
+docidentifier:
+- content: EVS-EN 4660-003:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard details the functionality and principle interfaces for the
+    ASAAC (Allied Standard Avionics Architecture Council) Network to ensure the interoperability
+    of Common Functional Modules and design guidelines to assist in implementation
+    of such a network. It is one of a set of standards that define an ASAAC Integrated
+    Modular Avionics (IMA) System. The purpose of this standard is to establish by
+    means of well defined interfaces and functionality, a network design that is technology
+    transparent, that is open to a multi-vendor market and that can make the best
+    use of Commercial Off The Shelf (COTS) technologies. Therefore, the associated
+    data communication network topology, protocols and technologies are not identified
+    in this document. For these items the document identifies the issues that should
+    be considered when defining a specific network implementation to support the ASAAC
+    architecture and provides guidelines to assist.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-003:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4660'
+    partnumber: '003'

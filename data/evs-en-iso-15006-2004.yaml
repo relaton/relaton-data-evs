@@ -1,0 +1,90 @@
+---
+id: EVSENISO150062004
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ergonomic aspects of transport information and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Specifications and compliance procedures for in-vehicle auditory presentation
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles - Ergonomic aspects of transport information and control
+    systems - Specifications and compliance procedures for in-vehicle auditory presentation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15006-2004
+docidentifier:
+- content: EVS-EN ISO 15006:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes ergonomic specifications for the
+    presentation of auditory information related to transport information and control
+    systems (TICS) through speech or sounds. It applies only to the use of auditory
+    displays when the vehicle is in motion. It presents a set of requirements and
+    recommendations for in-vehicle auditory messages from TICS, and provides message
+    characteristics and functional factors for maximizing message intelligibility
+    and utility while helping prevent auditory or mental overload.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15006:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15006:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15006'

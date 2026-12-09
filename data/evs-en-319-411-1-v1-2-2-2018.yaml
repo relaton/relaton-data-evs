@@ -1,0 +1,96 @@
+---
+id: EVSEN3194111V1222018
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI);Policy and security requirements
+    for Trust Service Providers issuing certificates;Part 1: General requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electronic Signatures and Infrastructures (ESI);Policy and security requirements
+    for Trust Service Providers issuing certificates;Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-411-1-v1-2-2-2018
+docidentifier:
+- content: EVS-EN 319 411-1 V1.2.2:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies generally applicable policy and security
+    requirements for Trust Service Providers (TSP) issuing public key certificates,
+    including trusted web site certificates. The policy and security requirements
+    are defined in terms of requirements for the issuance, maintenance and life-cycle
+    management of certificates. These policy and security requirements support several
+    reference certificate policies, defined in clauses 4 and 5. A framework for the
+    definition of policy requirements for TSPs issuing certificates in a specific
+    context where particular requirements apply is defined in clause 7. The present
+    document covers requirements for CA hierarchies, however this is limited to supporting
+    the policies as specified in the present document. It does not include requirements
+    for root CAs and intermediate CAs for other purposes. The present document is
+    applicable to:• the general requirements of certification in support of cryptographic
+    mechanisms, including digital signatures for electronic signatures and seals;•
+    the general requirements of certification authorities issuing TLS/SSL certificates;•
+    the general requirements of the use of cryptography for authentication and encryption.
+    The present document does not specify how the requirements identified can be assessed
+    by an independent party, including requirements for information to be made available
+    to such independent assessors, or requirements on such assessors. NOTE: See ETSI
+    EN 319 403 [i.2] for guidance on assessment of TSP''s processes and services.
+    The present document references ETSI EN 319 401 [8] for general policy requirements
+    common to all classes of TSP''s services. The present document includes provisions
+    consistent with the requirements from the CA/Browser Forum in EVCG [4] and BRG
+    [5].'
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 319 411-1 V1.2.2
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 411
+    partnumber: '1'

@@ -1,0 +1,80 @@
+---
+id: EVSEN605052005
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Evaluation and qualification of electrical insulation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Evaluation and qualification of electrical insulation systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60505-2005
+docidentifier:
+- content: EVS-EN 60505:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Establishes the basis for estimating the ageing of electrical insulation
+    systems (EIS) under conditions of either electrical, thermal, mechanical, environmental
+    stresses or combinations of these (multifactor stresses). It specifies the principles
+    and procedures that should be followed, during the development of EIS functional
+    test and evaluation procedures, to establish the estimated service life for a
+    specific EIS. The main changes with respect to the previous edition concern the
+    amalgamation of the following standards, which, with the exception of IEC 60727-1,
+    will be withdrawn when this third edition is published: IEC 60791:1984, Performance
+    evaluation of insulation systems based on experience and functional tests  IEC
+    60792-1:1985, The multi-factor functional testing of electrical insulation systems
+    - Part 1: Test procedures IEC 60941:1988, Mechanical endurance functional tests
+    for electrical insulation systems  IEC 61356:1995, Functional evaluation of electrical
+    systems - Principles for test procedures when comparative testing is not feasible
+    IEC 61359:1995, Evaluation and identification of electric insulation systems -
+    Environment evaluation IEC 60727-1: 1982, Evaluation of electrical endurance of
+    electrical insulation systems - Part 1: General considerations and evaluation
+    procedures based on normal distributions Elements of IEC 60727-1 that are not
+    amalgamated will be considered in the next edition of that standard.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60505:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60505:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60505'

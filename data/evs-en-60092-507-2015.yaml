@@ -1,0 +1,94 @@
+---
+id: EVSEN600925072015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations in ships
+  type: title-intro
+- language: en
+  script: Latn
+  content: Part 507
+  type: title-main
+- language: en
+  script: Latn
+  content: Small vessels
+  type: title-part
+- language: en
+  script: Latn
+  content: Electrical installations in ships - Part 507 - Small vessels
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60092-507-2015
+docidentifier:
+- content: EVS-EN 60092-507:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60092 specifies requirements for the design, construction
+    and installation of electrical systems in small vessels, which have a length of
+    up to 50 m, or which have a gross tonnage not exceeding 500 Gross Tonnes (GT),
+    designed for use on inland waters or at sea. It is not intended to apply to:a)
+    small craft equipped only with a battery supplying circuits for engine starting
+    and navigation lighting recharged from an inboard or outboard engine driven alternator.b)
+    recreational craft of less than 24 m hull length requiring to conform to the Recreational
+    Craft Directive 94/25/EC Annex 1 Essential Requirements Part 5.3 Electrical systems,
+    except for three-phase alternating current installations in such recreational
+    craft which operate at a nominal voltage not exceeding AC 500 V.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60092-507:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60092-507:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.60
+    text: Electrical equipment of ships and  of marine structures
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60092'
+    partnumber: '507'

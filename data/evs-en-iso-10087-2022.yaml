@@ -1,0 +1,88 @@
+---
+id: EVSENISO100872022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Small craft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Craft identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Coding system (ISO 10087:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Small craft - Craft identification - Coding system (ISO 10087:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10087-2022
+docidentifier:
+- content: EVS-EN ISO 10087:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes a coding system to achieve identification of
+    any small craft in terms of:a) identification code of the country of the manufacturer
+    of the craft;b) identification code of the manufacturer;c) serial number;d) month
+    and year of manufacture;e) model year.It applies to small craft of all types and
+    materials, of hull length, LH, up to 24 m.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10087:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10087:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10087'

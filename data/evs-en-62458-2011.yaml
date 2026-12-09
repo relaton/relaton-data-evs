@@ -1,0 +1,92 @@
+---
+id: EVSEN624582011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sound system equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electroacoustic transducers
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of large signal parameters
+  type: title-part
+- language: en
+  script: Latn
+  content: Sound system equipment - Electroacoustic transducers - Measurement of large
+    signal parameters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62458-2011
+docidentifier:
+- content: EVS-EN 62458:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to transducers such as loudspeaker
+    drive units, loudspeaker systems, headphones, micro-speakers, shakers and other
+    actuators using either an electro-dynamical or electro-magnetic motor coupled
+    with a mechanical suspension. The large signal behaviour of the transducer is
+    modelled by a lumped parameter model considering dominant nonlinearities such
+    as force factor, stiffness and inductance as shown in Figure 1. The standard defines
+    the basic terms and parameters of the model, the methods of measurements and the
+    way the results should be reported.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62458:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62458:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.50
+    text: Accessories
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62458'

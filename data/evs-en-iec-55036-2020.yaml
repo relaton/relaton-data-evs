@@ -1,0 +1,105 @@
+---
+id: EVSENIEC550362020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric and hybrid electric road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio disturbance characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of measurement for the protection of off-board receivers
+    below 30 MHz
+  type: title-part
+- language: en
+  script: Latn
+  content: Electric and hybrid electric road vehicles - Radio disturbance characteristics
+    - Limits and methods of measurement for the protection of off-board receivers
+    below 30 MHz
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-55036-2020
+docidentifier:
+- content: EVS-EN IEC 55036:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines limits for 3 m measurement distance and methods of
+    measurement that are designed to provide protection for off-board receivers (at
+    10 m distance) in the frequency range of 150 kHz to 30 MHz when used in the residential
+    environment.This document applies to the emission of electromagnetic energy which
+    might cause interference to radio reception and which is emitted from electric
+    and hybrid electric vehicles propelled by an internal traction battery (see 3.2
+    and3.3) when operated on the road.Vehicles covered by CISPR 36 have a traction
+    battery voltage between 100 V and 1 000 V.Electric vehicles that are subjected
+    to CISPR 14-1 are exempt from the application of this document.This document applies
+    only to road vehicles, where an electric propulsion is used for sustained speed
+    of more than 6 km/h.Vehicles where the electric motor is only used to start up
+    the internal combustion engine (e.g. “micro hybrid”) and vehicles where the electric
+    motor is used for additional propulsion only during acceleration (e.g. “48 V mild
+    hybrid vehicles”) are not in the scope of this document.NOTE Protection of receivers
+    used on board the same vehicle as the disturbance source(s) is covered by CISPR
+    25.The radiated emission requirements in this document are not intended to be
+    applicable to the intentional transmissions from a radio transmitter as defined
+    by the ITU including their spurious emissions.Annex C lists work being considered
+    for future revisions.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55036:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 36:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55036'

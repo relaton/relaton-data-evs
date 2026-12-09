@@ -1,0 +1,86 @@
+---
+id: EVSEN300468V11712022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Digital Video Broadcasting (DVB);\r\nSpecification for Service Information (SI) in DVB systems"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Digital Video Broadcasting (DVB);\r\nSpecification for Service Information (SI) in DVB systems"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-468-v1-17-1-2022
+docidentifier:
+- content: EVS-EN 300 468 V1.17.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document specifies the Service Information (SI) data which
+    forms a part of Digital Video Broadcasting (DVB) bitstreams, in order that the
+    user can be provided with information to assist in selection of services and/or
+    events within the bitstream, and so that the Integrated Receiver Decoder (IRD)
+    can automatically configure itself for the selected service. SI data for automatic
+    configuration is mostly specified within ISO/IEC 13818-1 as Program Specific Information
+    (PSI).The present document specifies additional data which complements the PSI
+    by providing data to aid automatic tuning of IRDs, and additional information
+    intended for display to the user. The manner of presentation of the information
+    is not specified in the present document, and IRD manufacturers have freedom to
+    choose appropriate presentation methods.It is expected that Electronic Programme
+    Guide (EPG) will be a feature of Digital TeleVision (TV) transmissions.The definition
+    of an EPG is outside the scope of the present document (i.e. the SI specification),
+    but the data contained within the SI specified in the present document may be
+    used as the basis for an EPG.Rules of operation for the implementation of the
+    present document are specified in ETSI TS 101 211.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 468 V1.17.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 468

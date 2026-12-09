@@ -1,0 +1,99 @@
+---
+id: EVSEN6155792015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical safety in low voltage distribution systems up to 1 000 v a.c.
+    And 1 500 v d.c.
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment for testing, measuring or monitoring of protective measures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Equipment for insulation fault location in IT systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical safety in low voltage distribution systems up to 1 000 v a.c.
+    And 1 500 v d.c. - Equipment for testing, measuring or monitoring of protective
+    measures - Part 9: Equipment for insulation fault location in IT systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61557-9-2015
+docidentifier:
+- content: EVS-EN 61557-9:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61557-9:2014 specifies the requirements for the insulation fault location
+    system (IFLS) which localizes insulation faults in any part of the system in unearthed
+    IT a.c. systems and unearthed IT a.c. systems with galvanically connected d.c.
+    circuits having nominal voltages up to 1 000 V a.c., as well as in unearthed IT
+    d.c. systems with voltages up to 1 500 V d.c., independent of the measuring principle.
+    IT systems are described in IEC 60364-4-41 amongst other literature. Additional
+    data for a selection of devices in other standards should be noted. This third
+    edition cancels and replaces the second edition published in 2009. This edition
+    constitutes a technical revision which includes the following significant technical
+    changes with respect to the previous edition:- the scope, normative references,
+    terms and definitions have been complemented;- abbreviations are listed and explained;-
+    requirements, marking and operating instructions have been revised;- mandatory
+    and optional functions have been defined and their terminology has been adapted
+    to IEC 61557-15;- mechanical requirements have been added;- Clause 6 "Tests" has
+    been revised; and- new Tables have been added.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61557-9:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61557-9:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61557'
+    partnumber: '9'

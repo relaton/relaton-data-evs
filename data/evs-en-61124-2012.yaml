@@ -1,0 +1,87 @@
+---
+id: EVSEN611242012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compliance tests for constant failure rate and constant failure intensity
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability testing - Compliance tests for constant failure rate and constant
+    failure intensity
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61124-2012
+docidentifier:
+- content: EVS-EN 61124:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard gives a number of optimized test plans, the
+    corresponding operating characteristic curves and expected test times. In addition
+    the algorithms for designing test plans using a spreadsheet program are also given,
+    together with guidance on how to choose test plans. This standard specifies procedures
+    to test whether an observed value of - failure rate, - failure intensity, - mean
+    time to failure (MTTF), - mean operating time between failures (MTBF), conforms
+    to a given requirement. It is assumed, except where otherwise stated, that during
+    the accumulated test time, the times to failure or the operating times between
+    failures are independent and identically exponentially distributed. This assumption
+    implies that the failure rate or failure intensity is constant. Four types of
+    test plans are described as follows: - truncated sequential tests; - time/failure
+    terminated tests; - fixed calendar time terminated tests without replacement;
+    - combined test plans. This standard does not cover guidance on how to plan, perform,
+    analyse and report a test. This information can be found in IEC 60300-3-5. This
+    standard does not describe test conditions. This information can be found in IEC
+    60605-2 and in IEC 60300-3-5.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61124:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61124:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61124'

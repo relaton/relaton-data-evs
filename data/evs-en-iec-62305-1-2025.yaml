@@ -1,0 +1,83 @@
+---
+id: EVSENIEC6230512025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection against lightning
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Protection against lightning - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62305-1-2025
+docidentifier:
+- content: EVS-EN IEC 62305-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 62305-1 provides general principles for the protection of structures against lightning, including their installations and contents, as well as persons.\r\nThere are no devices or methods capable of modifying the natural weather phenomena to the extent that they can prevent lightning discharges. Lightning flashes to, or nearby, structures (or lines connected to the structures) are hazardous to people, to the structures themselves, their contents and installations as well as to lines. This is why the application of lightning protection measures is essential.\r\nThe need for protection, the economic benefits of installing protection measures, and the selection of adequate protection measures should be determined in terms of risk management. Protection measures considered in the IEC 62305 series have been proven to be effective in risk reduction.\r\nThe following cases are outside the scope of IEC 62305-1:\r\n— railway systems,— vehicles, ships, aircraft, offshore installations,— underground high-pressure pipelines,— pipe, power and telecommunication lines separated from the structure,— nuclear power plants.\r\nThe IEC 62305 series should be considered as a minimum requirement for these structures.\r\nUntil any further information by CIGRE is available the lightning current parameters described in this document can be applied also for offshore installations. In these cases, structures usually fall under special regulations produced by various specialised authorities. For structures (subsidiary or others) not falling under such special regulations, the IEC 62305 series still applies.\r\nIEC 62305-1:2024 text has been approved in Europe as EN IEC 62305-1:2024 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62305-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62305-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62305'
+    partnumber: '1'

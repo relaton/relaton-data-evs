@@ -1,0 +1,85 @@
+---
+id: EVSEN611652006
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of Markov techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Application of Markov techniques
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61165-2006
+docidentifier:
+- content: EVS-EN 61165:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides guidance on the application of Markov
+    techniques to model and analyze a system and estimate reliability, availability,
+    maintainability and safety measures. This standard is applicable to all industries
+    where systems, which exhibit state-dependent behaviour, have to be analyzed. The
+    Markov techniques covered by this standard assume constant time-independent state
+    transition rates. Such techniques are often called homogeneous Markov techniques.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61165:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61165:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '03.120'
+    text: Quality
+  - code: 03.120.01
+    text: Quality in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61165'

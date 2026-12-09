@@ -1,0 +1,89 @@
+---
+id: EVSEN6166012002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short-circuit currents in d.c. auxiliary installations in power plants
+    and substations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Calculation of short-circuit currents'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Short-circuit currents in d.c. auxiliary installations in power plants
+    and substations - Part 1: Calculation of short-circuit currents'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61660-1-2002
+docidentifier:
+- content: EVS-EN 61660-1:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 1660 describes a method for calculating short-circuit
+    currents in d.c. auxiliary systems in power plants and substations. Such systems
+    can be equipped with the following equipment, acting asshort-circuit sources:
+    1) Rectifiers in three-phase a.c. bridge connection for 50 Hz. 2) Stationary lead-acid
+    batteries. 3) Smoothing capacitors. 4) D.C. motors with independent excitation.
+    This standard is only concerned with rectifiers in three-phase a.c. bridge connection.
+    It is not concerned with other types of rectifiers.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61660-1:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61660-1:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61660'
+    partnumber: '1'

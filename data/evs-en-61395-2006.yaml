@@ -1,0 +1,83 @@
+---
+id: EVSEN613952006
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Overhead electrical conductors
+  type: title-intro
+- language: en
+  script: Latn
+  content: Creep test procedures for stranded conductors
+  type: title-main
+- language: en
+  script: Latn
+  content: Overhead electrical conductors - Creep test procedures for stranded conductors
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61395-2006
+docidentifier:
+- content: EVS-EN 61395:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Is applicable to non-interrupted creep-testing of stranded conductors for
+    overhead lines such as those specified by IEC 61089. Procedures for interpreting
+    the results are also included.  The object of the test is principally to calculate
+    creep for any purpose and to compare creep of different conductors.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61395:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61395:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61395'

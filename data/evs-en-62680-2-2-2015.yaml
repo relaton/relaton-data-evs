@@ -1,0 +1,94 @@
+---
+id: EVSEN62680222015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal Serial Bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: Universal Serial Bus'
+  type: title-main
+- language: en
+  script: Latn
+  content: Micro-USB Cables and Connectors Specification, Revision 1.01 (TA 14)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Universal Serial Bus interfaces for data and power - Part 2-2: Universal
+    Serial Bus - Micro-USB Cables and Connectors Specification, Revision 1.01 (TA
+    14)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62680-2-2-2015
+docidentifier:
+- content: EVS-EN 62680-2-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62680-2-2:2015(E) defines the requirements and features of a Micro-USB
+    connector that will meet the current and future needs of the Cell Phone and Portable
+    Devices markets, while conforming to the USB 2.0 specification for performance,
+    physical size and shape of the Micro-USB interconnect.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-2-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62680-2-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.220'
+    text: Galvanic cells and batteries
+  - code: '33.120'
+    text: Components and accessories for telecommunications equipment
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: 2-2

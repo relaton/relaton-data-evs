@@ -1,0 +1,82 @@
+---
+id: EVSEN15942024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas infrastructure
+  type: title-intro
+- language: en
+  script: Latn
+  content: Pipelines for maximum operating pressure over 16 bar
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Gas infrastructure - Pipelines for maximum operating pressure over 16 bar
+    - Functional requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1594-2024
+docidentifier:
+- content: EVS-EN 1594:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 1594 describes the functional requirements for pipelines for maximum operating pressure over 16 bar. It also describes the mechanical requirements for pipework in stations with a maximum operating pressure greater than 16 bar.\r\nEN 1594 is applicable for transporting gas via onshore high-pressure steel pipeline infrastructures, where the following applies:\r\n— onshore:\r\n— from the point where the pipeline first crosses what is normally accepted as battery limit between onshore and offshore, and that is not located within commercial or industrial premises as an integral part of the industrial process on these premises except for any pipelines and facilities supplying such premises,\r\n— pipeline system with a starting point onshore, also when parts of the pipeline system on the mainland subsequently cross fjords, lakes,\r\n— high pressure: gas with a maximum operating pressure over 16 bar and a design temperature between −40 °C and 120 °C,\r\n— steel pipeline infrastructure: infrastructure consisting of pipeline components, such as pipes, valves, couplings and other equipment, restricted to components made of unalloyed or low alloyed carbon steel and joined by welds, flanges or mechanical couplings,\r\n— gas: non-corrosive natural gas, biomethane gas, hydrogen gas and mixtures of these gases where technical evaluation has ensured that operating conditions or constituents or properties of the gas do not affect the safe operation of the pipeline.\r\nThis standard can also be applied to the repurposing of existing pipelines. EN 1594 is intended to be applied in association with national standards or codes of practice setting out the above-mentioned basic principles."
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1594:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1594'

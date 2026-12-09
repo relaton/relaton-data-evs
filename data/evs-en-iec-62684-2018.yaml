@@ -1,0 +1,94 @@
+---
+id: EVSENIEC626842018
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interoperability specifications of common external power supply (EPS) for
+    use with data-enabled mobile telephones
+  type: title-main
+- language: en
+  script: Latn
+  content: Interoperability specifications of common external power supply (EPS) for
+    use with data-enabled mobile telephones
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62684-2018
+docidentifier:
+- content: EVS-EN IEC 62684:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-04-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62684:2018 specifies the interoperability of common external power
+    supplies for use with data-enabled mobile telephones. It defines the common charging
+    capability and specifies interface requirements for the external power supply.
+    Safety and EMC aspects are not covered by this document. Safety is covered by
+    IEC 60950-1 or IEC 62368-1 and EMC is covered by regional /national standards.
+    This document defines interoperability based on legacy USB technologies and does
+    not cover charging interfaces that implement IEC 62680-1-3, IEC 62680-1-2 and
+    IEC 63002. This second edition cancels and replaces the first edition published
+    in 2011. This edition constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:a)
+    Clause 1 is modified to include updated references to IEC Universal Serial Bus
+    interface standards;b) Clause 2 is expanded to include references to IEC Universal
+    Serial Bus interface standards;c) Subclause 4.1 is expanded to include requirements
+    for non USB Micro-B plug DC plug connectors;d) Subclause 4.4 is modified to remove
+    obsolete requirements for common mode noise and reference requirements of IEC
+    Universal Serial Bus interface standards;e) Subclause 4.5 is modified to reference
+    appropriate safety standards.
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62684:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62684:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.070.50
+    text: Global System for Mobile Communication (GSM)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62684'

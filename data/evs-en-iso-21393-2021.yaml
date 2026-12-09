@@ -1,0 +1,96 @@
+---
+id: EVSENISO213932021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Genomics informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Omics Markup Language (OML) (ISO 21393:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Genomics informatics - Omics Markup Language (OML) (ISO 21393:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-21393-2021
+docidentifier:
+- content: EVS-EN ISO 21393:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Basically OML is the data exchanging format that is designed to facilitate
+    exchanging theomics data around the world without forcing to change any database
+    schema.- From Informatics side of view, OML is the data exchanging format based
+    on XML. Here thedata exchanging format in the messaging and communication is in
+    the scope, but thedatabase schema itself is out of the scope of this document.-
+    From biological side of view, all kinds of omics are in consideration and are
+    in the scope ofthis document, the genomic sequence variations and the whole genomic
+    sequence are out ofthe scope of this document.- In otherwise, the annotations
+    as clinical concerns and the relation with other omics concernsare in the scope
+    of this document.- Though omics exist in various biological species, the scope
+    of this document is in thehuman health associated species as human, cell line,
+    and preclinical animals. The otherbiological species are out of the scope of this
+    document.- The clinical field is in the scope of this document, but the basic
+    research fields and otherscientific fields are out of the scope of this document.-
+    Here the clinical trials including drug discovery is in the scope of this document.
+    As forsupposed application fields, our main focus is in human health including
+    clinical practice,preventive medicine, translational research, and clinical researches.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 21393:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 21393:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '21393'

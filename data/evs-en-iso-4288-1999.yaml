@@ -1,0 +1,85 @@
+---
+id: EVSENISO42881999
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Surface texture: Profile method'
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules and procedures for the assessment of surface texture
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Surface texture: Profile method
+    - Rules and procedures for the assessment of surface texture'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-4288-1999
+docidentifier:
+- content: EVS-EN ISO 4288:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the rules for comparison of the measured values with the tolerance
+    limits for surface texture parameters defined in ISO 4287, ISO 12085, ISO 13565-2
+    and ISO 13565-3. It also gives rules for measuring roughness profile parameters
+    by using stylus instruments according to ISO 3274. Replaces the first edition.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4288:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4288:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4288'

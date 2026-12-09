@@ -1,0 +1,91 @@
+---
+id: EVSENIEC61820122024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-2: Fundamental principles'
+  type: title-main
+- language: en
+  script: Latn
+  content: Particular requirements for series circuits
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations for lighting and beaconing of aerodromes - Part
+    1-2: Fundamental principles - Particular requirements for series circuits'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61820-1-2-2024
+docidentifier:
+- content: EVS-EN IEC 61820-1-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61820-1-2:2024 describes requirements for AGL systems including power
+    supplies, transformation of energy, cables, and any electrical component utilized
+    to produce the light intended to be used as a visual aid for air and ground navigation
+    based on IEC 61820-1, complemented with series circuit specific topics.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61820-1-2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61820-1-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61820'
+    partnumber: '1'

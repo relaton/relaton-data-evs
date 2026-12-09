@@ -1,0 +1,91 @@
+---
+id: EVSEN61169142010
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 14: R.F. coaxial connectors with inner diameter of outer conductor
+    12 mm with screw coupling -- Characteristic impedance 75 ohms (Type 3.5/12)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 14: R.F. coaxial connectors with inner
+    diameter of outer conductor 12 mm with screw coupling -- Characteristic impedance
+    75 ohms (Type 3.5/12)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-14-2010
+docidentifier:
+- content: EVS-EN 61169-14:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard concerns RF coaxial connectors for use with RF cables both
+    flexible and semi-rigid, where air dielectric interface and high mechanical stability
+    is required for severe environmental exposure. The connectors provide low reflection
+    in the microwave region up to 12 GHz and all patterns may provide sealing up to
+    a pressure differential of 3 bar. For this type of connector, cables IEC 75-7-and
+    75-8 of IEC 61196-6: Coaxial communication cables - Part 6: Sectional specification
+    for CATV drop cables, are recommended. This type is known commercially as the
+    3,5/12 connector.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-14:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-14:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '14'

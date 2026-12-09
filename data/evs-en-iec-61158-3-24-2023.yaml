@@ -1,0 +1,100 @@
+---
+id: EVSENIEC611583242023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-24: Data-link layer service definition -- Type 24 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-24:
+    Data-link layer service definition -- Type 24 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61158-3-24-2023
+docidentifier:
+- content: EVS-EN IEC 61158-3-24:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61158-3-24:2023 provides common elements for basic time-critical messaging
+    communications between devices in an automation environment. The term "time-critical"
+    is used to represent the presence of a time-window, within which one or more specified
+    actions are required to be completed with some defined level of certainty. Failure
+    to complete specified actions within the time-window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life. This document defines in an abstract way the externally visible service
+    provided by the Type 24 fieldbus data-link layer in terms of the primitive actions
+    and events of the service; the interrelationship between these actions and events,
+    and their valid sequences; the parameters associated with each primitive action
+    and event, and the form which they take.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-3-24:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-3-24:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: '3'

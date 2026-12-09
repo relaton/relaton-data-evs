@@ -1,0 +1,82 @@
+---
+id: EVSEN6034922002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines for rail and road vehicles -- Part 2: Electronic
+    converter-fed alternating current motors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Railway applications - Rotating electrical machines for rail and road
+    vehicles -- Part 2: Electronic converter-fed alternating current motors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60349-2-2002
+docidentifier:
+- content: EVS-EN 60349-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to convertor-fed alternating current motors forming part of the
+    equipment of electrically propelled rail and road vehicles and enables the performance
+    of a motor to be confirmed by tests.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60349-2:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60349-2:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60349'
+    partnumber: '2'

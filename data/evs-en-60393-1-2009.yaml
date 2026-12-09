@@ -1,0 +1,91 @@
+---
+id: EVSEN6039312009
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Potentiometers for use in electronic equipment -- Part 1: Generic specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Potentiometers for use in electronic equipment -- Part 1: Generic specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60393-1-2009
+docidentifier:
+- content: EVS-EN 60393-1:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-10-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60393 is applicable to all types of resistive potentiometers,
+    including lead- screw actuated types, presets, multi-turn units, etc. to be used
+    in electronic equipment. It establishes standard terms, inspection procedures
+    and methods of test for use in sectional and detail specifications of electronic
+    components for quality assessment or any other purpose. It has been mainly written,
+    and the test methods described, to conform to the widely used single-turn rotary
+    potentiometer with an operating shaft. For other types of potentiometers: •  the
+    angle of rotation may be several turns; •  the reference to an operating shaft
+    shall apply to any other actuating device; •  the angular rotation shall be taken
+    to mean mechanical travel of the actuating device; •  a value for force shall
+    be prescribed instead of a value for torque if the actuating device moves in a
+    linear instead of a rotary manner. These alternative prescriptions will be found
+    in the sectional or detail specification. When a component is constructed as a
+    variable resistor, i.e. as a two-terminal device, the detail specification shall
+    prescribe the modifications required in the standard tests.'
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60393-1:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60393-1:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.040.20
+    text: Potentiometers, variable resistors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60393'
+    partnumber: '1'

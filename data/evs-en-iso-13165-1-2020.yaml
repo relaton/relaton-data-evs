@@ -1,0 +1,90 @@
+---
+id: EVSENISO1316512020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radium-226
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test method using liquid scintillation counting (ISO 13165-1:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radium-226 - Part 1: Test method using liquid scintillation
+    counting (ISO 13165-1:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13165-1-2020
+docidentifier:
+- content: EVS-EN ISO 13165-1:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 13165-1:2013 specifies the determination of radium-226 (226Ra) activity
+    concentration in non-saline water samples by extraction of its daughter radon-222
+    (222Rn) and its measurement using liquid scintillation counting.Radium-226 activity
+    concentrations which can be measured by this test method utilizing currently available
+    liquid scintillation counters goes down to 50 mBq l−1. This method is not applicable
+    to the measurement of other radium isotopes.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13165-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13165-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13165'
+    partnumber: '1'

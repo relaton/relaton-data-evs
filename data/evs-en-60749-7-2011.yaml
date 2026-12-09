@@ -1,0 +1,90 @@
+---
+id: EVSEN6074972011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Internal moisture content measurement and the analysis of other
+    residual gases'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 7:
+    Internal moisture content measurement and the analysis of other residual gases'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-7-2011
+docidentifier:
+- content: EVS-EN 60749-7:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the testing and measurement of water
+    vapour and other gas content of the atmosphere inside a metal or ceramic hermetically
+    sealed device. The test is used as a measure of the quality of the sealing process
+    and to provide information about the long-term chemical stability of the atmosphere
+    inside the package. It is applicable to semiconductor devices sealed in such a
+    manner but generally only used for high reliability applications such as military
+    or aerospace. This test is destructive.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-7:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-7:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '7'

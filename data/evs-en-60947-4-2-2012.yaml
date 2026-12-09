@@ -1,0 +1,100 @@
+---
+id: EVSEN60947422012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: " AC semiconductor motor controllers and starters"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 4-2: Contactors and motor-starters
+    -  AC semiconductor motor controllers and starters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-4-2-2012
+docidentifier:
+- content: EVS-EN 60947-4-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to a.c. semiconductor motor controllers and starters,
+    which may include a series mechanical switching device, intended to be connected
+    to circuits, the rated voltage of which does not exceed 1 000 V a.c. This standard
+    characterizes a.c. semiconductor motor controllers and starters with and without
+    bypass means. AC semiconductor motor controllers and starters dealt with in this
+    standard are not normally designed to interrupt short-circuit currents. Therefore,
+    suitable short-circuit protection (see 8.2.5) should form part of the installation,
+    but not necessarily of the a.c. semiconductor motor controller or starter. In
+    this context, this standard gives requirements for a.c. semiconductor motor controllers
+    and starters associated with separate short-circuit protective devices. This standard
+    does not apply to - continuous operation of a.c. motors at motor speeds other
+    than the normal speed; - semiconductor equipment, including semiconductor contactors
+    (see 2.2.13 of IEC 60947-1:2007) controlling non-motor loads; - electronic a.c.
+    power controllers covered by IEC 60146 series. Contactors, overload relays and
+    control circuit devices used in a.c. semiconductor motor controllers and starters
+    should comply with the requirements of their relevant product standard. Where
+    mechanical switching devices are used, they should meet the requirements of their
+    own IEC product standard, and the additional requirements of this standard.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-4-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-4-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: 4-2

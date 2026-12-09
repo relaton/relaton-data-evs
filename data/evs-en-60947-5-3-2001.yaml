@@ -1,0 +1,89 @@
+---
+id: EVSEN60947532001
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Control circuit devices and switching elements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Section 3: Requirements for proximity devices with defined behaviour under
+    fault conditions (PDF)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 5-3: Control circuit devices
+    and switching elements - Section 3: Requirements for proximity devices with defined
+    behaviour under fault conditions (PDF)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-5-3-2001
+docidentifier:
+- content: EVS-EN 60947-5-3:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to Proximity Devices with an enhanced resistance
+    to failure (PDF). This standard specifies requirements for four different types
+    of PDF.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-5-3:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-5-3:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  - code: '29.130'
+    text: Switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: 5-3

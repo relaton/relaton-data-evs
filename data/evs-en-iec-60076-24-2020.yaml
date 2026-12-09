@@ -1,0 +1,94 @@
+---
+id: EVSENIEC60076242020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Specification of Voltage Regulating Distribution Transformers
+    (VRDT)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power transformers - Part 24: Specification of Voltage Regulating Distribution
+    Transformers (VRDT)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60076-24-2020
+docidentifier:
+- content: EVS-EN IEC 60076-24:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60076-24:2020 applies to medium power transformers from 25 kVA up to
+    3 150 kVA with highest voltage for equipment up to 36 kV, or in low voltage (LV)
+    networks with highest voltage for equipment of up to 1,1 kV equipped with voltage
+    regulating devices. Voltage regulating distribution transformers are transformers
+    equipped with components to control primary or secondary voltage for on-load voltage
+    regulation purposes. The main objective of the installation of a VRDT is to regulate
+    the LV network voltage level (i.e. 400 V), to avoid violation of the limits defined
+    by relevant standards or regulations. The VRDT must operate properly as a step
+    down and step up transformer. Transformers covered by this document comply with
+    the relevant requirements set out in IEC 60076 (all parts) and, unless otherwise
+    stated in this document, they also comply with European Standards EN 50160 and
+    EN 50588-1.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60076-24:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60076-24:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60076'
+    partnumber: '24'

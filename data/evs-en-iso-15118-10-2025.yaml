@@ -1,0 +1,93 @@
+---
+id: EVSENISO15118102025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle to grid communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Physical layer and data link layer requirements for single-pair
+    Ethernet (ISO 15118-10:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle to grid communication interface - Part 10: Physical
+    layer and data link layer requirements for single-pair Ethernet (ISO 15118-10:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15118-10-2025
+docidentifier:
+- content: EVS-EN ISO 15118-10:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the physical and data link layer of high-level
+    communication (HLC) between electric vehicles (EV) and electric vehicle supply
+    equipment (EVSE) based on single-pair Ethernet communication. Single-pair Ethernet
+    communication uses differential twisted pair wires that are dedicated and balanced.
+    This document applies to 10BASE-T1S only.This document covers the overall information
+    exchange between all actors involved in electrical energy exchange. The ISO 15118
+    series applies to charging between EV and EVSE.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-10:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-10:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15118'
+    partnumber: '10'

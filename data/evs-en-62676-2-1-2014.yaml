@@ -1,0 +1,90 @@
+---
+id: EVSEN62676212014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications -- Part 2-1:
+    Video transmission protocols'
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications -- Part 2-1:
+    Video transmission protocols - General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62676-2-1-2014
+docidentifier:
+- content: EVS-EN 62676-2-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62676-2-1:2013 introduces an IP network interface for devices in surveillance
+    applications. This International Standard specifies a network protocol for the
+    full interoperability of video devices. On top of the basic layers protocols are
+    defined to accomplish the full interoperability of video devices. In surveillance
+    applications IP video devices have to use standardized protocols to accomplish
+    following functionality: video streaming, stream control, event handling, discovery,
+    capability description, device management, PTZ control, auxiliaries and other
+    functions.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62676-2-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-2-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62676'
+    partnumber: 2-1

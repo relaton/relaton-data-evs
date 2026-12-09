@@ -1,0 +1,91 @@
+---
+id: EVSENISO96962017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gross alpha activity
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using thick source (ISO 9696:2017)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Gross alpha activity - Test method using thick source (ISO
+    9696:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-9696-2017
+docidentifier:
+- content: EVS-EN ISO 9696:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 9696:2017 specifies a method for the determination of gross alpha activity
+    in non-saline waters for alpha-emitting radionuclides which are not volatile up
+    to 350 °C.The method is applicable to raw and potable waters.The range of application
+    depends on the amount of total soluble salts in the water and on the performance
+    characteristics (background count rate and counting efficiency) of the counter.It
+    is the laboratory's responsibility to ensure the suitability of this method for
+    the water samples tested.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9696:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9696:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9696'
