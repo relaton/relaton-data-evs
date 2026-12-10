@@ -1,0 +1,92 @@
+---
+id: EVSENIEC628122019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low resistance measurements
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods and guidance
+  type: title-main
+- language: en
+  script: Latn
+  content: Low resistance measurements - Methods and guidance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62812-2019
+docidentifier:
+- content: EVS-EN IEC 62812:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Resistance measurements are typically compromised by a variety of phenomena,
+    for example serial resistance in the measurement path, self-heating or non-ohmic
+    properties. Whether the effect of such phenomena on a resistance measurement is
+    acceptable or not depends on the magnitude of each effect in comparison to the
+    resistance and to the required accuracy. Hence, the risk of erroneous resistance
+    measurements increases with decreasing resistance and with a tightening of the
+    permissible tolerance.This document specifies methods of measurement and associated
+    test conditions that eliminate or reduce the influence of adverse phenomena in
+    order to improve the attainable accuracy of low-resistance measurements.The methods
+    described in this document are applicable for the individual measurements of the
+    resistance of individual resistors, and also for resistance measurements as part
+    of a test sequence. They are applied if prescribed by a relevant component specification,
+    or if agreed between a customer and a manufacturer.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62812:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62812:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.040.01
+    text: Resistors in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62812'

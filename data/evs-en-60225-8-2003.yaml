@@ -1,0 +1,83 @@
+---
+id: EVSEN6022582003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical relays
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Thermal electrical relays'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical relays - Part 8: Thermal electrical relays'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60225-8-2003
+docidentifier:
+- content: EVS-EN 60225-8:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to dependent specified time electrical measuring relays which protect
+    equipment from electrical thermal damage by measurement and switching off the
+    current flowing in protected equipment. This standard is a third-level publication
+    (Standards applicable wholly or partly to a particular group of relays) and states
+    the particular requirements for this type of relays. Is to be read in conjunction
+    with higher level documents in the EN 60255 and IEC 60255 series.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60255-8:1990
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-8:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60225'
+    partnumber: '8'

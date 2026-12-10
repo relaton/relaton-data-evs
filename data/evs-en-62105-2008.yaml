@@ -1,0 +1,89 @@
+---
+id: EVSEN621052008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital audio broadcast system
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of the receiver data interface (RDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital audio broadcast system - Specification of the receiver data interface
+    (RDI)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62105-2008
+docidentifier:
+- content: EVS-EN 62105:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Eureka 147 digital audio broadcasting system (see ETSI ETS 300 401)
+    is able to transmitdata at rates of up 1,8432 Mbit/s. This data rate occurs if
+    an EEP with a code rate of 0,8 isselected. Audio receivers generally will be capable
+    of decoding one or several MSCSubchannels, but will not contain decoders for all
+    possible data services. Therefore, thesource for the data to be carried on the
+    Receiver Data Interface (RDI) is the output bit streamof the channel decoder of
+    a DAB receiver. Dedicated decoders for data applications,computers, etc., but
+    also devices for audio postprocessing and recording can be connected tothe DAB
+    receiver through this interface.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62105:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62105:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62105'

@@ -1,0 +1,91 @@
+---
+id: EVSEN142722011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plywood
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation method for some mechanical properties
+  type: title-main
+- language: en
+  script: Latn
+  content: Plywood - Calculation method for some mechanical properties
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14272-2011
+docidentifier:
+- content: EVS-EN 14272:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies, for plywood panels of any composition,
+    symmetrical or not, a calculation method to derive some mechanical properties
+    (strength and stiffness in bending, tension, compression, panel and planar shear)
+    as well as density from the wood compounding the layers. NOTE Usually, the lay-up
+    of the panels is symmetrical but, very often, the surface appearance of the face
+    and the surface appearance of the back face differ, hence a difference between
+    the mechanical properties of the respective veneers. Therefore, in this case,
+    the composition is not mechanically symmetrical and a symmetry independent calculation
+    method is needed. Provided that structural characteristic values are taken for
+    the layers, the resulting values for the panels can be used as characteristic
+    values as required by EN 1995-1-1. Conversely, Annex A defines the procedures
+    to derive the veneer properties, in bending, tension and compression, either from
+    testing panels according to EN 789 and EN 1058 or from timber testing according
+    to EN 408 or from imposed values defined in EN 338. Annex B provides practical
+    spreadsheets, which are applications of the equations in the main part of this
+    standard. Annex C provide an example for the calculation of bending strength,
+    in accordance with Annex B.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14272:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 79.060.10
+    text: Plywood
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14272'

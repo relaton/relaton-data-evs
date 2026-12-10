@@ -1,0 +1,81 @@
+---
+id: EVSEN6004512003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steam turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Specifications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Steam turbines - Part 1: Specifications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60045-1-2003
+docidentifier:
+- content: EVS-EN 60045-1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to steam turbines driving generators for electrical power services.
+    Includes provisions relevant to turbines for other applications. Enables a prospective
+    purchaser to be aware of the available options and alternatives and to explain
+    his technical requirements to suppliers.  Replaces IEC 60045 (1970)
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 45-1:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60045-1:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.040'
+    text: Gas and steam turbines. Steam engines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60045'
+    partnumber: '1'

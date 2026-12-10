@@ -1,0 +1,97 @@
+---
+id: EVSEN61158482008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-8: Data-link layer protocol specification -- Type 8 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-8:
+    Data-link layer protocol specification -- Type 8 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61158-4-8-2008
+docidentifier:
+- content: EVS-EN 61158-4-8:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-04-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: It provides basic time-critical messaging communications between devices
+    in an automation environment. This protocol provides a highly-optimized means
+    of interchanging fixed-length input/output data and variable-length segmented
+    messages between a single master device and a set of slave devices interconnected
+    in a loop (ring) topology. The exchange of input/output data is totally synchronous
+    by configuration, and is unaffected by the messaging traffic. It includes the
+    following significant changes with respect to the previous edition deletion of
+    the former Type 6 fieldbus, and the placeholder for a Type 5 fieldbus data-link
+    layer, for lack of market relevance; addition of new types of fieldbuses; division
+    of this part into multiple parts numbered.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-4-8:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-8:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: 4-8

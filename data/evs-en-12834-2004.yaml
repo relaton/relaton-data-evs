@@ -1,0 +1,86 @@
+---
+id: EVSEN128342004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dedicated Short Range Communication (DSRC)
+  type: title-main
+- language: en
+  script: Latn
+  content: DSRC application layer
+  type: title-part
+- language: en
+  script: Latn
+  content: Road transport and traffic telematics - Dedicated Short Range Communication
+    (DSRC) - DSRC application layer
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12834-2004
+docidentifier:
+- content: EVS-EN 12834:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the Application Layer Core which provides
+    communication tools for applications based on DSRC. These tools consist of Kernels
+    that can be used by application processes via service primitives. The application
+    processes, including application data and application specific functions, are
+    outside the scope of this European Standard.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12834:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12834'

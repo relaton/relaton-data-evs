@@ -1,0 +1,88 @@
+---
+id: EVSEN6207132006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical-scan compressed digital video cassette system using 6,35 mm magnetic
+    tape
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Format D-7 Part 3: Data stream format'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Helical-scan compressed digital video cassette system using 6,35 mm magnetic
+    tape - Format D-7 Part 3: Data stream format'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62071-3-2006
+docidentifier:
+- content: EVS-EN 62071-3:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62071 defines the format of the data stream for the synchronous
+    exchange of DV-based audio, data, and compressed video (whose data structure is
+    defined in SMPTE 314M) over the interface defined in SMPTE 305M. It covers the
+    transmission of audio, subcode data and compressed video packets associated with
+    DV-based 25 and 50 Mb/s data structures including faster-than-real-time transmission
+    for 525/60 SDTI and 625/50 SDTI systems.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62071-3:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62071-3:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62071'
+    partnumber: '3'

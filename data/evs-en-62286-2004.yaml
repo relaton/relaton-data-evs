@@ -1,0 +1,88 @@
+---
+id: EVSEN622862004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Service diagnostic interface for consumer electronics products and networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Implementation for IEEE 1394
+  type: title-main
+- language: en
+  script: Latn
+  content: Service diagnostic interface for consumer electronics products and networks
+    - Implementation for IEEE 1394
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62286-2004
+docidentifier:
+- content: EVS-EN 62286:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies the requirements that have to be implemented in future products
+    that incorporate a digital interface, and service diagnostic software developed
+    for these products. The Service Diagnostic Interface (SDI) requires the use of
+    a PC (desktop or laptop) into which service diagnostic software can be loaded.
+    A part of this PC software has to be standardised while another part of this PC
+    software is manufacturer/product related.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62286:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62286:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62286'

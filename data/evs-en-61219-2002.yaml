@@ -1,0 +1,92 @@
+---
+id: EVSEN612192002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Earthing or earthing and short-circuiting equipment using lances as a short-circuiting
+    device
+  type: title-main
+- language: en
+  script: Latn
+  content: Lance earthing
+  type: title-part
+- language: en
+  script: Latn
+  content: Live working - Earthing or earthing and short-circuiting equipment using
+    lances as a short-circuiting device - Lance earthing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61219-2002
+docidentifier:
+- content: EVS-EN 61219:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to equipment for temporary earthing or earthing
+    and short-circuiting of electrically isolated parts of a.c. installations, the
+    disconnection of which has been verified, for the protection of workers while
+    work is in progress using lance(s) as the earthing or earthing and short-circuiting
+    device.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61219:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61219:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61219'

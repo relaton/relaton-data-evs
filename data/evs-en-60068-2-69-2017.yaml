@@ -1,0 +1,102 @@
+---
+id: EVSEN600682692017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-69: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test Te/Tc: Solderability testing of electronic components and printed
+    boards by the wetting balance (force measurement) method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-69: Tests - Test Te/Tc: Solderability testing
+    of electronic components and printed boards by the wetting balance (force measurement)
+    method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60068-2-69-2017
+docidentifier:
+- content: EVS-EN 60068-2-69:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60068-2-69:2017 outlines test Te/Tc, the solder bath wetting balance
+    method and the solder globule wetting balance method to determine, quantitatively,
+    the solderability of the terminations. Data obtained by these methods are not
+    intended to be used as absolute quantitative data for pass–fail purposes.The procedures
+    describe the solder bath wetting balance method and the solder globule wetting
+    balance method. They are applicable to components and printed boards with metallic
+    terminations and metallized solder pads.This document provides the measurement
+    procedures for solder alloys both with and without lead (Pb).This edition includes
+    the following significant technical changes with respect to the previous edition:-
+    integration of IEC 60068-2-54;- inclusion of tests of printed boards;- inclusion
+    of new component types, and updating test parameters for the whole component list;-
+    inclusion of a new gauge R & R test protocol to ensure that the respective wetting
+    balance equipment is correctly calibrated.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-69:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-69:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: 2-69

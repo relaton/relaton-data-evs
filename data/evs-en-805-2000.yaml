@@ -1,0 +1,79 @@
+---
+id: EVSEN8052000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water supply
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for systems and components outside buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Water supply - Requirements for systems and components outside buildings
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-805-2000
+docidentifier:
+- content: EVS-EN 805:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard specifies: - general requirements for water supply systems
+    outside buildings (see figure 1) including   potable water mains and service pipes,
+    service reservoirs, other facilities and raw water   mains but excluding treatment
+    works and water resources development; - general requirements for components;-
+    general requirements for inclusion in product standards which may include   specifications
+    which are more stringent; - requirements for installation, site testing and commissioning.'
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 805:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.01
+    text: Water quality in general
+  - code: 23.040.01
+    text: Pipeline components and pipelines in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '805'

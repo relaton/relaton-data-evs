@@ -1,0 +1,92 @@
+---
+id: EVSEN61784312011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Functional safety fieldbuses -- Additional specifications for
+    CPF 1'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-1: Functional safety
+    fieldbuses -- Additional specifications for CPF 1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-1-2011
+docidentifier:
+- content: EVS-EN 61784-3-1:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61784-3 series specifies a safety communication layer
+    (services and protocol) based on CPF 1 of IEC 61784-1 and IEC 61158 Types 1 and
+    9. It identifies the principles for functional safety communications defined in
+    IEC 61784-3 that are relevant for this safety communication layer.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: 3-1

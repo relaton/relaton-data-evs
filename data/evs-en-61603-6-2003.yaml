@@ -1,0 +1,89 @@
+---
+id: EVSEN6160362003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transmission of audio and/or video and related signals using infra-red
+    radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Video and audio-visual signals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Transmission of audio and/or video and related signals using infra-red
+    radiation - Part 6: Video and audio-visual signals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61603-6-2003
+docidentifier:
+- content: EVS-EN 61603-6:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Part  1 gives the general requirements for equipment using infra-red radiation
+    as the carrier of information. This part  contains details for analogue video
+    transmission systems which are not covered by part 1 nor by other standards. It
+    describes systems with different economic uses of the available bandwidth in order
+    to obtain minimum interference and maximum compatibility.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61603-6:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61603-6:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.40
+    text: Data communication networks
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61603'
+    partnumber: '6'

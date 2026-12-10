@@ -1,0 +1,76 @@
+---
+id: EVSHD592S12003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Binary floating-point arithmetic for microprocessor  systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Binary floating-point arithmetic for microprocessor  systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-592-s1-2003
+docidentifier:
+- content: EVS-HD 592 S1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Defines ways for new microprocessor systems to perform binary floating
+    point arithmetic in software, in hardware or in any combination of hardware and
+    software.  Note: -For the price of this publication, please consult the ISO/IEC
+    price-code list.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60559:1989
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 592 S1:1991
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '592'

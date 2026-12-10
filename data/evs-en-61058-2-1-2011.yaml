@@ -1,0 +1,91 @@
+---
+id: EVSEN61058212011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Particular requirements for cord switches'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Switches for appliances - Part 2-1: Particular requirements for cord switches'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61058-2-1-2011
+docidentifier:
+- content: EVS-EN 61058-2-1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to cord switches (mechanical or electronic)
+    for appliances actuated by hand, by foot or by other human activity, to operate
+    or control electrical appliances and other equipment for household or similar
+    purposes with a rated voltage not exceeding 250 V and a rated current not exceeding
+    16 A. These switches are intended to be operated by a person, via an actuating
+    member or by actuating a sensing unit. The actuating member or sensing unit can
+    be integral or arranged separately from the switch. The transmission of a signal
+    between the actuating member or sensing unit and the switch may be made either
+    physically or electrically (for example electrical, optical, acoustic or thermal).
+    Switches which incorporate additional control functions governed by the switch
+    function are within the scope of this standard. This standard also covers the
+    indirect actuation of the switch when the operation of the actuating member or
+    sensing unit is provided by a remote control or a part of an appliance or equipment
+    such as a door.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61058-2-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61058-2-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61058'
+    partnumber: 2-1

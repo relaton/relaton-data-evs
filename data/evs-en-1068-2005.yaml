@@ -1,0 +1,80 @@
+---
+id: EVSEN10682005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Registration of coding systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Registration of coding systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1068-2005
+docidentifier:
+- content: EVS-EN 1068:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies a procedure for the registration of coding
+    systems used in health for any purpose. It also specifies the allocation of a
+    unique Health Coding System Designator to each registered coding system. A code
+    value can thus be given an unambiguous meaning by association with a HCD.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1068:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '11.020'
+    text: Medical sciences and health care facilities in general
+  - code: 35.240.01
+    text: Application of information technology in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1068'

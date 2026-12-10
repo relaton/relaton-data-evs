@@ -1,0 +1,86 @@
+---
+id: EVSEN50090342017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems (HBES)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-4: Secure Application Layer, Secure Service, Secure configuration
+    and security Resources'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Home and Building Electronic Systems (HBES) - Part 3-4: Secure Application
+    Layer, Secure Service, Secure configuration and security Resources'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50090-3-4-2017
+docidentifier:
+- content: EVS-EN 50090-3-4:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard defines security for HBES communication.It is based
+    on ISO/IEC 24767-2, Home network security / Secure Communication Protocol Middleware
+    (SCPM).Having a secure HBES solution has several advantages.-  It makes the HBES
+    RF Communication Medium more secure:HBES RF Radio Frames in plain communication
+    can easily be traced (by sniffer for example).-  It allows for secure applications.Secure
+    communication is interesting in shutter - and door control and anti-intrusion
+    security, in order to prevent intrusive commands (burglars...).It is also interesting
+    in metering to protect for example electrical consumption data.This document does
+    not define any type of application.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50090-3-4:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50090'
+    partnumber: 3-4

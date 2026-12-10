@@ -1,0 +1,83 @@
+---
+id: EVSEN6003462001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Methods of cooling (IC code)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 6: Methods of cooling (IC code)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-6-2001
+docidentifier:
+- content: EVS-EN 60034-6:2001
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Identifies circuit arrangements and movement methods of the coolant. Classifies
+    methods of cooling and gives a designation system for them. Complete and simplified
+    designations are defined.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 34-6:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-6:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '6'

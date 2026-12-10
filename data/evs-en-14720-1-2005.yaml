@@ -1,0 +1,83 @@
+---
+id: EVSEN1472012005
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service request and report messages
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic services including referral and discharge'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service request and report messages - Part 1: Basic
+    services including referral and discharge'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14720-1-2005
+docidentifier:
+- content: EVS-EN 14720-1:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of the messages specified by this document comprises healthcare
+    service requests and reports related to laboratory and diagnostic investigations
+    [3.28] as well as specialist services [3.35] carried out by healthcare service
+    providers on subjects of care [3.51].
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14720-1:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14720'
+    partnumber: '1'

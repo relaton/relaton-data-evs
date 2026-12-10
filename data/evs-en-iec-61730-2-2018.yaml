@@ -1,0 +1,88 @@
+---
+id: EVSENIEC6173022018
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) module safety qualification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Requirements for testing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic (PV) module safety qualification - Part 2: Requirements for
+    testing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61730-2-2018
+docidentifier:
+- content: EVS-EN IEC 61730-2:2018
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61730-2:2016 provides the testing sequence intended to verify the safety
+    of PV modules whose construction has been assessed by IEC 61730-1. The test sequence
+    and pass criteria are designed to detect the potential breakdown of internal and
+    external components of PV modules that would result in fire, electric shock, and/or
+    personal injury. The standard defines the basic safety test requirements and additional
+    tests that are a function of the PV module end-use applications. Test categories
+    include general inspection, electrical shock hazard, fire hazard, mechanical stress,
+    and environmental stress. This new edition includes the following significant
+    technical changes with respect to the previous edition:- the test sequences have
+    been rearranged;- various tests have been detailed or added.
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61730-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61730-2:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61730'
+    partnumber: '2'

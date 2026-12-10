@@ -1,0 +1,89 @@
+---
+id: EVSEN629202017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic power generating systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements and test methods for power conversion equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic power generating systems - EMC requirements and test methods
+    for power conversion equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62920-2017
+docidentifier:
+- content: EVS-EN 62920:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62920:2017 specifies electromagnetic compatibility (EMC) requirements
+    for DC to AC power conversion equipment (PCE) for use in photovoltaic (PV) power
+    systems. The PCE covered by this document can be grid-interactive or stand-alone.
+    It can be supplied by single or multiple photovoltaic modules grouped in various
+    array configurations, and can be intended for use in conjunction with batteries
+    or other forms of energy storage. This document covers not only PCE connected
+    to a public low voltage AC mains network or other low voltage AC mains installation,
+    but also PCE connected to a medium or high voltage AC network with or without
+    step-down power transformers.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62920:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62920:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62920'

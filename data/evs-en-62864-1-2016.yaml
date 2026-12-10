@@ -1,0 +1,94 @@
+---
+id: EVSEN6286412016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Power supply with onboard energy storage system -- Part 1: Series hybrid
+    system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Rolling stock - Power supply with onboard energy
+    storage system -- Part 1: Series hybrid system'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62864-1-2016
+docidentifier:
+- content: EVS-EN 62864-1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62864-1:2016 applies to series hybrid systems (electrically connected)
+    with onboard energy storage (hereinafter referred as hybrid system). This standard
+    specifies the following basic requirements, characteristics, functions and test
+    methods for hybrid systems:- energy management to control the power flow among
+    primary power source, energy storage system and power converters;- energy consumption,
+    energy efficiency and regenerated energy;- vehicle characteristics achieved by
+    energy storage system;- test methods of combined test; and- test methods of completed
+    vehicles based on factory (stationary) and field (running) tests.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62864-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62864-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62864'
+    partnumber: '1'

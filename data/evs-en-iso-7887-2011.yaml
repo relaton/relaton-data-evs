@@ -1,0 +1,96 @@
+---
+id: EVSENISO78872011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Examination and determination of colour (ISO 7887:2011)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Examination and determination of colour (ISO 7887:2011)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-7887-2011
+docidentifier:
+- content: EVS-EN ISO 7887:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies four different methods, designated
+    A to D, for the examination of colour. The previously most employed method for
+    assessment of water colour in water treatment plants, limnological surveys, etc.
+    was based on the hexachloroplatinate scale (Reference [1]). Methods C and D are
+    harmonized with this traditional procedure (References [2][3]). Method A involves
+    examination of apparent colour by visually observing a water sample in a bottle.
+    This gives only preliminary information, for example for use in field work. Only
+    the apparent colour can be reported. Method B involves determination of the true
+    colour of a water sample using optical apparatus and is applicable to raw and
+    potable water and to industrial water of low colour. A subclause on interferences
+    is included. Method C involves determination of the true colour of a water sample
+    using optical apparatus for comparison with hexachloroplatinate concentration
+    at wavelength, 410 nm. A subclause on interferences is included. Method D involves
+    determination of colour by visual comparison with hexachloroplatinate standard
+    solutions and can be applied to raw and drinking water. A subclause on interferences
+    is included. Methods A and B are appropriate if the colour hue of the sample differs
+    from the hue of the matching solution.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7887:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 7887:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '7887'

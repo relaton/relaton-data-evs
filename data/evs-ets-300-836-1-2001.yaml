@@ -1,0 +1,76 @@
+---
+id: EVSETS30083612001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Broadband Radio Acces Networks (BRAN)
+  type: title-intro
+- language: en
+  script: Latn
+  content: HIgh PErformance Radio Local Area Network (HIPERLAN) Type 1
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Conformance testing specification -- Part 1: Radio type approval and Radio
+    Frequency (RF) conformance test specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Broadband Radio Acces Networks (BRAN) - HIgh PErformance Radio Local Area
+    Network (HIPERLAN) Type 1 - Conformance testing specification -- Part 1: Radio
+    type approval and Radio Frequency (RF) conformance test specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-836-1-2001
+docidentifier:
+- content: EVS-ETS 300 836-1:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Telecommunication Standard (ETS) specifies the radio type
+    approval and Radio Frequency (RF) conformance testing of the HIgh PErformance
+    Radio Local Area Network (HIPERLAN) functional specification as specified in ETS
+    300 652 [1]. HIPERLAN is confined to the lowest two Open Systems Interconnection
+    (OSI) layers, namely the physical layer and the data link layer. Functions of
+    higher layers are required for operation and interworking of a complete system
+    and are outside the scope of HIPERLAN.This ETS applies only to Units Under Test
+    (UUT) operating in the band 5,15 GHz to 5,30 GHz. The use of the band 17,1 GHz
+    to 17,3 GHz is covered by other HIPERLAN standards.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300836-1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.060'
+    text: Radiocommunications
+  structuredidentifier:
+  - agency:
+    - EVS

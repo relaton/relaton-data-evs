@@ -1,0 +1,95 @@
+---
+id: EVSEN550242010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Immunity characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of measurement
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology equipment - Immunity characteristics - Limits and
+    methods of measurement
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55024-2010
+docidentifier:
+- content: EVS-EN 55024:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This CISPR publication applies to information technology equipment (ITE)
+    as defined in CISPR 22. The object of this publication is to establish requirements
+    that will provide an adequate level of intrinsic immunity so that the equipment
+    will operate as intended in its environment. The publication defines the immunity
+    test requirements for equipment within its scope in relation to continuous and
+    transient conducted and radiated disturbances, including electrostatic discharges
+    (ESD). Procedures are defined for the measurement of ITE and limits are specified
+    which are developed for ITE within the frequency range from 0 Hz to 400 GHz. For
+    exceptional environmental conditions, special mitigation measures may be required.
+    Owing to testing and performance assessment considerations, some tests are specified
+    in defined frequency bands or at selected frequencies. Equipment which fulfils
+    the requirements at these frequencies is deemed to fulfil the requirements in
+    the entire frequency range from 0 Hz to 400 GHz for electromagnetic phenomena.
+    The test requirements are specified for each port considered.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 24:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55024:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55024'

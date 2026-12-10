@@ -1,0 +1,89 @@
+---
+id: EVSEN6191512008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Device profiles for networked industrial devices -- Part 1: General rules
+    for the development of device profiles'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Device profiles for networked
+    industrial devices -- Part 1: General rules for the development of device profiles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61915-1-2008
+docidentifier:
+- content: EVS-EN 61915-1:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The IEC 61915 series is intended to improve interoperability of devices,
+    network tools and application software. This part of IEC 61915 defines a framework
+    for common representation of networked industrial devices and provides a template
+    for documenting such a representation, independent of the network used. This framework
+    follows the principles given in IEC/TR 62390, the “Common automation device –
+    Profile guideline”, and refers to ISO 15745, “Industrial automation systems and
+    integration – Open systems application integration framework”.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61915-1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61915-1:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61915'
+    partnumber: '1'

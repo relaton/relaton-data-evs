@@ -1,0 +1,107 @@
+---
+id: EVSEN55016122014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for radio disturbance and immunity measuring apparatus and
+    methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-2: Radio disturbance and immunity measuring apparatus'
+  type: title-main
+- language: en
+  script: Latn
+  content: Coupling devices for conducted disturbance measurements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Specification for radio disturbance and immunity measuring apparatus and
+    methods - Part 1-2: Radio disturbance and immunity measuring apparatus - Coupling
+    devices for conducted disturbance measurements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55016-1-2-2014
+docidentifier:
+- content: EVS-EN 55016-1-2:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'CISPR 16-1-2:2014 specifies the characteristics and performance of equipment
+    for the measurement of radio disturbance voltages and currents in the frequency
+    range 9 kHz to 1 GHz. It has the status of a basic EMC publication. Specifications
+    for ancillary apparatus are included for artificial mains networks, current and
+    voltage probes and coupling units for current injection on cables. It is intended
+    that the requirements of this publication are fulfilled at all frequencies and
+    for all levels of radio disturbance voltages and currents within the CISPR indicating
+    range of the measuring equipment. Methods of measurement are covered in the CISPR
+    16-2 series, and further information on radio disturbance is given in CISPR 16-3,
+    while uncertainties, statistics and limit modelling are covered in the CISPR 16-4
+    series. This second edition cancels and replaces the first edition published in
+    2003 and its Amendment 1 (2004) and Amendment 2 (2006). This edition constitutes
+    a technical revision which includes the following significant technical changes
+    with respect to the previous edition:  - requirements from CISPR 22 for the AAN
+    have been copied to this standard;  - and the CDNE for measurement of disturbance
+    voltage in the frequency range 30 MHz to 300 MHz is added. Keywords: electromagnetic
+    compatibility,coupling, asymetric artificial network,coupling decoupling network
+    equipment.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 16-1-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55016-1-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55016'
+    partnumber: 1-2

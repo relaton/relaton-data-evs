@@ -1,0 +1,91 @@
+---
+id: EVSEN6131012001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Indication, marking and actuation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Requirements for visual, auditory and tactile signals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Indication, marking and actuation - Part 1: Requirements
+    for visual, auditory and tactile signals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61310-1-2001
+docidentifier:
+- content: EVS-EN 61310-1:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 1310 specifies requirements for visual, auditory and tactile
+    methods of indicating safety-related information, at the man-machine interface
+    and to exposed persons. It specifies a system of coulours, safety signs, markings
+    and other warnings, intended for use for the indication of hazardous situations,
+    and health hazards and for meeting certain emergencies. It also specifies ways
+    of coding visual, auditory and tactile signals for indicating and actuating devices
+    in order to facilitate the safe use and monitoring of the machinery.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1310-1 + AC:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61310-1:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61310'
+    partnumber: '1'

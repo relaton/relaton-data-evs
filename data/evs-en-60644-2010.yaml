@@ -1,0 +1,85 @@
+---
+id: EVSEN606442010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for high-voltage fuse-links for motor circuit applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Specification for high-voltage fuse-links for motor circuit applications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60644-2010
+docidentifier:
+- content: EVS-EN 60644:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies primarily to fuse-links used with motors started
+    direct-on-line on alternating current systems of 50 Hz and 60 Hz. NOTE  When motors
+    are used with assisted starting this specification can also be applied but particular
+    attention should be paid to the selection of the rated current of the fuse-link
+    (see 8.1) and the manufacturer of the fuse-link should preferably be consulted.
+    Fuse-links according to this specification are intended to withstand normal service
+    conditions and motor starting pulses. They should comply with the requirements
+    of IEC 60282-1. The purpose of this standard is to standardize time-current characteristics,
+    to formulate pulse withstand requirements regarding testing and to give guidance
+    regarding the selection of fuse-links intended to be used with motors.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60644:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60644:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60644'

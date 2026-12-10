@@ -1,0 +1,100 @@
+---
+id: EVSEN611584142014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-14: Data-link layer protocol specification -- Type 14 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 4-14:
+    Data-link layer protocol specification -- Type 14 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61158-4-14-2014
+docidentifier:
+- content: EVS-EN 61158-4-14:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61158-4-14:2014 specifies procedures for the timely transfer of data
+    and control information from one data-link user entity to a peer user entity,
+    and among the data-link entities forming the distributed data-link service provider
+    and the structure of the fieldbus DLPDUs used for the transfer of data and control
+    information by the protocol of this standard, and their representation as physical
+    interface data units. This third edition cancels and replaces the second edition
+    published in 2010 and constitutes a technical revision. The main changes are:
+    - update the Communication model; - update the Encoding of DL-management Tag for
+    FRT applications in Subclause 6.2.3; - corrections the edit error; - update of
+    the requirements for all conformance classes; - update of the requirements for
+    all conformance services.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-4-14:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-4-14:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: 4-14

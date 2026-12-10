@@ -1,0 +1,94 @@
+---
+id: EVSENISO139402016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: System of concepts to support continuity of care (ISO 13940:2015)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - System of concepts to support continuity of care (ISO
+    13940:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13940-2016
+docidentifier:
+- content: EVS-EN ISO 13940:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International standard defines a system of concepts for different
+    aspects of the provision ofhealthcare.The core business in healthcare is the interaction
+    between subjects of care and healthcare professionals.Such interactions occur
+    in healthcare/clinical processes and are the justification for the processapproach
+    of this International Standard. To be able to represent both clinical content
+    and clinicalcontext, this International Standard is related to a generic healthcare/clinical
+    process model as wellas comprehensive concept definitions and concept models for
+    the clinical, management and resourceaspects of healthcare services.In practice
+    this International Standard covers the concept definitions needed whenever structuredinformation
+    in healthcare is specified as a requirement. The definitions are intended to refer
+    to theconceptual level only and not to details of implementation. This International
+    Standard will cover alllevels of specifications in the development of• logical
+    reference models within the information viewpoint as a common basis for semanticinteroperability
+    on international, national or local levels,• information systems, and• information
+    for specified types of clinical processes.How to perform specific healthcare/clinical/informatics
+    processes is not covered by thisInternational Standard.Healthcare research processes
+    and healthcare educational processes are not covered in this International Standard.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13940:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13940:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13940'

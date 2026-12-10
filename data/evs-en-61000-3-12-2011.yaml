@@ -1,0 +1,117 @@
+---
+id: EVSEN610003122011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) Part 3-12: Limits'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Limits for harmonic currents produced by equipment connected to public
+    low-voltage systems with input current > 16 A and ≤ 75 A per phase
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) Part 3-12: Limits - Limits for harmonic
+    currents produced by equipment connected to public low-voltage systems with input
+    current > 16 A and ≤ 75 A per phase'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-3-12-2011
+docidentifier:
+- content: EVS-EN 61000-3-12:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 deals with the limitation of harmonic currents injected
+    into the publicsupply system. The limits given in this International Standard
+    are applicable to electrical andelectronic equipment with a rated input current
+    exceeding 16 A and up to and including 75 Aper phase, intended to be connected
+    to public low-voltage a.c. distribution systems of thefollowing types:• nominal
+    voltage up to 240 V, single-phase, two or three wires;• nominal voltage up to
+    690 V, three-phase, three or four wires;• nominal frequency 50 Hz or 60 Hz.Other
+    distribution systems are excluded. The limits given in this edition apply to equipmentwhen
+    connected to 230/400 V, 50 Hz systems. See also Clause 5.NOTE 1 The limits for
+    the other systems will be added in a future edition of this standard.NOTE 2 Equipment
+    with a rated input current exceeding 75 A per phase should be considered in the
+    harmoniccurrent requirements for installations. See IEC/TR 61000-3-6 and future
+    IEC/TR 61000-3-14.This standard applies to equipment intended to be connected
+    to low-voltage systemsinterfacing with the public supply at the low-voltage level.
+    It does not apply to equipmentintended to be connected only to private low-voltage
+    systems interfacing with the public supplyonly at the medium- or high-voltage
+    level.NOTE 3 The scope of this standard is limited to equipment connected to public
+    low voltage systems becauseemissions from equipment installed in private low voltage
+    systems can be controlled in aggregate at the MV point ofcommon coupling using
+    procedures defined in IEC/TR 61000-3-6 and/or by means of contractual agreementsbetween
+    the distribution network operator and the customer. It is expected that operators
+    of private systems willmanage the EMC environment in a manner that ensures compliance
+    with the provisions given in IEC/TR 61000-3-6and/or the contractual agreements.NOTE
+    4 If the equipment is intended to be connected only to private systems, the manufacturer
+    should make thisvery clear in the product documentation.NOTE 5 Professional equipment
+    with input current ≤16 A per phase and that does not comply with therequirements
+    and limits of standard IEC 61000-3-2 may be permitted to be connected to certain
+    types of low voltagesupplies, in the same way as equipment with input current
+    >16 A per phase and that does not comply with therequirements and limits of the
+    present standard (see Annex C).NOTE 6 The limits in this standard are not applicable
+    to stand-alone harmonic filters.This standard defines:a) requirements and emission
+    limits for equipment;b) methods for type tests and simulations.Tests according
+    to this International Standard are type tests of complete pieces of equipment.Conformity
+    with this standard can also be determined by validated simulations.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-12:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-12:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 3-12

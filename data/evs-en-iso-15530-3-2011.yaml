@@ -1,0 +1,97 @@
+---
+id: EVSENISO1553032011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Coordinate measuring machines (CMM): Technique for determining the uncertainty
+    of measurement'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Use of calibrated workpieces or measurement standards (ISO 15530-3:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Coordinate measuring machines
+    (CMM): Technique for determining the uncertainty of measurement - Part 3: Use
+    of calibrated workpieces or measurement standards (ISO 15530-3:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15530-3-2011
+docidentifier:
+- content: EVS-EN ISO 15530-3:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 15530 specifies the evaluation of measurement uncertainty
+    for results of measurements obtained by a CMM (coordinate measuring machine) and
+    by using calibrated workpieces or measurement standards. It provides an experimental
+    technique for simplifying the uncertainty evaluation of CMM measurements, whose
+    approach (substitution measurements) leads to measurements being carried out in
+    the same way as actual measurements, but with calibrated workpieces of similar
+    dimension and geometry instead of the unknown workpieces to be measured. Non-substitution
+    measurements on CMMs are also covered, as are the requirements of the uncertainty
+    evaluation procedure, the measurement equipment needed, and the reverification
+    and interim check of the measurement uncertainty.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15530-3:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15530-3:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15530'
+    partnumber: '3'

@@ -1,0 +1,95 @@
+---
+id: EVSENISO282582013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Soil quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital exchange of soil-related data (ISO 28258:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Soil quality - Digital exchange of soil-related data (ISO 28258:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-28258-2013
+docidentifier:
+- content: EVS-EN ISO 28258:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes how to digitally exchange soil-related
+    data. It aims to facilitate theexchange of valid, clearly described and specified
+    soil-related data between individuals and organizations viadigital systems and
+    enables any soil data producer, holder or user to find and transfer data in an
+    unambiguousway.This International Standard contains definitions of features, several
+    parameter specifications and encodingrules that allow consistent and retrievable
+    data exchange. It also allows to explicitly geo-reference soil data bybuilding
+    on existing ISO standards, thus facilitating the use of soil data within geographical
+    informationsystems (GIS). Because soil data are of various origin and obtained
+    according to a huge variety of descriptionand classification systems, this International
+    Standard provides no attribute catalogue, but a flexible approachto the unified
+    encoding of soil data by implementing the rules of ISO 19156-2 observations and
+    measurements(O & M) for the use in soil science. Figure 1 shows the fluxes of
+    soil data, generic to many kinds ofapplications in relation to the work of ISO/TC
+    190 Soil Quality, that can be organized by using the rules of thisInternational
+    standard.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 28258:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 28258:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.080.01
+    text: Soil quality and pedology in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '28258'

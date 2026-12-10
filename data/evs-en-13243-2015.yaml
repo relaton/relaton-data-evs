@@ -1,0 +1,88 @@
+---
+id: EVSEN132432015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for cableway installations designed to carry persons
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical equipment other than for drive systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety requirements for cableway installations designed to carry persons
+    - Electrical equipment other than for drive systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13243-2015
+docidentifier:
+- content: EVS-EN 13243:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies safety requirements for electrical devices including
+    application software, apart for those in drive systems, for cableway installations
+    designed to carry persons. This document is applicable to the various types of
+    cableway installations and takes into account their environment. It does not apply
+    to complex electronics and embedded software. For complex electronics and embedded
+    software, reference is made to the relevant publications e.g. IEC 61508. Electromagnetic
+    compatibility (EMC) is not covered in this document; cableways and their components
+    should comply with general requirements for EMC. For electrical devices which
+    are part of drive systems, the requirements of those sections listed in the scope
+    of EN 13223 as relating to drive systems should be observed. This standard contains
+    requirements for the prevention of accidents and protection of workers. It does
+    not apply to cableway installations for the transportation of goods by rope or
+    to inclined lifts.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13243:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.100'
+    text: Cableway equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13243'

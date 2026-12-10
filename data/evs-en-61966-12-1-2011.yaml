@@ -1,0 +1,100 @@
+---
+id: EVSEN619661212011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia systems and equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Colour measurement and management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12-1: Metadata for identification of colour gamut (Gamut ID)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Multimedia systems and equipment - Colour measurement and management -
+    Part 12-1: Metadata for identification of colour gamut (Gamut ID)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61966-12-1-2011
+docidentifier:
+- content: EVS-EN 61966-12-1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61966 defines the colour gamut metadata scheme for video
+    systems and similar applications. The metadata can be associated with wide gamut
+    video colour content or to a piece of equipment to display the content. When associated
+    with content, the colour gamut metadata defines the gamut for which the content
+    was created. It can be used by the display for controlled colour reproduction
+    even if the display’s colour gamut is different from that of the content. When
+    associated with a display, the colour gamut metadata defines the display colour
+    gamut. It can be used during content creation to enable improved colour reproduction.
+    The colour gamut metadata may cover associated colour encoding information, which
+    includes all information required for a controlled colour reproduction, when such
+    information is not provided by the colour encoding specification. The colour gamut
+    metadata scheme provides scalable solutions. For example, more flexible solutions
+    will be used for the professional use, while much simpler solutions will be used
+    for consumer use with easier product implementation. This part of IEC 61966 only
+    defines the colour gamut metadata scheme. Vendor-specific solutions for creation
+    and end-use of this metadata are allowed.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61966-12-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61966-12-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61966'
+    partnumber: 12-1

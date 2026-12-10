@@ -1,0 +1,93 @@
+---
+id: EVSEN627412015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Demonstration of dependability requirements
+  type: title-intro
+- language: en
+  script: Latn
+  content: The dependability case
+  type: title-main
+- language: en
+  script: Latn
+  content: Demonstration of dependability requirements - The dependability case
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62741-2015
+docidentifier:
+- content: EVS-EN 62741:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62741:2015 gives guidance on the content and application of a dependability
+    case and establishes general principles for the preparation of a dependability
+    case. This standard is written in a basic project context where a customer orders
+    a system that meets dependability requirements from a supplier and then manages
+    the system until its retirement. The methods provided in this standard may be
+    modified and adapted to other situations as needed. The dependability case is
+    normally produced by the customer and supplier but can also be used and updated
+    by other organizations. For example, certification bodies and regulators may examine
+    the submitted case to support their decisions and users of the system may update/expand
+    the case, particularly where they use the system for a different purpose.Keywords:
+    dependability, reliability, availability, maintainability, supportability, usability,
+    testability, durability.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62741:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62741:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62741'

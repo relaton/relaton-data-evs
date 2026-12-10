@@ -1,0 +1,96 @@
+---
+id: EVSEN622532011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic pumping systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design qualification and performance measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic pumping systems - Design qualification and performance measurements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62253-2011
+docidentifier:
+- content: EVS-EN 62253:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard defines the requirements for design, qualification
+    and performance measurements of photovoltaic pumping systems in stand-alone operation.
+    The outlined measurements are applicable for either indoor tests with PV generator
+    simulator or outdoor tests using a real PV generator. This standard applies to
+    systems with motor pump sets connected to the PV generator directly or via a converter
+    (DC to DC or DC to AC). It does not apply to systems with electrical storage unless
+    this storage is only used for the pump start up (< 100 Wh). The goal is to establish
+    a PV pumping system design verification procedure according to the specific environmental
+    conditions. This Standard addresses the following pumping system design features:
+    - Power vs. flow rate characteristics at constant pumping head - Pumping head
+    vs. flow rate characteristics at constant speed - System design parameters and
+    requirements - System specification - Documentation requirements - System design
+    verification procedure The object of this standard is to establish requirements
+    in order to be able to verify the system performance characteristics of the PV
+    pumping system. For this purpose the test set-up is outlined, the measurements
+    and deviations to be taken are defined and a checklist for the data mining is
+    established.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62253:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62253:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62253'

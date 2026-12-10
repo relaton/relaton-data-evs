@@ -1,0 +1,84 @@
+---
+id: EVSENIEC6284022019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle battery swap system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Safety requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle battery swap system - Part 2: Safety requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62840-2-2019
+docidentifier:
+- content: EVS-EN IEC 62840-2:2019
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62840-2:2016 provides the safety requirements for a battery swap system,
+    for the purposes of swapping swappable battery system (SBS) of electric vehicles.
+    The battery swap system is intended to be connected to the supply network. The
+    power supply is up to 1 000 V AC or up to 1 500 V d.c, in accordance with IEC
+    60038. This standard also applies to battery swap systems supplied from on-site
+    storage systems (e.g. buffer batteries).This publication is to be read in conjunction
+    with IEC 62840-1:2016.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62840-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62840-2:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62840'
+    partnumber: '2'

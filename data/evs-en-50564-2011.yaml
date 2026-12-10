@@ -1,0 +1,91 @@
+---
+id: EVSEN505642011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of low power consumption
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment - Measurement
+    of low power consumption
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50564-2011
+docidentifier:
+- content: EVS-EN 50564:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies methods of measurement of electrical power
+    consumption and the reporting of the results for a range of electrical and electronic
+    household and office equipment, hereafter referred to as products. This standard
+    - addresses issues associated with measuring electrical power, in particular low
+    power (in the order of a few Watts or less), consumed by mains powered products,
+    - describes in detail the requirements for testing single phase products with
+    a rated input voltage in the range of 100 V a.c. to 250 V a.c. but it may, with
+    some adaptations, also be used with three phase products, - may also be of assistance
+    in determining the energy efficiency of products in conjunction with other, more
+    specific, product standards. The value of energy consumed will depend on the operating
+    mode of the product under test, for instance whether the equipment is in an off
+    mode, in a standby mode or in an active mode. This standard does not specify these
+    modes and so it is not possible to use this standard on its own. Instead, it provides
+    a method of measurement with a variety of modes which are defined elsewhere.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62301:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50564:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50564'

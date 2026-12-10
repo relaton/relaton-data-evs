@@ -1,0 +1,99 @@
+---
+id: EVSEN60728112017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Safety'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 11: Safety'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-11-2017
+docidentifier:
+- content: EVS-EN 60728-11:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60728-11:2016 deals with the safety requirements applicable to fixed
+    sited systems and equipment. As far as applicable, it is also valid for mobile
+    and temporarily installed systems, for example, caravans. This fourth edition
+    cancels and replaces the third edition published in 2010. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition:- Correction of minimum cross-section
+    of bonding conductor in Figure 6, Figure 14 and Figure 17.- Creation of new symbols
+    for "overvoltage protective device - (OPD)" and for "coaxial overvoltage protective
+    device - (COPD)".- Introduction of new OPD symbol to 3.2, Figure 3 and Figure
+    6.- Introduction of new COPD symbol to 3.2 and Figure 19.- In 3.1 replacement
+    of terms CATV, MATV and SMATV by new terms and definitions due to changes in technology
+    and use of cable networks.- Extension for remote feeding voltage on subscriber
+    feeder.- Adaption to Edition 2.0 of the IEC 62305 series.- Deletion of informative
+    Annex C and normative reference to the simplified software for the calculation
+    of risk due to lightning (Annex J of IEC 62305-2:2006.)- New subclause 10.2.6
+    Fully-isolated system outlet provided by means of a FTTH system.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-11:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-11:2016/COR1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-11:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '11'

@@ -1,0 +1,87 @@
+---
+id: EVSEN1314922004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Road vehicle scheduling and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: WORLDFIP cabling specifications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Road vehicle scheduling and control systems - Part
+    2: WORLDFIP cabling specifications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13149-2-2004
+docidentifier:
+- content: EVS-EN 13149-2:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard defines the cabling specifications for an onboard
+    data transmission bus between the different parts of equipment for service operations
+    and monitoring of the fleet. This European Standard is applicable to equipment
+    installed onboard buses, trolley buses and tramways only as part of a bus fleet
+    operation. This equipment include operations aid systems, automatic passenger
+    information systems, fare collection systems, etc.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13149-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: 43.080.20
+    text: Buses
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13149'
+    partnumber: '2'

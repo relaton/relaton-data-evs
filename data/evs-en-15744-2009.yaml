@@ -1,0 +1,84 @@
+---
+id: EVSEN157442009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Film identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Minimum set of metadata for cinematographic works
+  type: title-main
+- language: en
+  script: Latn
+  content: Film identification - Minimum set of metadata for cinematographic works
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15744-2009
+docidentifier:
+- content: EVS-EN 15744:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard contains a comprehensive set of metadata elements
+    for representing information about cinematographic works, their variants and manifestations.
+    Detailed information on available media items, viewing requirements, and access
+    conditions is not covered by this standard. However, elementary information concerning
+    the availability of media items can be expressed.  This European Standard also
+    provides some extension points for adding more detailed data types without violating
+    conformance. The guiding principle here is that no information from existing filmographic
+    records should be lost when these are expressed according to this standard. Finally,
+    an XML schema is provided as an aid to data interchange and as a tool for verifying
+    the syntactic conformance of implementations.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15744:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 37.060.99
+    text: Other standards related to cinematography
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15744'

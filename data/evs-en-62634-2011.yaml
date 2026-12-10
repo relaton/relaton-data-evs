@@ -1,0 +1,88 @@
+---
+id: EVSEN626342011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio data system (RDS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Receiver products and characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of measurements
+  type: title-part
+- language: en
+  script: Latn
+  content: Radio data system (RDS) - Receiver products and characteristics - Methods
+    of measurements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62634-2011
+docidentifier:
+- content: EVS-EN 62634:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes how to measure minimum RDS receiver
+    performance requirements which concern three RDS receiver product categories.
+    However, it should be noted that there are also RDS receiver products on the market
+    that significantly out-perform the minimum RDS receiver performance requirements
+    quoted. Methods and algorithms to achieve automatic programme service-following
+    by means of AF lists are, however, very customer- and manufacturer-specific, and
+    are therefore not covered in this standard.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62634:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62634:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62634'

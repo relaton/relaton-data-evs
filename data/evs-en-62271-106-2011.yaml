@@ -1,0 +1,94 @@
+---
+id: EVSEN622711062011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 106: Alternating current contactors, contactor-based controllers
+    and motor-starters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 106: Alternating current
+    contactors, contactor-based controllers and motor-starters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-106-2011
+docidentifier:
+- content: EVS-EN 62271-106:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62271 is applicable to a.c. contactors and/or contactor-based
+    controllers and motor-starters designed for indoor installation and operation
+    at frequencies up to and including 60 Hz on systems having voltages above 1 000
+    V but not exceeding 24 000 V. It is applicable only to three-pole devices for
+    use in three-phase systems, and single-pole devices for use in single-phase systems.
+    Two-pole contactors and starters for use in singlephase systems are subject to
+    agreement between manufacturer and user. Contactors and/or starters dealt with
+    in this standard typically do not have adequate short-circuit interruption capability.
+    In this context, this standard gives requirements for - motor starters associated
+    with separate short-circuit protective devices; - controllers - contactors combined
+    with short-circuit protective devices (SCPD). Contactors intended for closing
+    and opening electric circuits and, if combined with suitable relays, for protecting
+    these circuits against operating overloads are covered in this standard. This
+    standard is also applicable to the operating devices of contactors and to their
+    auxiliary equipment.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-106:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-106:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '106'

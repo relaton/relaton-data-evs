@@ -1,0 +1,86 @@
+---
+id: EVSEN1531612007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heating systems in buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Method for calculation of system energy requirements and system efficiencies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Heating systems in buildings - Method for calculation of system energy
+    requirements and system efficiencies - Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15316-1-2007
+docidentifier:
+- content: EVS-EN 15316-1:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the structure for calculation of energy
+    use for space heating systems and domestic hot water systems in buildings. It
+    standardises the required inputs and outputs for the calculations, in order to
+    achieve a common European calculation method. The calculation method facilitates
+    the energy analysis of the different sub-systems of the heating system, including
+    control (emission, distribution, storage, generation), through determination of
+    the system energy losses and the system performance factors. This performance
+    analysis permits the comparison between sub-systems and makes it possible to monitor
+    the impact of each sub-system on the energy performance of the building.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15316-1:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15316'
+    partnumber: '1'

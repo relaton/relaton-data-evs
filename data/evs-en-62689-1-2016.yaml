@@ -1,0 +1,88 @@
+---
+id: EVSEN6268912016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Current and voltage sensors or detectors, to be used for fault passage
+    indication purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles and requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Current and voltage sensors or detectors, to be used for fault passage
+    indication purposes - Part 1: General principles and requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62689-1-2016
+docidentifier:
+- content: EVS-EN 62689-1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62689-1:2016 defines the minimum requirements (therefore performances)
+    and consequent classification and tests (with the exception of functional and
+    communication ones) for fault passage indicators (FPIs) and distribution substation
+    units (DSUs) (including their current and/or voltage sensors), which are, respectively,
+    a device or a device/combination of devices and/or functions able to detect faults
+    and provide indications about their localization.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62689-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62689-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62689'
+    partnumber: '1'

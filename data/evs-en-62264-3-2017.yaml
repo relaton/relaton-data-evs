@@ -1,0 +1,91 @@
+---
+id: EVSEN6226432017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Enterprise-control system integration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Activity models of manufacturing operations management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Enterprise-control system integration - Part 3: Activity models of manufacturing
+    operations management'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62264-3-2017
+docidentifier:
+- content: EVS-EN 62264-3:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'It defines activity models of manufacturing operations management that
+    enable enterprise system to control system integration. The activities defined
+    are consistent with the object models definitions given in IEC 62264-1. The modelled
+    activities operate between business planning and logistics functions, defined
+    as the  Level 4 functions  and the process control functions, defined as the  Level
+    2 functions of IEC 62264-1. The scope of this standard is limited to: - a model
+    of the activities associated with manufacturing operations management, Level 3
+    functions; - an identification of some of the data exchanged between Level 3 activities.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62264-3:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62264-3:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62264'
+    partnumber: '3'

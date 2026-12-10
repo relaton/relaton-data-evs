@@ -1,0 +1,80 @@
+---
+id: EVSEN6200212006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Mobile and portable DVB-T/H radio access Part 1: Interface specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Mobile and portable DVB-T/H radio access Part 1: Interface specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62002-1-2006
+docidentifier:
+- content: EVS-EN 62002-1:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62002 is a radio access specification for mobile, portable
+    and hand-held portable devices capable of receiving DVB-T/H services. It includes
+    informative system aspects as well as specifications for minimum RF performance.
+    It covers terminals in three main classes, namely integrated car terminals, portable
+    digital TV sets and hand-held portable convergence terminals. Interoperability
+    with integrated cellular radios is also considered. The specification covers the
+    following areas.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62002-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62002-1:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62002'
+    partnumber: '1'

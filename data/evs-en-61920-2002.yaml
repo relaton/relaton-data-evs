@@ -1,0 +1,85 @@
+---
+id: EVSEN619202002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Infrared transmission systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Free air applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Infrared transmission systems - Free air applications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61920-2002
+docidentifier:
+- content: EVS-EN 61920:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes the classification of IR devices
+    into groups and classes in order to identify and clarify problems caused by mutual
+    interference. Mutual interference is caused by the increasing parallel application
+    of different infrared (IR) systems. The object of this standard is to prevent
+    or at least to minimize mutual interference and to allow the coexistence of different
+    IR products. It is intended to identify each IR product by its characteristics,
+    according to the classification criteria.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61920:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61920:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61920'

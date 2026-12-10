@@ -1,0 +1,88 @@
+---
+id: EVSEN61850912003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-1: Specific Communication Service Mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampled values over serial unidirectional multidrop point to point link
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 9-1: Specific
+    Communication Service Mapping (SCSM) - Sampled values over serial unidirectional
+    multidrop point to point link'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-9-1-2003
+docidentifier:
+- content: EVS-EN 61850-9-1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Lays down the specific communication service mappings for the communication
+    between bay and process level; specifies a mapping on a serial unidirectional
+    multidrop point to point link in accordance with IEC 60044-8. Applies to the communication
+    between merging units of electronic current or voltage-transformers and bay devices
+    such as protection relays
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-9-1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: 9-1

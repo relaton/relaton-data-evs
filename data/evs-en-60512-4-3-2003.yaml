@@ -1,0 +1,88 @@
+---
+id: EVSEN60512432003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4-3: Voltage stress tests -- Test 4c: Voltage proof of pre-insulated
+    crimp barrels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Tests and measurements - Part 4-3:
+    Voltage stress tests -- Test 4c: Voltage proof of pre-insulated crimp barrels'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-4-3-2003
+docidentifier:
+- content: EVS-EN 60512-4-3:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Details a standard method to determine the ability of pre-insulated crimp
+    barrels to withstand the crimp operation without damage to the insulation.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-4-3:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-4-3:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 4-3

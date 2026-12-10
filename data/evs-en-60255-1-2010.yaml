@@ -1,0 +1,88 @@
+---
+id: EVSEN6025512010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measuring relays and protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Common requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measuring relays and protection equipment - Part 1: Common requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60255-1-2010
+docidentifier:
+- content: EVS-EN 60255-1:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60255 specifies common rules and requirements applicable
+    to measuring relays and protection equipment including any combination of devices
+    to form schemes for power system protection such as control, monitoring and process
+    interface equipment in order to obtain uniformity of requirements and tests.  All
+    measuring relays and protection equipment used for protection within the power
+    system environment are covered by this standard. Other standards in this series
+    may define their own requirements which in such cases shall take precedence. For
+    special applications (marine, aerospace, explosive atmospheres, computers, etc.),
+    the general requirements within this standard may need to be enhanced by additional
+    special requirements. The requirements are applicable only to relays in new condition.
+    All tests in this standard are type tests, unless otherwise declared.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60255-1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60255-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60255'
+    partnumber: '1'

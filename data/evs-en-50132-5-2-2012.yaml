@@ -1,0 +1,89 @@
+---
+id: EVSEN50132522012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: CCTV surveillance systems for use in security applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-2: IP Video Transmission Protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - CCTV surveillance systems for use in security applications
+    - Part 5-2: IP Video Transmission Protocols'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50132-5-2-2012
+docidentifier:
+- content: EVS-EN 50132-5-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard introduces an IP network interface for devices
+    in surveillance applications. In this part of the standard a network protocol
+    is specified for the full interoperability of video devices. EN 50132-5-1 specifies
+    the minimum network performance standards and general compliance to existing,
+    well-known international network standards. On top of these basic layers protocols
+    are defined to accomplish the full interoperability of video devices. In surveillance
+    applications IP video devices have to use standardized protocols to accomplish
+    following functionality: video streaming, stream control, event handling, discovery,
+    capability description, device management, PTZ control, auxiliaries and other
+    functions.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-5-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50132'
+    partnumber: 5-2

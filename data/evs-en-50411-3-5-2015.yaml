@@ -1,0 +1,117 @@
+---
+id: EVSEN50411352015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre organisers and closures to be used in optical fibre communication
+    systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-5: Wall outlet'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre organisers and closures to be used in optical fibre communication
+    systems - Product specifications - Part 3-5: Wall outlet'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50411-3-5-2015
+docidentifier:
+- content: EVS-EN 50411-3-5:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: '1.1  Product definitionThis European Standard covers wall outlets for
+    up to 4 SC foot-print adapters. Various connector types (e.g. SC, LC) can be implemented
+    as long as the adapter fits in the SC foot-print dimensions.A Wall Outlet is the
+    passive end connection point of a fixed Single Mode fibre based FTTH network to
+    the flexible network of service unit (CPE, ONT) indoor. Products defined by IEV
+    442-08-02 or IEV 723-09-22 can be considered as Wall Outlets. SI or ENTI are not
+    part of this wall outlet specification.This specification also covers the possibility
+    of using hybrid (fibre/copper) wall outlets with 1 RJ-45 footprint.Performance
+    of copper cabling and connectivity is not in the scope of this document, but should
+    be verified in line with EN 50346.Wall outlets are placed in end user premises
+    by installers and the contents are not intended to be user accessible. Wall outlets
+    may be mounted using a number of techniques: surface mounted on a wall, patress
+    boxes, trunking or raceway; flush mounted or between cable trunking. Cable entry
+    points vary with mounting method: surface mounted or flush mounted boxes may require
+    large holes at the rear of the wall outlet for cable entry requiring little or
+    no strain relief, whereas boxes with cable entry visible to the end user will
+    need cable sealing and strain relief.Wall outlets covered in the product specification
+    will include a fibre management system (FMS) for managing the incoming cables
+    or fibres. The FMS may include trays for splicing pigtails to incoming cable/fibre.This
+    European Standard contains the initial, start of life dimensional, optical, mechanical
+    and environmental performance requirements of an optical fibre wall outlet, in
+    order for it to be categorized as an European Standard product.1.2  Operating
+    environmentThe tests selected combined with the severity and duration is representative
+    of indoor environments defined by:EN 61753-1  category C Controlled environment1.3  ReliabilityWhilst
+    the anticipated service life expectancy of the product in this environment is
+    20 years, compliance with this specification does not guarantee the reliability
+    of the product. This should be predicted using a recognized reliability assessment
+    programme.1.4  Quality assuranceCompliance with this specification does not guarantee
+    the manufacturing consistency of the product. This should be maintained using
+    a recognized quality assurance programme.1.5  Allowed fibre and cable typesAll
+    EN 60793-2-50 fibres can be stored in the Terminal Equipment Box with a minimum
+    storage radius of 20 mm (up to a storage length of maximum 2 m).Smaller storage
+    radii down to 15 mm are possible with the EN 60793-2-50 B6A fibre types, but in
+    this case the reduction in mechanical reliability should be taken into account
+    (see Annex A). If hybrid cable is used then only the fibre portion is considered
+    in this product specification.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50411-3-5:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50411'
+    partnumber: 3-5

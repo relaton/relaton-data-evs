@@ -1,0 +1,90 @@
+---
+id: EVSENISO131612015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of polonium 210 activity concentration in water by alpha spectrometry
+    (ISO 13161:2011)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Measurement of polonium 210 activity concentration in water
+    by alpha spectrometry (ISO 13161:2011)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13161-2015
+docidentifier:
+- content: EVS-EN ISO 13161:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the measurement of 210Po activity
+    concentration by alpha spectrometry in all kinds of natural waters.The detection
+    limit of this method depends on the volume of the sample, the counting time, the
+    background count rate and the detection efficiency. In the case of drinking water,
+    the analysis is usually carried out on the raw sample, without filtration or other
+    pretreatment.If suspended material has to be removed or analysed, filtration at
+    0,45 μm is recommended. The analysis of the insoluble fraction requires a mineralization
+    step that is not covered by this International Standard (see NF M 60-790-4[4]).
+    In this case, the measurement is made on the different phases obtained. The final
+    activity is the sum of all the measured activity concentrations.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13161:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13161:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13161'

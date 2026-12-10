@@ -1,0 +1,97 @@
+---
+id: EVSENISO2401412015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperable fare management system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Architecture (ISO 24014-1:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Interoperable fare management system - Part 1: Architecture
+    (ISO 24014-1:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-24014-1-2015
+docidentifier:
+- content: EVS-EN ISO 24014-1:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 24014 provides the basis for the development of multi-operator/multi-service
+    Interoperable public surface (including subways) transport Fare Management Systems
+    (IFMSs) on a national and international level. This part of ISO 24014 is applicable
+    to bodies in public transport and related services which agree that their systems
+    need to interoperate.While this part of ISO 24014 does not imply that existing
+    interoperable fare management systems needto be changed, it applies so far as
+    it is practically possible to extensions of these. This part of ISO 24014 covers
+    the definition of a conceptual framework which is independent of organisational
+    and physical implementation. Any reference within this part of ISO 24014 to organisational
+    or physical implementation is purely informative. The objective of this part of
+    ISO 24014 is to define a reference functional architecture for IFMSs and to identify
+    the requirements that are relevant to ensure interoperability between several
+    actors in the context of the use of electronic tickets.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24014-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24014-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24014'
+    partnumber: '1'

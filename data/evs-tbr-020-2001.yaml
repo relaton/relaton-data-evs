@@ -1,0 +1,73 @@
+---
+id: EVSTBR0202001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European digital cellular telecommunications system (Phase 2)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Attachment requirements for Global System for Mobile communications (GSM)
+    mobile stations
+  type: title-main
+- language: en
+  script: Latn
+  content: Telephony
+  type: title-part
+- language: en
+  script: Latn
+  content: European digital cellular telecommunications system (Phase 2) - Attachment
+    requirements for Global System for Mobile communications (GSM) mobile stations
+    - Telephony
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-tbr-020-2001
+docidentifier:
+- content: EVS-TBR 020:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Technical Basis for Regulation (TBR) specifies the technical requirements
+    to be met by terminal equipment capable of connecting to a public telecommunications
+    network. These requirements apply to terminals for Phase 2 of the public land
+    mobile radio service, operating in the 900 MHz band with a channel separation
+    of 200 kHz, utilizing constant envelope modulation and carrying traffic channels
+    according to the Time Division Multiple Access (TDMA) principle.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: TBR 20 Ed. 3
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

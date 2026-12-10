@@ -1,0 +1,86 @@
+---
+id: EVSEN623842006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: D.C. or A.C. supplied electronic control gear for LED modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: D.C. or A.C. supplied electronic control gear for LED modules - Performance
+    requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62384-2006
+docidentifier:
+- content: EVS-EN 62384:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This international standard specifies performance requirements for electronic
+    control gear for use on d.c. supplies up to 250 V and a.c. supplies up to 1 000
+    V at 50 Hz or 60 Hz with an output frequency which can deviate from the supply
+    frequency, associated with LED modules according to IEC 62031. Control gear for
+    LED modules specified in this standard are designed to provide constant voltage
+    or current. Deviations from the pure voltage and current types do not exclude
+    the gear from this standard.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62384:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62384:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62384'

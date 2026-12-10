@@ -1,0 +1,91 @@
+---
+id: EVSEN600682692007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Environmental testing -- Part 2: Tests'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Test Te: Solderability testing of electronic components for surface mounting
+    devices (SMD) by the wetting balance method'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Environmental testing -- Part 2: Tests - Test Te: Solderability testing
+    of electronic components for surface mounting devices (SMD) by the wetting balance
+    method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60068-2-69-2007
+docidentifier:
+- content: EVS-EN 60068-2-69:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60068 outlines test Te, solder bath wetting balance method
+    and solder globule wetting balance method, applicable for surface mounting devices.
+    These methods determine quantitatively the solderability of terminations on surface
+    mounting devices. IEC 60068-2-54 is also available for surface mounting devices
+    and should be consulted if applicable. The procedures describe the solder bath
+    wetting balance method and the solder globule wetting balance method and are both
+    applicable to components with metallic terminations and metallized solder pads.
+    This standard provides the standard procedures for solder alloys containing lead
+    (Pb) and for lead-free solder alloys.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-69:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-69:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: 2-69

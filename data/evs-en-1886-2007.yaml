@@ -1,0 +1,81 @@
+---
+id: EVSEN18862007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ventilation for buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Air handling units
+  type: title-main
+- language: en
+  script: Latn
+  content: Mechanical performance
+  type: title-part
+- language: en
+  script: Latn
+  content: Ventilation for buildings - Air handling units - Mechanical performance
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1886-2007
+docidentifier:
+- content: EVS-EN 1886:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard specifies test methods, test requirements and classifications
+    for air handling units, which are supplying and/or extracting air via a ductwork
+    ventilating/conditioning a part or the whole of the building. This standard is
+    not applicable to the following: a) air conditioning units serving a limited area
+    in a building, such as fan coil units; b) units for residential buildings; c)
+    units producing ventilation air mainly for a manufacturing process.'
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1886:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1886'

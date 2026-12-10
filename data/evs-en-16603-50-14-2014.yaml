@@ -1,0 +1,100 @@
+---
+id: EVSEN1660350142014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spacecraft discrete interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Spacecraft discrete interfaces
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-50-14-2014
+docidentifier:
+- content: EVS-EN 16603-50-14:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies a common set of spacecraft onboard electrical interfaces
+    for sensor acquisition and actuator control. The interfaces specified in this
+    standard are the traditional point-to-point interfaces that are commonly used
+    on modern spacecraft.The interfaces specified in this standard include analogue
+    and discrete digital interfaces used for status measurement and control, as wellas
+    point-to-point serial digital interfaces used for digital data acquisition and
+    commanding of devices.This standard specifies:•  interface signal identification;•  interface
+    signal waveforms;•  signal timing requirements;•  signal modulation;•  voltage
+    levels;•  input and output impedance;•  overvoltage protection requirements;•  bit
+    ordering in digital data words;•  cabling requirements where appropriate.This
+    standard does not cover:•  connector requirements;•  digital data word semantics;•  message
+    or block formats and semantics.Connector requirements are not covered because
+    these are normally mission or project specific. The goal of this standard is to
+    establish a single set of definitions for these interfaces and to promote generic
+    implementations that can be re-used throughout different missions. When referred,
+    the present standard is applicable as a complement of the already existing interface
+    standards ANSI/TIA/EIA-422B-1994and ITU-T Recommendation V.11 (Previously “CCITT
+    Recommendation”) – (03/93).Guidance for tailoring of the present standard can
+    be found in Annex A.This Standard may be tailored for the specific characteristics
+    and constraints of a space project in conformance with ECSS S ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-50-14C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-14:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 50-14

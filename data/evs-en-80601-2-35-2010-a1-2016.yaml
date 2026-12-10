@@ -1,0 +1,82 @@
+---
+id: EVSEN806012352010A12016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-35: Particular requirements for the basic safety and essential
+    performance of heating devices using blankets, pads and mattresses and intended
+    for heating in medical use'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2-35: Particular requirements for
+    the basic safety and essential performance of heating devices using blankets,
+    pads and mattresses and intended for heating in medical use'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-80601-2-35-2010-a1-2016
+docidentifier:
+- content: EVS-EN 80601-2-35:2010/A1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment for EN 80601-2-35:2009
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 80601-2-35:2009/A1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 80601-2-35:2009/A1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '80601'
+    partnumber: 2-35

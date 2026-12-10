@@ -1,0 +1,95 @@
+---
+id: EVSENISO1356712017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical product documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Organization and naming of layers for CAD
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview and principles (ISO 13567-1:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Technical product documentation - Organization and naming of layers for
+    CAD - Part 1: Overview and principles (ISO 13567-1:2017)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13567-1-2017
+docidentifier:
+- content: EVS-EN ISO 13567-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 13567-1:2017 establishes the general principles of layer structuring
+    within CAD files. Layers are used to control visibility and to manage and communicate
+    CAD file data. Layer names are used to represent this structure.The principles
+    are applicable to all parties involved in preparing and using technical documentation
+    on computer systems. Although these principles are primarily for users, CAD system
+    developers are expected to provide software tools capable of implementing and
+    supporting ISO 13567-1:2017. An important use is also to structure data in component
+    libraries produced by third parties.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13567-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13567-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.110'
+    text: Technical product documentation
+  - code: 35.240.10
+    text: Computer-aided design (CAD)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13567'
+    partnumber: '1'

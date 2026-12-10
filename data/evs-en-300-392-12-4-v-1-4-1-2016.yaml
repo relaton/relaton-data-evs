@@ -1,0 +1,94 @@
+---
+id: EVSEN300392124V1412016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Voice plus Data (V+D); Part 12: Supplementary
+    services stage 3; Sub-part 4: Call Forwarding (CF)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Voice plus Data (V+D); Part 12: Supplementary
+    services stage 3; Sub-part 4: Call Forwarding (CF)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-12-4-v-1-4-1-2016
+docidentifier:
+- content: EVS-EN 300 392-12-4 V.1.4.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document specifies the stage 3 description of the Supplementary
+    Services CFU Call ForwardingUnconditional, CFB Call Forwarding on Busy, CFNRy
+    Call Forwarding on No Reply and CFNRc Call Forwarding onNot Reachable for the
+    Terrestrial Trunked Radio (TETRA).SS-CFU, SS-CFB, SS-CFNRy and SS-CFNRc are supplementary
+    services which allow a served user to have a TETRAnetwork send all or specific
+    incoming calls addressed to the served user's TETRA number to another number.Man-Machine
+    Interface and charging principles are outside the scope of the present document.The
+    present document is applicable to Voice plus Data individual call or group call;
+    some parts of the present documentare applicable to SDS (Short Data Service);
+    more specifically to the following entities:- the MS of either the calling user
+    or the called user during an individual call or a group call;- the originating
+    Switching and Management Infrastructure (SwMI) in an individual call or a group
+    call;- the group controlling SwMI for a group call;- the terminating SwMI in an
+    individual call;- the interworking SwMI for an individual call.The present document
+    is based on the latest version of ECMA-174 [i.1]. Contrary to ECMA-174 [i.1],
+    the presentdocument does not define Call Deflection supplementary service and
+    the present document distinguishes between thecase of No Reply and the case of
+    Not Reachable. Moreover, the present document defines the protocol in cases of
+    groupcalls and of mobility not covered by ECMA-174 [i.1].The present document
+    also specifies additional signalling protocol requirements for the support of
+    interactions at the ISIreference point, other supplementary services and ANFs.
+    The present document is applicable to SwMIs that caninterconnect to form a TETRA
+    network.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 392-12-4 V.1.4.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  structuredidentifier:
+  - agency:
+    - EVS

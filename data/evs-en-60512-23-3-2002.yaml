@@ -1,0 +1,89 @@
+---
+id: EVSEN605122332002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromechanical components for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Basic testing procedures and measuring methods"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23-3:  Test 23c: Shielding effectiveness of connectors and  accessories'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromechanical components for electronic equipment -  Basic testing
+    procedures and measuring methods - Part 23-3:  Test 23c: Shielding effectiveness
+    of connectors and  accessories'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-23-3-2002
+docidentifier:
+- content: EVS-EN 60512-23-3:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies a method for measuring the shielding effectiveness
+    of a connector, or a connector fitted with an accessory and terminated with a
+    cable. The complete assembly shall have a continuous 360 degrees shielding capability
+    throughout its length. This test is suitable for measuring the shielding effectiveness
+    of a connector fitted with triaxial contacts terminated with shielded, twisted
+    pair cables as used in Data-Bus systems.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-23-3:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-23-3:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.01
+    text: Electromechanical components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 23-3

@@ -1,0 +1,84 @@
+---
+id: EVSEN50136122002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-2: Requirements for systems using dedicated alarm paths'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Alarm transmission systems and equipment - Part 1-2: Requirements
+    for systems using dedicated alarm paths'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50136-1-2-2002
+docidentifier:
+- content: EVS-EN 50136-1-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies the requirements for alarm transmission systems
+    utilising dedicated alarm transmission paths which are additional to those specified
+    in EN 50136-1-1. The alarm transmission system may utilisewired links (e.g. DC
+    or a modulated signal over a twisted pair cable), voice grade signalling links
+    or data links and may include multiplexers or message processors. The standard
+    is also applicable to alarm transmission systems in which signalling links are
+    shared with other services.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50136-1-2:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50136'
+    partnumber: 1-2

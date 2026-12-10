@@ -1,0 +1,82 @@
+---
+id: EVSEN621562003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital video recording with video compression 12,65 mm type D-9 component
+    format 525/60 and 625/50 (digital S)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital video recording with video compression 12,65 mm type D-9 component
+    format 525/60 and 625/50 (digital S)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62156-2003
+docidentifier:
+- content: EVS-EN 62156:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the content, format and recording method of the data blocks containing
+    video, audio, and associated data that form the helical records on 12,65 mm tape
+    in cassettes. Also specifies the content, format and recording method of the longitudinal
+    record containing tracking information for the rotating head associated with the
+    helical records, and also cue audio, and control tracks.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62156:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62156:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62156'

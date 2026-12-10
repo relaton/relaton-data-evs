@@ -1,0 +1,83 @@
+---
+id: EVSEN61169582016AC2017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 58: Sectional specification for RF coaxial connectors with blind-mate
+    coupling -- Characteristic impedance 50 Ω (type SBMA)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 58: Sectional specification for RF coaxial
+    connectors with blind-mate coupling -- Characteristic impedance 50 Ω (type SBMA)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-58-2016-ac-2017
+docidentifier:
+- content: EVS-EN 61169-58:2016/AC:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum for EN 61169-58:2016
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-58:2016/COR1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-58:2016/AC:2017-09
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '58'

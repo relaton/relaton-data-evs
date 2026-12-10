@@ -1,0 +1,83 @@
+---
+id: EVSEN504432011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Effects of electromagnetic interference on pipelines caused by high voltage
+    a.c. electric traction systems and/or high voltage a.c. power supply systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Effects of electromagnetic interference on pipelines caused by high voltage
+    a.c. electric traction systems and/or high voltage a.c. power supply systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50443-2011
+docidentifier:
+- content: EVS-EN 50443:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The presence of a.c. power supply systems or of a.c. electric traction
+    systems (in this standard also indicated as a.c. power systems) may cause voltages
+    to build up in pipeline systems, (in this standard indicated as interfered systems)
+    running in the close vicinity, due to one or more of the following mechanisms:
+    - inductive coupling, - conductive coupling, - capacitive coupling. Such voltages
+    may cause danger to persons, damage to pipelines or connected equipment or disturbance
+    to the electrical/ electronic equipment connected to the pipeline.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50443:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.040.99
+    text: Other pipeline components
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50443'

@@ -1,0 +1,85 @@
+---
+id: EVSEN120512000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building hardware
+  type: title-intro
+- language: en
+  script: Latn
+  content: Doors and window bolts
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: Building hardware - Doors and window bolts - Requirements and test methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12051-2000
+docidentifier:
+- content: EVS-EN 12051:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies performance, security and safety requirements
+    (incl. test methods) for bolts used to secure, or increase the security of doors
+    or windows in buildings; where operation is by lever, knob, slide, pull, ect.
+    or removable implement (but not a multiple differ key) from the protected side
+    of the leaf only. Spring engaging bolts, and bolts with locking facility are included
+    if they are, by definition, bolts (see 3.1.1) as opposed to locks and latches
+    (see EN 33/WI 60).
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12051:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '91.190'
+    text: Building accessories
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12051'

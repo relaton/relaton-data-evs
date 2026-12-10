@@ -1,0 +1,82 @@
+---
+id: EVS8212014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BDOC
+  type: title-intro
+- language: en
+  script: Latn
+  content: Format for Digital Signatures
+  type: title-main
+- language: en
+  script: Latn
+  content: BDOC - Format for Digital Signatures
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-821-2014
+docidentifier:
+- content: EVS 821:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines XML formats for advanced electronic signatures
+    that remain valid over long periods and incorporates additional useful information
+    for common use cases. This includes evidence to its validity even if the signer
+    or verifying party later attempts to deny (repudiates) the validity of the signature.The
+    present document builds on the following standards:•  ETSI TS 101 903 V1.4.2.
+    XML Advanced Electronic Signatures (XAdES) [1]; and its Baseline Profile ETSI
+    TS 103 171 V2.1.1 [4];•  ITU-T Recommendation X.509 [11];•  IETF RFC 3161. PKIX
+    Time-Stamp protocol [7];•  IETF RFC 6960. Online Certificate Status Protocol [10];•  ETSI
+    TS 102 918 V1.2.1. Associated Signature Containers (ASiC) [3]; and its Baseline
+    Profile ETSI TS 103 174 V2.1.2 [5]. The latter is in turn based on OpenDocument
+    [12] standard “OpenDocument V1.2 Part 3 – Packages”.For a complete list of references,
+    see Clause 2.Clause 5 defines the basic profile of the BDOC format. This profile
+    contains just the signature without any validation data.Clause 6 defines two profiles
+    of the BDOC format with validation data providing for “replacement of the handwritten
+    signature”.Clause 7 discusses and defines means for achieving long-time validity
+    of the electronic signatures.Clause 8 specifies container format for embedding
+    signed files and signatures into one data unit.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '821'

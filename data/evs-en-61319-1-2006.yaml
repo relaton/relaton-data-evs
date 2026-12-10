@@ -1,0 +1,85 @@
+---
+id: EVSEN6131912006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Interconnections of satellite receiving equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Europe'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Interconnections of satellite receiving equipment - Part 1: Europe'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61319-1-2006
+docidentifier:
+- content: EVS-EN 61319-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the standardization of interconnections and matching values
+    for satellite receivers for individual television and sound radio broadcast reception
+    in the 10,70 GHz to 12,75 GHz band.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61319-1:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61319-1:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61319'
+    partnumber: '1'

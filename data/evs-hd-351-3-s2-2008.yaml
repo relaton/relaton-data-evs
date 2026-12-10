@@ -1,0 +1,89 @@
+---
+id: EVSHD3513S22008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rigid precision coaxial lines and their associated precision connectors
+    -- Part 3: 14 mm rigid precision coaxial line and associated hermaphroditic precision
+    coaxial connector'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characteristic impedances 50 ohm and 75 ohm
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rigid precision coaxial lines and their associated precision connectors
+    -- Part 3: 14 mm rigid precision coaxial line and associated hermaphroditic precision
+    coaxial connector - Characteristic impedances 50 ohm and 75 ohm'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-351-3-s2-2008
+docidentifier:
+- content: EVS-HD 351.3 S2:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes the mechanical, electrical and environmental specifications of
+    the 14 mm precision connector, the reflection coefficient and attenuation of which
+    has to be measured up to 9.5 GHz.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60457-3:1980
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 351.3 S2:1988
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '351'
+    partnumber: '3'

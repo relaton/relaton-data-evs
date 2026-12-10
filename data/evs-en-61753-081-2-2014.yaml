@@ -1,0 +1,99 @@
+---
+id: EVSEN6175308122014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance standard
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 081-2: Non-connectorized single-mode fibre optic middle-scale 1 x
+    N DWDM devices for category C -- Controlled environments'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Performance
+    standard - Part 081-2: Non-connectorized single-mode fibre optic middle-scale
+    1 x N DWDM devices for category C -- Controlled environments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61753-081-2-2014
+docidentifier:
+- content: EVS-EN 61753-081-2:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61753-081-2:2014 contains the minimum initial test and measurement
+    requirements and severities which a fibre optic middle-scale 1 x N (16 ≤N ≤64)
+    DWDM (dense wavelength division multiplexing) device with channel spacing of 50
+    GHz, 100 GHz or 200 GHz needs to satisfy in order to be categorized as meeting
+    the requirements of category C - Controlled environment. The requirements are
+    given for the DWDM devices with Gaussian passband profile and flat-top passband
+    profile. The requirements cover devices with single-mode non-connectorized pigtails
+    and no circuit board. This second edition cancels and replaces the first edition
+    published in 2009 and constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:
+    - to add passband ripple as a test item; - to revise details to be specified and
+    the formats of Tables 2, 3 and 4; - to add IEC 61300-3-38 as a normative reference.
+    Key words: fibre optic middle-scale 1 x N (16 ≤N ≤64) DWDM (dense wavelength division
+    multiplexing) device, channel spacing of 50 GHz, 100 GHz or 200 GHz, category
+    C - Controlled environment.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61753-081-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61753-081-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61753'
+    partnumber: '081-2'

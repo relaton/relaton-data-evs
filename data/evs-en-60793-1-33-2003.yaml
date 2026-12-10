@@ -1,0 +1,85 @@
+---
+id: EVSEN607931332003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-33: Measurement methods and test procedures -Stress corrosion susceptibility'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-33: Measurement methods and test procedures -Stress
+    corrosion susceptibility'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60793-1-33-2003
+docidentifier:
+- content: EVS-EN 60793-1-33:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Describes methods for the determination of stress corrosion susceptibility
+    parameters of optical fibres. Dynamic fatigue and static fatigue tests are used
+    to determine stress corrosion susceptiblity parameters, dynamic n-value and static
+    n-value. Five test methods are described: Dynamic and static n-value by axial
+    tension, dynamic and static n-value by two-point bending, and static n-value by
+    uniform bending. These tests provide values of the stress corrosion parameter,
+    n, used for reliablilty calculations in IEC 62048.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793-1-33:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-33:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60793'
+    partnumber: 1-33

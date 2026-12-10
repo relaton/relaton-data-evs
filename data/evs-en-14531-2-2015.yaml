@@ -1,0 +1,95 @@
+---
+id: EVSEN1453122015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods for calculation of stopping and slowing distances and immobilization
+    braking
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Step by step calculations for train sets or single vehicles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Methods for calculation of stopping and slowing
+    distances and immobilization braking - Part 2: Step by step calculations for train
+    sets or single vehicles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14531-2-2015
+docidentifier:
+- content: EVS-EN 14531-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard describes the step by step method utilising time
+    step integration which may be used for all types of train sets, units or single
+    vehicles, including high speed, locomotive and passenger coaches, conventional
+    vehicles and wagons. This standard does not specify the performance requirements.
+    It enables the calculation of the various aspects of the performance: stopping
+    or slowing distances, adhesion requirements, force calculations, etc. This standard
+    enables the verification by calculation of the stopping and slowing performance
+    for high speed and conventional trains operating on high speed and conventional
+    infrastructure. It may also be used for the detailed investigation of stopping
+    or slowing performance at any design/verification stage. Other calculation methods
+    may be used providing that the order of accuracy achieved is in accordance with
+    this European Standard. This standard also includes examples of distance and other
+    dynamic calculations, see Annex B;'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14531-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14531'
+    partnumber: '2'

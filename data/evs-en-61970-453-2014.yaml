@@ -1,0 +1,91 @@
+---
+id: EVSEN619704532014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy Management System Application Program Interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 453: Diagram Layout Profile'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy Management System Application Program Interface (EMS-API) - Part
+    453: Diagram Layout Profile'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-453-2014
+docidentifier:
+- content: EVS-EN 61970-453:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61970-453:2014 is a member of the IEC 61970-450 to 499 series that,
+    taken as a whole, defines, at an abstract level, the content and exchange mechanisms
+    used for data transmitted between control centre components. Included in this
+    part of IEC 61970 are the general use cases for exchange of diagram layout data,
+    and guidelines for linking the layout definitions with CIM data. Guidelines for
+    management of schematic definitions through multiple revisions are also included.
+    This new edition includes the following significant technical change with respect
+    to the previous edition: The SVG elements and its data model have been replaced
+    by the Diagram Layout Package, which is now an integral part of the IEC 61970-301
+    (CIM) model.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-453:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-453:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '453'

@@ -1,0 +1,92 @@
+---
+id: EVSEN6185042011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: System and project management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    4: System and project management'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-4-2011
+docidentifier:
+- content: EVS-EN 61850-4:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61850 applies to projects associated with process near
+    automation systems of power utilities (UAS, utility automation system), like e.g.
+    substation automation systems (SAS). It defines the system and project management
+    for UAS systems with communication between intelligent electronic devices (IEDs)
+    in the substation respective plant and the related system requirements. The specifications
+    of this part pertain to the system and project management with respect to: - the
+    engineering process and its supporting tools; - the life cycle of the overall
+    system and its IEDs; - the quality assurance beginning with the development stage
+    and ending with discontinuation and decommissioning of the UAS and its IEDs. The
+    requirements of the system and project management process and of special supporting
+    tools for engineering and testing are described.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-4:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-4:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: '4'
