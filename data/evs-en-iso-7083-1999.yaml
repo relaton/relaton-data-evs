@@ -1,0 +1,86 @@
+---
+id: EVSENISO70831999
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Symbols for geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Proportions and dimensions
+  type: title-part
+- language: en
+  script: Latn
+  content: Technical drawings - Symbols for geometrical tolerancing - Proportions
+    and dimensions
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-7083-1999
+docidentifier:
+- content: EVS-EN ISO 7083:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Gives instructions for correct executiion and harmonizes the dimensioning
+    of the symbols with the lettering. Refers to ISO 1101, ISO 3098/1, and ISO 5459.
+    The symbols and their lettering may be hand-written (using a rule for drawing
+    the frames) or executed by means of other appropriate methods (for example stencils,
+    transfers, mechanical drawing, etc.).
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7083:1983
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 7083:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '7083'

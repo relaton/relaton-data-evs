@@ -1,0 +1,83 @@
+---
+id: EVSEN611624022005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems – Digital
+    interfaces Part 402: Multiple talkers and multiple listeners – Ship systems interconnection
+    – Documentation and test requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems – Digital
+    interfaces Part 402: Multiple talkers and multiple listeners – Ship systems interconnection
+    – Documentation and test requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61162-402-2005
+docidentifier:
+- content: EVS-EN 61162-402:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a minimum set of tests to be done, test results to be achieved
+    and documents that shall be available for all implementations of general protocol
+    software and applications that are compliant with the IEC 61162-4 standard.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61162-402:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-402:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61162'
+    partnumber: '402'

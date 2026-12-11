@@ -1,0 +1,88 @@
+---
+id: EVSEN603352602003A22008
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-60: Particular requirements for whirlpool baths and whirlpool spas'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety - Part 2-60: Particular
+    requirements for whirlpool baths and whirlpool spas'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-60-2003-a2-2008
+docidentifier:
+- content: EVS-EN 60335-2-60:2003/A2:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard deals with the safety of electric whirlpool baths for indoor
+    use, for household and similar purposes, their rated voltage being not more than
+    250 V for single-phase appliances and 480 V for other appliances. This standard
+    also applies to appliances for circulating air or water in conventional baths.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-60:2002/A2:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-60:2003/A2:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: 97.040.50
+    text: Small kitchen appliances
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-60

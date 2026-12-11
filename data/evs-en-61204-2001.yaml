@@ -1,0 +1,87 @@
+---
+id: EVSEN612042001
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage power supply devices, d.c. output
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance characteristics and safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Low-voltage power supply devices, d.c. output - Performance characteristics
+    and safety requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61204-2001
+docidentifier:
+- content: EVS-EN 61204:2001
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-05-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes a method of specifying requirements for low-voltage power supply
+    devices (including switching types) providing d.c. output(s) up to 200 V d.c.
+    at a power level up to 30 kW, operating from a.c. or d.c.source voltages of up
+    to 600 V. The devices are for use within class I equipment or for free-standing  peration
+    when used with adequate electrical and mechanical protection. When power supplies
+    are developed as components of an equipment covered by specific product standards,
+    these standards apply.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1204:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61204:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.40
+    text: Generating sets
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61204'

@@ -1,0 +1,104 @@
+---
+id: EVSEN5012412017
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Insulation coordination
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic requirements -- Clearances and creepage distances for all
+    electrical and electronic equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Insulation coordination - Part 1: Basic requirements
+    -- Clearances and creepage distances for all electrical and electronic equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50124-1-2017
+docidentifier:
+- content: EVS-EN 50124-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part EN 50124 deals with insulation coordination in railways. It applies
+    to equipment for use in signalling, rolling stock and fixed installations. Insulation
+    coordination is concerned with the selection, dimensioning and correlation of
+    insulation both within and between items of equipment. In dimensioning insulation,
+    electrical stresses and environmental conditions are taken into account. For the
+    same conditions and stresses these dimensions are the same. An objective of insulation
+    coordination is to avoid unnecessary over dimensioning of insulation. This standard
+    specifies:requirements for clearances and creepage distances for equipment;general
+    requirements for tests pertaining to insulation coordination. The term equipment
+    relates to a section as defined in 3.3 it may apply to a system, a sub-system,
+    an apparatus, a part of an apparatus, or a physical realisation of an equipotential
+    line. This standard does not deal with:distances through solid or liquid insulation;distances
+    through gases other than air;distances through air not at atmospheric pressure;equipment
+    used under extreme conditions. Product standards have to align with this generic
+    standard. However, they may require, with justification, different requirements
+    due to safety and/or reliability reasons, e.g. for signalling, and/or particular
+    operating conditions of the equipment itself, e. g. overhead contact lines which
+    have to comply to EN 50119.This standard also gives provisions for dielectric
+    tests (type tests or routine tests) on equipment (see Annex B). NOTEFor safety
+    critical systems, specific requirements are needed. These requirements are given
+    in the product specific signalling standard EN 50129.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50124-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50124'
+    partnumber: '1'

@@ -1,0 +1,98 @@
+---
+id: EVSENISO1592722009
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation and presentation of climatic data
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Hourly data for design cooling load'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Hygrothermal performance of buildings - Calculation and presentation of
+    climatic data - Part 2: Hourly data for design cooling load'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15927-2-2009
+docidentifier:
+- content: EVS-EN ISO 15927-2:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-04-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 15927 gives the definition and specifies methods of calculation
+    and presentation of the monthly external design climate to be used in determining
+    the design cooling load of buildings and the design of air conditioning systems.
+    Depending on the building type, a range of parameters can be used to define the
+    individual days of hourly or three-hourly data in each calendar month that impose
+    a cooling load likely to be exceeded on 5 %, 2 % and 1 % of days. The parameters
+    that are always used in the selection are dry-bulb temperature and total global
+    solar irradiation (or sunshine hours). The daily swing in dry-bulb temperature,
+    dewpoint temperature and wind speed and any other parameters relevant to particular
+    buildings may also be included. Hourly peak values of dry-bulb temperature and
+    dewpoint temperature are needed for the design of air conditioning systems.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15927-2:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15927-2:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '07.060'
+    text: Geology. Meteorology. Hydrology
+  - code: 91.120.01
+    text: Protection of and in buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15927'
+    partnumber: '2'

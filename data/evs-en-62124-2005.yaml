@@ -1,0 +1,85 @@
+---
+id: EVSEN621242005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) stand alone systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design verification
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic (PV) stand alone systems - Design verification
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62124-2005
+docidentifier:
+- content: EVS-EN 62124:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Verifies system design and performance of stand-alone photovoltaic systems.
+    The performance test consists of a check of the functionality, the autonomy and
+    ability to recover after periods of low state-of-charge of the battery, and hence
+    gives reasonable assurance that the system will not fail prematurely. The testing
+    conditions are intended to represent the majority of climatic zones for which
+    these systems are designed.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62124:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62124:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62124'

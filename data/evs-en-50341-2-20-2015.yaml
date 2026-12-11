@@ -1,0 +1,76 @@
+---
+id: EVSEN503412202015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Overhead electrical lines exceeding AC 1 kV
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-20: National Normative Aspects (NNA) for Estonia (based on EN 50341-1:2012)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Overhead electrical lines exceeding AC 1 kV - Part 2-20: National Normative
+    Aspects (NNA) for Estonia (based on EN 50341-1:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50341-2-20-2015
+docidentifier:
+- content: EVS-EN 50341-2-20:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Part 2-20 applies to all new overhead electric lines with nominal
+    system voltages exceeding AC 1 kV and with rated frequencies below 100 Hz. This
+    standard also applies to D.C. overhead lines in structural aspects.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50341-2-20:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50341'
+    partnumber: 2-20

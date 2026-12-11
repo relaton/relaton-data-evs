@@ -1,0 +1,91 @@
+---
+id: EVSEN54252008
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire detection and fire alarm systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 25: Components using radio links'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire detection and fire alarm systems - Part 25: Components using radio
+    links'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-54-25-2008
+docidentifier:
+- content: EVS-EN 54-25:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies requirements, test methods and performance
+    criteria for components used in fire alarms systems, installed in and around buildings,
+    which use radio frequency links (RF links) to communicate. It also provides requirements
+    for the evaluation of conformity of the components to the requirements of this
+    European Standard. Where components work together and this requires knowledge
+    of the system design, this document also specifies requirements on the system.
+    When the fire detection and fire alarm systems (FDAS) use wired and RF links,
+    the relevant parts of EN 54 apply together with this document. Requirements relevant
+    to wire links are superseded or modified by those included in this European Standard.
+    This document does not restrict:   the intended use of radio spectrum, e.g. frequency,
+    power output of devices;   the allowed maximum number of the components using
+    RF links within the FDAS or one transmission path and/or RF link;   the allowed
+    maximum number of the components affected by loss of one transmission path and/or
+    RF link. These requirements relate to national regulations and can vary from member
+    state to member state.'
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 54-25:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.20
+    text: Fire protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '54'
+    partnumber: '25'

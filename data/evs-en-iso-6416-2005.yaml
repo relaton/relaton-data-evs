@@ -1,0 +1,79 @@
+---
+id: EVSENISO64162005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of discharge by the ultrasonic (acoustic) method
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrometry - Measurement of discharge by the ultrasonic (acoustic) method
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-6416-2005
+docidentifier:
+- content: EVS-EN ISO 6416:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes the establishment and operation of
+    an ultrasonic (transit-time) gauging station for the continuous measurement of
+    discharge in a river, an open channel or a closed conduit.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6416:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6416:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6416'

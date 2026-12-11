@@ -1,0 +1,100 @@
+---
+id: EVSEN3001758V2812019
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nCommon Interface (CI);\r\nPart 8: Speech and audio coding and transmission"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nCommon Interface (CI);\r\nPart 8: Speech and audio coding and transmission"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-175-8-v2-8-1-2019
+docidentifier:
+- content: EVS-EN 300 175-8 V2.8.1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document is one of the parts of the specification of the Digital
+    Enhanced Cordless Telecommunications (DECT) Common Interface (CI).This part of
+    the DECT CI specifies the speech and audio coding and transmission requirements.In
+    order to ensure satisfactory interworking of different portable and fixed units,
+    it is necessary to specify the transmission performance of the analog information
+    over the digital link. This requires not only use of a common speech algorithm,
+    but also standardization of frequency responses, reference speech levels (or loudness)
+    at the air interface and various other parameters.The present document applies
+    to DECT equipment which includes all the necessary functions to provide real-time
+    two-way speech conversation and stereo audio transmission. Several speech services
+    are defined in the present document, including conventional 3,1 kHz telephony,
+    wideband 7 kHz voice transmission, super-wideband 14 kHz and fullband 20 kHz service.
+    DECT Fixed part providing such services may be connected to the public circuit
+    switched (PSTN/ISDN) network, to private networks or to the Voice over Internet
+    Protocol (VoIP) network.Tethered fixed point local loop applications are not required
+    to comply with the requirements of the present document.For the DECT systems which
+    connect to the Public Switched Telephone Network (PSTN) via an analog interface,
+    the additional requirements, which are implemented in the FP, have as much as
+    possible been aligned with ETSI TBR 038.A summary of the control and the use of
+    the DECT echo control functions, to guide on need for options to manufacturers
+    and installers, is found in annex A.Information concerning test methods can be
+    found in ETSI EN 300 176-1 and ETSI EN 300 176-2 (previously covered by ETSI TBR
+    010). The test methods take into account that DECT is a digital system.The present
+    document includes New Generation DECT, a further development of the DECT standard
+    introducing wideband speech, improved data services, new slot types and other
+    technical enhancements.In addition, the present document includes DECT Evolution,
+    providing SWB and FB speech and audio capabilities and a new speech coding algorithm
+    for NB and WB allowing to increase the audio quality of the NB and WB speech service
+    and improve bandwidth efficiency.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 175-8 V2.8.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 175
+    partnumber: '8'

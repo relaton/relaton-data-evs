@@ -1,0 +1,98 @@
+---
+id: EVSEN6275112014
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power losses in voltage sourced converter (VSC) valves for high-voltage
+    direct current (HVDC) systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power losses in voltage sourced converter (VSC) valves for high-voltage
+    direct current (HVDC) systems - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62751-1-2014
+docidentifier:
+- content: EVS-EN 62751-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62751 sets out the general principles for calculating
+    the power losses in the converter valves of a voltage sourced converter (VSC)
+    for high-voltage direct current (HVDC) applications, independent of the converter
+    topology. Clauses 6 and 8 and subclauses 9.1, 9.2 and A.2.12 of the standard can
+    also be used for calculating the power losses in the dynamic braking valves (where
+    used) and as guidance for calculating the power losses of the valvesfor a STATCOM
+    installation.Power losses in other items of equipment in the HVDC substation,
+    apart from the converter valves, are excluded from the scope of this standard.
+    Power losses in most equipment in a VSC substation can be calculated using similar
+    procedures to those prescribed for HVDC systems with line-commutated converters
+    (LCC) in IEC 61803. Annex A presents the maindifferences between LCC and VSC HVDC
+    substations in so far as they influence the method for determining power losses
+    of other equipment.This standard does not apply to converter valves for line-commutated
+    converter HVDC systems.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62751-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62751-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62751'
+    partnumber: '1'

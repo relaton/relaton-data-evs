@@ -1,0 +1,89 @@
+---
+id: EVSEN606012262015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-26: Particular requirements for the basic safety and essential
+    performance of electroencephalographs'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2-26: Particular requirements for
+    the basic safety and essential performance of electroencephalographs'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-2-26-2015
+docidentifier:
+- content: EVS-EN 60601-2-26:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60601-2-26:2012 standard applies to basic safety and essential performance
+    of electroencephalographs used in a clinical environment (e.g., hospital, physician's
+    office, etc.). This standard does not cover requirements for other equipment used
+    in electroencephalography. This third edition cancels and replaces the second
+    edition of IEC 60601-2-26 published in 2003. The aim of this third edition is
+    to bring this particular standard up to date with reference to the third edition
+    of the general standard IEC 60601-1:2005 Edition 3, through reformatting and technical
+    changes.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-2-26:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-26:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  - code: 11.040.99
+    text: Other medical equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 2-26

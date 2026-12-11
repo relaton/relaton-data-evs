@@ -1,0 +1,100 @@
+---
+id: EVSEN1660260022014
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: ASIC and FPGA development
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - ASIC and FPGA development
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-60-02-2014
+docidentifier:
+- content: EVS-EN 16602-60-02:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Standard defines a comprehensive set of requirements for the user
+    development of digital, analog and mixed analog-digital custom designed integrated
+    circuits, such as application specific integrated circuits (ASICs) and field programmable
+    gate arrays (FPGAs). The user development includes all activities beginning with
+    setting initial requirements and ending with the validation and release of prototype
+    devices. This Standard is aimed at ensuring that the custom designed components
+    used in space projects meet their requirements in terms of functionality, quality,
+    reliability, schedule and cost. The support of appropriate planning and risk management
+    is essential to ensure that each stage of the development activity is consolidated
+    before starting the subsequent one and to minimize or avoid additional iterations.
+    For the development of standard devices, such as application specific standard
+    products (ASSPs) and IP cores, and devices which implement safety related applications,
+    additional requirements can be included which are not in the scope of this document.
+    The principal clauses of this Standard correspond to the main concurrent activities
+    of a circuit development programme. These include: - ASIC and FPGA programme management,  -
+    ASIC and FPGA engineering,- ASIC and FPGA quality assurance.The provisions of
+    this document apply to all actors involved in all levels in the realization of
+    space segment hardware and its interfaces. This standard may be tailored for the
+    specific characteristics and constraints of a space project, in accordance with
+    ECSS-S-ST-00.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-60-02C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60-02:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 60-02

@@ -1,0 +1,87 @@
+---
+id: EVSEN60904812017
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 8-1: Measurement of spectral responsivity of multi-junction photovoltaic
+    (PV) devices'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 8-1: Measurement of spectral responsivity
+    of multi-junction photovoltaic (PV) devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60904-8-1-2017
+docidentifier:
+- content: EVS-EN 60904-8-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60904-8-1:2017 gives guidance for the measurement of the spectral responsivity
+    of multi-junction photovoltaic devices. It is principally intended for non-concentrating
+    devices, but parts may be applicable also to concentrating multi-junction PV devices.
+    The SR is required for analysis of measured current-voltage characteristics of
+    multi-junction PV devices as described in IEC 60904-1-1.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-8-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-8-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: 8-1

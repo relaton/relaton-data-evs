@@ -1,0 +1,94 @@
+---
+id: EVSEN6232545112017
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-1: Acknowledgement business process and contextual model for
+    CIM European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-1: Acknowledgement
+    business process and contextual model for CIM European market'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62325-451-1-2017
+docidentifier:
+- content: EVS-EN 62325-451-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62325-451-1:2017 specifies a UML package for the acknowledgment business
+    process and its associated document contextual model, assembly model and XML schema
+    for use within the European style electricity markets. The relevant aggregate
+    core components (ACCs) defined in IEC 62325-351 have been contextualized into
+    aggregated business information entities (ABIEs) to satisfy the requirements of
+    the European style market acknowledgment business process. The contextualized
+    ABIEs have been assembled into the acknowledgment document contextual model. This
+    new edition includes the following significant technical changes with respect
+    to the previous edition:- addition of an optional attribute ProcessType to the
+    acknowledgement document to ease routing of incoming acknowledgement document
+    instances to the appropriate application;- clarification of the activity diagram
+    for the acknowledgement process;- addition of the list of constraints on datatypes.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62325-451-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62325'
+    partnumber: 451-1

@@ -1,0 +1,92 @@
+---
+id: EVSEN6271422015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering Data Exchange format for use in industrial automation systems
+    engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation Markup Language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Role class libraries'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering Data Exchange format for use in industrial automation systems
+    engineering - Automation Markup Language - Part 2: Role class libraries'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62714-2-2015
+docidentifier:
+- content: EVS-EN 62714-2:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62714-2:2015 specifies normative as well as informative AML role class
+    libraries for the modelling of engineering information for the exchange between
+    engineering tools in the plant automation area by means of AML. Moreover, it presents
+    additional user defined libraries as an example. Its provisions apply to the export/import
+    applications of related tools.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62714-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62714-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62714'
+    partnumber: '2'

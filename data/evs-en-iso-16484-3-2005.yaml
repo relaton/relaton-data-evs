@@ -1,0 +1,88 @@
+---
+id: EVSENISO1648432005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building automation and control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building automation and control systems (BACS) - Part 3: Functions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16484-3-2005
+docidentifier:
+- content: EVS-EN ISO 16484-3:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-03-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Part 3 of the standard specifies the requirements for the overall
+    functionality and engineering services to achieve building automation and control
+    systems. It defines terms, which shall be used for specifications and it gives
+    guidelines for the functional documentation of project/application specific systems.
+    It provides a sample template for documentation of plant/application specific
+    functions, called BACS points list in annex A.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16484-3:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-3:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16484'
+    partnumber: '3'

@@ -1,0 +1,94 @@
+---
+id: EVSEN6093352002
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Audio, video and audiovisual systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interconnections and matching values
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Y/C connector for video systems -- Electrical matching values
+    and description of the connector'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Audio, video and audiovisual systems - Interconnections and matching values
+    - Part 5: Y/C connector for video systems -- Electrical matching values and description
+    of the connector'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60933-5-2002
+docidentifier:
+- content: EVS-EN 60933-5:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to the transfer of video signals between two pieces of equipment
+    in an NTSC, PAL or SECAM high-resolution video system, in the form of a Y-signal,
+    consisting of luminance + blanking + sync, and a C-signal, the same as the modulated
+    chrominance signal of the composite video signal. It specifies the signal levels
+    and impedances at the interface and the type of connector to be used.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60933-5:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60933-5:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60933'
+    partnumber: '5'

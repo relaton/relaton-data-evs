@@ -1,0 +1,95 @@
+---
+id: EVSEN62056532017
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-3: DLMS/COSEM application layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 5-3:
+    DLMS/COSEM application layer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62056-5-3-2017
+docidentifier:
+- content: EVS-EN 62056-5-3:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62056-5-3:2017(E) specifies the DLMS/COSEM application layer in terms
+    of structure, services and protocols for DLMS/COSEM clients and servers, and defines
+    rules to specify the DLMS/COSEM communication profiles. It defines services for
+    establishing and releasing application associations, and data communication services
+    for accessing the methods and attributes of COSEM interface objects, defined in
+    IEC 62056-6-2 using either logical name (LN) or short name (SN) referencing. This
+    third edition cancels and replaces the second edition of IEC 62056-5-3, published
+    in 2016. It constitutes a technical revision. The significant technical changes
+    with respect to the previous edition are listed in Annex K (Informative).
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62056-5-3:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-5-3:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62056'
+    partnumber: 5-3

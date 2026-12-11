@@ -1,0 +1,95 @@
+---
+id: EVSEN61169162007
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors -- Part 16: Sectional specification'
+  type: title-intro
+- language: en
+  script: Latn
+  content: RF coaxial connectors with inner diameter of outer conductor 7 mm (0,276
+    in) with screw coupling
+  type: title-main
+- language: en
+  script: Latn
+  content: Characteristic impedance 50 ohms (75 ohms) (type N)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors -- Part 16: Sectional specification - RF coaxial
+    connectors with inner diameter of outer conductor 7 mm (0,276 in) with screw coupling
+    - Characteristic impedance 50 ohms (75 ohms) (type N)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-16-2007
+docidentifier:
+- content: EVS-EN 61169-16:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61169, which is a Sectional Specification (SS), provides
+    information and rules for the preparation of Detail Specifications (DS) for pin
+    and socket R.F. coaxial connectors, with screw coupling mechanism, for low to
+    medium power applications. The connector is commonly known as the "type N". Three
+    versions of the 50 Ω characteristic impedance type N connector are included, each
+    version being mateable with each of the others. The general purpose connector
+    (grade 2) derived from the specifications MIL-C17B and MILC-39012 may preferably
+    be used with R.F. cable 60096 IEC 50-7 up to about 12 GHz maximum frequency.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-16:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-16:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '16'

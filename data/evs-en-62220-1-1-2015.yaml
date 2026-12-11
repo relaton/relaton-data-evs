@@ -1,0 +1,101 @@
+---
+id: EVSEN62220112015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characteristics of digital x-ray imaging devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-1: Determination of the detective quantum efficiency -- Detectors
+    used in radiographic imaging'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Characteristics of digital x-ray imaging
+    devices - Part 1-1: Determination of the detective quantum efficiency -- Detectors
+    used in radiographic imaging'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62220-1-1-2015
+docidentifier:
+- content: EVS-EN 62220-1-1:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62220-1-1:2015 specifies the method for the determination of the DETECTIVE
+    QUANTUM EFFICIENCY (DQE) of DIGITAL X-RAY IMAGING DEVICES as a function of AIR
+    KERMA and of SPATIAL FREQUENCY for the working conditions in the range of the
+    medical application as specified by the MANUFACTURER. The intended users of this
+    part of IEC 62220 are manufacturers and well equipped test laboratories. This
+    first edition of IEC 62220-1-1 cancels and replaces IEC 62220-1:2003. It constitutes
+    a technical revision of IEC 62220-1:2003 and assures a better alignment with the
+    other parts of the IEC 62220 series. The main changes are as follows:- necessary
+    modifications have been applied as a consequence of taking into account IEC 61267:2005.
+    This influences HVL values and SNRin2;- the method for the determination of LAG
+    EFFECTS now considers lag and ghosting compensation;- as part of the MTF determination,
+    the method of obtaining the final averaged MTF has been restricted (only averaging
+    of the ESF is allowed); - a description of (optionally) obtaining the diagonal
+    (45°) MTF and NPS has been added.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62220-1-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62220-1-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62220'
+    partnumber: 1-1

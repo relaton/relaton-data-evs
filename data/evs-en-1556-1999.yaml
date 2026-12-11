@@ -1,0 +1,83 @@
+---
+id: EVSEN15561999
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bar coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar coding - Terminology
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1556-1999
+docidentifier:
+- content: EVS-EN 1556:1999
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard defines a number of technical and other terms applicable
+    to bar code technology, which are used in the standards produced by CEN TC225
+    and may be encountered elsewhere in bar coding standards produced by other organizations.
+    Definitions given are in the context of bar coding and the terms so defined may
+    customarily have a wider meaning than that shown in this Standard. Translations
+    of the terms defined into the two other official languages of CEN are also shown
+    to facilitate cross-reference.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1556:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1556'

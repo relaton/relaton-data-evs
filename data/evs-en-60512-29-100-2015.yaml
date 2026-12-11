@@ -1,0 +1,96 @@
+---
+id: EVSEN60512291002015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 29-100: Signal integrity tests up to 500 MHz on M12 style connectors
+    -- Tests 29a to 29g'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Tests and measurements - Part 29-100:
+    Signal integrity tests up to 500 MHz on M12 style connectors -- Tests 29a to 29g'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-29-100-2015
+docidentifier:
+- content: EVS-EN 60512-29-100:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60512-29-100:2015 specifies the test methods for transmission performance
+    for M12-style connectors up to 500 MHz. It is also suitable for testing lower
+    frequency connectors if they meet the requirements of the detail specifications
+    and of this standard. The test methods provided herein are:- insertion loss, test
+    29a;- return loss, test 29b;- near-end crosstalk (NEXT) test 29c;- far-end crosstalk
+    (FEXT), test 29d;- transverse conversion loss (TCL), test 29f;- transverse conversion
+    transfer loss (TCTL), test 29g. For the transfer impedance (ZT) test, see IEC
+    60512-26-100, test 26e. For the coupling attenuation see ISO/IEC 11801. All test
+    methods apply for two and four pair connectors.Key words: Connectors, Signal Integrity,
+    M12 Style Connector'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-29-100:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-29-100:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 29-100

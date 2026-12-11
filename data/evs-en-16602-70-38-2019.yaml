@@ -1,0 +1,108 @@
+---
+id: EVSEN1660270382019
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: High-reliability soldering for surface-mount and mixed technology
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - High-reliability soldering for surface-mount
+    and mixed technology
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-38-2019
+docidentifier:
+- content: EVS-EN 16602-70-38:2019
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines the technical requirements and quality assurance
+    provisions for the manufacture and verification of high-reliability electronic
+    circuits based on surface mounted device (SMD) and mixed technology. The Standard
+    defines acceptance and rejection criteria for high-reliability manufacture of
+    surface-mount and mixed-technology circuit assemblies intended to withstand normal
+    terrestrial conditions and the vibrational g loads and environment imposed by
+    space flight.The proper tools, correct materials, design and workmanship are covered
+    by this document. Workmanship standards are included to permit discrimination
+    between proper and improper work.The assembly of leaded devices to through-hole
+    terminations and general soldering principles are covered in ECSS-Q-ST-70-08.
+    Requirements related to printed circuit boards are contained in ECSS-Q-ST-70 10,
+    ECSS-Q-ST-70-11 and ECSS-Q-ST-70-12. The mounting and supporting of devices, terminals
+    and conductors prescribed herein applies to assemblies at PCB level designed to
+    continuously operate over the mission within the temperature limits of -55 ºC
+    +85 ºC.For temperatures outside this normal range, special design, verification
+    and qualification testing is performed to ensure the necessary environmental survival
+    capability.Special thermal heat sinks are applied to devices having high thermal
+    dissipation (e.g. junction temperatures of 110 ºC, power transistors) in order
+    to ensure that solder joints do not exceed 85 ºC.Verification of SMD assembly
+    processes is made on test vehicles (surface mount verification samples). Temperature
+    cycling ensures the operational lifetime for spacecraft. However, mechanical testing
+    only indicates SMD reliability as it is unlikely that the test vehicle represents
+    every flight configuration.This Standard does not cover the qualification and
+    acceptance of the EQM and FM equipment with surface-mount and mixed-technology.The
+    qualification and acceptance tests of equipment manufactured in accordance with
+    this Standard are covered by ECSS-E-ST-10-03.This standard may be tailored for
+    the specific characteristics and constraints of a space project, in accordance
+    with ECSS-S-ST-00.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-38C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-38:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.160.50
+    text: Brazing and soldering
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-38

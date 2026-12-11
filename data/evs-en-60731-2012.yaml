@@ -1,0 +1,94 @@
+---
+id: EVSEN607312012
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dosimeters with ionization chambers as used in radiotherapy
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment - Dosimeters with ionization chambers as used
+    in radiotherapy
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60731-2012
+docidentifier:
+- content: EVS-EN 60731:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies the performance requirements of
+    RADIOTHERAPY DOSIMETERS, intended for the measurement of ABSORBED DOSE TO WATER
+    or AIR KERMA (and their rates and spatial distributions) in PHOTON, ELECTRON,
+    proton or heavy ion RADIATION FIELDS as used in RADIOTHERAPY. The DOSE MONITORING
+    SYSTEMS incorporated in RADIOTHERAPY treatment machines are not covered by this
+    standard, neither are the re-entrant IONIZATION CHAMBERS used for BRACHYTHERAPY
+    source calibration and constancy check devices. This standard is applicable to
+    the following types of dosimeter: a) FIELD-CLASS DOSIMETERS normally used for
+    1) the measurement of KERMA or dose in a RADIATION BEAM, either in air or in a
+    PHANTOM; 2) in vivo skin surface or intracavitary measurements of dose on PATIENTS.
+    b) REFERENCE-CLASS DOSIMETERS normally used for the calibration of FIELD-CLASS
+    DOSIMETERS; NOTE REFERENCE-CLASS DOSIMETERS may be used as FIELD-CLASS DOSIMETERS.
+    c) SCANNING-CLASS DOSIMETERS normally used for relative dose distribution measurements
+    with a SCANNING SYSTEM such as an automatic water PHANTOM.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60731:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60731:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60731'

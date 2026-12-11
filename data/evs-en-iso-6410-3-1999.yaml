@@ -1,0 +1,88 @@
+---
+id: EVSENISO641031999
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Screw threads and threaded parts
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Simplified representation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Technical drawings - Screw threads and threaded parts - Part 3: Simplified
+    representation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-6410-3-1999
+docidentifier:
+- content: EVS-EN ISO 6410-3:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Establishes rules for the simplified representation of threaded parts,
+    with the exception of screw thread inserts, which are covered in ISO 6410-2. This
+    representation is applicable when it is not necessary to show the exact shape
+    and details of the parts (see ISO 6410-1), e.g. in assembly drawings.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6410-3:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6410-3:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: 21.040.01
+    text: Screw threads in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6410'
+    partnumber: '3'

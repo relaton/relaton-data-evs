@@ -1,0 +1,110 @@
+---
+id: EVSEN6178432016
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Functional safety fieldbuses -- General rules and profile definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3: Functional safety
+    fieldbuses -- General rules and profile definitions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-2016
+docidentifier:
+- content: EVS-EN 61784-3:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61784-3 series explains some common principles that
+    can be used in the transmission of safety-relevant messages among participants
+    within a distributed network which use fieldbus technology in accordance with
+    the requirements of IEC 61508 series1 forfunctional safety. These principles are
+    based on the black channel approach. They can be used in various industrial applications
+    such as process control, manufacturing automation andmachinery.This part2 and
+    the IEC 61784-3-x parts specify several functional safety communication profiles
+    based on the communication profiles and protocol layers of the fieldbus technologies
+    in IEC 61784-1, IEC 61784-2 and the IEC 61158 series. These functional safetycommunication
+    profiles use the black channel approach, as defined in IEC 61508. These functional
+    safety communication profiles are intended for implementation in safety devicesexclusively.NOTE
+    1 Other safety-related communication systems meeting the requirements of IEC 61508
+    series can exist that are not included in this standard.NOTE 2 It does not cover
+    electrical safety and intrinsic safety aspects. Electrical safety relates to hazards
+    such as electrical shock. Intrinsic safety relates to hazards associated with
+    potentially explosive atmospheres.All systems are exposed to unauthorized access
+    at some point of their life cycle. Additional measures need to be considered in
+    any safety-related application to protect fieldbus systemsagainst unauthorized
+    access. The IEC 62443 series will address many of these issues; the relationship
+    with the IEC 62443 series is detailed in a dedicated subclause of this part.NOTE
+    3 Additional profile specific requirements for security can also be specified
+    in IEC 61784-43.NOTE 4 Implementation of a functional safety communication profile
+    according to this part in a device is not sufficient to qualify it as a safety
+    device, as defined in IEC 61508 series.NOTE 5 The resulting SIL claim of a system
+    depends on the implementation of the selected functional safety communication
+    profile within this system.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: '3'

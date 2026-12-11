@@ -1,0 +1,96 @@
+---
+id: EVSEN6215052017
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic active components and devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Wavelength channel tuning time of tuneable transmitters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic active components and devices - Test and measurement procedures
+    - Part 5: Wavelength channel tuning time of tuneable transmitters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62150-5-2017
+docidentifier:
+- content: EVS-EN 62150-5:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62150-5:2017 specifies test and measurement procedures for the wavelength
+    channel tuning time of tuneable transmitters. It applies to laser transmitters,
+    and to the transmitter portion of transceivers. This procedure examines whether
+    the device or module satisfies the appropriate performance specification. The
+    method described in this document uses optical filters to transfer the transition
+    of the output wavelength to the transition of the optical power. This is because
+    the transient response of the output wavelength before stabilization at steady-state
+    of the target wavelength channel is too fast to measure using a wavelength meter
+    or an optical spectrum analyser. Reference optical filter sets are described in
+    Annex A.Keywords: test and measurement procedures of the wavelength channel tuning
+    time'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62150-5:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62150-5:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62150'
+    partnumber: '5'

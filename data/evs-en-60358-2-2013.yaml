@@ -1,0 +1,92 @@
+---
+id: EVSEN6035822013
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Coupling capacitors and capacitor dividers -- Part 2: AC or DC single-phase
+    coupling capacitor connected between line and ground for power line carrier-frequency
+    (PLC) application'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Coupling capacitors and capacitor dividers -- Part 2: AC or DC single-phase
+    coupling capacitor connected between line and ground for power line carrier-frequency
+    (PLC) application'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60358-2-2013
+docidentifier:
+- content: EVS-EN 60358-2:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60358-2:2013 applies to AC or DC single-phase coupling capacitors,
+    with rated voltage > 1 000 V, connected between line and ground with a low voltage
+    terminal either permanently earthed or connected to a device for power line carrier-frequency
+    (PLC) applications at frequencies from 30 kHz to 500 kHz or similar applications
+    (DC or AC) at power frequencies from 15 Hz to 60 Hz. The transmission requirements
+    for coupling devices for power line carrier (PLC) systems are defined in IEC 60481.
+    Keywords: AC or DC single-phase coupling capacitors, power line carrier-frequency
+    (PLC)'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60358-2:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60358-2:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60358'
+    partnumber: '2'

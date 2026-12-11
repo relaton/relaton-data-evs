@@ -1,0 +1,91 @@
+---
+id: EVSEN622711002009A12012
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: Alternating-current circuit-breakers (IEC 62271-100:2008/A1:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 100: Alternating-current
+    circuit-breakers (IEC 62271-100:2008/A1:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-100-2009-a1-2012
+docidentifier:
+- content: EVS-EN 62271-100:2009/A1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62271-100:2008 is applicable to a.c. circuit-breakers designed for
+    indoor or outdoor installation and for operation at frequencies of 50 Hz and 60
+    Hz on systems having voltages above 1 000 V. It is only applicable to three-pole
+    circuit-breakers for use in three-phase systems and single-pole circuit-breakers
+    for use in single-phase systems. This second edition cancels and replaces the
+    first edition published in 2001 and its amendments 1 (2002) and 2 (2006). It also
+    cancels and replaces IEC 61633 and IEC 62271-308. The main changes with respect
+    to the previous edition are listed below: - the introduction of harmonised (IEC
+    and IEEE) TRV waveshapes for rated voltages of 100 kV and above (amendment 1 to
+    the first edition); - the introduction of cable and line systems with their associated
+    TRVs for rated voltages below 100 kV (amendment 2 to the first edition); - the
+    inclusion of IEC 61633 and IEC 62271-308. This standard shall be read in conjunction
+    with IEC 62271-1, first edition, published in 2007.'
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-100:2008/A1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-100:2009/A1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '100'

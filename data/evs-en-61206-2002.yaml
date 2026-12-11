@@ -1,0 +1,90 @@
+---
+id: EVSEN612062002
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultrasonics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Continuous-wave Doppler systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures
+  type: title-part
+- language: en
+  script: Latn
+  content: Ultrasonics - Continuous-wave Doppler systems - Test procedures
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61206-2002
+docidentifier:
+- content: EVS-EN 61206:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes the test methods for measuring the performance of continuous-wave
+    ultrasonic Doppler flowmeters, velocimeters, or foetal heart detectors and special
+    Doppler test objects for determining various performance properties of Doppler
+    ultrasound systems. Does not include electrical safety and acoustic output. This
+    publication has the status of a type 2 technical report.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61206:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61206:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61206'

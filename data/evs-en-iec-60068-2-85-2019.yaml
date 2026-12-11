@@ -1,0 +1,119 @@
+---
+id: EVSENIEC600682852019
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-85: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test Fj: Vibration -- Long time history replication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-85: Tests - Test Fj: Vibration -- Long
+    time history replication'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60068-2-85-2019
+docidentifier:
+- content: EVS-EN IEC 60068-2-85:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60068 demonstrates the adequacy of specimens to resist
+    dynamic loads without unacceptable degradation of its functional and/or structural
+    integrity when subjected tothe specified vibration test requirements as defined
+    by a time history (long time history replication). These can either be recorded
+    in measurement exercises or generated artificially.In both cases, this method
+    allows for generating a test tailored to very specific applications.Typical applications
+    are tests in which very specific deterministic transient, periodical or random
+    excitation is necessary and the characteristics of the motion are not covered
+    by other test standards. This includes time histories not sufficiently represented
+    by the standard shock tests of IEC 60068-2-27 [2] or a general description by
+    a shock response spectrum as in IEC 600682-81 [3], periodical vibration that is
+    not covered by a sinusoidal waveform as in IEC 60068-2-6, and random vibration
+    that is not covered by the description of Gaussian or non-Gaussian (high kurtosis)
+    broad-band random vibration of IEC 60068-2-64. However, the user is made aware
+    that long time history replication uses a deterministic time history. Simulation
+    of random vibration of any kind is approximated by quasi-random.In addition, additional
+    mixed mode tests are possible with this test method by generating time histories
+    that are representations of the required test signals. This includes tests of
+    high complexity.The purpose of this test is different from IEC 60068-2-57 [4].
+    The purpose of IEC 60068-2-57 is an evaluation for a transient vibration using
+    mainly a synthesized time history. A long time history test is mainly used for
+    a durability and functionality test using an actual time history measured in a
+    real field environment. It can also be used as a method to apply a simulated nongaussian
+    time history.This document is applicable to specimens which can be subjected to
+    vibration of a very specific nature resulting from transportation or operational
+    environments, for example in aircraft, space vehicles and land vehicles. It is
+    primarily intended for unpackaged specimens, and for items in their transportation
+    container when the latter can be considered as part of the specimen itself.However,
+    if the item is packaged, then the item itself is referred to as a product and
+    the item and its packaging together are referred to as a test specimen. This document
+    can be used in conjunction with IEC 60068-2-47, for testing packaged products.Although
+    primarily intended for electrotechnical specimens, this document is not restricted
+    to them and can be used in other fields where desired (see Annex A).This document
+    is applicable for single axis excitation.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-85:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-85:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: '2'

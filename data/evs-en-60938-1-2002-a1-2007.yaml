@@ -1,0 +1,89 @@
+---
+id: EVSEN6093812002A12007
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed inductors for electromagnetic interference suppression
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Generic specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fixed inductors for electromagnetic interference suppression - Part 1:
+    Generic specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60938-1-2002-a1-2007
+docidentifier:
+- content: EVS-EN 60938-1:2002/A1:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to inductors designed for electomagnetic interference
+    suppression intended for use within, or associated with, electronic or electrical
+    equipment and machines. It is restricted to inductors, for which electrical shock
+    hazard protection tests are appropriate. The combination of two or more inductors
+    within one enclosure is also included. Inductors within the scope of this standard
+    may also be used to protect apparatus and machines from electrical noise and voltage
+    or current transients coming from either the supply or from other parts of the
+    apparatus.The standard does not necessarily apply in its entirety to inductors
+    intended for use on motor vehicles, in aircraft or for marine applications.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60938-1:1999/A1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60938-1:1999/A1:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60938'
+    partnumber: '1'

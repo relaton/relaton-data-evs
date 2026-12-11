@@ -1,0 +1,86 @@
+---
+id: EVSEN6150832003
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety of electrical/electronic/programmable electronic safety-related
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Software requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety of electrical/electronic/programmable electronic safety-related
+    systems - Part 3: Software requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61508-3-2003
+docidentifier:
+- content: EVS-EN 61508-3:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applies to any software forming part of a safety-related system or used
+    to develop a safety-related system within the scope of IEC 61508-1 and IEC 61508-2.
+    Provides requirements: - for safety lifecycle phases and actvities; - for informatin
+    relating to the software safety validation; - for the preparation of information
+    and procedures concerning software; - to be met by the organisation carrying out
+    modifications to safety-related software; - for supporting tools. Has the status
+    of a basic safety publication in accordance with IEC Guide 104.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-3:1998+corr:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-3:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61508'
+    partnumber: '3'

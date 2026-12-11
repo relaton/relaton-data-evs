@@ -1,0 +1,83 @@
+---
+id: EVSEN5008392003
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound  signals and interactive  services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Interfaces for CATV/SMATV headends and similar professional equipment
+    for DVB/MPEG-2 transport  streams'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound  signals and interactive  services
+    - Part 9: Interfaces for CATV/SMATV headends and similar professional equipment
+    for DVB/MPEG-2 transport  streams'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50083-9-2003
+docidentifier:
+- content: EVS-EN 50083-9:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard describes physical interfaces for the interconnection of  signal
+    processing devices for professional CATV/SMATV headend equipment or  for similar
+    systems, such as in uplink stations. Especiallythis document specifies the transfer
+    of MPEG-2 data signals in the  standardized transport layer format between devices
+    of different signal processing functions
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50083-9:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50083'
+    partnumber: '9'

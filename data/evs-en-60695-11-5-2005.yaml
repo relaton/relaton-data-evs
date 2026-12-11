@@ -1,0 +1,101 @@
+---
+id: EVSEN606951152005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-5: Test flames'
+  type: title-main
+- language: en
+  script: Latn
+  content: Needle-flame test method -- Apparatus, confirmatory test arrangement and
+    guidance
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire hazard testing - Part 11-5: Test flames - Needle-flame test method
+    -- Apparatus, confirmatory test arrangement and guidance'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60695-11-5-2005
+docidentifier:
+- content: EVS-EN 60695-11-5:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Specifies a needle-flame test to simulate the effect of a small flame
+    which may result from fault conditions, in order to assess by a simulation technique
+    the fire hazard. It is applicable to electrotechnical equipment, its sub-assemblies
+    and components and to solid electrical insulating materials or other combustible
+    materials. This first edition of IEC 60695-11-5 cancels and replaces the second
+    edition of IEC 60695-2-2, issued in 1991 and its amendment 1 (1994). It also constitutes
+    a technical revision. The structure of this standard remains essentially the same
+    with some major new changes and concepts added: - The scope has been broadened
+    to allow  this test method to also simulate the effects of small flames from outside
+    the equipment. - A new concept has been added which allows the burner to be moved
+    during the test to avoid dripping material from falling onto the tip of the burner
+    tube. - The burner tube material is now a referenced source. - The reference for
+    the copper block material has changed - the ISO publication (ISO 1337) has been
+    withdrawn with no replacement. A new callout is now used. - Informative Annex
+    B and a bibliography have been added. It has the status of a basic safety publication
+    in accordance with IEC Guide 104.'
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60695-11-5:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-5:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60695'
+    partnumber: 11-5

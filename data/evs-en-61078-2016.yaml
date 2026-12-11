@@ -1,0 +1,97 @@
+---
+id: EVSEN610782016
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability block diagrams
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability block diagrams
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61078-2016
+docidentifier:
+- content: EVS-EN 61078:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61078:2016 this International Standard describes:- the requirements
+    to apply when reliability block diagrams (RBDs) are used in dependability analysis;-
+    the procedures for modelling the dependability of a system with reliability block
+    diagrams;- how to use RBDs for qualitative and quantitative analysis;- the procedures
+    for using the RBD model to calculate availability, failure frequency and reliability
+    measures for different types of systems with constant (or time dependent) probabilities
+    of blocks success/failure, and for non-repaired blocks or repaired blocks;- some
+    theoretical aspects and limitations in performing calculations for availability,
+    failure frequency and reliability measures;- the relationships with fault tree
+    analysis (see IEC 61025) and Markov techniques (see IEC 61165). This third edition
+    cancels and replaces the second edition published in 2006. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition:- the structure of the document has
+    been entirely reconsidered, the title modified and the content extended and improved
+    to provide more information about availability, reliability and failure frequency
+    calculations;- Clause 3 has been extended and clauses have been introduced to
+    describe the electrical analogy, the "non-coherent" RBDs and the "dynamic" RBDs;-
+    Annex B about Boolean algebra methods has been extended;- Annex C (Calculations
+    of time dependent probabilities), Annex D (Importance factors), Annex E (RBD driven
+    Petri net models) and Annex F (Numerical examples and curves) have been introduced.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61078:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61078:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61078'

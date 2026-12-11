@@ -1,0 +1,112 @@
+---
+id: EVSEN6094712008A12011
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General rules (IEC 60947-1:2007, modified + A1:2010)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 1: General rules (IEC 60947-1:2007,
+    modified + A1:2010)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-1-2008-a1-2011-consolidated
+docidentifier:
+- content: EVS-EN 60947-1:2008+A1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard applies, when required by the relevant product standard,
+    to switchgear and controlgear hereinafter referred to as "equipment" and intended
+    to be connected to circuits, the rated voltage of which does not exceed 1 000
+    V a.c. or 1 500 V d.c. It does not apply to low-voltage switchgear and controlgear
+    assemblies which are dealt with in IEC 60439.NOTE In certain clauses or subclauses
+    of this standard, the equipment covered by this standard is also referred to as
+    "device", to be consistent with the text of such clauses or subclauses. The object
+    of this standard is to state those general rules and requirements which are common
+    to low-voltage equipment as defined in 1.1, including for example: – definitions;
+    – characteristics; – information supplied with the equipment; – normal service,
+    mounting and transport conditions; – constructional and performance requirements;
+    – verification of characteristics and performance. Digital inputs and/or digital
+    outputs contained in switchgear and controlgear, and intended to be compatible
+    with programmable controllers (PLCs) are covered by Annex S.'
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-1:2007+A1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-1:2007+A1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-1/Amd 1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-1:2007/A1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '1'

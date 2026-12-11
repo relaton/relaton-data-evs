@@ -1,0 +1,80 @@
+---
+id: EVSEN61850102005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations Part 10: Conformance
+    testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations Part 10: Conformance
+    testing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-10-2005
+docidentifier:
+- content: EVS-EN 61850-10:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies standard techniques for testing of conformance of implementations,
+    as well as specific measurement techniques to be applied when declaring performance
+    parameters. The use of these techniques will enhance the ability of the system
+    integrator to integrate IEDs easily, operate IEDs correctly, and support the applications
+    as intended.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-10:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-10:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: '10'

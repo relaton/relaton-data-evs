@@ -1,0 +1,93 @@
+---
+id: EVSEN1660370112015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space segment operability
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Space segment operability
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-70-11-2015
+docidentifier:
+- content: EVS-EN 16603-70-11:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard contains provisions for the design of on­board functions
+    for unmanned space segments in order to ensure that the space segment can be operated
+    in­flight in any nominal or predefined contingency situation.The requirements
+    in this Standard are grouped in two clauses, containing general operability requirements
+    and detailed operability requirements, respectively. The general operability requirements
+    can be applied to all missions, whilst the detailed operability requirements are
+    only applicable if the corresponding on­board function is implemented.The operability
+    of the space segment to meet mission­specific requirements is outside the scope
+    of this standard.To support the users of this Standard in tailoring the requirements
+    to the needs of their particular mission, Annex B contains a table that indicates,
+    for each requirement, the potential impact of its omission.This standard may be
+    tailored for the specific characteristics and constraints of a space project,
+    in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-70-11C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-70-11:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 70-11

@@ -1,0 +1,103 @@
+---
+id: EVSENIEC6033112019
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tests for electric cables under fire conditions
+  type: title-intro
+- language: en
+  script: Latn
+  content: Circuit integrity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test method for fire with shock at a temperature of at least 830°C
+    for cables of rated voltage up to and including 0,6/1,0 kV and with an overall
+    diameter exceeding 20 mm'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Tests for electric cables under fire conditions - Circuit integrity -
+    Part 1: Test method for fire with shock at a temperature of at least 830°C for
+    cables of rated voltage up to and including 0,6/1,0 kV and with an overall diameter
+    exceeding 20 mm'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60331-1-2019
+docidentifier:
+- content: EVS-EN IEC 60331-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document EN 60331-1 specifies the test method for cables which are
+    required to maintain circuit integrity when subject to fire and mechanical shock
+    under specified conditions.This  document is applicable to cables of rated voltage
+    not exceeding 600 V/1 000 V, including those of rated voltage below 80 V, metallic
+    data and telecom cables and optical fibre cables. It is intended for use when
+    testing cables of greater than 20 mm overall diameter. Although the scope is restricted
+    to cables with rated voltage up to and including 0,6/1,0 kV, the procedure can
+    be used, with the agreement of the manufacturer and the purchaser, for cables
+    with rated voltage up to and including 1,8/3 (3,3) kV, provided that suitable
+    fuses are used.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60331-1:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60331-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60331'
+    partnumber: '1'

@@ -1,0 +1,85 @@
+---
+id: EVSEN6207112006
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical-scan compressed digital video cassette system using 6,35 mm magnetic
+    tape
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Format D-7 Part 1: VTR specifications'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Helical-scan compressed digital video cassette system using 6,35 mm magnetic
+    tape - Format D-7 Part 1: VTR specifications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62071-1-2006
+docidentifier:
+- content: EVS-EN 62071-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62071 specifies the content, format and recording method
+    of the data blocks containing video, audio, and associated data which form the
+    helical records on 6,35 mm tape contained in cassettes as specified in SMPTE 307M.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62071-1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62071-1:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62071'
+    partnumber: '1'
