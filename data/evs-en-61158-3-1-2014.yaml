@@ -1,0 +1,95 @@
+---
+id: EVSEN61158312014
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Data-link layer service definition -- Type 1 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-1:
+    Data-link layer service definition -- Type 1 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61158-3-1-2014
+docidentifier:
+- content: EVS-EN 61158-3-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61158-3-1:2014 defines the services provided to the Type 1 fieldbus
+    application layer at the boundary between the application and data-link layers
+    of the fieldbus reference model and systems management at the boundary between
+    the data-link layer and systems management of the fieldbus reference model. This
+    second edition cancels and replaces the first edition published in 2007. It constitutes
+    a technical revision. The main change is the improved terms.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-3-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: 3-1

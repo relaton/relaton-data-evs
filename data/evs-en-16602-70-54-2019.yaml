@@ -1,0 +1,89 @@
+---
+id: EVSEN1660270542019
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ultracleaning of flight hardware
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Ultracleaning of flight hardware
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-54-2019
+docidentifier:
+- content: EVS-EN 16602-70-54:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This ECSS Standard describes the procedures to be used to clean to a level
+    of cleanliness beyond the scope of the ECSS-Q-ST-70-01, and to control the cleanliness
+    level of flight hardware prior to and following a posteriori to the application
+    of the ultracleaning process. The intended objective of the ultracleaning process
+    is to remove all surface contamination (particulates, biologic material cell debris
+    and chemical molecular contamination) on flight hardware, with no specific limit
+    in geometric dimension or contamination levels. This includes removal of biological
+    material for avoidance of false positive results during investigation of extra-terrestrial
+    samples or environments.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-54C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-54:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-54

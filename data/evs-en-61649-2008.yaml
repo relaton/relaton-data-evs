@@ -1,0 +1,84 @@
+---
+id: EVSEN616492008
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Weibull analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Weibull analysis
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61649-2008
+docidentifier:
+- content: EVS-EN 61649:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides methods for analysing data from a
+    Weibull distribution using continuous parameters such as time to failure, cycles
+    to failure, mechanical stress, etc. This standard is applicable whenever data
+    on strength parameters, e.g. times to failure, cycles, stress, etc. are available
+    for a random sample of items operating under test conditions or in-service, for
+    the purpose of estimating measures of reliability performance of the population
+    from which these items were drawn.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61649:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61649:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61649'

@@ -1,0 +1,84 @@
+---
+id: EVSENISO100882017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Small craft
+  type: title-intro
+- language: en
+  script: Latn
+  content: Permanently installed fuel systems (ISO 10088:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Small craft - Permanently installed fuel systems (ISO 10088:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10088-2017
+docidentifier:
+- content: EVS-EN ISO 10088:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 10088:2013 specifies the requirements for the design, materials, construction,
+    installation and testing of permanently installed fuel systems as installed for
+    internal combustion engines.It applies to all parts of permanently installed diesel
+    and petrol fuel systems as installed, from the fuel fill opening to the point
+    of connection with the propulsion or auxiliary engine(s) on inboard- and outboard-powered
+    small craft of up to 24 m hull length.Requirements for the design, materials,
+    construction and testing of permanently installed fixed fuel tanks are given in
+    ISO 21487.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10088:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10088:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '47.080'
+    text: Small craft
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10088'

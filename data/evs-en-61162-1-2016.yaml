@@ -1,0 +1,96 @@
+---
+id: EVSEN6116212016
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Single talker and multiple listeners'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Digital
+    interfaces - Part 1: Single talker and multiple listeners'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61162-1-2016
+docidentifier:
+- content: EVS-EN 61162-1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61162-1:2010(E) contains the requirements for data communication between
+    maritime electronic instruments, navigation and radiocommunication equipment when
+    interconnected via an appropriate system. Is intended to support one-way serial
+    data transmission from a single talker to one or more listeners. This data is
+    in printable ASCII form and may include information such as position, speed, depth,
+    frequency allocation, etc. Typical messages may be from about 11 to a maximum
+    of 79 characters in length and generally require transmission no more rapidly
+    than one message per second. For applications where a faster transmission rate
+    is necessary, reference should be made to IEC 61162-2. The main changes with respect
+    to the previous edition are listed below:  - certain sentences have been removed
+    as they are not used by other standards prepared by technical committee 80;  -
+    new sentences have been added; corrections have been made to certain sentences
+    (ABK, BBM, DOR, FIR, SSD, TUT, and VTG);  - new fields have been added to certain
+    sentences;  - three additional tests have been added to Annex B.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61162-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61162-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61162'
+    partnumber: '1'

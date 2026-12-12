@@ -1,0 +1,90 @@
+---
+id: EVSEN5013042001
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Electromagnetic compatibility -- Product family standard: Immunity
+    requirements for components of fire, intruder and social alarm systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Part 4: Electromagnetic compatibility -- Product family
+    standard: Immunity requirements for components of fire, intruder and social alarm
+    systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50130-4-2001
+docidentifier:
+- content: EVS-EN 50130-4:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This EMC product-family standard, for immunity requirements, applies to
+    the components of the following alarm systems, intended for use in and around
+    buildings in residential, commercial, light industrial and industrial environment:
+    Intruder alarm systems, hold-up alarm systems, fire detection and fire alarm systems,
+    social alarm systems, CCTV systems, for security applications, access control
+    systems, for security applications.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50130-4:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50130-4:1995/A1:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.310'
+    text: Protection against crime
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50130'
+    partnumber: '4'

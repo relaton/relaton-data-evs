@@ -1,0 +1,86 @@
+---
+id: EVSEN6004432003
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrument transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Combined transformers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instrument transformers - Part 3: Combined transformers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60044-3-2003
+docidentifier:
+- content: EVS-EN 60044-3:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60044 applies to newly manufactured combined transformers
+    for use with electrical measuring instruments and electrical protective devices
+    at frequencies from 15 Hz to 100 Hz.   The requirements and tests of this standard,
+    in addition to the requirements and tests of IEC 60044-1, IEC 60044-2 and IEC
+    60044-5 cover current, voltage and capacitor voltage transformers, that are necessary
+    for combined instrument transformers.  This standard shall be used in conjunction
+    with IEC 60044-1 and IEC 60044-2.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60044-3:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60044-3:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60044'
+    partnumber: '3'

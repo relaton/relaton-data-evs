@@ -1,0 +1,91 @@
+---
+id: EVSEN6166312002
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lightning protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunication lines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fibre  optic installations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Lightning protection - Telecommunication lines - Part 1: Fibre  optic
+    installations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61663-1-2002
+docidentifier:
+- content: EVS-EN 61663-1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of this Standard is the protection against lightning of telecommunication
+    lines in fibre optics installations. The object of this Standard is to limit the
+    number of possibleprimary failures (3.1) occurring in the optical fibre cable
+    in a specified installation within values which are lower than or equal to the
+    limit value, defined as the accepted frequency of primary failures.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61663-1:1999+corr:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61663-1:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: '33.180'
+    text: Fibre optic communications
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61663'
+    partnumber: '1'

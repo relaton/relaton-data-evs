@@ -1,0 +1,99 @@
+---
+id: EVSEN60749442016
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 44: Neutron beam irradiated single event effect (SEE) test method
+    for semiconductor devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 44:
+    Neutron beam irradiated single event effect (SEE) test method for semiconductor
+    devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-44-2016
+docidentifier:
+- content: EVS-EN 60749-44:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60749-44:2016 establishes a procedure for measuring the single event
+    effects (SEEs) on high density integrated circuit semiconductor devices including
+    data retention capability of semiconductor devices with memory when subjected
+    to atmospheric neutron radiation produced by cosmic rays. The single event effects
+    sensitivity is measured while the device is irradiated in a neutron beam of known
+    flux. This test method can be applied to any type of integrated circuit.NOTE 1
+    - Semiconductor devices under high voltage stress can be subject to single event
+    effects including SEB, single event burnout and SEGR single event gate rupture,
+    for this subject which is not covered in this document, please refer to IEC 62396-4.NOTE
+    2 - In addition to the high energy neutrons some devices can have a soft error
+    rate due to low energy (<1 eV) thermal neutrons. For this subject which is not
+    covered in this document, please refer to IEC 62396-5.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-44:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-44:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '44'

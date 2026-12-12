@@ -1,0 +1,81 @@
+---
+id: EVSEN60601232001
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Particular requirements for the safety of short-wave therapy equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2: Particular requirements for the
+    safety of short-wave therapy equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-2-3-2001
+docidentifier:
+- content: EVS-EN 60601-2-3:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard concerns the safety  of short-wave therapy equipment having
+    a rated output power not exceeding 500 W. This second edition revises earlier
+    shortcomings and deals in greater detail with inductive applicators.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 601-2-3:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-3:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.40
+    text: Implants for surgery, prosthetics and orthotics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 2-3

@@ -1,0 +1,84 @@
+---
+id: EVSEN6090902002
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short circuit currents in three-phase a.c. systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 0: Calculation of currents'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Short circuit currents in three-phase a.c. systems - Part 0: Calculation
+    of currents'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60909-0-2002
+docidentifier:
+- content: EVS-EN 60909-0:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard is applicable to the calculation of short-circuit currents
+    in low-voltage three-phase a.c. systems and in high-voltage three-phase a.c. systems
+    operating at nominel frequency 50 Hz or 60 Hz. Systems at highest voltages of
+    525 kV and above with long transmission lines need special consideration.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60909-0:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60909-0:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60909'
+    partnumber: '0'

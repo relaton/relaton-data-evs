@@ -1,0 +1,84 @@
+---
+id: EVSEN1991142005
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Eurocode 1: Actions on structures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-4: General actions'
+  type: title-main
+- language: en
+  script: Latn
+  content: Wind actions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 1: Actions on structures - Part 1-4: General actions - Wind actions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1991-1-4-2005
+docidentifier:
+- content: EVS-EN 1991-1-4:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EN 1991-1-4 gives guidance on the determination of natural wind actions
+    for the structural design of building and civil engineering works for each of
+    the loaded areas under consideration. This includes the whole structure or parts
+    of the structure or elements attached to the structure, e. g. components, cladding
+    units and their fixings, safety and noise barriers.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1991-1-4:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.010.30
+    text: Technical aspects
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1991'
+    partnumber: 1-4

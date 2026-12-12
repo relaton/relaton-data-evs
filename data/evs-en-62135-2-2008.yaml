@@ -1,0 +1,86 @@
+---
+id: EVSEN6213522008
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Electromagnetic compatibility (EMC) requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC)
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62135-2-2008
+docidentifier:
+- content: EVS-EN 62135-2:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard is applicable to equipment for resistance welding and allied
+    processes which are connected to mains supplies with rated voltages up to 1 000
+    V a.c. rms. This standard does not define safety requirements. Resistance welding
+    equipment type tested in accordance with, and which has met the requirements of
+    this standard, shall be deemed to be in compliance for all applications. The frequency
+    range covered is from 0 Hz to 400 GHz. This product EMC standard for resistance
+    welding equipment takes precedence over all aspects of the generic standards and
+    no additional EMC tests are required or necessary.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62135-2:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62135-2:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.160'
+    text: Welding, brazing and soldering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62135'
+    partnumber: '2'

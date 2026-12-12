@@ -1,0 +1,90 @@
+---
+id: EVSEN610004392017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic Compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-39: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiated fields in close proximity -- Immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic Compatibility (EMC) - Part 4-39: Testing and measurement
+    techniques - Radiated fields in close proximity -- Immunity test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-39-2017
+docidentifier:
+- content: EVS-EN 61000-4-39:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61000-4-39:2017 specifies immunity requirements for electrical and
+    electronic equipment when it is exposed to radiated electromagnetic energy from
+    RF transmitters used in close proximity. It establishes test levels and the required
+    test procedures. The applicable frequency range is 9 kHz to 6 GHz. It has the
+    status of a basic EMC publication in accordance with IEC Guide 107.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-39:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-39:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-39

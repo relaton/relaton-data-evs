@@ -1,0 +1,98 @@
+---
+id: EVSENISO131192012
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Clinical knowledge resources
+  type: title-main
+- language: en
+  script: Latn
+  content: Metadata (ISO 13119:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Clinical knowledge resources - Metadata (ISO 13119:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13119-2012
+docidentifier:
+- content: EVS-EN ISO 13119:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies a number of metadata elements that
+    describe resources containing medical knowledge. It is primarily applicable to
+    digital documents provided as web resources, accessible from databases or via
+    file transfer, but can be applicable also to paper documents, e.g. articles in
+    medical literature. The metadata elements: a) support unambiguous and international
+    understanding of important aspects to describe a resource e.g. purpose, issuer,
+    intended audience, legal status and scientific background; b) are applicable to
+    different kinds of digital resources e.g. recommendations resulting from the consensus
+    of a professional group, regulation by a governmental authority, clinical trial
+    protocol from a pharmaceutical company, scientific manuscript from a research
+    group, advice to patients with a specific disease, review article; c) can be presented
+    to human readers including health professionals, as well as citizens/patients;
+    d) are potentially usable for automatic processing e.g. to support search engines
+    to restrict matches to documents of a certain type or quality level. The metadata
+    elements defined in this International Standard are not intended to: — describe
+    documents about a single patient, such as medical records; — describe details
+    of the medical content of the resource (but some idea of the content can be described
+    via keywords or codes); — prescribe criteria for the quality of the resource content.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13119:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13119:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13119'

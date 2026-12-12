@@ -1,0 +1,89 @@
+---
+id: EVSENV1373022010
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Blood transfusion  related messages
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2:  Production related messages  (BTR-PROD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Blood transfusion  related messages - Part 2:  Production
+    related messages  (BTR-PROD)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-env-13730-2-2010
+docidentifier:
+- content: EVS-ENV 13730-2:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Transfusion of blood [3.7] and blood components [3.9] (blood products)
+    to subjects of care [3.48] is a medicalactivity that is subject to many legal
+    regulations and constraints. Many problems may be encountered duringtreatment
+    due to immunological conditions, transmitted diseases, sustainability and other
+    difficulties. Mistakesand failures may have serious or even fatal consequences.
+    Minimising human activity through the increased useof data processing and automated
+    messaging will introduce an additional safety mechanism.This ENV specifies general
+    messages [3.41] for electronic information interchange between computer systemsused
+    by healthcare [3.29] parties [3.33] in the blood transfusion [3.16] domain. The
+    content and structure of themessages specified in this ENV have been developed
+    with the aim of optimising the safety of blood transfusionactivity and to facilitate
+    compliance monitoring and secure audit trails [3.2].
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13730-2:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13730'
+    partnumber: '2'

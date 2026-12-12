@@ -1,0 +1,102 @@
+---
+id: EVSEN62047122011
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Microelectromechanical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Bending fatigue testing method of thin film materials using resonant
+    vibration of MEMS structures'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Microelectromechanical devices - Part 12: Bending
+    fatigue testing method of thin film materials using resonant vibration of MEMS
+    structures'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62047-12-2011
+docidentifier:
+- content: EVS-EN 62047-12:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62047 specifies a method for bending fatigue testing using
+    resonant vibration of microscale mechanical structures of MEMS (micro-electromechanical
+    systems) and micromachines. This standard applies to vibrating structures ranging
+    in size from 10 μm to 1 000 μm in the plane direction and from 1 μm to 100 μm
+    in thickness, and test materials measuring under 1 mm in length, under 1 mm in
+    width, and between 0,1 μm and 10 μm in thickness. The main structural materials
+    for MEMS, micromachine, etc. have special features, such as typical dimensions
+    of a few microns, material fabrication by deposition, and test piece fabrication
+    by means of non-mechanical machining, including photolithography. The MEMS structures
+    often have higher fundamental resonant frequency and higher strength than macro
+    structures. To evaluate and assure the lifetime of MEMS structures, a fatigue
+    testing method with ultra high cycles (up to 1012) loadings needs to be established.
+    The object of the test method is to evaluate the mechanical fatigue properties
+    of microscale materials in a short time by applying high load and high cyclic
+    frequency bending stress using resonant vibration.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62047-12:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62047-12:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62047'
+    partnumber: '12'

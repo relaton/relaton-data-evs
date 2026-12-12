@@ -1,0 +1,83 @@
+---
+id: EVSENISO14072000
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of sound insulation in buildings and of building elements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Field measurements of impact sound insulation of floors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Measurement of sound insulation in buildings and of building
+    elements - Part 7: Field measurements of impact sound insulation of floors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-140-7-2000
+docidentifier:
+- content: EVS-EN ISO 140-7:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: No scope available.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 140-7:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 140-7:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '140'
+    partnumber: '7'

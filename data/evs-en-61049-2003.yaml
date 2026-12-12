@@ -1,0 +1,86 @@
+---
+id: EVSEN610492003
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Capacitors for use in tubular fluorescent and other discharge lamp circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Capacitors for use in tubular fluorescent and other discharge lamp circuits
+    - Performance requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61049-2003
+docidentifier:
+- content: EVS-EN 61049:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the requirements for both self-healing and non-self-healing continuously
+    rated a.c. capacitors of up to and including 2,5 kvar, and not less than 0,1 µF,
+    having a rated voltage not exceeding 1 000 V, which areintended for use in discharge
+    lamp circuits operating at 50 Hz or 60 Hz and at altitudes up to 3 000 m. Does
+    not cover radio-interference suppressor capacitors the requirements for which
+    are given in IEC 384-14. Thispublication supersedes IEC 566.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61049:1991+corr:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61049:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61049'

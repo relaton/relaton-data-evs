@@ -1,0 +1,86 @@
+---
+id: EVSEN611242012AC2013
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrigendum 1
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reliability testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Compliance tests for constant failure rate and constant failure intensity
+  type: title-part
+- language: en
+  script: Latn
+  content: Corrigendum 1 - Reliability testing - Compliance tests for constant failure
+    rate and constant failure intensity
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61124-2012-ac-2013
+docidentifier:
+- content: EVS-EN 61124:2012/AC:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum to EVS-EN 61124:2012.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61124/Cor 1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: Puudub
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61124'

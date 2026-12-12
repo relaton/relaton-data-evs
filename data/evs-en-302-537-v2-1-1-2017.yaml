@@ -1,0 +1,118 @@
+---
+id: EVSEN302537V2112017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ultra Low Power Medical Data Service (MEDS) Systems operating in the frequency
+    range 401 MHz to 402 MHz and 405 MHz to 406 MHz; Harmonised Standard covering
+    the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: title-main
+- language: en
+  script: Latn
+  content: Ultra Low Power Medical Data Service (MEDS) Systems operating in the frequency
+    range 401 MHz to 402 MHz and 405 MHz to 406 MHz; Harmonised Standard covering
+    the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-302-537-v2-1-1-2017
+docidentifier:
+- content: EVS-EN 302 537 V2.1.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document applies to ultra low power systems and accessories
+    operating in spectrum within the bands401 MHz to 402 MHz and 405 MHz to 406 MHz
+    that operate in a MEDS service for telecommand and telemetrybetween devices that
+    are part of a MEDS (see definition of MEDS);Only two types of MEDS system devices
+    are permitted under the present document:1) Frequency agile devices designed to
+    access a minimum of 18 channels evenly distributed across the 401 MHzto 402 MHz
+    and 405 MHz to 406 MHz bands with a minimum of 9 channels for each 1 MHz segment
+    (i.e.401 MHz to 402 MHz and 405 MHz to 406 MHz).2) Devices capable of operation
+    only on a single channel using low duty cycle and low power for spectrum accessin
+    the 401 MHz to 402 MHz or 405 MHz to 406 MHz bands, see clause 4.2.3.1.2 and the
+    following clauses.The frequency usage conditions for the bands 401 MHz to 402
+    MHz and 405 MHz to 406 MHz are European wideharmonised for "active medical implant
+    devices" according to Commission Implementing Decision 2013/752/EU [i.12]and ERC
+    Decision (01)17 [i.1] with the following usage restrictions:• "This set of usage
+    conditions is only available for systems specifically designed for the purpose
+    of providingnon-voice digital communications between active implantable medical
+    devices and/or body-worn devices andother devices external to the human body used
+    for transferring non-time critical individual patient-relatedphysiological information."The
+    present document covers devices utilizing ultra low power radio devices in combination
+    with medical devices, themedical portion of which is regulated by the Medical
+    Device Directive [i.8] (MDD) or the Active Implantable MedicalDevice Directive
+    (AIMD [i.9]). The radio part of medical devices regulated by the MDD is hereafter
+    referred to asULP-AMD, ULP-AMD-P for peripheral devices, and ULP-BWD for body
+    worn devices. ULP-BWD are devices, suchas a physiological parameter sensor or
+    handheld devices that are intended to operate in very close proximity to thehuman
+    body, including touching the body, whose radio antenna is external to the body
+    and is used to communicate witha device that is part of a MEDS system. The radio
+    part of medical devices regulated under the AIMD is hereafterreferred to as Ultra
+    Low Power-Active Medical Implants (ULP-AMI) and peripherals (ULP-AMI-P) used in
+    a MedicalData Service (MEDS).Devices covered by the present document are an evolving
+    new technology to be made available worldwide by themedical equipment industry
+    that will provide high speed communications capability between devices associated
+    with anindividual patient that are part of a complete MEDS system as defined in
+    clause 3.1. Examples of MEDS devices fallingunder the scope of the present document
+    are portable body worn physiological sensors that allow ambulatorymonitoring,
+    implanted devices and external system devices used to transfer data collected
+    by a MEDS system tomedical practitioners that will use the data to diagnose and
+    treat a patient.The present document contains requirements to demonstrate that
+    Ultra Low Power Medical Data Service (MEDS)Systems operating in the frequency
+    range 401 MHz to 402 MHz and 405 MHz to 406 MHz "… shall be so constructedthat
+    they both effectively use and support the efficient use of radio spectrum in order
+    to avoid harmful interference"(article 3.2 of the Directive 2014/53/EU [i.2]).
+    It does not necessarily include all the characteristics, which may berequired
+    by a user, nor does it necessarily represent the optimum performance achievable.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 302 537 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 302 537

@@ -1,0 +1,101 @@
+---
+id: EVSEN6235132014A12018
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Communication network and system security -- Profiles including
+    TCP/IP'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 3: Communication network and system security --
+    Profiles including TCP/IP'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62351-3-2014-a1-2018
+docidentifier:
+- content: EVS-EN 62351-3:2014/A1:2018
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62351 specifies how to provide confidentiality, integrity
+    protection, and message level authentication for SCADA and telecontrol protocols
+    that make use of TCP/IP as a message transport layer when cyber-security is required.Although
+    there are many possible solutions to secure TCP/IP, the particular scope of this
+    part is to provide security between communicating entities at either end of a
+    TCP/IP connection within the end communicating entities. The use and specification
+    of intervening external security devices (e.g. “bump-in-the-wire”) are considered
+    out-of-scope.This part of IEC 62351 specifies how to secure TCP/IP-based protocols
+    through constraints on the specification of the messages, procedures, and algorithms
+    of Transport Layer Security (TLS) (defined in RFC 5246) so that they are applicable
+    to the telecontrol environment of the IEC. TLS is applied to protect the TCP communication.
+    It is intended that this standard be referenced as a normative part of other IEC
+    standards that have the need for providing security for their TCP/IP-based protocol.
+    However, it is up to the individual protocol security initiatives to decide if
+    this standard is to be referenced.This part of IEC 62351 reflects the security
+    requirements of the IEC power systems management protocols. Should other standards
+    bring forward new requirements, this standard may need to be revised.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62351-3:2014/A1:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-3:2014/A1:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62351'
+    partnumber: '3'

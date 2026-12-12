@@ -1,0 +1,86 @@
+---
+id: EVSEN616742013
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dosimeters with ionization chambers and/or semi- conductor detectors as
+    used in X-ray diagnostic imaging (IEC 61674:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment - Dosimeters with ionization chambers and/or
+    semi- conductor detectors as used in X-ray diagnostic imaging (IEC 61674:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61674-2013
+docidentifier:
+- content: EVS-EN 61674:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the performance and some related
+    constructional requirements of DIAGNOSTIC DOSIMETERS intended for the measurement
+    of AIR KERMA, AIR KERMA LENGTH PRODUCT or AIR KERMA RATE, in photon radiation
+    fields used in RADIOGRAPHY, including mammography, RADIOSCOPY and COMPUTED TOMOGRAPHY
+    (CT), for X-radiation with generating potentials not greater than 150 kV. This
+    International Standard is applicable to the performance of DOSIMETERS with VENTED
+    IONIZATION CHAMBERS and/or SEMICONDUCTOR DETECTORS as used in X-ray diagnostic
+    imaging.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61674:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61674:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61674'

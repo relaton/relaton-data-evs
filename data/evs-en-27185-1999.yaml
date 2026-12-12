@@ -1,0 +1,82 @@
+---
+id: EVSEN271851999
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Programming languages
+  type: title-main
+- language: en
+  script: Latn
+  content: Pascal
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Programming languages - Pascal
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-27185-1999
+docidentifier:
+- content: EVS-EN 27185:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Mutual understanding and communication. Interface. Quality. Consumer protection.
+    Stability of Pascal language/portability of Pascal programs.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 7185:1990
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 27185:1992
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.060'
+    text: Languages used in information technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27185'

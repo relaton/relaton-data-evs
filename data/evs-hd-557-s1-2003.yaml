@@ -1,0 +1,78 @@
+---
+id: EVSHD557S12003
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Binary direct voltage signals for process  measurement and control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Binary direct voltage signals for process  measurement and control systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-557-s1-2003
+docidentifier:
+- content: EVS-HD 557 S1:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to non-multiplexed two wire binary direct voltage signals of nominal
+    24 V level that are used in industrial-process measurement and control systems
+    to transmit information between elements of systems.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60946:1988
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 557 S1:1990
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '557'

@@ -1,0 +1,92 @@
+---
+id: EVSEN62040532017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Uninterruptible power systems (UPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: DC output UPS'
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance and test requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Uninterruptible power systems (UPS) - Part 5-3: DC output UPS - Performance
+    and test requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62040-5-3-2017
+docidentifier:
+- content: EVS-EN 62040-5-3:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62040-5-3:2016 establishes the performance and test requirements applied
+    to movable, stationary and fixed electronic DC uninterruptible power systems (DC
+    UPS) that - are supplied from an AC voltage source not exceeding 1 000 V, - deliver
+    a DC output voltage not exceeding 1 500 V, - incorporate an energy storage device,
+    and - have a primary function to ensure continuity of DC power to loads. This
+    document specifies performance and test requirements of a complete DC UPS and
+    not of individual DC UPS functional units.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62040-5-3:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62040-5-3:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62040'
+    partnumber: 5-3

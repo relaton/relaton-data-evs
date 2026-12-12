@@ -1,0 +1,85 @@
+---
+id: EVSEN606012522010A12015
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-52: Particular requirements for the basic safety and essential
+    performance of medical beds'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2-52: Particular requirements for
+    the basic safety and essential performance of medical beds'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-2-52-2010-a1-2015
+docidentifier:
+- content: EVS-EN 60601-2-52:2010/A1:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60601-2-52:2009 applies to the basic safety and essential performance
+    of medical beds intended for adults. This first edition cancels and replaces the
+    first edition of IEC 60601-2-38, published in 1996, and its Amendment 1 (1999).
+    This edition constitutes a technical revision. IEC 60601-2-52:2009 is the realization
+    of much work in alignment, and scope adjustment between IEC 60601-2-38, EN 1970,
+    and the third edition of IEC 60601-1.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-2-52:2009/A1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-52:2010/A1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '11.140'
+    text: Hospital equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 2-52

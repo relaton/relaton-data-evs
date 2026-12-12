@@ -1,0 +1,97 @@
+---
+id: EVSEN62056852017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-5: Narrow-band OFDM G3-PLC communication profile for neighbourhood
+    networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8-5:
+    Narrow-band OFDM G3-PLC communication profile for neighbourhood networks'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62056-8-5-2017
+docidentifier:
+- content: EVS-EN 62056-8-5:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62056-8-5:2017(E) specifies the IEC 62056 DLMS/COSEM communication
+    profile for metering purposes based on the Recommendations ITU-T G.9901: Narrowband
+    orthogonal frequency division multiplexing power line communication transceivers
+    - Power spectral density specification and ITU-T G.9903:2014, Narrowband orthogonal
+    frequency division multiplexing power line communication transceivers for G3-PLC
+    networks, an Orthogonal Frequency Division Multiplexing (OFDM) Power Line Communications
+    (PLC) protocol.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62056-8-5:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-8-5:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62056'
+    partnumber: 8-5

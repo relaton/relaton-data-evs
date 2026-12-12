@@ -1,0 +1,92 @@
+---
+id: EVSEN6232545132014
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-3: Transmission capacity allocation business process (explicit
+    or implicit auction) and contextual models for European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-3: Transmission
+    capacity allocation business process (explicit or implicit auction) and contextual
+    models for European market'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62325-451-3-2014
+docidentifier:
+- content: EVS-EN 62325-451-3:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62325-451-3:2014 specifies a package for the transmission capacity
+    allocation business process through explicit or implicit auctions and the associated
+    document contextual models, assembly models and XML schema for use within European
+    style markets. This International standard is based on the European style market
+    contextual model (IEC 62325-351). The relevant aggregate core components (ACCs)
+    defined in IEC 62325-351 have been contextualised into aggregated business information
+    entities (ABIEs) to satisfy the requirements of these business processes. The
+    contextualised ABIEs have been assembled into the relevant document contextual
+    models.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62325-451-3:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-3:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62325'
+    partnumber: 451-3

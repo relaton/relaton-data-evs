@@ -1,0 +1,93 @@
+---
+id: EVSEN61340432003
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Standard test methods for specific applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: Footwear
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 4-3: Standard test methods for specific applications
+    - Footwear'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61340-4-3-2003
+docidentifier:
+- content: EVS-EN 61340-4-3:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes a test method for determining the electrical resistance of footwear
+    used in the control of electrostatic potential on people. This standard is suitable
+    for use by the manufacturer of footwear as well as the end user. A method for
+    measuring the electrical resistance of footwear alone is described and serves
+    as an acceptance test for new footwear. Insulating footwear is not included within
+    the scope of this standard although the electrical resistance measurement techniques
+    may be applicable.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-4-3:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-4-3:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '61.060'
+    text: Footwear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: 4-3

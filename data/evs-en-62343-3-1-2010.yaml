@@ -1,0 +1,91 @@
+---
+id: EVSEN62343312010
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dynamic modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance specification  templates
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Dynamic channel equalizers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Dynamic modules - Performance specification  templates - Part 3-1: Dynamic
+    channel equalizers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62343-3-1-2010
+docidentifier:
+- content: EVS-EN 62343-3-1:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62343 provides a performance specification template for
+    the dynamic channel equaliser (DCE). The object of this performance specification
+    template is to provide a frame for the preparation of detail specifications on
+    the performances of dynamic channel equalisers. Additional specification parameters
+    may be included for detailed product specifications or performance specifications.
+    However, specification parameters specified in this standard should not be removed
+    from the detail product specifications or performance specifications. The technical
+    information regarding dynamic channel equalisers, and their applications in DWDM
+    systems are described in future IEC/TR 62343-6-11.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62343-3-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62343-3-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62343'
+    partnumber: 3-1

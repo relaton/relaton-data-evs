@@ -1,0 +1,88 @@
+---
+id: EVSISOIEC270352012
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security incident management
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Information security incident
+    management
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-27035-2012
+docidentifier:
+- content: EVS-ISO/IEC 27035:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard provides a structured and planned approach
+    to:  a) detect, report and assess information security incidents;  b) respond
+    to and manage information security incidents;  c) detect, assess and manage information
+    security vulnerabilities; and  d) continuously improve information security and
+    incident management as a result of managing information security incidents and
+    vulnerabilities.  This International Standard provides guidance on information
+    security incident management for large and medium sized organizations. Smaller
+    organizations can use a basic set of documents, processes and routines described
+    in this International Standard, depending on their size and type of business in
+    relation to the information security risk situation. It also provides guidance
+    for external organizations providing information security incident management
+    services.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27035:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27035'

@@ -1,0 +1,83 @@
+---
+id: EVSIEC600506022000
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV)
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Chapter 602: Generation, transmission and distribution of electricity"
+  type: title-main
+- language: en
+  script: Latn
+  content: " Generation"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary (IEV) -  Chapter 602: Generation,
+    transmission and distribution of electricity -  Generation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60050-602-2000
+docidentifier:
+- content: EVS-IEC 60050(602):2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This publication forms the second chapter of a set of five chapters of
+    the IEV dealing with the generation, transmission and distribution of electricity,  in
+    accordance with the following plan: Chapter 602: Generation.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-602
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 29.160.40
+    text: Generating sets
+  structuredidentifier:
+  - agency:
+    - EVS

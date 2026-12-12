@@ -1,0 +1,100 @@
+---
+id: EVSENISO172622012
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Numbering and data structures (ISO 17262:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic vehicle and equipment identification
+    - Numbering and data structures (ISO 17262:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-17262-2012
+docidentifier:
+- content: EVS-EN ISO 17262:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines generic numbering and data structures
+    for unambiguous identification of equipment used for Intermodal goods transport.
+    These data are known as “Intermodal Goods Transport Numbering and Data Structures”.
+    This International Standard defines data independently of the data carrier. The
+    modelling of data is based on Abstract Syntax Notation One (ASN.1) as defined
+    in ISO/IEC 8824. This International Standard excludes any physical aspects such
+    as interfaces, dimensions etc. Data that form part of transmission or storage
+    protocols (headers, frame markers and checksums) are excluded. Data defined in
+    this International Standard require a system for control and distribution of number
+    series independent of the different AVI/AEI systems. This is required in order
+    to avoid ambiguity and to provide the necessary level of security where appropriate.
+    For this reason the registration authority defined in ISO 14816 applies for this
+    International Standard. This International Standard enables the use of optimised
+    encoding schemes such as ASN.1 Packed Encoding Rules (PER).
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17262:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17262:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17262'

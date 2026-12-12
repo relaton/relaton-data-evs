@@ -1,0 +1,97 @@
+---
+id: EVSEN624572008
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia home networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home network communication protocol over IP for multimedia household appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: Multimedia home networks - Home network communication protocol over IP
+    for multimedia household appliances
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62457-2008
+docidentifier:
+- content: EVS-EN 62457:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-05-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the requirements for the interface
+    between the Home Network Lower Layer for a country’s home network of standalone-type
+    household appliances and the TCP/IP Layer for cases where it is intended to introduce
+    a TCP/IP Layer to each of the nodes comprising such home network of standalone-type
+    household appliances. The specified interface in the Home Network Lower Layer
+    consists of 2 portions, the TCP/IP Interface and the lower medium-specific Interface.  Figure
+    3 shows the composition of the Home Network Layer and the standardized portions.
+    In Annex C, this standard specifies the requirements for the lower medium-specific
+    Interface One of these layers shall be IEEE 802.15.1, short-distance radio standard
+    additional layers can be added in the future).  NOTE 1  Grey coloured portions
+    are standardized. NOTE 2  TCP/IP Interface is the same even if the lower medium
+    is different, however the lower medium-specific Interface is different. NOTE 3  Home
+    Network Lower Layer and Home Network Upper Layer are prepared for CEBus, ECHONET,
+    Konnex, LonTalk, others respectively. NOTE 4  Each OSI Layer is roughly mapped
+    to each Home Network Layer.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62457:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62457:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62457'
