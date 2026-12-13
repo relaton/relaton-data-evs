@@ -1,0 +1,94 @@
+---
+id: EVSEN287012012
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification of Fixed Objects in Public Transport (IFOPT)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Public transport - Identification of Fixed
+    Objects in Public Transport (IFOPT)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-28701-2012
+docidentifier:
+- content: EVS-EN 28701:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard defines a model and identification principles for
+    the main fixed objects related to public access to Public Transport (e.g. stop
+    points, stop areas, stations, connection links, entrances, etc.), in particular:
+    To identify the relevant functions which need a unique identification of fixed
+    objects especially for the Passenger Information domain in a multi-modal, multi-operator
+    context; To identify the main fixed objects related to the Public Transport system,
+    choosing a certain viewpoint, i.e. considering a certain level of detail ("granularity")
+    of the given description taking into account the needs of the identified functions;
+    To give a typology of these objects together with definitions; To present relationships
+    between the identified Public Transport objects; To unambiguously describe these
+    objects through their main properties (attributes); To describe how to locate
+    these objects in space through coordinates and through the link to topographic
+    objects with a clear separation between the "Public Transport layer" and the "topographic
+    layer" described in its turn by geographic objects; To enable the assignment of
+    data administration (responsibility for data maintenance) of each fixed object.
+    Geospatial location referencing techniques of PT objects (e.g. use of satellites,
+    roadside equipment for positioning) or representation techniques on maps (projections)
+    are outside the scope of this standard.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 28701:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '28701'

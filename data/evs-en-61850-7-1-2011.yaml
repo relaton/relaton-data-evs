@@ -1,0 +1,103 @@
+---
+id: EVSEN61850712011
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Principles and models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-1: Basic communication structure - Principles and models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-7-1-2011
+docidentifier:
+- content: EVS-EN 61850-7-1:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of the IEC 61850 series introduces the modelling methods, communication
+    principles, and information models that are used in the various parts of the IEC
+    61850-7-x series. The purpose of this part of the IEC 61850 series is to provide
+    – from a conceptual point of view – assistance to understand the basic modelling
+    concepts and description methods for: - substation-specific information models
+    for power utility automation systems, - device functions used for power utility
+    automation purposes, and - communication systems to provide interoperability within
+    power utility facilities. Furthermore, this part of the IEC 61850 series provides
+    explanations and provides detailed requirements relating to the relation between
+    IEC 61850-7-4, IEC 61850-7-3, IEC 61850-7-2 and IEC 61850-5. This part explains
+    how the abstract services and models of the IEC 61850-7-x series are mapped to
+    concrete communication protocols as defined in IEC 61850-8-1. The concepts and
+    models provided in this part of the IEC 61850 series may also be applied to describe
+    information models and functions for: -hydroelectric power plants, - substation
+    to substation information exchange, - information exchange for distributed automation,
+    - substation to control centre information exchange, - information exchange for
+    metering, - condition monitoring and diagnosis, and - information exchange with
+    engineering systems for device configuration.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-7-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-7-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: 7-1

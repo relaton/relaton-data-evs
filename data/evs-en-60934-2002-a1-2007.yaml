@@ -1,0 +1,80 @@
+---
+id: EVSEN609342002A12007
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circuit-breakers for equipment (CBE)
+  type: title-main
+- language: en
+  script: Latn
+  content: Circuit-breakers for equipment (CBE)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60934-2002-a1-2007
+docidentifier:
+- content: EVS-EN 60934:2002/A1:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard is applicable to mechanical switching devices designed as
+    "circuit-breakers for equipment" (CBE) intended to provide protection to circuits
+    within electrical equipment. This standard is also applicable for protection of
+    electrical equipment in  case of undervoltage and/or overvoltage. It is applicable
+    for a.c. not exceeding 440 V and/or d.c. not exceeding 250 V, and a rated current
+    not exceeding 125 A.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60934:2000/A1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60934:2001/A1:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60934'

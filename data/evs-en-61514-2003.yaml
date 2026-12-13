@@ -1,0 +1,86 @@
+---
+id: EVSEN615142003
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methods of evaluating the performance of valve positioners with pneumatic
+    outputs
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial-process control systems - Methods of evaluating the performance
+    of valve positioners with pneumatic outputs
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61514-2003
+docidentifier:
+- content: EVS-EN 61514:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies tests designed to determine the static
+    and dynamic performance of single-acting or double-acting analogue positioners.
+    The tests may be applied to positioners, whichreceive standard analogue input
+    signals (as specified in IEC 60381 and IEC 60382) and have a pneumatic output.
+    Positioners with pulsed or digital input signals, positioners with digital controllers
+    and positioners with pulsed outputs are outside the scope of this standard.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61514:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61514:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '23.060'
+    text: Valves
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61514'

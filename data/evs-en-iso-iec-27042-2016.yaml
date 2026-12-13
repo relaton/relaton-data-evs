@@ -1,0 +1,105 @@
+---
+id: EVSENISOIEC270422016
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for the analysis and interpretation of digital evidence (ISO/IEC
+    27042:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Guidelines for the analysis
+    and interpretation of digital evidence (ISO/IEC 27042:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27042-2016
+docidentifier:
+- content: EVS-EN ISO/IEC 27042:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 27042:2015 provides guidance on the analysis and interpretation
+    of digital evidence in a manner which addresses issues of continuity, validity,
+    reproducibility, and repeatability. It encapsulates best practice for selection,
+    design, and implementation of analytical processes and recording sufficient information
+    to allow such processes to be subjected to independent scrutiny when required.
+    It provides guidance on appropriate mechanisms for demonstrating proficiency and
+    competence of the investigative team.Analysis and interpretation of digital evidence
+    can be a complex process. In some circumstances, there can be several methods
+    which could be applied and members of the investigative team will be required
+    to justify their selection of a particular process and show how it is equivalent
+    to another process used by other investigators. In other circumstances, investigators
+    may have to devise new methods for examining digital evidence which has not previously
+    been considered and should be able to show that the method produced is "fit for
+    purpose".Application of a particular method can influence the interpretation of
+    digital evidence processed by that method. The available digital evidence can
+    influence the selection of methods for further analysis of digital evidence which
+    has already been acquired.ISO/IEC 27042:2015 provides a common framework, for
+    the analytical and interpretational elements of information systems security incident
+    handling, which can be used to assist in the implementation of new methods and
+    provide a minimum common standard for digital evidence produced from such activities.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27042:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27042:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27042'

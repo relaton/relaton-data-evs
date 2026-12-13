@@ -1,0 +1,128 @@
+---
+id: EVSEN3020652V2112017
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised
+    Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU;
+    Part 2: Requirements for UWB location tracking'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised
+    Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU;
+    Part 2: Requirements for UWB location tracking'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-302-065-2-v2-1-1-2017
+docidentifier:
+- content: EVS-EN 302 065-2 V2.1.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document applies to transceivers, transmitters and receivers
+    utilizing Ultra WideBand (UWB) technologiesand used for location tracking purposes.The
+    present document applies to impulse, modified impulse and RF carrier based UWB
+    communication technologies.The present document applies to fixed, mobile or portable
+    applications, e.g. the present document applies to thefollowing equipment types:•
+    stand-alone radio equipment with or without its own control provisions;• plug-in
+    radio devices intended for use with, or within, a variety of host systems, e.g.
+    personal computers, handheldterminals, etc.;• plug-in radio devices intended for
+    use within combined equipment, e.g. cable modems, set-top boxes, accesspoints,
+    etc.;• combined equipment or a combination of a plug-in radio device and a specific
+    type of host equipment.The present document applies to UWB equipment with an output
+    connection used with a dedicated antenna or UWBequipment with an integral antenna.The
+    present document covers three different types of location tracking system, which
+    may use either of the UWBtechnologies listed previously:• LT1 systems: These systems,
+    operating in the 6 GHz to 9 GHz region (see CEPT Report 45 [i.13]), areintended
+    for general location tracking of people and objects. They operate on an unlicensed
+    basis. Thetransmitting terminals in these systems are mobile (indoors or outdoors),
+    or fixed (indoors only). Fixedoutdoor LT1 transmitters are not permitted. Typically,
+    LT1 transmitters are mobile location tracking tagswhich are attached to people
+    or objects, and tags are tracked using a fixed receiver infrastructure to onlyreceive
+    the UWB emission emitted by the tags, ETSI EG 201 399 [i.1].• LT2 systems: These
+    systems, operating in the 3,1 GHz to 4,8 GHz region (see ECC/REC(11)09 [i.8]),
+    areintended for person and object tracking and industrial applications at well-defined
+    locations. The transmittingterminals in these systems may be located indoors or
+    outdoors, and may be fixed or mobile. They operate atfixed sites and may be subject
+    to registration and authorization, provided local coordination with possibleinterference
+    victims has been performed, ECC Report 167 [i.10] and ECC Report 170 [i.11].•
+    LAES systems: These systems, operating in the 3,1 GHz to 4,8 GHz region (see ECC/REC(11)10
+    [i.9]), areintended for tracking staff belonging to the fire and other emergency
+    services, who need to work in dangeroussituations. Being able to track such people,
+    even when deep inside a building, provides an importantenhancement to command
+    and control and to their personal safety. Typically, an LAES system is deployedtemporarily
+    at the scene of a fire or other emergency in a building. Licences may be required
+    for userorganization, ECC Report 167 [i.10] and ECC Report 170 [i.11].Some individual
+    location tracking devices may be able to operate within different kinds of location
+    tracking systems,and therefore may meet (in different modes) the requirements
+    of any or all of LT1, LT2 and LAES.The present document does not cover UWB transmitters
+    whose authorization to operate depends solely on the tests setout in the present
+    document and which are installed or used in flying models, aircraft and other
+    forms of aviation.Furthermore, it does not cover LT1 UWB transmitters that are
+    operated on board a road or rail vehicle running on apublic network or highway.The
+    permitted frequency ranges of operation for the various device types covered by
+    the present document are given intable 1.ETSI9 ETSI EN 302 065-2 V2.1.1 (2016-11)Table
+    1: Operating frequency bandsDevicetypeMode Permitted range of operation Intended
+    range of operation(preferred range of Operational Bandwidth)(see note 1)LT1Transmit
+    30 MHz to 10,6 GHz (note 2) 6,0 GHz to 9 GHzReceive 30 MHz to 10,6 GHz 6,0 GHz
+    to 9 GHzLAESTransmit 30 MHz to 10,6 GHz (note 3) 3,1 GHz to 4,8 GHzReceive 30
+    MHz to 10,6 GHz 3,1 GHz to 4,8 GHzLT2Transmit 30 MHz to 10,6 GHz (note 4) 3,1
+    GHz to 4,8 GHzReceive 30 MHz to 10,6 GHz 3,1 GHz to 4,8 GHzNOTE 1: This is the
+    preferred range for the operating bandwidth, as defined in clause 4.3.1.NOTE 2:
+    Limits in table 2 (clause 4.3.2.3) and table 5 (clause 4.3.3.3) are to be met.NOTE
+    3: Limits in table 3 (clause 4.3.2.3) and table 6 (clause 4.3.3.3) are to be met.NOTE
+    4: Limits in table 4 (clause 4.3.2.3) and table 7 (clause 4.3.3.3) are to be met.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 302 065-2 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 302 065
+    partnumber: '2'

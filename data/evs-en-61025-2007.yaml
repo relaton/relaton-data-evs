@@ -1,0 +1,83 @@
+---
+id: EVSEN610252007
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fault tree analysis (FTA)
+  type: title-main
+- language: en
+  script: Latn
+  content: Fault tree analysis (FTA)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61025-2007
+docidentifier:
+- content: EVS-EN 61025:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-06-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes fault tree analysis and provides
+    guidance on its application as follows:– definition of basic principles;- describing
+    and explaining the associated mathematical modelling;- explaining the relationships
+    of FTA to other reliability modelling techniques;– description of the steps involved
+    in performing the FTA;– identification of appropriate assumptions, events and
+    failure modes;– identification and description of commonly used symbols.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61025:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61025:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61025'
