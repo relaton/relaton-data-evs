@@ -1,0 +1,86 @@
+---
+id: EVSEN6150842003
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety of electrical/electronic/programmable electronic safety-related
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Definitions and abbreviations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety of electrical/electronic/programmable electronic safety-related
+    systems - Part 4: Definitions and abbreviations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61508-4-2003
+docidentifier:
+- content: EVS-EN 61508-4:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Contains the definitions and explanation of terms that are used in parts
+    1 to 7 of this standard. Intended for use by technical committees in the preparation
+    of standards in accordance with the principles contained in IEC Guide 104 and
+    ISO/IEC Guide 51. IEC 61508 is also intended as a stand-alone standard. Has the
+    status of a basic safety publication in accordance with IEC Guide 104.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-4:1998+corr:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-4:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61508'
+    partnumber: '4'

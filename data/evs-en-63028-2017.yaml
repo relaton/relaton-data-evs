@@ -1,0 +1,88 @@
+---
+id: EVSEN630282017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wireless Power Transfer
+  type: title-intro
+- language: en
+  script: Latn
+  content: AirFuel Resonant Baseline System Specification (BSS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Wireless Power Transfer - AirFuel Resonant Baseline System Specification
+    (BSS)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-63028-2017
+docidentifier:
+- content: EVS-EN 63028:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63028:2017(E) defines technical requirements, behaviors and interfaces
+    used for ensuring interoperability for flexibly coupled wireless power transfer
+    (WPT) systems for AirFuel Resonant WPT. This document is based on AirFuel Wireless
+    Power Transfer System Baseline System Specification (BSS) v1.3.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63028:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 63028:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63028'

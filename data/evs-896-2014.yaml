@@ -1,0 +1,78 @@
+---
+id: EVS8962014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The international public telecommunication numbering plan
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application of ITU-T recommendation E.164 in Estonia
+  type: title-main
+- language: en
+  script: Latn
+  content: The international public telecommunication numbering plan - Application
+    of ITU-T recommendation E.164 in Estonia
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-896-2014
+docidentifier:
+- content: EVS 896:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Recommendation provides the number structure and functionality for
+    the five categories of numbers used for international public telecommunication:
+    geographic areas, global services, networks, groups of countries (GoC) and resources
+    for trials. For each of the categories, it details the components of the numbering
+    structure and the digit analysis required to successfully route the calls. Annex
+    A provides additional information on the structure and function of international
+    public telecommunication numbers (hereafter referred to as "international ITU-T
+    E.164-numbers"). Annex B provides information on network identification, service
+    parameters, calling/connected line identity, dialling procedures and addressing
+    for geographic-based ISDN calls. Specific ITU-T E.164-based applications, which
+    differ in usage, are defined in separate ITU-T Recommendations, e.g., [ITU-T E.168],
+    Application of E.164 numbering plan for UPT.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.01
+    text: Telecommunication systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '896'

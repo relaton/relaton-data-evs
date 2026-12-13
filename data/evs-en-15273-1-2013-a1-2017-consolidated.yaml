@@ -1,0 +1,101 @@
+---
+id: EVSEN1527312013A12017
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gauges
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General -- Common rules for infrastructure and rolling stock'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Gauges - Part 1: General -- Common rules for infrastructure
+    and rolling stock'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15273-1-2013-a1-2017-consolidated
+docidentifier:
+- content: EVS-EN 15273-1:2013+A1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is applicable to authorities involved in railway
+    operation and may also be applied for light vehicles (e.g. trams, metros, etc.
+    running on two rails) and their associated infrastructure, but not for systems
+    such as rail-guided buses.It allows rolling stock and infrastructures to be dimensioned
+    and their compliance to be checked relative to applicable gauging rules.For rolling
+    stock and infrastructure, this standard is applicable to new designs, to modifications
+    and to the checking of vehicles and infrastructures already in use.This document
+    EN 15273-1 covers:the general principles;the various elements and phenomena affecting
+    the determination of gauges;the various calculation methods applicable to the
+    elements shared by the infrastructure and by the rolling stock;the sharing rules
+    for elements taken into account in calculations specific to the infrastructure
+    and to the rolling stock;a catalogue of European gauges.This document does not
+    cover:conditions to be met to ensure safety of passengers on platforms and of
+    persons required to walk along the tracks;conditions to be met by the fixed equipment
+    maintenance machines in active position;the space to be cleared for the running
+    track of rubber-tyred metros and other vehicles;rules applicable to extraordinary
+    transportation, however some formulae may be used;rules applicable to the design
+    of the overhead contact line system;rules applicable to the design of the current
+    collection system on a third rail;simulation methods for the running of vehicles,
+    however, it does not confirm the validity of existing simulations;verification
+    rules of wagon loadings;coding methods for combined transportation;infrastructure
+    gauges for very small curve radii (e.g. R < 150 m for gauge G1).
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15273-1:2013+A1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.020'
+    text: Railway engineering in general
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15273'
+    partnumber: '1'

@@ -1,0 +1,97 @@
+---
+id: EVSEN46600042019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Modular and open avionics architectures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 004: Packaging (corrected version 11.2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Modular and open avionics architectures - Part 004:
+    Packaging (corrected version 11.2019)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4660-004-2019
+docidentifier:
+- content: EVS-EN 4660-004:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standard establishes uniform requirements for Packaging for
+    the Common Functional Modules (CFM) within an Integrated Modular Avionic (IMA)
+    system. It comprises the module physical properties and the Module Physical Interface
+    (MPI) definitions together with guidelines for IMA rack and the operational environment.
+    The characteristics addressed by the Packaging Standard are:Interchangeability:-
+    For a given cooling method all modules conforming to the packaging standard will
+    function correctly when inserted into any rack slot conforming to the standard
+    for the cooling method.- All modules conforming to the Module Physical Interface
+    (MPI) definitions for connector, IED and cooling interface will function correctly
+    when inserted into any rack slot conforming to the same MPI definition.Maintainability:-
+    All modules are easily removable at first line.- No special tools required at
+    first line.- No manual adjustment is necessary when installing modules. No tool
+    is required for installation or removal of the modules.- Mechanical keying is
+    provided that prevents insertion of a module into a rack slot that may cause an
+    unsafe condition.The Module Physical Interface definition, contained within this
+    standard, does not include the properties of the signalling used in the optical
+    interface (e. g. wavelength). These are covered in EN 4660-003.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4660-004:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.090'
+    text: On-board equipment and instruments
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4660'
+    partnumber: '004'

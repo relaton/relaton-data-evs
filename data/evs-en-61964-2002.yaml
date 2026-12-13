@@ -1,0 +1,82 @@
+---
+id: EVSEN619642002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Memory devices pin configurations
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated circuits - Memory devices pin configurations
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61964-2002
+docidentifier:
+- content: EVS-EN 61964:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to pinout package configurations of solid state integrated circuit
+    memory devices. The purpose of this standard is to establish a registration procedure
+    for such configurations.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61964:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61964:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61964'

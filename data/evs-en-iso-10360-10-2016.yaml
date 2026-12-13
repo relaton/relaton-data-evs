@@ -1,0 +1,103 @@
+---
+id: EVSENISO10360102016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance and reverification tests for coordinate measuring systems (CMS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Laser trackers for measuring point-to-point distances (ISO 10360-10:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Acceptance and reverification
+    tests for coordinate measuring systems (CMS) - Part 10: Laser trackers for measuring
+    point-to-point distances (ISO 10360-10:2016)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10360-10-2016
+docidentifier:
+- content: EVS-EN ISO 10360-10:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 10360-10:2016 specifies the acceptance tests for verifying the performance
+    of a laser tracker by measuring calibrated test lengths, test spheres and flats
+    according to the specifications of the manufacturer. It also specifies the reverification
+    tests that enable the user to periodically reverify the performance of the laser
+    tracker. The acceptance and reverification tests given in this part of ISO 10360
+    are applicable only to laser trackers utilizing a retro-reflector as a probing
+    system. Laser trackers that use interferometry (IFM), absolute distance meter
+    (ADM) measurement, or both can be verified using this part of ISO 10360. This
+    part of ISO 10360 can also be used to specify and verify the relevant performance
+    tests of other spherical coordinate measurement systems that use cooperative targets,
+    such as "laser radar" systems.NOTE Systems, such as laser radar systems, which
+    do not track the target, will not be tested for probing performance.ISO 10360-10:2016
+    does not explicitly apply to measuring systems that do not use a spherical coordinate
+    system (i.e. two orthogonal rotary axes having a common intersection point with
+    a third linear axis in the radial direction). However, the parties can apply this
+    part of ISO 10360 to such systems by mutual agreement.ISO 10360-10:2016 specifies-
+    performance requirements that can be assigned by the manufacturer or the user
+    of the laser tracker,- the manner of execution of the acceptance and reverification
+    tests to demonstrate the stated requirements,- rules for proving conformance,
+    and- applications for which the acceptance and reverification tests can be used.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10360-10:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10360-10:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10360'
+    partnumber: '10'

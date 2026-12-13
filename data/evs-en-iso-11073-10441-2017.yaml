@@ -1,0 +1,102 @@
+---
+id: EVSENISO11073104412017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10441: Device specialization -- Cardiovascular fitness and activity
+    monitor (ISO/IEEE 11073-10441:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 10441:
+    Device specialization -- Cardiovascular fitness and activity monitor (ISO/IEEE
+    11073-10441:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11073-10441-2017
+docidentifier:
+- content: EVS-EN ISO 11073-10441:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, this standard establishes a normative definition of the communication
+    between personal cardiovascular fitness and activity monitoring devices and managers
+    (e.g., cell phones, personal computers, personal health appliances, and set top
+    boxes) in a manner that enables plug-and-play interoperability. It leverages appropriate
+    portions of existing standards including ISO/IEEE 11073 terminology and information
+    models. It specifies the use of specific term codes, formats, and behaviors in
+    telehealth environments restricting optionality in base frameworks in favor of
+    interoperability. This standard defines a common core of communication functionality
+    for personal telehealth cardiovascular fitness and activity monitor devices. Inthis
+    context, cardiovascular fitness and activity monitor devices are being used broadly
+    to cover cardiovascular fitness and activity monitor devices that measure physical
+    actions and the body’s various physiological responses to that activity.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10441:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10441:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '10441'

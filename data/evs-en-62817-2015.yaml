@@ -1,0 +1,90 @@
+---
+id: EVSEN628172015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design qualification of solar trackers
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic systems - Design qualification of solar trackers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62817-2015
+docidentifier:
+- content: EVS-EN 62817:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62817:2014 is a design qualification standard applicable to solar trackers
+    for photovoltaic systems, but may be used for trackers in other solar applications.
+    The standard defines test procedures for both key components and for the complete
+    tracker system. In some cases, test procedures describe methods to measure and/or
+    calculate parameters to be reported in the defined tracker specification sheet.
+    In other cases, the test procedure results in a pass/fail criterion. This standard
+    ensures the user of the said tracker that parameters reported in the specification
+    sheet were measured by consistent and accepted industry procedures. The tests
+    with pass/fail criteria are engineered with the purpose of separating tracker
+    designs that are likely to have early failures from those designs that are sound
+    and suitable for use as specified by the manufacturer.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62817:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62817:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62817'

@@ -1,0 +1,84 @@
+---
+id: EVSENIEC62541192026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 19: Dictionary reference'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 19: Dictionary reference'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-19-2026
+docidentifier:
+- content: EVS-EN IEC 62541-19:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62541-19: 2025 defines an Information Model of the OPC Unified Architecture.
+    The Information Model describes the basic infrastructure to reference from an
+    OPC UA Information Model to external dictionaries like IEC Common Data Dictionary
+    or ECLASS.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-19:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-19:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '19'

@@ -1,0 +1,87 @@
+---
+id: EVSENIEC61000432020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiated, radio-frequency, electromagnetic field immunity test (IEC 61000-4-3:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-3: Testing and measurement
+    techniques - Radiated, radio-frequency, electromagnetic field immunity test (IEC
+    61000-4-3:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-4-3-2020
+docidentifier:
+- content: EVS-EN IEC 61000-4-3:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-4-3 applies to the immunity requirements of electrical and electronic equipment to radiated electromagnetic energy. It establishes test levels and the required test procedures. It establishes a common reference for evaluating the immunity of electrical and electronic equipment when subjected to radiated, radio-frequency electromagnetic fields. The test method describes a consistent method to assess the immunity of equipment or systems against RF electromagnetic fields from RF sources not near the EUT.\r\nTest methods are defined in IEC 61000-4-3 for evaluating the effect that electromagnetic radiation has on the equipment concerned. The simulation and measurement of electromagnetic radiation are not adequately exact for the quantitative determination of impact. The test methods defined in this basic document aim to establish an adequate reproducibility of testing configuration and repeatability of test results at various test facilities.\r\nIEC 61000-4-3 is an independent test method. It is not possible to use other test methods as substitutes for claiming compliance with this document.\r\nThe text of IEC 61000-4-3:2020 has been approved in Europe as EN IEC 61000-4-3:2020 without any changes."
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-3:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '4'

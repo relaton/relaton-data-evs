@@ -1,0 +1,99 @@
+---
+id: EVSENISO71712013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rating of sound insulation in buildings and of building elements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Airborne sound insulation (ISO 717-1:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Rating of sound insulation in buildings and of building elements
+    - Part 1: Airborne sound insulation (ISO 717-1:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-717-1-2013
+docidentifier:
+- content: EVS-EN ISO 717-1:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 717:a) defines single-number quantities for airborne sound
+    insulation in buildings and of building elementssuch as walls, floors, doors,
+    and windows; b) takes into consideration the different sound level spectra of
+    various noise sources such as noise sources inside a building and traffic outside
+    a building; c) gives rules for determining these quantities from the results of
+    measurements carried out in onethird-octave or octave bands in accordance with
+    ISO 10140-2, ISO 140-4, and ISO 140-5. The single-number quantities in accordance
+    with this part of ISO 717 are intended for rating airborne sound insulation and
+    for simplifying the formulation of acoustical requirements in building codes.
+    An additional single-number evaluation in steps of 0,1 dB is indicated for the
+    expression of uncertainty (except for spectrum adaptation terms). The required
+    numerical values of the single-number quantities are specified according to varying
+    needs. The single-number quantities are based on results of measurements in one-third-octave
+    bands or octave bands. For laboratory measurements made in accordance with ISO
+    10140, single-number quantities should be calculated using one-third-octave bands
+    only. The rating of results of measurements carried out over an enlarged frequency
+    range is dealt with in Annex B.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 717-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 717-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '717'
+    partnumber: '1'

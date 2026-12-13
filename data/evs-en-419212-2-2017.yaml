@@ -1,0 +1,93 @@
+---
+id: EVSEN41921222017
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Interface for Secure Elements for Electronic Identification,
+    Authentication and Trusted Services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Signature and Seal Services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application Interface for Secure Elements for Electronic Identification,
+    Authentication and Trusted Services - Part 2: Signature and Seal Services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-419212-2-2017
+docidentifier:
+- content: EVS-EN 419212-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part specifies mechanisms for SEs to be used as qualified signature
+    creation devices covering:•  Signature creation and mobile signature creation•  User
+    verification•  Password based authenticationThe specified mechanisms are suitable
+    for other purposes like services in the context of EU Regulation 910/2014 of the
+    European Parliament and the Council of 23 July 2014 on electronic identification
+    and trust services for electronic transactions in the internal market and repealing
+    Directive 1999/93/EC.The particular case of seal is also covered by the specification.
+    The differences between seal and signature are exposed in Annex B. Annex B also
+    explains how the mechanisms for SEs as qualified signature creation devices can
+    be used for SEs as qualified seal creation devices.Mobile signature is an alternative
+    to the classical signature case which is performed by a secure element. Mobile
+    signature is encouraged by the large widespread of mobile devices and the qualification
+    authorized by the eIDAS Regulation. The particular case of remote signature (or
+    server signing) is covered by this specification in Annex C.In the rest of this
+    document, except Annex B, there will be no particular notion of a seal since it
+    technically compares to the signature.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419212-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '419212'
+    partnumber: '2'

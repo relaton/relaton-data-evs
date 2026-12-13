@@ -1,0 +1,105 @@
+---
+id: EVSENIECIEEE609803442021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear facilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: Equipment important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Seismic qualification
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear facilities - Equipment important to safety - Seismic qualification
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-ieee-60980-344-2021
+docidentifier:
+- content: EVS-EN IEC/IEEE 60980-344:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes methods for establishing seismic
+    qualification procedures that will yield quantitative data to demonstrate that
+    the equipment can meet its performance requirements. This document is applicable
+    to electrical, mechanical, instrumentation and control equipment/components that
+    are used in nuclear facilities. This document provides methods and documentation
+    requirements for seismic qualification of equipment to verify the equipment’s
+    ability to perform its specified performance requirements during and/or after
+    specified seismic demands. This document does not specify seismic demand or performance
+    requirements. Other aspects, relating to quality assurance, selection of equipment,
+    and design and modification of systems, are not part of this document. As seismic
+    qualification is only a part of equipment qualification, this document is used
+    in conjunction with IEC/IEEE 60780-323.The seismic qualification demonstrates
+    equipment’s ability to perform its safety function(s) during and/or after the
+    time it is subjected to the forces resulting from at least one safe shutdown earthquake
+    (SSE/S2). This ability is demonstrated by taking into account, prior to the SSE/S2,
+    the ageing of equipment and the postulated occurrences of a given number of lower
+    intensity operating basis earthquake (OBE/S1). Ageing phenomena to be considered,
+    if specified in the design specification, are those which could increase the vulnerability
+    of equipment to vibrations caused by an SSE/S2.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/IEEE 60980-344:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 60980-344:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.10
+    text: Reactor engineering
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60980'
+    partnumber: '344'

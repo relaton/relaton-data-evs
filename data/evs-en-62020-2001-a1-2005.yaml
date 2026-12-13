@@ -1,0 +1,80 @@
+---
+id: EVSEN620202001A12005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical accessories – Residual current monitors for household and similar
+    uses (RCMs)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical accessories – Residual current monitors for household and similar
+    uses (RCMs)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62020-2001-a1-2005
+docidentifier:
+- content: EVS-EN 62020:2001/A1:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to residual current monitors. RCM's
+    having internal batteries are not covered by this standard. The rated voltage
+    shall not exceed 440 V a.c. The rated current shall not exceed 125 A for household
+    and similar purposes. These devices are intended to monitor the residual current
+    of the installation and to give a warning if the residual current between a live
+    part and an exposed conductive part or earth exceeds a predetermined level.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62020:1998/A1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62020:1998/A1:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62020'

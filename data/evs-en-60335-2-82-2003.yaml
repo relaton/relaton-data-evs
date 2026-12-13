@@ -1,0 +1,93 @@
+---
+id: EVSEN603352822003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-82: Particular requirements for amusement machines and personal
+    service machines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety - Part 2-82: Particular
+    requirements for amusement machines and personal service machines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-82-2003
+docidentifier:
+- content: EVS-EN 60335-2-82:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the safety of electric commercial amusement machines and personal
+    service machines, their rated voltage being not more than 250 V for single-phase
+    and 480 V for other appliances. Examples of amusement machines that are within
+    the scope of this standard are billiard tables; bowling machines; dartboards;
+    driving simulators; gaming machines; kiddie rides;laser shooting appliances; pinball
+    machines; viedo games. Examples of personal service machines that are within the
+    scope of the standard are card re-value machines; currency dispensers; luggage
+    lockers; weighing machines; shoe shining appliances
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-82:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-82:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.180'
+    text: Miscellaneous domestic and commercial equipment
+  - code: 97.200.40
+    text: Playgrounds
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-82

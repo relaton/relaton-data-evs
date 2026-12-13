@@ -1,0 +1,100 @@
+---
+id: EVSENIEC61169692024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 69: Sectional specification for RF coaxial connectors with push on
+    mating -- Characteristic impedance 50 Ω (type SMP3)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 69: Sectional specification for RF coaxial
+    connectors with push on mating -- Characteristic impedance 50 Ω (type SMP3)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61169-69-2024
+docidentifier:
+- content: EVS-EN IEC 61169-69:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61169-69:2024, which is a sectional specification (SS), provides information
+    and rules for the preparation of detail specifications (DS) for RF coaxial connectors
+    with push-on coupling, typically for use in 50 Ω RF cables or micro-strips in
+    microwave, telecommunication, wireless systems, and other fields (SMP3).It specifies
+    mating face dimensions for general purpose connectors – grade 2, dimensional details
+    of standard test connectors-grade 0, gauging information and tests selected from
+    IEC 61169-1, applicable to all detail specifications relating to series SMP3 RF
+    connectors.This specification indicates recommended performance characteristics
+    to be considered when writing a detail specification and it covers test schedules
+    and inspection requirements for assessment levels M and H.The SMP3 push-on coupling
+    structure series RF coaxial connectors with the characteristic of normative impedance
+    50 Ω are used with various kinds of RF cables or micro-strips in microwave, telecommunication,
+    wireless systems, and other fields. The operating frequency limit is up to 65
+    GHz.NOTE  Imperial dimensions are the original dimensions since this is a very
+    miniature RF connector. There is a concern that conversion to the metric system
+    could lead to rounding errors which can lead to performance degradation from the
+    original imperial design. The SMPM connector was released as an imperial design
+    for this reason. All undimensioned pictorial information is for reference only.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-69:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61169-69:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.060'
+    text: Radiocommunications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '69'

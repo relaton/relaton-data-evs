@@ -1,0 +1,111 @@
+---
+id: EVSEN302448V2112017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Satellite Earth Stations and Systems (SES); Harmonised Standard for tracking
+    Earth Stations on Trains (ESTs) operating in the 14/12 GHz frequency bands covering
+    the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: title-main
+- language: en
+  script: Latn
+  content: Satellite Earth Stations and Systems (SES); Harmonised Standard for tracking
+    Earth Stations on Trains (ESTs) operating in the 14/12 GHz frequency bands covering
+    the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-302-448-v2-1-1-2017
+docidentifier:
+- content: EVS-EN 302 448 V2.1.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document applies to Earth Stations located on board Trains,
+    which have the following characteristics.External Mounted Equipment, EME Internal
+    Mounted Equipment, IMEOn -TrainServicesInt erfaceRadioModemInternalCMFAntennaControlStabilization
+    & TrackingMech anismEnclosure / RadomeAntennaLNBHPAFigure 1: EST System Overview•
+    The EST may transmit and receive data when the train is in motion and also when
+    the train is stationary.• The EST operates in a railway environment and, therefore,
+    may be subject to occasional disturbances andinterruptions in the satellite link.•
+    The EST is operating as part of a satellite network (e.g. star, mesh or point-to-point)
+    used for the distributionand/or exchange of information.• The EST is comprised
+    of all the equipment, electrical and mechanical, from the antenna itself to the
+    interfacewith other communications equipment on a train (usually referred to as
+    the terrestrial interface).• The EST transmits on single carrier in the frequency
+    range 14,00 GHz to 14,25 GHz, which is a portion of aband allocated to the Fixed
+    Satellite Services (FSS) (Earth-to-space).• The EST receives in one or more frequencies
+    within the range from 10,70 GHz to 12,75 GHz in bandsallocated to the Fixed Satellite
+    Services (FSS) (space-to-Earth) or the Broadcast Satellite Service (BSS)(space-to-Earth),
+    depending on the ITU Region where the EST is located.• The EST uses linear or
+    circular polarization.• The EST is designed to operate through a geostationary
+    satellite (or a cluster of co-located geostationarysatellites) that is at least
+    3° away from any other geostationary satellite operating in the same frequencies
+    andover the same coverage area.• The EST transmits at elevations greater than
+    or equal to 7° relative to the local horizon.• The EST is designed for unattended
+    operation.• The EST is controlled and monitored by a Network Control Facility
+    (NCF). The NCF is outside the scope ofthe present document.The present document
+    applies to the EST with its ancillary equipment and its various telecommunication
+    ports, andwhen operated within the boundary limits of the operational environmental
+    profile as declared by the applicant andwhen installed as required by the applicant''s
+    declaration or in the user documentation.The present document is intended to cover
+    the provisions of Directive 2014/53/EU [4] (RE Directive) article 3.2, whichstates
+    that "… radio equipment shall be so constructed that it both effectively uses
+    and supports the efficient use of radio spectrum in order to avoid harmful interference".NOTE
+    1: Operational requirements are defined by national administrations and by relevant
+    ECC Decisions.In addition to the present document, other ENs that specify technical
+    requirements in respect of essential requirements under other parts of article
+    3 of the Directive 2014/53 [4] (RE Directive) may apply to equipment within the
+    scope of the present document.NOTE 2: A list of such ENs is included on the web
+    site http://www.newapproach.org/.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 302 448 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 302 448

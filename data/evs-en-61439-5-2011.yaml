@@ -1,0 +1,94 @@
+---
+id: EVSEN6143952011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Assemblies for power distribution in public networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear assemblies - Part 5: Assemblies
+    for power distribution in public networks'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61439-5-2011
+docidentifier:
+- content: EVS-EN 61439-5:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This clause of Part 1 applies with the following additions. Addition:
+    This standard gives specific requirements for public electricity network distribution
+    assemblies (PENDAs), which are stationary assemblies verified by verification
+    tests, as defined in this standard. These ASSEMBLIES are used for the distribution
+    of electrical energy in three-phase systems (see Figure 101 for a typical distribution
+    network). Open type ASSEMBLIES are not covered by this standard. The object of
+    this standard is to state the definitions and to specify the service conditions,
+    construction requirements, technical characteristics and tests for PENDAs. Network
+    parameters may require tests at higher performance levels.  NOTE 1 If a PENDA
+    is equipped with additional equipment (for example meters), in such a way that
+    the main function is changed considerably, then other standards may also apply
+    as agreed between user and manufacturer (see 8.5).  NOTE 2 Where local regulations
+    and practices permit, a PENDA according to this standard may be used in other
+    than public networks.  PENDAs are suitable for installation in places where only
+    skilled persons have access for their use, however, outdoor types may be installed
+    in situations that are accessible to ordinary persons.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61439-5:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61439-5:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61439'
+    partnumber: '5'

@@ -1,0 +1,114 @@
+---
+id: EVSEN301459V2112016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Satellite Earth Stations and Systems (SES); Harmonised Standard for Satellite
+    Interactive Terminals (SIT) and Satellite User Terminals (SUT) transmitting towards
+    satellites in geostationary orbit, operating in the 29,5 GHz to 30,0 GHz frequency
+    bands covering the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: title-main
+- language: en
+  script: Latn
+  content: Satellite Earth Stations and Systems (SES); Harmonised Standard for Satellite
+    Interactive Terminals (SIT) and Satellite User Terminals (SUT) transmitting towards
+    satellites in geostationary orbit, operating in the 29,5 GHz to 30,0 GHz frequency
+    bands covering the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-301-459-v2-1-1-2016
+docidentifier:
+- content: EVS-EN 301 459 V2.1.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document applies to Satellite Interactive Terminals (SIT)
+    and Satellite User Terminals (SUT) operating aspart of a bi-directional satellite
+    network. Satellite Terminal (ST) is used in the present document as a generic
+    name thatrefers equally to a SIT and/or a SUT.In such a network a Network Control
+    Facility (NCF) is responsible for the monitoring and control of the transmitfunctions
+    of the STs. These STs have the following characteristics:• in the case of SITs
+    reception is in the Fixed Satellite Service (FSS) frequency ranges from 10,70
+    GHz to11,70 GHz and from 12,50 GHz to 12,75 GHz, as well as the Broadcast Satellite
+    Service (BSS) frequencyrange from 11,70 GHz to 12,50 GHz;• in the case of SUTs
+    reception is in the Fixed Satellite Service (FSS) frequency ranges from 19,70
+    GHz to20,20 GHz and from 17,70 GHz to 19,70 GHz, as well as the Broadcast Satellite
+    Service (BSS) frequencyrange from 21,40 GHz to 22,00 GHz;• in all cases ST transmission
+    is in the frequency band allocated to FSS on a primary basis from 29,5 GHz to30,0
+    GHz;• STs transmit towards geostationary satellites with spacing down to 2° away
+    from any other geostationarysatellite operating in the same frequency band and
+    covering the same area;• linear or circular polarization is used for transmission
+    or reception;• the received signals may be analogue and/or digital;• the transmitted
+    signals are always of digital nature;• the ST antenna diameter does not exceed
+    1,8 m, or equivalent effective area;• the ST is designed for unattended operations.The
+    equipment considered in the present document comprises both the outdoor unit,
+    usually composed of the antennasubsystem and associated upconverter, power amplifier
+    and Low Noise Block (LNB) downconverter, and the indoorunit, usually composed
+    of receive and transmit logic as well as the modulator, including cables between
+    these two units.The present document applies to the ST with its ancillary equipment
+    and its various ports and when operated within theboundary limits of all the operational
+    environmental profile declared by the applicant and when installed as required
+    bythe applicant by declaration or in the user documentation.All parts of the indoor
+    unit related to reception, processing and presentation of the received information
+    except thecontrol channel are not within the scope of the present document. The
+    syntax of the control channel messages is outsidethe scope of the present document.The
+    present document is intended to cover the provisions of Directive 2014/53/EU [4]
+    (RE Directive) article 3.2, whichstates that "… radio equipment shall be so constructed
+    that it both effectively uses and supports the efficient use of radiospectrum
+    in order to avoid harmful interference".In addition to the present document, other
+    ENs that specify technical requirements in respect of essential requirementsunder
+    other parts of article 3 of the RE Directive [4] may apply to equipment within
+    the scope of the present document.NOTE: A list of such ENs is included on the
+    web site http://www.newapproach.org/.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 301 459 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 301 459

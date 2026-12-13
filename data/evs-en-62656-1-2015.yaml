@@ -1,0 +1,91 @@
+---
+id: EVSEN6265612015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by spreadsheets
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Logical structure for data parcels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standardized product ontology register and transfer by spreadsheets -
+    Part 1: Logical structure for data parcels'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62656-1-2015
+docidentifier:
+- content: EVS-EN 62656-1:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62656 specifies the logical structure for a set of spreadsheets,
+    used as “data parcels”, to define, transfer and register product ontologies. Such
+    ontology descriptions in other literatures or disciplines are sometimes called
+    “reference dictionaries”.Thus the logical data structure described in this standard
+    is named “Parcellized Ontology Model” or “POM” for short, and each vehicle of
+    transport of the model is called a “parcel”, and may be used for definition, transfer,
+    and registering of a reference dictionary as a collection of metadata, or for
+    similar purposes for instances belonging to a certain class of the reference dictionary.
+    Moreover, this ontology model allows for modelling or modifying an ontology model
+    per se as data, thus it enables an ontology model to evolve over time.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62656-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62656-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62656'
+    partnumber: '1'

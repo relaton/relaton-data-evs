@@ -1,0 +1,108 @@
+---
+id: EVSENIEC6026942025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage fuses
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Supplementary requirements for fuse-links for the protection of
+    semiconductor devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage fuses - Part 4: Supplementary requirements for fuse-links
+    for the protection of semiconductor devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60269-4-2025
+docidentifier:
+- content: EVS-EN IEC 60269-4:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'These supplementary requirements apply to fuse-links for application in
+    equipment containing semiconductor devices for circuits of nominal voltages up
+    to 1 000 V AC. or 1 500 V DC. and also, in so far as they are applicable, for
+    circuits of higher nominal voltages.NOTE 1 Such fuse-Iinks are commonly referred
+    to as "semiconductor fuse-links".NOTE 2 In most cases, a part of the associated
+    equipment serves the purpose of a fuse-base. Owing to the great variety of equipment,
+    no general rules can be given; the suitability of the associated equipment to
+    serve as a fuse- base should be subject to agreement between the manufacturer
+    and the user. However, if separate fuse-bases or fuse-holders are used, they should
+    comply with the appropriate requirements of IEC 60269-1.NOTE 3 IEC 60269-6 (Low-voltage
+    fuses – Part 6: Supplementary requirements for fuse-links for the protection of
+    solar photovoltaic energy systems) is dedicated to the protection of solar photovoltaic
+    energy systems.NOTE 4 These fuse-links are intended for use on systems employing
+    the standardized voltages and tolerances of IEC 60038. Tests carried out on fuse-links
+    in accordance with previous editions of this standard shall remain valid until
+    such time as complimentary equipment has evolved to the standardized voltages
+    and tolerances of IEC 60038.The object of these supplementary requirements is
+    to establish the characteristics of semiconductor fuse-links in such a way that
+    they can be replaced by other fuse-links having the same characteristics, provided
+    that their dimensions are identical. For this purpose, this standard refers in
+    particular toa) the following characteristics of fuses:1) their rated values;2)
+    their temperature rises in normal service;3) their power dissipation;4) their
+    time-current characteristics;5) their breaking capacity;6) their cut-off current
+    characteristics and their I2t characteristics;7) their arc voltage characteristics;b)
+    type tests for verification of the characteristics of fuses;c) the markings on
+    fuses;d) availability and presentation of technical data (see Annex BB).'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60269-4:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60269-4:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60269'
+    partnumber: '4'

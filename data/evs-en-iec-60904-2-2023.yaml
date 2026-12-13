@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6090422023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Requirements for photovoltaic reference devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 2: Requirements for photovoltaic reference
+    devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60904-2-2023
+docidentifier:
+- content: EVS-EN IEC 60904-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60904-2:2023 gives requirements for the classification, selection,
+    packaging, marking, calibration and care of photovoltaic reference devices. This
+    document applies to photovoltaic (PV) reference devices that are used to measure
+    the irradiance of natural or simulated sunlight for the purpose of quantifying
+    the electrical performance of photovoltaic devices (cells, modules and arrays).
+    It does not cover photovoltaic reference devices for use under concentrated sunlight.
+    This fourth edition cancels and replaces the third edition published in 2015.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:a) added calibration procedures for calibrating PV devices
+    at maximum power by extending the respective Clauses 12 and 13;b) revised requirements
+    for mandatory measurement of spectral responsivity, temperature coefficients and
+    linearity, depending on usage and allowing some measurements on equivalent devices;c)
+    revised requirements for built-in shunt resistor;d) added requirements for traceability
+    of calibration explicitly.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60904-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: '2'

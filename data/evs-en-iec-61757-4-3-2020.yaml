@@ -1,0 +1,93 @@
+---
+id: EVSENIEC61757432020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic sensors
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-3: Electric current measurement'
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarimetric method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic sensors - Part 4-3: Electric current measurement - Polarimetric
+    method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61757-4-3-2020
+docidentifier:
+- content: EVS-EN IEC 61757-4-3:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61757-4-3:2020 defines terminology, structure, and a characteristic
+    test method of an optical current sensor using the polarimetric method. It addresses
+    the current sensing element only and not the additional devices that are unique
+    to each application. Generic specifications for fibre optic sensors are defined
+    in IEC 61757. As the specifications of optical polarimetric fibre current sensors
+    required by each user vary depending on the application, this document does not
+    define the required performance values. The required performance values are defined
+    when designing a sensor according to the specific application.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61757-4-3:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61757-4-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61757'
+    partnumber: '4'

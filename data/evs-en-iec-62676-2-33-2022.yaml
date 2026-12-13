@@ -1,0 +1,97 @@
+---
+id: EVSENIEC626762332022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video surveillance systems for use in security applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-33: Video transmission protocols'
+  type: title-main
+- language: en
+  script: Latn
+  content: Cloud uplink and remote management system access
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications - Part 2-33:
+    Video transmission protocols - Cloud uplink and remote management system access'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62676-2-33-2022
+docidentifier:
+- content: EVS-EN IEC 62676-2-33:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies management systems interfaces and mechanisms for
+    remote operational access to physical security devices such as video surveillance
+    devices and systems.For video surveillance, the use cases focus on accessing live
+    video and retrieving recordings.The mechanisms defined in this document are not
+    restricted to surveillance applications, butalso cover remote access to security
+    systems and electronic access control systems.Configuration of devices and management
+    systems is out of the scope of this document.Clause 4 introduces remote management
+    access. Clause 5 defines a set of requirements thatthe protocol needs to fulfil.
+    Clause 6 extends the token-based resource-addressing scheme ofIEC 60839-11-31.
+    Clause 7 describes how to retrieve information about remote resources.Clause 8
+    defines how to connect to devices that are not directly reachable because they
+    are forinstance located behind firewalls.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62676-2-33:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62676-2-33:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62676'
+    partnumber: '2'

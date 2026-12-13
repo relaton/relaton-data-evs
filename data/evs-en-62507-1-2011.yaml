@@ -1,0 +1,102 @@
+---
+id: EVSEN6250712011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification systems enabling unambiguous information interchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Principles and methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification systems enabling unambiguous information interchange -
+    Requirements - Part 1: Principles and methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62507-1-2011
+docidentifier:
+- content: EVS-EN 62507-1:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62507 specifies basic requirements for systems for the
+    identification of objects (such as products, “items”, documents, etc., excluding
+    human individuals). It focuses on assigning identifiers to an object for referencing
+    purposes. The classification of objects for any and whatever reason and the verification
+    that an object is really the object it claims to be, are excluded. This standard
+    includes recommendations for the human readable presentation of identifiers and
+    its machine readable representation, to be considered when constructing the identifiers
+    and identification numbers. The standard includes also requirements for the application
+    of identifiers in a computer sensible form in accordance with such systems, and
+    requirements for their interchange. The specification of the physical file or
+    transfer format (syntax) for a machine to machine information interchange is not
+    included, nor is the specification and transfer formats for the implementation
+    by a physical medium, e.g. file, bar code, Radio Frequency Identification (RFID),
+    used for information interchange and the identification labelling on an object
+    included.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62507-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62507-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.140'
+    text: Information sciences. Publishing
+  - code: '35.240'
+    text: Applications of information technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62507'
+    partnumber: '1'

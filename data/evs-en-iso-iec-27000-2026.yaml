@@ -1,0 +1,85 @@
+---
+id: EVSENISOIEC270002026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Overview (ISO/IEC 27000:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Information
+    security management systems - Overview (ISO/IEC 27000:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27000-2026
+docidentifier:
+- content: EVS-EN ISO/IEC 27000:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/IEC 27000 gives an overview of the concepts and principles used in the documents related to information security management systems (ISMS), including ISO/IEC 27001. ISO/IEC 27000 is considered to be a horizontal document as it provides an explanation of the concepts and principles that underpin information security and ISMS.\r\nThe main changes in ISO/IEC 27000 are:— the structure of the document has been changed to stress its primary role, which is to provide an overview of, and explain the relationships between, documents related to ISMS (information security management systems) including ISO/IEC 27001,— text presenting the concepts and principles of information security and information security management systems has been added,— Clause 3 has been modified to only contain definitions for those terms used in presenting the concepts and principles described in this document,— it is no longer a terminology document.\r\nISO/IEC 27000:2026 text has been approved in Europe as EN ISO/IEC 27000:2026 without any changes."
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27000:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27000:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27000'

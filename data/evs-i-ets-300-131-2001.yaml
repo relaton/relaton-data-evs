@@ -1,0 +1,83 @@
+---
+id: EVSIETS3001312001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio Equipment and Systems (RES)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Common air interface specification to be used for the interworking between
+    cordless telephone apparatus in the frequency band 864,1 MHz to 868,1 MHz including
+    public access services
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio Equipment and Systems (RES) - Common air interface specification
+    to be used for the interworking between cordless telephone apparatus in the frequency
+    band 864,1 MHz to 868,1 MHz including public access services
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-i-ets-300-131-2001
+docidentifier:
+- content: EVS-I-ETS 300 131:2001
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This I-ETS specifies the technical requirements for equipment known generically
+    as common air interface second edition cordless telephones or CAI CT2. This equipment
+    is intended to convey digitally encoded speech with associated digital signalling,
+    via a radio frequency channel, to and from the Public Switched Telephone Network
+    (PSTN), possibly via a private network. Protocols for the transmission of non-speech
+    data are also covered by this I-ETS
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: I-ETS 300131
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.99
+    text: Other equipment for radiocommunications
+  structuredidentifier:
+  - agency:
+    - EVS

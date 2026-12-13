@@ -1,0 +1,91 @@
+---
+id: EVSEN605122572005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 25-7: Test 25g -- Impedance, reflection coefficient, and voltage
+    standing wave ratio (VSWR)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Tests and measurements - Part 25-7:
+    Test 25g -- Impedance, reflection coefficient, and voltage standing wave ratio
+    (VSWR)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-25-7-2005
+docidentifier:
+- content: EVS-EN 60512-25-7:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes test methods to measure impedance, reflection coefficient, and
+    voltage standing wave ratio in the time and frequency domains. Applies to interconnect
+    assemblies, such as electrical connectors and cable assemblies, within the scope
+    of IEC technical committee 48.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-25-7:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-25-7:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 25-7

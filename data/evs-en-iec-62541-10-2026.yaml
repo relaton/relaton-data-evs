@@ -1,0 +1,92 @@
+---
+id: EVSENIEC62541102026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Programs'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 10: Programs'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-10-2026
+docidentifier:
+- content: EVS-EN IEC 62541-10:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-10:2025 defines the Information Model associated with Programs
+    in OPC Unified Architecture (OPC UA). This includes the description of the NodeClasses,
+    standard Properties, Methods and Events and associated behaviour and information
+    for Programs. The complete AddressSpace model including all NodeClasses and Attributes
+    is specified in IEC 62541-3. The Services such as those used to invoke the Methods
+    used to manage Programs are specified in IEC 62541-4. An example for a DomainDownload
+    Program is defined in Annex A. This fourth edition cancels and replaces the third
+    edition published in 2020. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:- StateMachine table format has been aligned.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-10:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-10:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '10'

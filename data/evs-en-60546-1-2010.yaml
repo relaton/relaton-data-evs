@@ -1,0 +1,99 @@
+---
+id: EVSEN6054612010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Controllers with analogue signals for use in industrial-process control
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Methods of evaluating the performance'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Controllers with analogue signals for use in industrial-process control
+    systems - Part 1: Methods of evaluating the performance'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60546-1-2010
+docidentifier:
+- content: EVS-EN 60546-1:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to proportional-integral-derivative
+    (PID) pneumatic and electric industrial-process controllers using analogue continuous
+    input and output signals which are in accordance with current international standards.
+    It should be noted that while the tests specified herein cover controllers having
+    such signals, they can be applied in principle to controllers having different
+    but continuous signals. It should be also noted that this standard has been written
+    for pneumatic and electric industrial-process controllers with only analogue components
+    and is not necessarily to be used for controllers with microprocessors. This standard
+    is intended to specify uniform methods of test for evaluating the performance
+    of industrial-process PID controllers with analogue input and output signals1).
+    The test conditions specified in this standard, for example the range of ambient
+    temperatures, power supply, etc., are used when no other values are agreed upon
+    by the manufacturer and the user. When a full evaluation in accordance with this
+    standard is not required, those tests which are required shall be performed and
+    the results reported in accordance with those parts of the standard which are
+    relevant. The testing program should be subject to an agreement between manufacturer
+    and user, depending on the nature  and the extent of the equipment under consideration.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60546-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60546-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60546'
+    partnumber: '1'

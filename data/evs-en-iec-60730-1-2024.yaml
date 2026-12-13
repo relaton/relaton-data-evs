@@ -1,0 +1,81 @@
+---
+id: EVSENIEC6073012024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic electrical controls
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60730-1-2024
+docidentifier:
+- content: EVS-EN IEC 60730-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60730-1 applies to automatic electrical controls for use in, on, or in association with equipment for household appliances and similar use. IEC 60730-1 applies to:\r\n— the inherent safety of automatic electrical controls, and\r\n— functional safety of automatic electrical controls and safety related systems,\r\n— controls where the performance (for example the effect of EMC phenomena) of the product can impair the overall safety and performance of the controlled system,\r\n— the operating values, operating times, and operating sequences where such are associated with equipment safety.\r\nIEC 60730-1 specifies the requirements for construction, operation and testing of automatic electrical controls used in, on, or in association with equipment.\r\nIEC 60730-1:2022 text has been approved in Europe as EN IEC 60730-1:2024 without any changes."
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60730-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60730'
+    partnumber: '1'

@@ -1,0 +1,80 @@
+---
+id: EVSEN164522008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leisure accommodation vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Caravans
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: User payload'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Leisure accommodation vehicles - Caravans - Part 2: User payload'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1645-2-2008
+docidentifier:
+- content: EVS-EN 1645-2:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standard specifies the calculation method of user payloads
+    allowed, when designing caravans. It also sets out the information relating to
+    user payload to be included in the user's handbook. It applies to all categories
+    of caravan as defined in EN 13878.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1645-2:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1645'
+    partnumber: '2'

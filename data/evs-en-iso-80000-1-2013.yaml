@@ -1,0 +1,84 @@
+---
+id: EVSENISO8000012013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General (ISO 80000-1:2009 + Cor 1:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Quantities and units - Part 1: General (ISO 80000-1:2009 + Cor 1:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-80000-1-2013
+docidentifier:
+- content: EVS-EN ISO 80000-1:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 80000-1 gives general information and definitions concerning quantities,
+    systems of quantities, units, quantity and unit symbols, and coherent unit systems,
+    especially the International System of Quantities, ISQ, and the International
+    System of Units, SI. The principles laid down in ISO 80000-1 are intended for
+    general use within the various fields of science and technology, and as an introduction
+    to other parts of this International Standard. Ordinal quantities and nominal
+    properties are outside the scope of ISO 80000-1.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 80000-1:2009 + Cor 1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 80000-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '01.060'
+    text: Quantities and units
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '80000'
+    partnumber: '1'

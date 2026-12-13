@@ -1,0 +1,90 @@
+---
+id: EVSEN6094722001A22002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Circuit-breakers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 2: Circuit-breakers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-2-2001-a2-2002
+docidentifier:
+- content: EVS-EN 60947-2:2001/A2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard applies to circuit-breakers, the main contacts of which
+    are intended to be connected to circuits, the rated voltage of which does not
+    exceed 1000 V a.c. or 1500 V d.c.; it also contains additional requirements for
+    integrally fused circuit-breakers. It applies whatever the rated currents, the
+    method of construction or the proposed applications of the circuit-breakers may
+    be. Requirements (additional) for circuit-breakers: -  intended to provide earth-leakage
+    protection are contained in annex B; -  with electronic over-current protection
+    are contained in annex F; -  for IT systems are contained in annex H; Supplementary
+    requirements for circuit-breakers used as direct-on-line starters are given in
+    IEC 60947-4-1, applicable to low-voltage contactors and starters. The requirements
+    for circuit-breakers for the protection of wiring installations in buildings and
+    similar applications, and designed for use by uninstructed persons, are contained
+    in IEC 898.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-2:1995/A2:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-2:1996/A2:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '2'

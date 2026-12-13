@@ -1,0 +1,100 @@
+---
+id: EVSEN6243322017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EMC IC modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Models of integrated circuits for EMI behavioural simulation --
+    Conducted emissions modelling (ICEM-CE)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'EMC IC modelling - Part 2: Models of integrated circuits for EMI behavioural
+    simulation -- Conducted emissions modelling (ICEM-CE)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62433-2-2017
+docidentifier:
+- content: EVS-EN 62433-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62433-2:2008(E) specifies macro-models for ICs to simulate conducted
+    electromagnetic emissions on a printed circuit board. The model is commonly called
+    Integrated Circuit Emission Model - Conducted Emission (ICEM-CE). The ICEM-CE
+    model can also be used for modelling an IC-die, a functional block and an Intellectual
+    Property block (IP). The ICEM-CE model can be used to model both digital and analogue
+    ICs. Basically, conducted emissions have two origins: - conducted emmissions through
+    power supply terminals and ground reference structure; - conducted emmisions through
+    input/output (I/O) terminals. The ICEM-CE model addresses those two types of origins
+    in a single approach. This standard defines structures and components of the macro-model
+    for EMI simulation taking into account the IC''s internal activities. This standard
+    gives general data, which can be implemented in different formats or languages
+    such as IBIS, IMIC, SPICE, VHDL-AMS and Verilog. SPICE is however chosen as default
+    simulation environment to cover all the conducted emissions. This standard also
+    specifies requirements for information that shall be incorporated in each ICEM-CE
+    model or component part of the model for model circulation, but description syntax
+    is not within the scope of this standard.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62433-2:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62433-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62433'
+    partnumber: '2'

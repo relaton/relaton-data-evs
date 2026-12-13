@@ -1,0 +1,97 @@
+---
+id: EVSENISO31042020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transparent and opaque liquids
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of kinematic viscosity and calculation of dynamic viscosity
+    (ISO 3104:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Petroleum products - Transparent and opaque liquids - Determination of
+    kinematic viscosity and calculation of dynamic viscosity (ISO 3104:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-3104-2020
+docidentifier:
+- content: EVS-EN ISO 3104:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies Procedure A, using manual glass viscometers, and
+    Procedure B, using glass capillary viscometers in an automated assembly, for the
+    determination of the kinematic viscosity, ν, of liquid petroleum products, both
+    transparent and opaque, by measuring the time for a volume of liquid to flow under
+    gravity through a calibrated glass capillary viscometer. The dynamic viscosity,
+    η, is obtained by multiplying the measured kinematic viscosity by the density,
+    ρ, of the liquid. The range of kinematic viscosities covered in this test method
+    is from 0,2 mm2/s to 300 000 mm2/s over the temperature range –20 °C to +150 °C.NOTE
+    The result obtained from this document is dependent upon the behaviour of the
+    sample and is intended for application to liquids for which primarily the shear
+    stress and shear rates are proportional (Newtonian flow behaviour). If, however,
+    the viscosity varies significantly with the rate of shear, different results can
+    be obtained from viscometers of different capillary diameters. The procedure and
+    precision values for residual fuel oils, which under some conditions exhibit non-Newtonian
+    behaviour, have been included.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 3104:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3104:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '3104'

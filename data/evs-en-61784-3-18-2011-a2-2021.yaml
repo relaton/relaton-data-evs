@@ -1,0 +1,89 @@
+---
+id: EVSEN617843182011A22021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-18: Functional safety fieldbuses -- Additional specifications for
+    CPF 18'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-18: Functional safety
+    fieldbuses -- Additional specifications for CPF 18'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-18-2011-a2-2021
+docidentifier:
+- content: EVS-EN 61784-3-18:2011/A2:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EN 61784-3-18:2011
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-18:2011/A2:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3-18:2011/A2:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: 3-18

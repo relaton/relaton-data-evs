@@ -1,0 +1,90 @@
+---
+id: EVSENIEC60747152024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Discrete devices -- Isolated power semiconductor devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Part 15: Discrete devices -- Isolated power semiconductor
+    devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60747-15-2024
+docidentifier:
+- content: EVS-EN IEC 60747-15:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60747-15:2024 gives the requirements for isolated power semiconductor
+    devices. These requirements are additional to those given in other parts of IEC
+    60747 for the corresponding non-isolated power devices and parts of IEC 60748
+    for ICs. This third edition includes the following significant technical changes
+    with respect to the previous edition:a) The intelligent power semiconductor modules
+    (IPM), which was previously excluded from the first and second edition, is now
+    included in this document (Annex C);b) The thermal resistance is described for
+    each switch (6.2.4);c) Added isolation test between temperature sensor and terminals,
+    in case there is an agreement with the user (6.1.2).
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60747-15:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60747-15:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60747'
+    partnumber: '15'

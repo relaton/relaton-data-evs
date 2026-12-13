@@ -1,0 +1,82 @@
+---
+id: EVSEN3033722V1212021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Satellite Earth Stations and Systems (SES);\r\nSatellite broadcast reception equipment;\r\nPart 2: Indoor unit;\r\nHarmonised Standard for access to radio spectrum"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Satellite Earth Stations and Systems (SES);\r\nSatellite broadcast reception equipment;\r\nPart 2: Indoor unit;\r\nHarmonised Standard for access to radio spectrum"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-372-2-v1-2-1-2021
+docidentifier:
+- content: EVS-EN 303 372-2 V1.2.1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document applies to InDoor Units (IDUs) for satellite broadcast
+    reception. An indoor unit gets on an input interface the signal that has been
+    received from satellite and processed by the OutDoor Unit (ODU). It performs carrier
+    selection, demodulation, audio and video decoding.IDUs in the scope of the present
+    document demodulate broadcast carriers by means of a Zero IF tuner.Part of the
+    IDU functionality may be integrated with the ODU. In that case the present document
+    applies to this part of functionality as well as the remaining part in the IDU.The
+    indoor unit may be integrated with a domestic television receiver.The present
+    document contains requirements to demonstrate that radio equipment both effectively
+    uses and supports the efficient use of radio spectrum in order to avoid harmful
+    interference.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 372-2 V1.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 372
+    partnumber: '2'

@@ -1,0 +1,92 @@
+---
+id: EVSEN97212021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: General recommendation for the BIT Architecture in an integrated system
+  type: title-main
+- language: en
+  script: Latn
+  content: Aerospace series - General recommendation for the BIT Architecture in an
+    integrated system
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9721-2021
+docidentifier:
+- content: EVS-EN 9721:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this document is to harmonise the dialogue between manufacturers,
+    prime contractors, owners and the customer in view of making it easier to draw
+    up specifications, share BIT architecture models and the BIT technical configuration
+    of systems during the operational use phase.This recommendation proposes adopting
+    BIT operational efficiency and performance definitions, architecture design principles,
+    and BIT specification or validation principles. It provides no recommendations
+    regarding the numeric values for operational efficiency or performance. The diversity
+    of situations, development of technological solutions and ever-changing operational
+    requirements make it impossible to list general recommendations.Clause 6 and Clause
+    9 set out the general context of use of the BIT.Clause 7 lists the constraints
+    to be taken into account to design a BIT architecture.Clause 8 lists the various
+    BIT types currently known and the definitions of performance and operational efficiency
+    (metrics).Clause 10 provides recommendations on the BIT architecture.Clause 11
+    recommends a language for exchanging BIT architecture models for assembling the
+    complete model of a system.Clause 12 is an introduction to the prognosis.This
+    European standard is mainly intended for system designers.Although it is based
+    on examples of aeronautic systems, it is applicable to any type of system.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9721:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9721'

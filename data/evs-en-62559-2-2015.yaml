@@ -1,0 +1,97 @@
+---
+id: EVSEN6255922015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Use case methodology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Definition of the template for use cases, actor list and requirements
+    list'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Use case methodology - Part 2: Definition of the template for use cases,
+    actor list and requirements list'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62559-2-2015
+docidentifier:
+- content: EVS-EN 62559-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62559-2:2015 defines the structure of a use case template, template
+    lists for actors and requirements, as well as their relation to each other. In
+    this document, a standardized template for the description  of use cases is defined
+    for various purposes like the use in standardization organizations for standards
+    development or within development projects for system development. This document
+    was developed for general application in various domains and systems. The energy
+    system/smart grid is used as example in this document as it was one of the first
+    usage areas for this use case template, but this general template can be applied
+    in other usage areas different from energy systems as well (e.g. smart home or
+    electro-mobility). The motivation, background information on use cases, recommendations
+    for the handling of use cases and the processes for the description of use cases
+    inside standardization and in relation to a central use case repository is described
+    in IEC 62559-1. This first edition cancels and replaces IEC PAS 62559:2008 which
+    had been published together with EPRI. Main content of the former PAS will be
+    transferred to the new IEC 62559-4.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62559-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62559-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62559'
+    partnumber: '2'

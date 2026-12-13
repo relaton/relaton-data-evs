@@ -1,0 +1,89 @@
+---
+id: EVSENIEC633762023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial facility energy management system (FEMS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functions and information flows
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial facility energy management system (FEMS) - Functions and information
+    flows
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63376-2023
+docidentifier:
+- content: EVS-EN IEC 63376:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the functions and the information flows of industrial
+    Facility Energy Management System (FEMS). Generic functions are defined for the
+    FEMS, to enable upgrading traditional Energy Management System (EMS) from visualization
+    of the status of energy consumption to automation of energy management defining
+    a closer relation with other management and control systems. A generic method
+    to classify the FEMS functions will be explained. The information exchange between
+    the FEMS and other systems such as Manufacturing Operations Management (MOM),
+    Manufacturing Execution System (MES) and Enterprise Resource Planning (ERP) will
+    be outlined.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63376:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63376:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63376'

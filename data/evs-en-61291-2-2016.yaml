@@ -1,0 +1,86 @@
+---
+id: EVSEN6129122016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Single channel applications -- Performance specification template'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Part 2: Single channel applications -- Performance
+    specification template'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61291-2-2016
+docidentifier:
+- content: EVS-EN 61291-2:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61291-2:2012 applies to single channel optical amplifier (OA) devices
+    to be used in digital applications. For multichannel applications, use IEC 61291,
+    Part 4. The object of this performance specification template is to provide a
+    frame for the preparation of detail specifications on the performances of single
+    channel OA devices to be used in digital applications. This edition  constitutes
+    a minor update through clarification that the scope is for single channel optical
+    amplifiers, and that pump leakage parameters do not apply to semiconductor optical
+    amplifiers.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61291-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61291-2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61291'
+    partnumber: '2'

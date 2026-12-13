@@ -1,0 +1,83 @@
+---
+id: EVSEN625502017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Spare parts provisioning
+  type: title-main
+- language: en
+  script: Latn
+  content: Spare parts provisioning
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62550-2017
+docidentifier:
+- content: EVS-EN 62550:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62550:2017 describes requirements for spare parts provisioning as a
+    part of supportability activities that affect dependability performance so that
+    continuity of operation of products, equipment and systems for their intended
+    application can be sustained. This document is intended for use by a wide range
+    of suppliers, maintenance support organizations and users and can be applied to
+    all items.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62550:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62550:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62550'

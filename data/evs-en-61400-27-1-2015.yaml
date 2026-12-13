@@ -1,0 +1,89 @@
+---
+id: EVSEN614002712015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 27-1: Electrical simulation models'
+  type: title-main
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 27-1: Electrical simulation models - Wind turbines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-27-1-2015
+docidentifier:
+- content: EVS-EN 61400-27-1:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-27-1:2015 specifies dynamic simulation models for generic wind
+    turbine topologies/concepts/configurations on the market. It defines the generic
+    terms and parameters with the purpose of specifying the electrical characteristics
+    of a wind turbine at the connection terminals. The models are described in a modular
+    way which can be applied for future wind turbine concepts. The dynamic simulation
+    models refer to the wind turbine terminals. The validation procedure specified
+    in IEC 61400-27-1 focuses on the IEC 61400-21 tests for response to voltage dips,
+    reference point changes and grid protection.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-27-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-27-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: 27-1

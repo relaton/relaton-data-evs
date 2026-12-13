@@ -1,0 +1,116 @@
+---
+id: EVSEN1763212022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling (BIM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Semantic modelling and linking (SML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Generic modelling patterns'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building information modelling (BIM) - Semantic modelling and linking
+    (SML) - Part 1: Generic modelling patterns'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17632-1-2022
+docidentifier:
+- content: EVS-EN 17632-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document addresses syntactic and semantic interoperability for information
+    describing assets going through their life cycle in the built environment. It
+    assumes the underlying technical interoperability provided already by the Internet/World
+    Wide Web (WWW) technology-stack. The syntactic aspects relate to the Linked Data
+    (LD)/Semantic Web (SW) formats and the SPARQL direct access method provided. The
+    semantic aspects relate to the LD/SW-based information models in the form of thesauri
+    and ontologies giving meaning to the information.The following information architecture
+    (Figure 1) applies.This document specifies:- a conceptual "L1: Information language"
+    with four RDF-based language bindings being SKOS, RDFS, OWL and SHACL, including:-
+    a choice of ''linked data''/RDF-based formats (to be used for all modelling and
+    language levels); and- a generic Top Level Information Model of a total "M1: Information
+    model", here "an upper ontology", including:- a set of generic information modelling
+    patterns for identification, annotation, enumeration datatypes, complex quality/quantity
+    modelling, decomposition and grouping.This modelling approach for information
+    models and information sets is relevant within the built environment from multiple
+    perspectives such as:- Building information modelling (BIM);- Geographical information
+    systems (GIS);- Systems engineering (SE);- Monitoring & control (M&C); and- Electronic
+    document management (EDM).Annex E discusses in an informative way how the information
+    models and sets relevant for these different worlds can be linked together using
+    LD/SW technology.This document does not specify a full meta-''information model'',
+    sometimes referred to as a ''Knowledge Model (KM)''. EN ISO 12006-3 provides such
+    an often used model for the built environment. In Annex D, Subclause D.3 it is
+    shown how this existing model can be made compliant to this document. The only
+    direct support for this meta level comes in the form of the possibility to define
+    ''types'' (enumeration types or concept types) and ''objectifications'' as metaconcepts.This
+    document does not specify a meta-''information language'' since this is already
+    provided by the concrete RDF-based language bindings (being RDFS).The scope of
+    this document in general excludes the following:- Business process modelling;-
+    Software implementation aspects;- Information packaging and transportation/transaction
+    aspects already handled by ISO TC59/SC13 Information container for linked document
+    delivery (ICDD) ([13]) respectively various information delivery manual (IDM)
+    / information exchange requirements (EIR)-related initiatives; and- Domain-specific
+    (here: ''built environment''-specific) content modelling in the form of concepts,
+    attributes and relations at end-user level (the actual ontologies themselves)
+    beyond a generic top level information model (''upper ontology'') and modelling
+    and linking patterns.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17632-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17632'
+    partnumber: '1'

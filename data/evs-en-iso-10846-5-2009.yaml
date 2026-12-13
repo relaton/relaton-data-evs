@@ -1,0 +1,98 @@
+---
+id: EVSENISO1084652009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics and vibration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Laboratory measurement of vibro-acoustic transfer properties of resilient
+    elements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Drivingpoint method for determination of the low-frequency transferstiffness
+    of resilient supports for translatory motion'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics and vibration - Laboratory measurement of vibro-acoustic transfer
+    properties of resilient elements - Part 5: Drivingpoint method for determination
+    of the low-frequency transferstiffness of resilient supports for translatory motion'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10846-5-2009
+docidentifier:
+- content: EVS-EN ISO 10846-5:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 10846 specifies a driving point method for determining
+    the low-frequency transfer stiffness for translations of resilient supports, under
+    a specified preload. The method concerns the laboratory measurement of vibrations
+    and forces on the input side with the output side blocked, and is called the “driving
+    point method”. The stiffness resulting from measuring the input displacement (velocity,
+    acceleration) and input force is the dynamic driving point stiffness. Only at
+    low frequencies, where the driving point stiffness and the transfer stiffness
+    are equal, can this method be used for determination of the dynamic transfer stiffness.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10846-5:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10846-5:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  - code: '17.160'
+    text: Vibrations, shock and vibration measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10846'
+    partnumber: '5'

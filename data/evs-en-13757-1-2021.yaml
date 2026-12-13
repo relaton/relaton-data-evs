@@ -1,0 +1,89 @@
+---
+id: EVSEN1375712021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Data exchange'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 1: Data exchange'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13757-1-2021
+docidentifier:
+- content: EVS-EN 13757-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies data exchange and communications for meters in
+    a generic way.This document establishes a protocol specification for the Application
+    Layer for meters and establishes several protocols for meter communications which
+    can be applied depending on the application being fulfilled.This document also
+    specifies the overall structure of the Object Identification System (OBIS) and
+    the mapping of all commonly used data items in metering equipment to their identification
+    codes.NOTE  Electricity meters are not covered by this document, as the standardization
+    of remote readout of electricity meters is a task for CENELEC/IEC.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.70
+    text: Application layer
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13757'
+    partnumber: '1'

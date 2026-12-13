@@ -1,0 +1,82 @@
+---
+id: EVSEN179272023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security Evaluation Standard for IoT Platforms (SESIP).  An effective methodology
+    for applying cybersecurity assessment and re-use for connected products.
+  type: title-main
+- language: en
+  script: Latn
+  content: Security Evaluation Standard for IoT Platforms (SESIP).  An effective methodology
+    for applying cybersecurity assessment and re-use for connected products.
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17927-2023
+docidentifier:
+- content: EVS-EN 17927:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes a cybersecurity evaluation methodology, named SESIP,
+    for components of connected ICT products. Security claims in SESIP are made based
+    on the security services offered by those components. Components can be in hardware
+    and software. SESIP aims to support comparability between and reuse of independent
+    security evaluations. SESIP provides a common set of requirements for the security
+    functionality of components which apply to the foundational components of devices
+    that are not application specific. The methodology describes the re-use of evaluation
+    results.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17927:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17927'

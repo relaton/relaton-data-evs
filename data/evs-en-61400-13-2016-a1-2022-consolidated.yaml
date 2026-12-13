@@ -1,0 +1,108 @@
+---
+id: EVSEN61400132016A12022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Measurement of mechanical loads (IEC 61400-13:2015 + IEC 61400-13:2015/AMD1:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 13: Measurement of mechanical loads (IEC 61400-13:2015
+    + IEC 61400-13:2015/AMD1:2021)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-13-2016-a1-2022-consolidated
+docidentifier:
+- content: EVS-EN 61400-13:2016+A1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61400 describes the measurement of fundamental structural
+    loads on wind turbines for the purpose of the load simulation model validation.
+    The standard prescribes the requirements and recommendations for site selection,
+    signal selection, data acquisition, calibration, data verification, measurement
+    load cases, capture matrix, post -processing, uncertainty determination and reporting.
+    Informative annexes are also provided to improve understanding of testing methods.The
+    methods described in this document can also be used for mechanical loads measurementsfor
+    other purposes such as obtaining a measured statistical representation of loads,
+    direct measurements of the design loads, safety and function testing, or measurement
+    of component loads. If these methods are used for an alternative objective or
+    used for an unconventional wind turbine design, the required signals, measurement
+    load cases, capture matrix, and post processing methods should be evaluated and
+    if needed adjusted to fit the objective.These methods are intended for onshore
+    electricity-generating, horizontal-axis wind turbines (HAWTs) with rotor swept
+    areas of larger than 200 m2. However, the methods described may be applicable
+    to other wind turbines (for example, small wind turbines, ducted wind turbines,
+    vertical axis wind turbines).
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-13:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-13:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-13:2015/AMD1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-13:2016/A1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '13'

@@ -1,0 +1,105 @@
+---
+id: EVSEN6265632015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standardized product ontology register and transfer by spreadsheets
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Interface for Common Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standardized product ontology register and transfer by spreadsheets -
+    Part 3: Interface for Common Information Model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62656-3-2015
+docidentifier:
+- content: EVS-EN 62656-3:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62656: “Standardized product ontology register and transfer by spreadsheets”
+    is a series of International standards that collectively define the methods for
+    transferring and registering  the ontologies of various products and services
+    to and from the ontology registries and  applications based on IEC 61360-ISO13584
+    common data dictionary model. The IEC  component data dictionary, or IEC CDD for
+    short, is one of such registries maintained online as an IEC61360-4 International
+    Standard based on IEC database procedure stipulated in  “ISO/IEC Directives —
+    Procedures specific to IEC. The IEC CDD is a cross-domain data  dictionary covering
+    all electro-technical products and services, maintained and updated by  IEC SC3D,
+    of which database infrastructure is administered by IEC Central Office. The Common
+    Information Model defined in IEC61968/61970 series of standards, often called  by
+    its short name “CIM” provides a standard way to represent power system resources
+    as object classes, attributes, along with their relationships. It is known as
+    an information model for Energy Management System(EMS) of power grids and currently
+    is recognized as a  standard ontology model for Smart Grids. Also, some parts
+    of the series collectively define an application programing interface (API) for
+    EMS and are developed and maintained by IEC TC57. An ontology specification conformant
+    to the CIM data model is available in UML format  according to IEC61970-301, and
+    in RDF format according to IEC61970-501. Given the series of standards, this part
+    of IEC62656 specifies an interface between IEC62656 and IEC61968/61970. More specifically,
+    this standard defines a formal mapping between the  two series of standards in
+    order to import the CIM ontology into the IEC CDD, and to ensure  the interoperability
+    of ontologies of two standards, or even among a wider spectrum of standards. For
+    the basis of the mapping from CIM to POM, the UML representation of CIM is referenced.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62656-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62656-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62656'
+    partnumber: '3'

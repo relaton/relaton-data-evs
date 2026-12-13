@@ -1,0 +1,100 @@
+---
+id: EVSENISO133702017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Heat transfer via the ground
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation methods (ISO 13370:2017)
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal performance of buildings - Heat transfer via the ground - Calculation
+    methods (ISO 13370:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13370-2017
+docidentifier:
+- content: EVS-EN ISO 13370:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides methods of calculation of heat transfer coefficients
+    and heat flow rates for building elements in thermal contact with the ground,
+    including slab‐on‐ground floors, suspended floors and basements. It applies to
+    building elements, or parts of them, below a horizontal plane in the bounding
+    walls of the building situated— at the level of the inside floor surface, for
+    slab‐on‐ground floors, suspended floors and unheated basements;NOTE 1  In some
+    cases, external dimension systems define the boundary at the lower surface of
+    the floor slab.— at the level of the external ground surface, for heated basements.This
+    document includes calculation of the steady‐state part of the heat transfer (the
+    annual average rate of heat flow) and the part due to annual periodic variations
+    in temperature (the seasonal variations of the heat flow rate about the annual
+    average). These seasonal variations are obtained on a monthly basis and, except
+    for the application to dynamic simulation programmes in Annex D, this document
+    does not apply to shorter periods of time.NOTE 2   Table 1 in the Introduction
+    shows the relative position of this document within the set of EPB standards in
+    the context of the modular structure as set out in ISO 52000-1.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13370:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13370:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13370'

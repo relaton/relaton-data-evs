@@ -1,0 +1,87 @@
+---
+id: EVSEN6124142007
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical apparatus for use in the presence of combustible dust
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Type of protection "pD"'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical apparatus for use in the presence of combustible dust - Part
+    4: Type of protection "pD"'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61241-4-2007
+docidentifier:
+- content: EVS-EN 61241-4:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61241 gives requirements on the design, construction,
+    testing and marking of electrical apparatus for use in combustible dust atmospheres
+    in which a protective gas (air or inert gas), maintained at a pressure above that
+    of the external atmosphere, is used to prevent the entry of dust which might otherwise
+    lead to the formation of a combustible mixture within enclosures which do not
+    contain a source of combustible dust. This standard contains the specific requirements
+    for construction and testing, including protective requirements that apply to
+    electrical apparatus with type of protection pressurization "pD" intended for
+    use in potentially combustible dust atmospheres.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61241-4:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61241-4:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61241'
+    partnumber: '4'

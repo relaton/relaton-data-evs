@@ -1,0 +1,87 @@
+---
+id: EVSEN603352682009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-68: Particular requirements  for spray extraction machines for
+    commercial use'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety - Part 2-68: Particular
+    requirements  for spray extraction machines for commercial use'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-68-2009
+docidentifier:
+- content: EVS-EN 60335-2-68:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applicable to the safety of electrical portable, motor-operated spray extraction
+    appliances and electrical attachments intended for industrial and commercial use,
+    their rated voltage being not more than 250 V for single-phase and 480 V for other
+    appliance
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-68:2002 + A1:2005 + A2:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-68:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.020'
+    text: Home economics in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-68

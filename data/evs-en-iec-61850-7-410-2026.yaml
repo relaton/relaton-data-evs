@@ -1,0 +1,104 @@
+---
+id: EVSENIEC6185074102026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-410: Basic communication structure'
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydroelectric power plants, steam and gas turbines -- Logical node classes
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    7-410: Basic communication structure - Hydroelectric power plants, steam and gas
+    turbines -- Logical node classes'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61850-7-410-2026
+docidentifier:
+- content: EVS-EN IEC 61850-7-410:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61850 specifies the logical node classes for use in the
+    domain of hydroelectric power stations, steam and gas turbines.  This IEC61850
+    domain information model standard utilizes the existing Logical Node (LN) classes
+    defined in IEC 61850-7-4, Basic communication structure – Compatible logical node
+    classes and data object classes where possible, while defining new and extended
+    domain specific LN classes to provide the necessary data objects for application
+    to functions and systems in the domain of hydroelectric power stations, steam
+    and gas turbines. The domain information model includes the interface towards
+    a central operator centre’s control functions. The Scope of this document, related
+    to steam and gas turbine specifics, is limited to overall control functions and
+    generator and turbine control functions. For hydroelectric power, the scope includes
+    the entire power station automation system. Edition 3 is intended to form a basis
+    for extensions in local implementations. Such extensions may be defined in profiles.
+    Many of the Logical Nodes defined in this document are designed to be suitable
+    for use in domains beyond the scope of hydro power plants and steam and gas turbines.
+    A suggested structure of the Logical Nodes into packages for integration with
+    other domains is provided in Annex G (informative), Migration of this document
+    to the future edition of IEC 61850.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-7-410:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61850-7-410:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: '7'

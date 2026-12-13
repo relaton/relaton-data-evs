@@ -1,0 +1,94 @@
+---
+id: EVSENIEC61820322023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-2: Requirements for power supplies'
+  type: title-main
+- language: en
+  script: Latn
+  content: Particular requirements for series circuits
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations for lighting and beaconing of aerodromes - Part
+    3-2: Requirements for power supplies - Particular requirements for series circuits'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61820-3-2-2023
+docidentifier:
+- content: EVS-EN IEC 61820-3-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61820 specifies the requirements for power electronic
+    converter systems (PECS) dedicated to powering aeronautical ground lighting (AGL)
+    circuits with series circuit topology. An example of a traditional implementation
+    is an AGL circuit with 6.6 A RMS nominal current, powered by a constant current
+    regulator (CCR). In addition to revising the requirements for 6.6 A CCR setups,
+    this standard introduces requirements for general PECS for new AGL systems including
+    ones specifically designed for LED based luminaires.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61820-3-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61820-3-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61820'
+    partnumber: '3'

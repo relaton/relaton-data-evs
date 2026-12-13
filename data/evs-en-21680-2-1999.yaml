@@ -1,0 +1,88 @@
+---
+id: EVSEN2168021999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test code for measurement of airborne noise emitted by rotating electrical
+    machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Survey method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Test code for measurement of airborne noise emitted by rotating
+    electrical machinery - Part 2: Survey method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-21680-2-1999
+docidentifier:
+- content: EVS-EN 21680-2:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Definition of a measurement method for rotating electrical machines operating
+    under steady noise conditions, the result of which can be expressed in sound power
+    levels so that all machines tested using this code can be directly compared.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1680-2:1986
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 21680-2:1991
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '21680'
+    partnumber: '2'

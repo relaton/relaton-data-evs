@@ -1,0 +1,105 @@
+---
+id: EVSEN1660350052014
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio frequency and modulation
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Radio frequency and modulation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-50-05-2014
+docidentifier:
+- content: EVS-EN 16603-50-05:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard defines the radio communication techniques used for the transfer
+    of information between spacecraft and Earth stations in both directions, and for
+    the tracking systems used for orbit determination. It includes the following:•  frequency
+    allocation, assignment and use;•  requirements on transmitted signals concerning,
+    for example, spectral occupation, RF power levels, protection of other radio services;•  definition
+    of the permissible modulation methods and parameters;•  specification of the major
+    technical requirements relevant for the interface between spacecraft and Earth
+    stations;•  operational aspects, such as acquisition;•  cross-support.This Standard
+    is applicable to all spacecraft supported by Earth stations  and to all controlled
+    Earth stations operating in the SpaceOperation, Space Research and Earth Exploration-Satellite
+    services as defined in the ITU Radio Regulations. Other space telecommunication
+    services are not covered in this issue.All requirements in this Standard are equally
+    applicable to both the customer and the supplier with exception of clauses 4.3.1
+    and 4.3.2which are applicable to the customer only.Further provisions and guidance
+    on the application of this Standard can be found, respectively, in ECSS-E-ST-50
+    "Communications", and in the handbook ECSS-E-HB-50A "Communications guidelines".ECSS-E-ST-50
+    defines the principle characteristics of communication protocols and related services
+    for all communication layers relevant for space communication (physical- to application-layer),
+    and their basic relationship to each other. The handbook ECSS-E-HB-50 provides
+    information on specific implementation characteristics of these protocols in order
+    to support the choice of a certain communications profilefor the specific requirements
+    of a space mission. Users of the present standard are invited to consult these
+    documents before takingdecisions on the implementation of the present one.This
+    Standard may be tailored for the specific characteristics and constraints of a
+    space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-50-05C Rev.2
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-05:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 50-05

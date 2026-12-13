@@ -1,0 +1,94 @@
+---
+id: EVSEN61340482015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-8: Standard test methods for specific applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrostatic discharge shielding -- Bags
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 4-8: Standard test methods for specific applications
+    - Electrostatic discharge shielding -- Bags'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61340-4-8-2015
+docidentifier:
+- content: EVS-EN 61340-4-8:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61340 provides a test method for evaluating the performance
+    of electrostatic discharge shielding bags tested according to the requirement
+    in IEC 61340-5-3. The design voltage for the test apparatus is 1 000 Vdc. The
+    test method presented in this standard can also be applied to other packaging
+    than shielding bags. The purpose of this standard is to ensure that testing laboratories
+    who use this test method to evaluate a given packaging material will obtain similar
+    results. This standard does not address protection from electromagnetic interference
+    (EMI), radio frequency interference (RFI), electromagnetic pulsing (EMP) nor protection
+    of volatile materials.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-4-8:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-4-8:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31'
+    text: Electronics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: 4-8

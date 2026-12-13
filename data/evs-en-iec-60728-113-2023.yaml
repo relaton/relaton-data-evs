@@ -1,0 +1,109 @@
+---
+id: EVSENIEC607281132023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 113: Optical systems for broadcast signal transmissions loaded with
+    digital channels only'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 113: Optical systems for broadcast signal transmissions loaded with digital
+    channels only'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60728-113-2023
+docidentifier:
+- content: EVS-EN IEC 60728-113:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60728-113:2023 is applicable to optical transmission systems for broadcast
+    signal transmission that consist of headend equipment, optical transmission lines,
+    in-house wirings and system outlets. These systems are primarily intended for
+    television and sound signals using digital transmission technology. This document
+    specifies the basic system parameters and methods of measurement for optical distribution
+    systems between headend equipment and system outlets in order to assess the system
+    performance and its performance limits.In this document, the upper signal frequency
+    is limited to about 3 300 MHz.The purpose of this part of IEC 60728 is to describe
+    the system specifications of FTTH (fibre to the home) networks for digitally modulated
+    broadcast signal transmission. This document is also applicable to broadcast signal
+    transmission using a telecommunication network if it satisfies the performance
+    of the optical portion of the system defined in this document. This document describes
+    RF transmission for fully digitalized broadcast and narrowcast (limited area distribution
+    of broadcast) signals over FTTH, and introduces the xPON system as a physical
+    layer media. The detailed description of the physical layer is out of scope of
+    this document. The scope is limited to downstream RF video signal transmission
+    over FTTH; IP transport technologies, such as IP Multicast and associate protocols,
+    which require a two-way optical transmission system, are out of scope of this
+    document.Some interference effects occurring between the telecommunication system
+    and the broadcast system are addressed in Clause 7.IEC 60728-113:2023 cancels
+    and replaces the first edition published in 2018 and IEC 60728-13-1:2017. This
+    edition constitutes a technical revision.This edition includes the following significant
+    technical changes with respect to the previous edition:a) IEC 60728-13-1, which
+    deals with the bandwidth expansion for broadcast signal over FTTH systems, has
+    been merged with this document;b) a table containing the digital signal level
+    at the system outlet has been added.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-113:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60728-113:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '113'

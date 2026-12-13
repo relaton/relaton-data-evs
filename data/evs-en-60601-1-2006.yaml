@@ -1,0 +1,88 @@
+---
+id: EVSEN6060112006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements for  basic safety and essential performance
+    (IEC 60601-1:2005)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1: General requirements for  basic
+    safety and essential performance (IEC 60601-1:2005)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-2006
+docidentifier:
+- content: EVS-EN 60601-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 60601-1 applies to the basic safety and essential performance of medical electrical equipment and medical electrical systems. It is recognized that many items of medical electrical equipment and responsible organizations must depend on standards to ensure essential performance as well as basic safety. Such areas include the accuracy with which the equipment controls the delivery of energy or therapeutic substances to the patient, or processes and displays physiological data that will affect patient management.EN 60601-1 can also be applied to equipment used for compensation or alleviation of disease, injury or disability. For certain types of medical electrical equipment, these requirements are either supplemented or modified by special requirements of a collateral or particular standard.\r\nThe international standard has been approved in Europe as EN 60601-1:2006 without any changes."
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1:2006/AC:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: '1'

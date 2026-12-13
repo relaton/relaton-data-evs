@@ -1,0 +1,85 @@
+---
+id: EVSEN5052612012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'D.C. surge arresters and voltage limiting devices -- Part 1: Surge arresters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - D.C. surge arresters and
+    voltage limiting devices -- Part 1: Surge arresters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50526-1-2012
+docidentifier:
+- content: EVS-EN 50526-1:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to non-linear metal-oxide resistor type
+    surge arresters without spark gaps designed to limit voltage surges on d.c. systems
+    with nominal voltage up to 3 kV.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50526-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50526'
+    partnumber: '1'

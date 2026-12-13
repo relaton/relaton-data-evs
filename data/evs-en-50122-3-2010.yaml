@@ -1,0 +1,93 @@
+---
+id: EVSEN5012232010
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical safety, earthing and the return circuit -- Part 3: Mutual Interaction
+    of a.c. and d.c. traction systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Electrical safety, earthing
+    and the return circuit -- Part 3: Mutual Interaction of a.c. and d.c. traction
+    systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50122-3-2010
+docidentifier:
+- content: EVS-EN 50122-3:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies requirements for the protective provisions
+    relating to electrical safety in fixed installations, when it is reasonably likely
+    that hazardous voltages or currents will arise for people or equipment, as a result
+    of the mutual interaction of a.c. and d.c. electric traction systems.  It also
+    applies to all aspects of fixed installations that are necessary to ensure electrical
+    safety during maintenance work within electric traction systems. The mutual interaction
+    can be of any of the following kinds: - parallel running of a.c. and d.c. electric
+    traction systems; - crossing of a.c. and d.c. electric traction systems; - shared
+    use of tracks, buildings or other structures; - system separation sections between
+    a.c. and d.c. electric traction systems. Scope is limited to basic frequency voltages
+    and currents and their superposition. This European Standard does not cover radiated
+    interferences.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50122-3:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50122'
+    partnumber: '3'

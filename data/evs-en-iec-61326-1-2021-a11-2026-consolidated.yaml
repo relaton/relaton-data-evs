@@ -1,0 +1,136 @@
+---
+id: EVSENIEC6132612021A112026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements (IEC 61326-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 1: General requirements (IEC 61326-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61326-1-2021-a11-2026-consolidated
+docidentifier:
+- content: EVS-EN IEC 61326-1:2021+A11:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of EN 61326 is a product family standard specifying requirements
+    for immunityand emissions regarding electromagnetic compatibility (EMC) for electrical
+    equipment,operating from a supply or battery of less than 1 000 V AC or 1 500
+    V DC or from the circuitbeing measured. Equipment intended for professional, industrial
+    -process, industrialmanufacturingand educational use is covered by this part.
+    It includes equipment and computingdevices for— measurement and test;— control;—
+    laboratory use;— accessories intended for use with the above (such as sample handling
+    equipment),intended to be used in industrial and non-industrial locations.9Computing
+    devices and assemblies and similar equipment within the scope of informationtechnology
+    equipment (ITE) and complying with applicable ITE EMC standards can be used insystems
+    within the scope of this part of IEC 61326 without additional testing, if they
+    are suitablefor the intended electromagnetic environment.It is generally considered
+    that this product family standard takes precedence over thecorresponding generic
+    EMC standards.The following equipment is covered by this document.a) Electrical
+    measurement and test equipmentThis is equipment which, by electrical means, measures,
+    indicates or records one or moreelectrical or non-electrical quantities, also
+    non-measuring equipment such as signalgenerators, measurement standards, power
+    supplies and transducers.b) Electrical control equipmentThis is equipment which
+    controls one or more output quantities to specific values, with eachvalue determined
+    by manual settings, by local or remote programming, or by one or moreinput variables.
+    This includes industrial process measurement and control (IPMC)equipment, which
+    consists of devices such as:– process controllers and regulators;– programmable
+    controllers;– power supply units for equipment and systems (centralized or dedicated);–
+    analogue/digital indicators and recorders;– process instrumentation;– transducers,
+    positioners, intelligent actuators, etc.c) Electrical LABORATORY equipment, including
+    In Vitro Diagnostic (IVD) medical equipmentThis is equipment used to prepare or
+    analyse materials, or measure, indicate or monitorphysical quantities. This equipment
+    might also be used in areas other than laboratories.d) Equipment a), b) or c)
+    as above when being equipped with components having radiofunctionality, for example
+    for wireless communication.Equipment within the scope of this document might be
+    operated in different electromagneticenvironments; depending on the electromagnetic
+    environment different emission and immunitytest requirements are applicable.This
+    document considers three types of electromagnetic environments:• BASIC ELECTROMAGNETIC
+    ENVIRONMENT;• INDUSTRIAL ELECTROMAGNETIC ENVIRONMENT;• CONTROLLED ELECTROMAGNETIC
+    ENVIRONMENT.Corresponding immunity test requirements are described in Clause 6.In
+    terms of emission requirements, equipment shall be classified in Class A or Class
+    Bequipment, as per the requirements and procedure of CISPR 11. The corresponding
+    emissionrequirements are described in Clause 7.The specified emission and immunity
+    requirements aim at achieving electromagneticcompatibility between equipment covered
+    in this document and other equipment that mightoperate at locations with electromagnetic
+    environments considered in this document. Guidancefor an assessment concerning
+    the risk for achieving EMC is given in Annex B.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-1:2021/A11:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: '1'

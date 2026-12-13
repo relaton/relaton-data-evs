@@ -1,0 +1,105 @@
+---
+id: EVSENIEC6079412122024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibre cables
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-212: Generic specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic optical cable test procedures -- Environmental test methods -- Temperature
+    cycling with cable elements fixed at both ends, Method F12
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibre cables - Part 1-212: Generic specification - Basic optical
+    cable test procedures -- Environmental test methods -- Temperature cycling with
+    cable elements fixed at both ends, Method F12'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60794-1-212-2024
+docidentifier:
+- content: EVS-EN IEC 60794-1-212:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60794-1-212:2024 defines the test procedure to examine the attenuation
+    behaviour (change in attenuation) when an optical fibre cable with cable elements
+    fixed at both ends is subjected to temperature cycling. This test assesses the
+    attenuation behaviour of a cable under a no-end movement condition intended for
+    termination with, for example, interconnecting devices or passive components.
+    This document partially cancels and replaces IEC 60794-1-22:2017. This edition
+    constitutes a technical revision. This edition includes the following significant
+    technical changes with respect to IEC 60794-1-22:2017:a) the description of the
+    test method has been changed to “with cable elements fixed at both ends”;b) subclauses
+    have been added to the procedure clause;c) the preparation of cable sample and
+    test set-up has been arranged in a logical way;d) Figure 1 has been added for
+    illustration of the preparation of cable sample, DUT and test set-up;e) the temperature
+    chamber temperature tolerance has been changed to ± 3 °C as done in IEC 60794‑1‑22,
+    method F1;f) all required steps have been added to the subclause for temperature
+    cycling as well as the table for the minimum soak time and the figure for the
+    cycle procedure, and removed the reference to IEC 60794-1-22, method F1;g) the
+    maximum change in attenuation has been added to the details to be specified;h)
+    a new subclause 4.5 has been added for details to be reported.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60794-1-212:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60794-1-212:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60794'
+    partnumber: '1'

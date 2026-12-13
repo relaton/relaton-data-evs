@@ -1,0 +1,108 @@
+---
+id: EVSENIEC615402025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Portable residual current devices (PRCDs) without integral overcurrent
+    protection for household and similar use
+  type: title-main
+- language: en
+  script: Latn
+  content: Portable residual current devices (PRCDs) without integral overcurrent
+    protection for household and similar use
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61540-2025
+docidentifier:
+- content: EVS-EN IEC 61540:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to portable residual current devices (PRCDs) for
+    household and similar uses, consisting of a plug, a residual current device (RCD)
+    and one or more socket-outlets or a provision for connection. They do not incorporate
+    overcurrent protection. They are intended for single- and two-phase systems for
+    rated currents not exceeding 16 A for rated voltages not exceeding 250 V AC, or
+    for rated current not exceeding 32 A for rated voltages not exceeding 130 V AC
+    to earth. They are intended to provide protection against shock hazard in case
+    of direct contact, in addition to the protection provided by the fixed installations
+    for the circuit downstream.PRCDs have a rated residual operating current not exceeding
+    0,03 A.The plug and socket-outlet parts of a PRCD are covered by the national
+    standard of the country where the PRCD is placed on the market. If no national
+    requirements exist, IEC 60884-1 is used.This document applies to portable devices
+    performing simultaneously the functions of detection of the residual current,
+    of comparison of the value of this current with the residual operating value and
+    of opening of the protected circuit when the residual current exceeds this value.PRCDs
+    providing an additional function of detecting faults on the supply side with a
+    defined behaviour in case of supply failures or miswiring (PRCD-S) are also covered
+    by this document.PRCDs are not intended to be used as parts of fixed installations.
+    Their connecting means can be plugs, socket-outlets, terminals or cords.NOTE 1
+    The requirements for PRCDs are in compliance with the general requirements of
+    IEC 60755. PRCDs are essentially intended to be operated by ordinary persons and
+    designed not to require maintenance.NOTE 2 An integral fuse is used, if necessary,
+    for the relevant plug and socket-outlet system.The switching contacts of the PRCDs
+    are not intended to provide isolation, as isolation can be ensured by disconnecting
+    the plug.The requirements of this document apply for environmental conditions
+    as defined in 7.1.Additional requirements can be necessary for PRCDs used in locations
+    having more severe environmental conditions.PRCDs including batteries are not
+    covered by this document.This document does not contain additional requirements
+    for PRCDs without earthing contacts for which specific requirements can apply.
+    This document can, however, be used as a guide for such devices which are intended
+    to be used with Class II appliances only.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61540:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61540:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61540'

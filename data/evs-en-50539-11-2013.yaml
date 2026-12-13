@@ -1,0 +1,101 @@
+---
+id: EVSEN50539112013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Surge protective devices for specific application including d.c.
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Requirements and tests for SPDs in photovoltaic applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Surge protective devices for specific
+    application including d.c. - Part 11: Requirements and tests for SPDs in photovoltaic
+    applications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50539-11-2013
+docidentifier:
+- content: EVS-EN 50539-11:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard defines the requirements and tests for SPDs intended
+    to be installed on the d.c. side of photovoltaic installations to protect against
+    induced and direct lightning effects. These devices are connected to d.c. power
+    circuits of photovoltaic generators, rated up to 1 500 V. It takes into account
+    that photovoltaic generators: - behave like current generators, - that their nominal
+    current depends on the light intensity, - that their short-circuit current is
+    almost equal to the nominal current, - are connected in series and/or parallel
+    combinations leading to a great variety of voltages, currents and powers from
+    a few hundreds of W (in residential installations) to several MW (photovoltaic
+    fields). The very specific electrical parameters of PV installations on the d.c.
+    side require specific test requirements for SPDs. SPDs with separate input and
+    output terminal(s) that contain a specific series impedance between these terminal(s)
+    (so called two port SPDs according to IEC 61643-11) are currently not sufficiently
+    covered by the requirements of this standard and require additional consideration.
+    NOTE  In general SPDs for PV applications do not contain a specific series impedance
+    between the input/output terminals due to power efficiency considerations. SPDs
+    complying with this standard are exclusively dedicated to be installed on the
+    d.c. side of photovoltaic generators. PV installation including batteries and
+    other d.c. applications are not taken into account and additional requirements
+    and tests may be necessary for such applications. SPDs for which the manufacturers
+    declares short circuit mode overload behaviour, shall require specific measures
+    to ensure that such devices will not endanger the operator during maintenance
+    and replacement due to possible d.c. arcing.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50539-11:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50539'
+    partnumber: '11'

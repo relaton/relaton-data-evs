@@ -1,0 +1,95 @@
+---
+id: EVSEN623882013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Shipborne radar
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance requirements, methods of testing and required test results
+  type: title-part
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems - Shipborne
+    radar - Performance requirements, methods of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62388-2013
+docidentifier:
+- content: EVS-EN 62388:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-11-14'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62388:2013(E) specifies the minimum operational and performance requirements,
+    methods of testing and required test results conforming to performance standards
+    not inferior to those adopted by the IMO in Resolution MSC.192(79). (MSC.192/2)
+    The radar installation, in addition to meeting the general requirements as set
+    out in resolution A.694(17) and the related standard IEC 60945, should comply
+    with the performance standards of MSC.192(79). When a requirement of this standard
+    is different from IEC 60945, the requirement in this standard takes precedence.
+    This second edition cancels and replaces the first edition published in 2007.
+    This edition constitutes a technical revision.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62388:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62388:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.060'
+    text: Radiocommunications
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62388'

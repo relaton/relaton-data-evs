@@ -1,0 +1,105 @@
+---
+id: EVSEN5038822025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed installations and rolling stock for railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical criteria for the coordination between electric traction power
+    supply systems and rolling stock to achieve interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Stability and harmonics'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fixed installations and rolling stock for railway applications - Technical
+    criteria for the coordination between electric traction power supply systems and
+    rolling stock to achieve interoperability - Part 2: Stability and harmonics'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50388-2-2025
+docidentifier:
+- content: EVS-EN 50388-2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes the acceptance criteria according to EN 50388-1:2022,
+    10.2 for compatibility between traction units and power supply for known phenomena
+    and known technologies. That is in relation to:-  co-ordination between controlled
+    elements and also between these elements and resonances in the electrical infrastructure
+    in order to achieve network system stability;-  co-ordination of harmonic behaviour
+    with respect to excitation of electrical resonances.The following electric traction
+    systems are within the scope:-  railways;-  guided mass transport systems that
+    are integrated with railways;-  material transport systems that are integrated
+    with railways.Public three-phase networks are out of the scope, but networks which
+    are dedicated to railways are included.This document is applied in accordance
+    with the requirements in EN 50388-1:2022, Clause 10. It does not apply retrospectively
+    to rolling stock or railway power supply elements already in service.It is the
+    aim of this Part 2 to support acceptance of new elements (rolling stock or infrastructure)
+    by specifying precise requirements and methods for demonstration of compliance.
+    This document acts as “code of practice” quoted in EN 50388-1:2022, 10.2. However,
+    it is still admissible to use the process as defined in EN 50388-1:2022, 10.3
+    instead.This version of the standard only applies to AC systems. Later versions
+    might include similar effects in DC networks in addition, see Annex D.The main
+    phenomena identified and treated in this document are:-  electrical resonance
+    stability;-  low frequency stability;-  overvoltages caused by harmonics.The interaction
+    with signalling (including track circuits) is not dealt with in this document.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50388-2:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50388'
+    partnumber: '2'

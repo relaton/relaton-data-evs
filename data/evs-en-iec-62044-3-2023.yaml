@@ -1,0 +1,101 @@
+---
+id: EVSENIEC6204432023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cores made of soft magnetic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measuring methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Magnetic properties at high excitation level'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cores made of soft magnetic materials - Measuring methods - Part 3: Magnetic
+    properties at high excitation level'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62044-3-2023
+docidentifier:
+- content: EVS-EN IEC 62044-3:2023
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62044 specifies measuring methods for power loss and amplitude
+    permeability of magnetic cores forming the closed magnetic circuits intended for
+    use at high excitation levels in inductors, chokes, transformers and similar devices
+    for power electronics applications.The methods given in this document can cover
+    the measurement of magnetic properties for frequencies ranging practically from
+    direct current to 10 MHz, and even possibly higher, for the calorimetric and reflection
+    methods. The applicability of the individual methods to specific frequency ranges
+    is dependent on the level of accuracy that is to be obtained.The methods in this
+    document are basically the most suitable for sine-wave excitations. Other periodic
+    waveforms can also be used; however, adequate accuracy can only be obtained if
+    the measuring circuitry and instruments used are able to handle and process the
+    amplitudes and phases of the signals involved within the frequency spectrum corresponding
+    to the given magnetic flux density and field strength waveforms with only slightly
+    degraded accuracy.NOTE It can be necessary for some magnetically soft metallic
+    materials to follow specific general principles, customary for these materials,
+    related to the preparation of specimens and specified calculations. These principles
+    are formulated in IEC 60404-8-6.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62044-3:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62044-3:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.030'
+    text: Magnetic materials
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62044'
+    partnumber: '3'

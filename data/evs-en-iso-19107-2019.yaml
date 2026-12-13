@@ -1,0 +1,89 @@
+---
+id: EVSENISO191072019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial schema (ISO 19107:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial schema (ISO 19107:2019)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19107-2019
+docidentifier:
+- content: EVS-EN ISO 19107:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies conceptual schemas for describing the spatial characteristics
+    of geographic entities, and a set of spatial operations consistent with these
+    schemas. It treats "vector" geometry and topology. It defines standard spatial
+    operations for use in access, query, management, processing and data exchange
+    of geographic information for spatial (geometric and topological) objects. Because
+    of the nature of geographic information, these geometric coordinate spaces will
+    normally have up to three spatial dimensions, one temporal dimension and any number
+    of other spatially dependent parameters as needed by the applications. In general,
+    the topological dimension of the spatial projections of the geometric objects
+    will be at most three.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19107:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19107:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19107'

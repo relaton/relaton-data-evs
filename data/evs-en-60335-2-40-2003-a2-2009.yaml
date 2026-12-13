@@ -1,0 +1,92 @@
+---
+id: EVSEN603352402003A22009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-40: Particular requirements for electrical heat pumps, air-conditioners
+    and dehumidifiers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety - Part 2-40: Particular
+    requirements for electrical heat pumps, air-conditioners and dehumidifiers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-40-2003-a2-2009
+docidentifier:
+- content: EVS-EN 60335-2-40:2003/A2:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the safety of electric heat pumps, including sanitary hot water
+    heat pumps, air-conditioners, and dehumidifiers incorporating sealed motor-compressors.
+    The maximum rated voltage being not more than 250 V for single phase and 600 V
+    for all other appliances. The referenced appliances may consist of one or more
+    assemblies. If provided in more than one assembly, the assemblies are to used
+    together, and the requirements are based on the use of matched assemblies. Supplementary
+    heaters, or a provision for their seperate installation, are within the scope
+    of this standard, but only heaters which are designed as a part of the appliance
+    package, the controls being incorporated in the appliance
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-40:2002/A2:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-40:2003/A2:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '23.120'
+    text: Ventilators. Fans. Air-conditioners
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-40

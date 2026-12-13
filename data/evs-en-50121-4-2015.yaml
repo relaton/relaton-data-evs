@@ -1,0 +1,100 @@
+---
+id: EVSEN5012142015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Emission and immunity of the signalling and telecommunications
+    apparatus'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 4: Emission
+    and immunity of the signalling and telecommunications apparatus'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50121-4-2015
+docidentifier:
+- content: EVS-EN 50121-4:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to signalling and telecommunication apparatus
+    that is installed inside the railway environment. Signalling and telecommunication
+    apparatus mounted in vehicles is covered by EN 50121-3-2:2015, signalling and
+    telecommunication apparatus installed inside the substation and connected to substation
+    equipment is covered by EN 50121-5:2015.This European Standard specifies limits
+    for emission and immunity and provides performance criteria for signalling and
+    telecommunications (S&T) apparatus (including power supply systems belonging to
+    S&T) which may interfere with other apparatus inside the railway environment,
+    or increase the totalemissions for the railway environment and so risk causing
+    Electro-Magnetic Interference (EMI) to apparatus outside the railway system.Apparatus
+    which complies with the emission levels of EN 61000-6-4 will meet the emission
+    requirements of this standard provided that emissions from any DC power port are
+    within theemissions limits specified for AC power ports.The immunity levels given
+    in this standard apply for- vital equipment such as interlocking or command and
+    control,- apparatus inside the 3 m zone,- ports of apparatus inside the 10 m zone
+    with connection inside the 3 m zone,- ports of apparatus inside the 10 m zone
+    with cable length > 30 m.Other apparatus not covered by at least one of these
+    given cases should be in compliance with EN 61000-6-2.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-4:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '29.080'
+    text: Insulation
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50121'
+    partnumber: '4'

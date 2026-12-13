@@ -1,0 +1,86 @@
+---
+id: EVSEN6232545162016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-6: Publication of information on market, contextual and assembly
+    models for European style market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-6: Publication of
+    information on market, contextual and assembly models for European style market'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62325-451-6-2016
+docidentifier:
+- content: EVS-EN 62325-451-6:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62325-451-6:2016 specifies a UML package for the market information
+    publication business process and its associated document contextual models, assembly
+    models and XML schemas for use within the European style electricity markets.
+    Is based on the European style market contextual model (IEC 62325-351). The relevant
+    aggregate core components defined in IEC 62325-351 have been contextualised into
+    aggregated business information entities to satisfy the requirements of the European
+    style market publication business process.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62325-451-6:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-6:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62325'
+    partnumber: 451-6

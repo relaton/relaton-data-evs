@@ -1,0 +1,87 @@
+---
+id: EVSENIEC627691002020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device integration (FDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: Profiles -- Generic protocols'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device integration (FDI) - Part 100: Profiles -- Generic protocols'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62769-100-2020
+docidentifier:
+- content: EVS-EN IEC 62769-100:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62769-100:2020 specifies an FDI profile of IEC 62769 for generic protocols.
+    That means that all interfaces are defined, and a host can add support for more
+    protocols without changing its implementation. Nevertheless, there are some protocol-specific
+    definitions (PSD) that need to be specified per protocol using this profile. Annex
+    C specifies what PSDs need to be defined per protocol so that FDI Device Packages,
+    FDI Communication Packages for Gateways and FDI Communication Servers, FDI Communication
+    Servers, Gateways and Devices supporting such a protocol can work together in
+    a host not aware about this specific protocol.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-100:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62769-100:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62769'
+    partnumber: '100'

@@ -1,0 +1,96 @@
+---
+id: EVSEN1521322013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Common status message elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - After-theft systems for the recovery of
+    stolen vehicles - Part 2: Common status message elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15213-2-2013
+docidentifier:
+- content: EVS-EN 15213-2:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the basic structure of the message elements,
+    or items of information, that are put together to form the common message sets
+    used in exchanging information in an After Theft System for Vehicle Recovery.
+    Parts 3, 4 and 5 of EN 15213 define the content of these messages. The design
+    is such that all currently identified information can be included in an unambiguous
+    format, while allowing for additional items to be included should they either
+    be required in the future or become available in the future. These message elements
+    can also be referenced in a unique manner and described in plain language for
+    transmission by voice, fax or e-mail. Similarly the data can be encoded in XML
+    language for electronic transmission. Standards for Automatic Vehicle Identification
+    (AVI) and Automatic Equipment Identification (AEI) are being developed by CEN/TC
+    278/WG 12 in parallel with EN ISO 14814. This ATSVR standard does not prejudice
+    that work and does not seek to establish parameters for future AVI/AEI standards.
+    DSRC and AVI standards are seen as the basic technology blocks for types of short-range
+    ATSVR systems. This part of EN 15213 aims to identify the main elements and illustrate
+    the data concepts and way forward.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-2:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15213'
+    partnumber: '2'

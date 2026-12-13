@@ -1,0 +1,78 @@
+---
+id: EVSIEC600501612015A42021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary. Chapter 161: Electromagnetic
+    compatibility (IEC 60050-161:1990/AMD10:2021, identical)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary. Chapter 161: Electromagnetic
+    compatibility (IEC 60050-161:1990/AMD10:2021, identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60050-161-2015-a4-2021
+docidentifier:
+- content: EVS-IEC 60050-161:2015/A4:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EVS-IEC 60050-161:2015.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-161:1990/AMD10:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60050'
+    partnumber: '161'

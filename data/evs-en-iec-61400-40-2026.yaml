@@ -1,0 +1,89 @@
+---
+id: EVSENIEC61400402026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 40: Electromagnetic compatibility (EMC) -- Requirements and test
+    methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 40: Electromagnetic compatibility
+    (EMC) -- Requirements and test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-40-2026
+docidentifier:
+- content: EVS-EN IEC 61400-40:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-40:2026 provides the EMC requirements and test methods that apply
+    to the individual wind turbine and all the sub systems which are part of the wind
+    turbine.The current document applies to measurements on individual wind turbines
+    and not multiple wind turbines.This document defines the requirements and test
+    methods for the verification of the wind turbine performance against radiated
+    emissions and the immunity of their components against conducted and radiated
+    phenomena. This document is applicable to onshore and offshore wind turbines.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-40:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-40:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '40'

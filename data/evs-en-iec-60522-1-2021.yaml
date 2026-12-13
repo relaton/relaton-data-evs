@@ -1,0 +1,110 @@
+---
+id: EVSENIEC6052212021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Diagnostic X-rays
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Determination of quality equivalent filtration and permanent filtration'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Diagnostic X-rays - Part 1: Determination
+    of quality equivalent filtration and permanent filtration'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60522-1-2021
+docidentifier:
+- content: EVS-EN IEC 60522-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60522-1:2020 applies to X-RAY TUBE ASSEMBLIES and to FILTERING MATERIAL,
+    in medical diagnostic applications up to a HIGH VOLTAGE of 150 kV. For HIGH VOLTAGES
+    greater than 50 kV, this document applies to X-RAY TUBE ASSEMBLIES with tungsten
+    or tungsten-alloy TARGETS only. IEC 60522-1:2021 defines the concept of PERMANENT
+    FILTRATION of X-RAY TUBE ASSEMBLIES, and it defines the term FILTERING MATERIAL.
+    Methods are given to determine the PERMANENT FILTRATION of an X-RAY TUBE ASSEMBLY
+    and for determining the QUALITY EQUIVALENT FILTRATION of FILTERING MATERIALS.
+    It contains requirements for statements of compliance of X-RAY TUBE ASSEMBLIES
+    in ACCOMPANYING DOCUMENTS and for markings on X-RAY TUBE ASSEMBLIES, and for indications
+    and statements of compliance of FILTERING MATERIAL. IEC 60522-1:2020 cancels and
+    replaces the second edition of IEC 60522 published in 1999. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the IEC 60522:1999: The scope of the IEC 60522-1 has been
+    changed with respect to second edition of the IEC 60522 as follows: a) As radiotherapy
+    standards do not reference IEC 60522, radiotherapy is no longer in the scope.
+    Consequently, the HIGH VOLTAGE is limited to 150 kV, and copper is no longer used
+    as reference material. b) While IEC 60522:1999 covers only PERMANENT FILTRATION,
+    IEC 60522-1 also covers quite generally “material filtering the X-RAY BEAM incident
+    on the PATIENT”. This concerns materials like ADDED FILTERS, table-tops, a breast
+    COMPRESSION DEVICE, and materials in the BEAM LIMITING DEVICE. For these materials
+    the defined term FILTERING MATERIAL has been introduced. c) In order to provide
+    technical and scientific background and rationale on the content of IEC 60522-1,
+    IEC TR 60522-2 was introduced.'
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60522-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60522-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60522'
+    partnumber: '1'

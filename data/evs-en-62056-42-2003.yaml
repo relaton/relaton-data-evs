@@ -1,0 +1,92 @@
+---
+id: EVSEN62056422003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 42: Physical layer services and procedures for connection-oriented
+    asynchronous data exchange'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering - Data exchange for meter reading, tariff and load
+    control - Part 42: Physical layer services and procedures for connection-oriented
+    asynchronous data exchange'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62056-42-2003
+docidentifier:
+- content: EVS-EN 62056-42:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the physical layer services and protocols within the Companion
+    Specification for Energy Metering (COSEM) three-layer connection oriented profile
+    for asynchronous data communication.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62056-42:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-42:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.10
+    text: Physical layer
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62056'
+    partnumber: '42'

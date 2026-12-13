@@ -1,0 +1,106 @@
+---
+id: EVSEN6004412002A22003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instrument transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Current transformers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instrument transformers - Part 1: Current transformers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60044-1-2002-a2-2003-consolidated
+docidentifier:
+- content: EVS-EN 60044-1:2002+A2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 44 applies to newly manufactured current transformers
+    for use with electrical measuring instruments and electrical protective devices
+    at frequencies from 15 Hz to 100 Hz.Although the requirements relate basically
+    to transformers with separate windings, they are also applicable, where appropriate,
+    to autotransformers.Clause 11 covers the requirements and tests, in addition to
+    those in clauses 3 to 10, that are necessary for current transformers for use
+    with electrical measuring instruments.Clause 12 covers the requirements and tests,
+    in addition to those in clauses 3 to 10, that are necessary for current transformers
+    for use with electrical protective relays, and in particular for forms of protection
+    in which the prime requirement is the maintenance of accuracy up to several times
+    the rated current.For certain protective systems, where the current transformer
+    characteristics are dependant on the overall design of the protective equipment
+    (for example high-speed balanced systems and earth-fault protection in resonant
+    earthed networks), additional requirements are given in clause 13 for class PR
+    transformers and in clause 14 for class PX transformers.Clause 13 covers the requirements
+    and tests in addition to those in clauses 3 to 10 that are necessary for current
+    transformers for use with electrical protective relays, and in particular for
+    forms of protection in which the prime requirement is the absence of remanent
+    flux.Clause 14 covers the requirements and tests in addition to those in clauses
+    3 to 10 that are necessary for current transformers for use with electrical protective
+    relays, and in particular for forms of protection for which knowledge of the transformer’s
+    secondary excitation characteristic, secondary winding resistance, secondary burden
+    resistance and turns ratio is sufficient to assess its performance in relation
+    to the protective relay system with which it is to be used.Current transformers
+    intended for both measurement and protection shall comply with all the clauses
+    of this standard.Instrument transformers (ITs) are consdered to be passive elements.NOTE:
+    For outdoor ITs having voltages ≥ 123 kV the RIV measurements are suitable to
+    cover the requirements of EMC Directive. For guidance of the test procedure EN
+    60694:1996, § 6.3 might be followed.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60044-1:1996 + IEC 60044-1/A1:2000 + IEC 60044-1/A2:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60044-1:1999 + EN 60044-1:1999/A1:2000 + EN 60044-1:1999/A2:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60044'
+    partnumber: '1'

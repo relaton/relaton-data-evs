@@ -1,0 +1,98 @@
+---
+id: EVSEN3001322V2612019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Environmental Engineering (EE);\r\nPower supply interface at the input of Information and Communication Technology (ICT) equipment;\r\nPart 2: -48 V Direct Current (DC)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Environmental Engineering (EE);\r\nPower supply interface at the input of Information and Communication Technology (ICT) equipment;\r\nPart 2: -48 V Direct Current (DC)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-132-2-v2-6-1-2019
+docidentifier:
+- content: EVS-EN 300 132-2 V2.6.1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document contains requirements and measurements methods for
+    the physical interface "A" that is situated between the power supply system(s)
+    and the power consuming ICT equipment.The nominal voltage at power interface "A"
+    of ICT equipment defined in the present document is DC voltage -48 V.The DC power
+    can be supplied by a DC output power system (e.g. based on AC rectifiers on grid
+    or DC/DC converters on solar system, fuel cell, DC engine or fuel cell generator)
+    and also directly supplied by a battery backup in this DC power system. The purpose
+    of the present document is to use a power supply system with the same characteristics
+    for all ICT equipment defined in the area of application:- to facilitate inter
+    working of different types of load units;- to facilitate the standardization of
+    ICT equipment;- to facilitate the installation, operation and maintenance in the
+    same network of ICT equipment and systems from different origins.The present document
+    aims at providing electrical compatibility between the power supply equipment
+    and the power consuming ICT equipment, between different system blocks and loads
+    connected to the same power supply feeding the interface "A" (e.g. control/monitoring,
+    cooling system, etc.).The requirements are defined for:- the power supply input
+    of any type of ICT equipment installed at telecommunication centres that are connected
+    to interface "A" powered by DC;- any type of ICT equipment, installed in access
+    networks and customers'' premises, the DC interface "A" of which is also used
+    by equipment requiring a DC supply source;- any type of ICT equipment powered
+    by DC, used in the fixed and mobile networks installed in different locations
+    such as buildings, shelters, street cabinets.Disturbances on the power supply
+    interface "A" relating to the continuous wave phenomena below 20 kHz are covered
+    within the present document.The present document does not cover safety requirements,
+    they are covered by relevant safety standards.The present document does not cover
+    EMC requirements, they are covered by relevant EMC standards.NOTE: Annex B gives
+    guidance on -60 VDC supply systems.'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 132-2 V2.6.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 132
+    partnumber: '2'

@@ -1,0 +1,81 @@
+---
+id: EVSEN602702002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage test techniques
+  type: title-intro
+- language: en
+  script: Latn
+  content: Partial discharge  measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage test techniques - Partial discharge  measurements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60270-2002
+docidentifier:
+- content: EVS-EN 60270:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The standard is applicable to the measurement of partial discharges which
+    occur in electrical apparatus, components or systems when tested with alternating
+    voltages up to 400 Hz or with direct voltage.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60270:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60270:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60270'

@@ -1,0 +1,101 @@
+---
+id: EVSENIEC6198712024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process measurement and control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data structures and elements in process equipment catalogues
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Generic structures for measuring equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process measurement and control - Data structures and elements
+    in process equipment catalogues - Part 1: Generic structures for measuring equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61987-1-2024
+docidentifier:
+- content: EVS-EN IEC 61987-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61987-1:2024 defines a generic structure in which product features
+    of industrial process measurement devices shall be arranged, in order to facilitate
+    the understanding of product descriptions when they are transferred from one party
+    to another. It applies to the production of catalogues supplied by the manufacturer
+    of such devices and helps the user to formulate their requirements. This document
+    will also serve as a reference document for all future standards which are concerned
+    with process measuring equipment.In addition, this document also provides a basic
+    structure for the production of further standards listing the properties of process
+    control equipment, for example, for actuators and infrastructure devices.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) Addition of a subclause “Digital communication” in Clause
+    5, in order to allow a more comprehensive description of the properties of such
+    an interface;b) Alignment of clause headings, as described in the introduction,
+    to correspond with those of the IEC CDD.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61987-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61987-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61987'
+    partnumber: '1'

@@ -1,0 +1,92 @@
+---
+id: EVSENIEC600343032024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 30-3: Efficiency classes of high voltage AC motors (IE-code)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 30-3: Efficiency classes of high voltage
+    AC motors (IE-code)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60034-30-3-2024
+docidentifier:
+- content: EVS-EN IEC 60034-30-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60034-30-3:2024 specifies efficiency classes for fixed-speed three-phase
+    high-voltage cage induction motors in accordance with IEC 60034-1 that- have a
+    rated voltage exceeding 1 000 V, but not exceeding 11 kV;- have a rated power
+    from 200 kW to 2 000 kW;This document provides the global harmonization of energy-efficiency
+    classes of three-phase cage induction motors with rated voltage above 1 000 V
+    that are rated for direct online starting and fixed-speed operation at a 50 Hz
+    or 60 Hz supply with sinusoidal voltage.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-30-3:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-30-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  - code: 29.160.10
+    text: Components for rotating machines
+  - code: 29.160.30
+    text: Motors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '30'

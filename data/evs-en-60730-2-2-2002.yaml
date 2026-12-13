@@ -1,0 +1,81 @@
+---
+id: EVSEN60730222002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic electrical controls for household and similar use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-2: Particular requirements for thermal motor protectors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls for household and similar use - Part 2-2:
+    Particular requirements for thermal motor protectors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60730-2-2-2002
+docidentifier:
+- content: EVS-EN 60730-2-2:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to the partial evaluation of thermal motor protectors and their
+    inherent safety. Applies also to thermal motor protectors within the scope of
+    IEC 335-1.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60730-2-2:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60730-2-2:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60730'
+    partnumber: 2-2

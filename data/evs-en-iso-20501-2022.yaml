@@ -1,0 +1,97 @@
+---
+id: EVSENISO205012022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Weibull statistics for strength data (ISO 20501:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Fine ceramics (advanced ceramics, advanced technical ceramics) - Weibull
+    statistics for strength data (ISO 20501:2019)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-20501-2022
+docidentifier:
+- content: EVS-EN ISO 20501:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document covers the reporting of uniaxial strength data and the estimation
+    of probability distribution parameters for advanced ceramics which fail in a brittle
+    fashion. The failure strength of advanced ceramics is treated as a continuous
+    random variable. Typically, a number of test specimens with well-defined geometry
+    are brought to failure under well-defined isothermal loading conditions. The load
+    at which each specimen fails is recorded. The resulting failure stresses are used
+    to obtain parameter estimates associated with the underlying population distribution.This
+    document is restricted to the assumption that the distribution underlying the
+    failure strengths is the two-parameter Weibull distribution with size scaling.
+    Furthermore, this document is restricted to test specimens (tensile, flexural,
+    pressurized ring, etc.) that are primarily subjected to uniaxial stress states.
+    Subclauses 6.4 and 6.5 outline methods of correcting for bias errors in the estimated
+    Weibull parameters, and to calculate confidence bounds on those estimates from
+    data sets where all failures originate from a single flaw population (i.e. a single
+    failure mode). In samples where failures originate from multiple independent flaw
+    populations (e.g. competing failure modes), the methods outlined in 6.4 and 6.5
+    for bias correction and confidence bounds are not applicable.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 20501:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20501:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20501'

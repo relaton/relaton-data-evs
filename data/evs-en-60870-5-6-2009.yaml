@@ -1,0 +1,89 @@
+---
+id: EVSEN60870562009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecontrol equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-6: Guidelines for conformance testing for the IEC 60870-5 companion
+    standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Telecontrol equipment and systems - Part 5-6: Guidelines for conformance
+    testing for the IEC 60870-5 companion standards'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60870-5-6-2009
+docidentifier:
+- content: EVS-EN 60870-5-6:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 60870-5 series specifies methods for conformance testing
+    of telecontrol equipment, amongst Substation Automation Systems (SAS) and telecontrol
+    systems, including front-end functions of SCADA. The use of this part of IEC 60870-5
+    facilitates interoperability by providing a standard method of testing protocol
+    implementations, but it does not guarantee interoperability of devices. It is
+    expected that using this part of IEC 60870-5 during testing will minimize the
+    risk of non-interoperability.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60870-5-6:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60870-5-6:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60870'
+    partnumber: 5-6

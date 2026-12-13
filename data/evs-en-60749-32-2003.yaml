@@ -1,0 +1,89 @@
+---
+id: EVSEN60749322003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 32: Flammability of plastic-encapsulated devices (externally induced)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 32:
+    Flammability of plastic-encapsulated devices (externally induced)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-32-2003
+docidentifier:
+- content: EVS-EN 60749-32:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applicable to semiconductor devices (discrete devices and integrated circuits),
+    this test determines whether the device ignites due to external heating.  The
+    test uses a needle flame, simulating the effect of small flames which may result
+    from fault conditions within equipment containing the device
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-32:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-32:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '32'

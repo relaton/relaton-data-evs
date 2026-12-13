@@ -1,0 +1,85 @@
+---
+id: EVSEN60034222010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 22: AC generators for reciprocating internal combustion (RIC)  engine
+    driven generating sets'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 22: AC generators for reciprocating
+    internal combustion (RIC)  engine driven generating sets'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-22-2010
+docidentifier:
+- content: EVS-EN 60034-22:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60034 establishes the principal characteristics of a.c.
+    generators under the control of their voltage regulators when used for reciprocating
+    internal combustion (RIC) engine driven generating set applications and supplements
+    the requirements given in IEC 60034-1. It covers the use of such generators for
+    land and marine use, but excludes generating sets used on aircraft or used to
+    propel land vehicles and locomotives.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-22:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-22:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '22'

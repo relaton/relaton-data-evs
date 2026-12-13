@@ -1,0 +1,83 @@
+---
+id: EVSEN611042002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compact disc video system
+  type: title-intro
+- language: en
+  script: Latn
+  content: 12 cm CD-V
+  type: title-main
+- language: en
+  script: Latn
+  content: Compact disc video system - 12 cm CD-V
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61104-2002
+docidentifier:
+- content: EVS-EN 61104:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies system parameters and applies to the pre-recorded optical reflective
+    disc system called "compact disc video (CD video)" containing digital audio and
+    "Laser Vision" video information. In the case of CD video, this standard modifies
+    the relevant text in IEC 908.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61104:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61104:1992
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61104'

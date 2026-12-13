@@ -1,0 +1,105 @@
+---
+id: EVSENIEC62443242024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Security for industrial automation and control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-4: Security program requirements for IACS service providers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Security for industrial automation and control systems - Part 2-4: Security
+    program requirements for IACS service providers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62443-2-4-2024
+docidentifier:
+- content: EVS-EN IEC 62443-2-4:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62443-2:2023 specifies a comprehensive set of requirements for security-related
+    processes that IACS service providers can offer to the asset owner during integration
+    and maintenance activities of an Automation Solution. Because not all requirements
+    apply to all industry groups and organizations, Subclause 4.1.4 provides for the
+    development of "profiles" that allow for the subsetting of these requirements.
+    Profiles are used to adapt this document to specific environments, including environments
+    not based on an IACS.NOTE 1 The term "Automation Solution" is used as a proper
+    noun (and therefore capitalized) in this document to prevent confusion with other
+    uses of this term. Collectively, the security processes offered by an IACS service
+    provider are referred to as its Security Program (SP) for IACS asset owners. In
+    a related specification, IEC 62443-2-1 describes requirements for the Security
+    Management System of the asset owner.NOTE 2 In general, these security capabilities
+    are policy, procedure, practice and personnel related. Figure 1 illustrates the
+    integration and maintenance security processes of the asset owner, service provider(s),
+    and product supplier(s) of an IACS and their relationships to each other and to
+    the Automation Solution. Some of the requirements of this document relating to
+    the safety program are associated with security requirements described in IEC
+    62443-3-3 and IEC 62443-4-2.NOTE 3 The IACS is a combination of the Automation
+    Solution and the organizational measures necessary for its design, deployment,
+    operation, and maintenance.NOTE 4 Maintenance of legacy system with insufficient
+    security technical capabilities, implementation of policies, processes and procedures
+    can be addressed through risk mitigation.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62443-2-4:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-2-4:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62443'
+    partnumber: '2'

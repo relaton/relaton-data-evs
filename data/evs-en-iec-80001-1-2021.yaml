@@ -1,0 +1,89 @@
+---
+id: EVSENIEC8000112021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application of risk management for IT-networks incorporating medical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Safety, effectiveness and security in the implementation and use
+    of connected medical devices or connected health software'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application of risk management for IT-networks incorporating medical devices
+    - Part 1: Safety, effectiveness and security in the implementation and use of
+    connected medical devices or connected health software'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-80001-1-2021
+docidentifier:
+- content: EVS-EN IEC 80001-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies general requirements for ORGANIZATIONS in the application
+    of RISK MANAGEMENT before, during and after the connection of a HEALTH IT SYSTEM
+    within a HEALTH IT INFRASTRUCTURE, by addressing the KEY PROPERTIES of SAFETY,
+    EFFECTIVENESS and SECURITY whilst engaging appropriate stakeholders.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 80001-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 80001-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '80001'
+    partnumber: '1'

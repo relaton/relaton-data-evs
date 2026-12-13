@@ -1,0 +1,96 @@
+---
+id: EVSEN161022011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: eCall
+  type: title-main
+- language: en
+  script: Latn
+  content: Operating requirements for third party support
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - eCall - Operating requirements for third
+    party support
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16102-2011
+docidentifier:
+- content: EVS-EN 16102:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The objective of implementing a 'Third Party' emergency call is to provide
+    emergency assistance and an automated notification of a traffic accident, using
+    'Third Party Services' packages where such services are supported between the
+    vehicle and a Third Party Service Provider in countries where such notification
+    of an emergency are supported by PSAPs. The first objective of this TPS-eCall
+    is to transfer an emergency message from a vehicle to a Third Party Service Provider
+    (TPSP) in the event of a crash or an emergency, and to establish a voice channel
+    between the in-vehicle equipment and the TPSP. The second objective of this TPS-eCall
+    is, in case of an emergency likely to require assistance from the emergency services,
+    for the TPSP to transfer an emergency message including the data of the Minimum
+    Set of Data (MSD) (as defined in EN 15722) from the TPSP to the most appropriate
+    PSAP and to make best efforts to establish a direct voice contact between that
+    PSAP and the occupants of the vehicle if required by the PSAP. This European Standard
+    specifies the general operating requirements and intrinsic procedures for an invehicle
+    eCall via the services of a Third Party Service Provider (TPSP). This European
+    Standard also provides definition of the service(s) provided to the PSAP and the
+    method and form of service delivery.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16102:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16102'

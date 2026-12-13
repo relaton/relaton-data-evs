@@ -1,0 +1,91 @@
+---
+id: EVSEN616433212003
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Components for low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 321: Specifications for avalanche breakdown diode (ABD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Components for low-voltage surge protective devices - Part 321: Specifications
+    for avalanche breakdown diode (ABD)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61643-321-2003
+docidentifier:
+- content: EVS-EN 61643-321:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Is applicable to avalanche breakdown diodes (ABDs) which represent one
+    type of surge protective device component (hereinafter referred to as SPDC) used
+    in the design and construction of surge protective devices connected to low-voltage
+    power distribution systems, transmission, and signalling networks. Test specifications
+    in this standard are for single ABDs consisting of two terminals. However, multiple
+    ABDs may be assembled within a single package defined as a diode array. Each diode
+    within the array can be tested to this specification. This standard contains a
+    series of test criteria for determining the electrical characteristics of the
+    ABD. From the standard test methods described herein, the performance characteristics
+    and ratings of the ABD can be verified or established for specific packaged designs.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-321:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-321:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.10
+    text: Diodes
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '321'

@@ -1,0 +1,99 @@
+---
+id: EVSENIEC61326212021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-1: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for sensitive test and measurement equipment
+    for EMC unprotected applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-1: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for sensitive test and measurement equipment
+    for EMC unprotected applications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61326-2-1-2021
+docidentifier:
+- content: EVS-EN IEC 61326-2-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61326:2020 specifies more detailed test configurations, operational
+    conditions and performance criteria for equipment with test and measurement circuits
+    (internal or, external to the equipment, or both) that are not EMC protected for
+    operational and/or functional reasons, as specified by the manufacturer. The manufacturer
+    specifies the environment for which the product is intended to be used and selects
+    the appropriate test level specifications of IEC 61326-1:2020.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-2-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-2-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: '2'

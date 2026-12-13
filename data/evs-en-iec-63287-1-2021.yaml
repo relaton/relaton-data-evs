@@ -1,0 +1,93 @@
+---
+id: EVSENIEC6328712021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Generic semiconductor qualification guidelines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Guidelines for IC reliability qualification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Generic semiconductor qualification guidelines
+    - Part 1: Guidelines for IC reliability qualification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63287-1-2021
+docidentifier:
+- content: EVS-EN IEC 63287-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63287 gives guidelines for reliability qualification plans
+    of semiconductor integrated circuit products. This document is not intended for
+    military- and space-related applications.NOTE 1 The manufacturer can use flexible
+    sample sizes to reduce cost and maintain reasonable reliability by this guideline
+    adaptation based on EDR-4708, AEC Q100, JESD47 or other relevant document can
+    also be applicable if it is specified. NOTE 2 The Weibull distribution method
+    used in this document is one of several methods to calculate the appropriate sample
+    size and test conditions of a given reliability project.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63287-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63287-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63287'
+    partnumber: '1'

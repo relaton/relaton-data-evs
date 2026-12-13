@@ -1,0 +1,113 @@
+---
+id: EVSEN61000332013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-3: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limitation of voltage changes, voltage fluctuations and flicker in public
+    low-voltage supply systems, for equipment with rated current <= 16 A per phase
+    and not subject to conditional connection
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of
+    voltage changes, voltage fluctuations and flicker in public low-voltage supply
+    systems, for equipment with rated current <= 16 A per phase and not subject to
+    conditional connection'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-3-3-2013
+docidentifier:
+- content: EVS-EN 61000-3-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 is concerned with the limitation of voltage fluctuations
+    and flickerimpressed on the public low-voltage system.It specifies limits of voltage
+    changes which may be produced by an equipment tested underspecified conditions
+    and gives guidance on methods of assessment.This part of IEC 61000 is applicable
+    to electrical and electronic equipment having an inputcurrent equal to or less
+    than 16 A per phase, intended to be connected to public low-voltagedistribution
+    systems of between 220 V and 250 V line to neutral at 50 Hz, and not subject toconditional
+    connection.Equipment which does not comply with the limits of this part of IEC
+    61000 when tested withthe reference impedance Zref of 6.4, and which therefore
+    cannot be declared compliant withthis part, may be retested or evaluated to show
+    conformity with IEC 61000-3-11. Part 3-11 isapplicable to equipment with rated
+    input current ≤ 75 A per phase and subject to conditionalconnection.The tests
+    according to this part are type tests. Particular test conditions are given in
+    Annex Aand the test circuit is shown in Figure 1.NOTE 1 The limits in this standard
+    relate to the voltage changes experienced by consumers connected at theinterface
+    between the public supply low-voltage network and the equipment user’s installation.
+    Consequently, if theactual impedance of the supply at the supply terminals of
+    equipment connected within the equipment user’sinstallation exceeds the test impedance,
+    it is possible that supply disturbance exceeding the limits could occur.NOTE 2
+    The limits in this standard are based mainly on the subjective severity of flicker
+    imposed on the light from230 V 60 W coiled-coil filament lamps by fluctuations
+    of the supply voltage. For systems with nominal voltage lessthan 220 V line to
+    neutral and/or frequency of 60 Hz, the limits and reference circuit values are
+    underconsideration.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 3-3

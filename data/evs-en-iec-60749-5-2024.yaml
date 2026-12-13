@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6074952024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Steady-state temperature humidity bias life test'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 5:
+    Steady-state temperature humidity bias life test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60749-5-2024
+docidentifier:
+- content: EVS-EN IEC 60749-5:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60749-5:2023 provides a steady-state temperature and humidity bias
+    life test to evaluate the reliability of non-hermetic packaged semiconductor devices
+    in humid environments. This test method is considered destructive. This edition
+    includes the following significant technical changes with respect to the previous
+    edition:a) The specification of the test equipment is changed to require the need
+    to minimize relative humidity gradients and maximize air flow between semiconductor
+    devices under test;b) The specification of the test equipment fixtures is changed
+    to require the avoidance of condensation on devices under test and on electrical
+    fixtures connecting the devices to the test equipment;c) replacement of references
+    to “virtual junction” with “die”.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-5:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-5:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '5'

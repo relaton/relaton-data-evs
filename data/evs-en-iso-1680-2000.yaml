@@ -1,0 +1,85 @@
+---
+id: EVSENISO16802000
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test code for the measurement of airborne noise emitted by rotating electrical
+    machinery
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics - Test code for the measurement of airborne noise emitted by
+    rotating electrical machinery
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-1680-2000
+docidentifier:
+- content: EVS-EN ISO 1680:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies all the information necessary to carry out efficiently
+    and under standardized conditions the determination, declaration and verification
+    of the noise emission characteristics ofrotating electrical machines. It specifies
+    noise measurement methods that can be used, and specifies the operating and mounting
+    conditions that shall be used for the test.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1680:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1680:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1680'

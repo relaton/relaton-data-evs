@@ -1,0 +1,100 @@
+---
+id: EVSEN1680312020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport Systems (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions and system engineering procedures for the establishment
+    and assessment of performances'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space - Use of GNSS-based positioning for road Intelligent Transport Systems
+    (ITS) - Part 1: Definitions and system engineering procedures for the establishment
+    and assessment of performances'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16803-1-2020
+docidentifier:
+- content: EVS-EN 16803-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EN 16803-1 addresses the final stage of the performance management approach,
+    i.e. the assessment of the whole Road ITS system performance equipped with a given
+    Positioning System, using the Sensitivity analysis method.EN 16803-1 addresses
+    the identification and the definition the positioning performance features and
+    metrics required for Positioning System assessment.This document gives definitions
+    of the various items to be considered when specifying an Operational scenario
+    and provides a method to compare finely two environments with respect to their
+    effects on GNSS positioning performance.This document gives definition of the
+    most important terms used all along the document and describes the architecture
+    of a Road ITS system based on GNSS as it is intended in this standard.This document
+    does not address:-  the performance metrics to be used to define the Road ITS
+    system performance requirements, highly depending on the use case and the will
+    of the owner of the system;-  the performance requirements of the various kinds
+    of Road ITS systems;-  the tests that are necessary to assess Positioning System
+    performances (Record and Replay tests for this purpose will be addressed by prEN
+    16803-2 and prEN 16803-3.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16803'
+    partnumber: '1'

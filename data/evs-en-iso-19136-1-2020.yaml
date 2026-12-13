@@ -1,0 +1,106 @@
+---
+id: EVSENISO1913612020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geography Markup Language (GML)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fundamentals (ISO 19136-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Geography Markup Language (GML) - Part 1: Fundamentals
+    (ISO 19136-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19136-1-2020
+docidentifier:
+- content: EVS-EN ISO 19136-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Geography Markup Language (GML) is an XML encoding in accordance with
+    ISO 19118 for the transport and storage of geographic information modelled in
+    accordance with the conceptual modelling framework used in the ISO 19100 series
+    of International Standards and including both the spatial and non-spatial properties
+    of geographic features.This document defines the XML Schema syntax, mechanisms
+    and conventions that:— provide an open, vendor-neutral framework for the description
+    of geospatial application schemas for the transport and storage of geographic
+    information in XML;— allow profiles that support proper subsets of GML framework
+    descriptive capabilities;— support the description of geospatial application schemas
+    for specialized domains and information communities;— enable the creation and
+    maintenance of linked geographic application schemas and datasets;— support the
+    storage and transport of application schemas and datasets;— increase the ability
+    of organizations to share geographic application schemas and the information they
+    describe.Implementers can decide to store geographic application schemas and information
+    in GML, or they can decide to convert from some other storage format on demand
+    and use GML only for schema and data transport.NOTE If an ISO 19109 conformant
+    application schema described in UML is used as the basis for the storage and transportation
+    of geographic information, this document provides normative rules for the mapping
+    of such an application schema to a GML application schema in XML Schema and, as
+    such, to an XML encoding for data with a logical structure in accordance with
+    the ISO 19109 conformant application schema.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19136-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19136-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19136'
+    partnumber: '1'

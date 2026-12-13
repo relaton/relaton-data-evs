@@ -1,0 +1,105 @@
+---
+id: EVSEN6215032015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic active components and devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Optical power variation induced by mechanical disturbance in optical
+    receptacles and transceiver interfaces'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic active components and devices - Test and measurement procedures
+    - Part 3: Optical power variation induced by mechanical disturbance in optical
+    receptacles and transceiver interfaces'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62150-3-2015
+docidentifier:
+- content: EVS-EN 62150-3:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62150-3:2015(E) It has been found that some optical transceivers and
+    receptacles are susceptible to fibre optic cable induced stress when side forces
+    are applied to the mated cable-connector assembly, resulting in variations in
+    the transmitted optical power. The purpose of this part of IEC 62150 is to define
+    physical stress tests to ensure that such optical connections (cable and receptacle)
+    can continue to function within specifications. This standard specifies the test
+    requirements and procedures for qualifying optical devices for sensitivity to
+    coupled power variations induced by mechanical disturbance at the optical ports
+    of the device. This standard applies to active devices with optical receptacle
+    interfaces. This standard describes the testing of transceivers for use with single-mode
+    connectors having either 2,5 mm or 1,25 mm ferrules. This second edition cancels
+    and replaces the first edition published in 2012 and constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition: extension of application field to SC connector interface
+    transceivers in addition to LC connector interface transceivers specified in the
+    first edition as both transceiver interfaces are very important in the industry;
+    addition of a new Annex E dealing with load value difference for connector type
+    in Method A.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62150-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62150-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62150'
+    partnumber: '3'

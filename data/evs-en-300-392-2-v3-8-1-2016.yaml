@@ -1,0 +1,98 @@
+---
+id: EVSEN3003922V3812016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Voice plus Data (V+D); Part 2: Air
+    Interface (AI)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Voice plus Data (V+D); Part 2: Air
+    Interface (AI)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-2-v3-8-1-2016
+docidentifier:
+- content: EVS-EN 300 392-2 V3.8.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines the Air Interface (AI) for the Terrestrial
+    Trunked Radio (TETRA) system supportingVoice plus Data (V+D) conventional access
+    (CA) and direct access (DA) and contains the specifications of the physicallayer,
+    the data link layer and the network layer according to the ISO model.First, it
+    establishes the TETRA radio aspects (layer 1):• it defines and specifies the modulation;•
+    it defines and specifies the radio transmission and reception;• it defines and
+    specifies the synchronization;• it defines and specifies the channel coding;•
+    it defines and specifies the channel multiplexing;• it defines and specifies the
+    control over the radio link.Secondly, it establishes the services, messages and
+    protocols used for voice and circuit mode data transfer, starting withthe upper
+    layers:• it defines and specifies the services provided by the CC sub-entity;•
+    it defines and specifies the services provided by the SS sub-entity;• it defines
+    and specifies the services provided by the SDS sub-entity;• it defines and specifies
+    the protocol used by the Circuit Mode Control Entity (CMCE) to communicate acrossthe
+    air interface in order to offer the services of the Call Control (CC), Supplementary
+    Service (SS) and ShortData Service (SDS) sub-entities;• it defines and specifies
+    the services and protocol used for the management of the users' mobility inside
+    andacross TETRA networks, namely the ones of the Mobility Management (MM) entity
+    and the MLE;• it defines and specifies the services and protocol used in the data
+    link layer subdivided in two sub-entities, theLogical Link Control (LLC) and the
+    Medium Access Control (MAC) entities.Thirdly, it establishes the services, messages
+    and protocols used for packet data transfer:• it defines and specifies the services
+    provided by the Sub-Network Specific Data Control Protocol (SNDCP)sub-entity;•
+    it defines and specifies the protocol used by Sub-Network Specific Data Control
+    Protocol (SNDCP).
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 392-2 V3.8.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: '2'

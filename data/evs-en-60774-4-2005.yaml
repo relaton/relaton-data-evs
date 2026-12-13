@@ -1,0 +1,87 @@
+---
+id: EVSEN6077442005
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Helical-scan video tape cassette system using 12,65 mm (0,5 in) magnetic
+    tape on type VHS
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: S-VHS video cassette system -- ET mode'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Helical-scan video tape cassette system using 12,65 mm (0,5 in) magnetic
+    tape on type VHS - Part 4: S-VHS video cassette system -- ET mode'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60774-4-2005
+docidentifier:
+- content: EVS-EN 60774-4:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The S-VHS ET mode records an S-VHS signal format on a VHS cassette. In
+    this mode, several video signal system recording parameters are switched so that
+    the signal characteristics recorded on the VHS tape are equivalent to S-VHS recording
+    on S-VHS tape. Cassettes recorded in the S-VHS ET mode can be played with an S-VHS
+    based playback system and an VHS equivalent that includes the SQPB function.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60774-4:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60774-4:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60774'
+    partnumber: '4'

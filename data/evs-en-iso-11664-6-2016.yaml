@@ -1,0 +1,87 @@
+---
+id: EVSENISO1166462016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Colorimetry
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: CIEDE2000 Colour-difference formula (ISO/CIE 11664-6:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Colorimetry - Part 6: CIEDE2000 Colour-difference formula (ISO/CIE 11664-6:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11664-6-2016
+docidentifier:
+- content: EVS-EN ISO 11664-6:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This CIE International Standard specifies the method of calculating colour
+    differences according to the CIEDE2000 formula. The Standard is applicable to
+    input values of CIELAB L*, a*, b* coordinates calculated according to ISO 11664-4:2008
+    (E) /CIE S 014-4/E:2007. The Standard may be used for the specification of the
+    colour difference between two colour stimuli perceived as belonging to reflecting
+    or transmitting objects. This includes displays, if they are being used to simulate
+    reflecting or transmitting objects and if the tristimulus values representing
+    the stimuli are appropriately normalized. The Standard does not apply to colour
+    stimuli perceived as belonging to areas that appear to be emitting light as primary
+    light sources, or that appear to be specularly reflecting such light.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/CIE 11664-6:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11664-6:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.180.20
+    text: Colours and measurement of light
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11664'
+    partnumber: '6'

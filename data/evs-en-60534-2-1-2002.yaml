@@ -1,0 +1,88 @@
+---
+id: EVSEN60534212002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Flow capacity'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sizing equations for fluid flow under installed conditions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control valves - Part 2-1: Flow capacity - Sizing equations
+    for fluid flow under installed conditions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60534-2-1-2002
+docidentifier:
+- content: EVS-EN 60534-2-1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to industrial-process control valves and provides the low capacity.
+    This new edition of IEC 534-2-1 covers sizing equations for both incompressible
+    and compressible fluid flow and replaces the first editions of both IEC 534-2-1
+    and IEC 534-2-2, which covered incompressible and compressible fluid flow, respectively.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60534-2-1:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60534-2-1:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60534'
+    partnumber: 2-1

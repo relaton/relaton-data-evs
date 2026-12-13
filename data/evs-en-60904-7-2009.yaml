@@ -1,0 +1,89 @@
+---
+id: EVSEN6090472009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Computation of spectral mismatch error introduced in the testing
+    of a photovoltaic device'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 7: Computation of spectral mismatch error
+    introduced in the testing of a photovoltaic device'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60904-7-2009
+docidentifier:
+- content: EVS-EN 60904-7:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60904 describes the procedure for correcting the bias
+    error introduced in the testing of a photovoltaic device, caused by the mismatch
+    between the test spectrum and the reference spectrum and by the mismatch between
+    the spectral responses (SR) of the reference cell and of the test specimen. The
+    procedure applies only to photovoltaic devices linear in SR as defined in IEC
+    60904-10. This procedure is valid for single junction devices but the principle
+    may be extended to cover multijunction devices. The purpose of this standard is
+    to give guidelines for the correction of measurement bias, should there be a mismatch
+    between both the test spectrum and the reference spectrum and between the reference
+    device SR and the test specimen SR.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-7:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-7:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: '7'

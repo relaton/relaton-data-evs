@@ -1,0 +1,84 @@
+---
+id: EVSEN3033631V1112022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Air Traffic Control Surveillance Radar Sensors;\r\nSecondary Surveillance Radar (SSR);\r\nHarmonised Standard for access to radio spectrum;\r\nPart 1: SSR Interrogator"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Air Traffic Control Surveillance Radar Sensors;\r\nSecondary Surveillance Radar (SSR);\r\nHarmonised Standard for access to radio spectrum;\r\nPart 1: SSR Interrogator"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-363-1-v1-1-1-2022
+docidentifier:
+- content: EVS-EN 303 363-1 V1.1.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for the following equipment used in ground-based ATC Secondary Surveillance
+    Radar systems for civil air navigation.Secondary Surveillance Radar (SSR) with
+    Mode S capabilities which includes mode A/C, transmitting in the 1 030 MHz band
+    with a power not exceeding 4 kW (66 dBm), and receiving in the 1 090 MHz band,
+    used for air traffic control and connected to a rotating antenna. The SSR Interrogator
+    transmits interrogations to aircraft equipped with transponder, receives the corresponding
+    replies, and operates in the frequency bands as indicated in Table 1.Table 1:
+    SSR interrogator service frequency bandsSignals; Service frequency bandsTransmitted;
+    signals 1 030 MHzReceived signals; 1 090 MHzNOTE 1: The relationship between the
+    present document and essential requirements of article 3.2 of Directive 2014/53/EU
+    is given in Annex A.NOTE 2: Systems making use of an electronic scanned antenna
+    are not covered by the present document.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 363-1 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 363
+    partnumber: '1'

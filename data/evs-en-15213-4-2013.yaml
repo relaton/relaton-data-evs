@@ -1,0 +1,100 @@
+---
+id: EVSEN1521342013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: After-theft systems for the recovery of stolen vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Interface and system requirements in terms of long range communication
+    system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - After-theft systems for the recovery of
+    stolen vehicles - Part 4: Interface and system requirements in terms of long range
+    communication system'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15213-4-2013
+docidentifier:
+- content: EVS-EN 15213-4:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies the characteristics required to operate
+    the Long Range ATSVR Architecture.  An ATSVR consists of various elements that
+    communicate and interact through a range of interfaces in accordance with standard
+    procedures and protocols in order to facilitate the recovery of stolen vehicles.
+    These processes may involve a human operator. ATSVR elements include an OBE installed
+    in the vehicles, a range of Detecting Equipment and one or more System Operating
+    Centres. One or more supporting Infrastructure Networks provide communications
+    to support the ATSVR. The ATSVR location function may also include one or more
+    supporting Position Reference Sources. The LR systems use an interface that allows
+    the Detection Equipment to operate some ATSVR Functions at distances greater than
+    the direct line of sight. These LR systems are generally operated with ATSVR Location
+    Functions using long-range communications. This European Standard permits existing
+    proprietary systems to operate using these interface specifications at ATSVR application
+    level. The main subject areas are: a) definition of classes and categories; b)
+    interoperability and compatibility of systems at: 1) functional level; 2) information
+    level; 3) performance level; c) identification of communications supporting infrastructures;
+    d) specification of compatible interfaces for ATSVR applications; e) restriction
+    of specifications to: 1) application level; 2) operating level; 3) user level.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15213-4:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15213'
+    partnumber: '4'

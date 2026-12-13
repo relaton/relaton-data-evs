@@ -1,0 +1,98 @@
+---
+id: EVSENISO1316532024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radium-226
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Test method using coprecipitation and gamma-ray spectrometry (ISO
+    13165-3:2024)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radium-226 - Part 3: Test method using coprecipitation
+    and gamma-ray spectrometry (ISO 13165-3:2024)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13165-3-2024
+docidentifier:
+- content: EVS-EN ISO 13165-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method to determine radium-226 (226Ra) activity
+    concentration in all types of water by coprecipitation followed by gamma-ray spectrometry
+    (see ISO 20042[7]).The method covers the measurement of soluble 226Ra activity
+    concentrations greater than 0,002 Bq·l−1 using a sample volume of up to 100 l
+    of any water type.For water samples with a volume of less than a volume of 1 l,
+    direct gamma-ray spectrometry can be performed following ISO 10703 but with a
+    higher detection limit. The typical detection limit for samples of 1 l to 5 l
+    is in the range of 0,002 to 0,000 40 Bq·l−1[8].NOTE            This test method
+    can be adapted to determine other naturally occurring isotopes of radium, such
+    as 223Ra, 224Ra and 228Ra, if the respective ingrowth periods are taken into account.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13165-3:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13165-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13165'
+    partnumber: '3'

@@ -1,0 +1,83 @@
+---
+id: EVSEN5013111999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intrusion systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Intrusion systems - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50131-1-1999
+docidentifier:
+- content: EVS-EN 50131-1:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard specifies requirements, testing procedures and performance
+    criteria for PS for use in intrusion detection and hold-up-alarm systems in buildings.
+    This standard covers mandatory functions which shall be provided on all PS and
+    optional functions with requirements which may be provided. Other functions associated
+    with intrusion detection and hold-up-alarm not specified in this standard may
+    be provided. Such functions shall not effect the requirements of any mandatory
+    or optional functions
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50131-1:1997+Corr:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50131'
+    partnumber: '1'

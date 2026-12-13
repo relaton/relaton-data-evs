@@ -1,0 +1,92 @@
+---
+id: EVSENISO231962023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of biological equivalence (BEQ) concentrations (ISO 23196:2022)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Calculation of biological equivalence (BEQ) concentrations
+    (ISO 23196:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-23196-2023
+docidentifier:
+- content: EVS-EN ISO 23196:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the derivation of biological equivalence (BEQ)
+    concentrations for results of in vitro bioassays which are based on measuring
+    effects on a biological process such as enzyme induction or cellular growth. The
+    concept described here can be used for any biological assay after the proof of
+    its applicability.To derive BEQ concentrations, the effect on a biological process
+    caused by a sample – i.e. the activity of the sample – is expressed in terms of
+    a concentration of a reference compound which results in an equivalent effect
+    on the process. The term "sample" used in this document addresses environmental
+    samples as well as defined mixtures and pure compounds used as test item in a
+    bioassay. BEQ concentrations can be derived for environmental water samples, extracts
+    of environmental water samples including tap water or solutions of pure chemicals
+    or mixtures of chemicals.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 23196:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 23196:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.70
+    text: Examination of biological properties of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '23196'

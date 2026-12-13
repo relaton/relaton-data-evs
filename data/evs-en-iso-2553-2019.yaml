@@ -1,0 +1,105 @@
+---
+id: EVSENISO25532019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding and allied processes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Symbolic representation on drawings
+  type: title-main
+- language: en
+  script: Latn
+  content: Welded joints (ISO 2553:2019, Corrected version 2021-09)
+  type: title-part
+- language: en
+  script: Latn
+  content: Welding and allied processes - Symbolic representation on drawings - Welded
+    joints (ISO 2553:2019, Corrected version 2021-09)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-2553-2019
+docidentifier:
+- content: EVS-EN ISO 2553:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the rules to be applied for symbolic representation
+    of welded joints on technical drawings. This can include information about the
+    geometry, manufacture, quality and testing of the welds. The principles of this
+    document can also be applied to soldered and brazed joints.It is recognized that
+    there are two different approaches in the global market to designate the arrow
+    side and other side on drawings. In this document:— clauses, tables and figures
+    which carry the suffix letter "A" are applicable only to the symbolic representation
+    system based on a dual reference line;— clauses, tables and figures which carry
+    the suffix letter "B" are applicable only to the symbolic representation system
+    based on a single reference line;— clauses, tables and figures which do not have
+    the suffix letter "A" or "B" are applicable to both systems.The symbols shown
+    in this document can be combined with other symbols used on technical drawings,
+    for example to show surface finish requirements.An alternative designation method
+    is presented which can be used to represent welded joints on drawings by specifying
+    essential design information such as weld dimensions, quality level, etc. The
+    joint preparation and welding process(es) are then determined by the production
+    unit in order to meet the specified requirements.NOTE Examples given in this document,
+    including dimensions, are illustrative only and are intended to demonstrate the
+    proper application of principles.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2553:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 2553:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2553'

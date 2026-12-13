@@ -1,0 +1,80 @@
+---
+id: EVSEN501292026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway Application
+  type: title-intro
+- language: en
+  script: Latn
+  content: Communication, signalling and processing system
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety related electronic systems for signalling
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway Application - Communication, signalling and processing system -
+    Safety related electronic systems for signalling
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50129-2026
+docidentifier:
+- content: EVS-EN 50129:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 50129 applies to safety-related electronic systems (including subsystems and equipment) for railway signalling applications. The standard applies to generic systems (i.e. generic products or systems defining a class of applications), as well as to systems for specific applications.\r\nThis standard applies only to the functional safety of systems. It does not deal with other aspects of safety such as occupational health and safety of personnel or potential threats created by the technology regardless of their intended functions (e.g. presence of sharp edges, presence of electric voltage, presence of combustible material). Cybersecurity aspects of functional safety are addressed only to the extent consistent with the application of the relevant standards, where needed.\r\nEN 50129 applies to all the phases of the life cycle of a safety-related electronic system, focusing in particular on phases from 4 (specification of system requirements) to 10 (system acceptance) as defined in EN 50126-1:2017. Requirements for systems which are not related to safety are outside the scope of this document.\r\nEN 50129 applies primarily to systems, subsystems or equipment which have been specifically designed and manufactured for railway signalling applications. It is also applicable to general-purpose or industrial equipment (e.g. power supplies, display screens, or other commercial off the shelf items) which is procured for use as part of a safety-related electronic system.\r\nThis standard is for railway duty holders, railway suppliers and assessors as well as at safety authorities, although it does not define an approval process to be applied by the safety authorities."
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50129:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '93.100'
+    text: Construction of railways
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50129'

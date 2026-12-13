@@ -1,0 +1,92 @@
+---
+id: EVSENIEC634972026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shunt-connected active correction devices (ACD)
+  type: title-main
+- language: en
+  script: Latn
+  content: Shunt-connected active correction devices (ACD)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63497-2026
+docidentifier:
+- content: EVS-EN IEC 63497:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63497:2026, which is a product standard, is intended to specify the
+    EMC, performance and safety requirements of shunt-connected active correction
+    devices (ACD) with rated system voltages not exceeding 1 000 V AC or 1 500 V DC.These
+    devices can be either cord or permanently connected. They can be movable, stationary,
+    or fixed devices.An ACD includes both a static VAR generator (SVG) and an active
+    harmonic filter (AHF).The primary function of a shunt connected ACD is to do one
+    or more of the following:- active harmonic filtering;- reactive power compensation;-
+    unbalanced load compensation.Additional functions of a shunt-connected ACD, not
+    addressed by this document, can be the following:- flicker compensation;- interharmonic
+    component filtering.In case of hybrid devices, combining a passive harmonic filter
+    and an ACD, this document covers only the active part.This document does not cover-
+    active mitigation functions part of another device (variable speed drive, uninterruptible
+    power supply, dynamic voltage restorer, etc.),- switched power capacitors,- switched
+    inductors,- passive harmonic filters,- energy storage converters, and- series-connected
+    active correction devices.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63497:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63497:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63497'

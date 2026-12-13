@@ -1,0 +1,104 @@
+---
+id: EVSENIEC6180012021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements -- Rating specifications for low voltage
+    adjustable speed DC power drive systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 1: General requirements
+    -- Rating specifications for low voltage adjustable speed DC power drive systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61800-1-2021
+docidentifier:
+- content: EVS-EN IEC 61800-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61800 applies to adjustable speed electric DC power drive
+    systems, which include semiconductor power conversion and the means for their
+    control, protection, monitoring, measurement and the DC motors.It applies to adjustable
+    speed electric power drive systems intended to feed DC motors from a BDM/CDM connected
+    to line-to-line voltages up to and including 1 kV AC 50 Hz or 60 Hz and/or voltages
+    up to and including 1,5 kV DC input side.NOTE 1 Adjustable speed electric AC power
+    drive systems intended to feed AC motors are covered by IEC 61800-2.NOTE 2 This
+    document can be used as a reference for adjustable speed electric power drive
+    systems, intended to feed DC motors from a BDM/CDM connected to line-to-line voltages
+    up to and including 1,5 kV AC, 50 Hz or 60 Hz and/or voltages up to and including
+    2,25 kV DC input side.Traction applications and electric vehicles are excluded
+    from the scope of this document.This document is intended to define the following
+    aspects of a DC power drive system (PDS):- principal parts of the PDS;- ratings
+    and performance;- specifications for the environment in which the PDS is intended
+    to be installed and operated;- other specifications which might be applicable
+    when specifying a complete PDS.This document provides minimum requirements, which
+    may be used for the development of a specification between customer and manufacturer.Compliance
+    with this document is possible only when each topic of this document is individually
+    specified by the customer developing specifications or by product standard committees
+    developing product standards.For some aspects which are covered by specific PDS
+    product standards in the IEC 61800 series, this document provides a short introduction
+    and reference to detailed requirements in these product standards.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61800-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61800'
+    partnumber: '1'

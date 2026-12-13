@@ -1,0 +1,93 @@
+---
+id: EVSEN60034302009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 30: Efficiency classes of single-speed, three-phase, cage-induction
+    motors (IE code)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 30: Efficiency classes of single-speed,
+    three-phase, cage-induction motors (IE code)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-30-2009
+docidentifier:
+- content: EVS-EN 60034-30:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60034 specifies efficiency classes for single-speed, three-phase,
+    50 Hz and 60 Hz, cage-induction motors that:•have a rated voltage UN up to 1 000
+    V;NOTE The standard also applies to motors rated for two or more voltages and/or
+    frequencies.•have a rated output PN between 0,75 kW and 375 kW;•have either 2,
+    4 or 6 poles;•are rated on the basis of either duty type S1 (continuous duty)
+    or S3 (intermittent periodic duty) with a rated cyclic duration factor of 80 %
+    or higher;•are capable of operating direct on-line;•are rated for operating conditions
+    in accordance with IEC 60034-1, Clause 6.Motors with flanges, feet and/or shafts
+    with mechanical dimensions different from IEC 60072-1 are covered by this standard.Geared
+    motors and brake motors are covered by this standard although special shafts and
+    flanges may be used in such motors.Excluded are:•Motors made solely for converter
+    operation in accordance with IEC 60034-25.•Motors completely integrated into a
+    machine (for example pump, fan and compressor) that cannot be tested separately
+    from the machine.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-30:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-30:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '30'

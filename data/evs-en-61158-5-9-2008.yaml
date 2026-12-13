@@ -1,0 +1,97 @@
+---
+id: EVSEN61158592008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-9: Application layer service definition -- Type 9 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 5-9:
+    Application layer service definition -- Type 9 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61158-5-9-2008
+docidentifier:
+- content: EVS-EN 61158-5-9:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: It provides user programs with a means to access the fieldbus communication
+    environment. In this respect, the FAL can be viewed as a "window between corresponding
+    application programs." This standard provides common elements for basic time-critical
+    and non-time-critical messaging communications between application programs in
+    an automation environment and material specific to Type 9 fieldbus. The term "time-critical"
+    is used to represent the presence of a time-window, within which one or more specified
+    actions are required to be completed with some defined level of certainty. Failure
+    to complete specified actions within the time window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life. It includes the following significant changes with respect to the previous
+    edition deletion of the former Type 6 fieldbus, and the placeholder for a Type
+    5 fieldbus data-link layer, for lack of market relevance; addition of new types
+    of fieldbuses; division of this part into multiple parts numbered.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-5-9:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-5-9:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: 5-9

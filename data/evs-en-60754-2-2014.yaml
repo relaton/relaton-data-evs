@@ -1,0 +1,106 @@
+---
+id: EVSEN6075422014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test on gases evolved during combustion of materials from cables
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Determination of acidity (by pH measurement) and conductivity'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Test on gases evolved during combustion of materials from cables - Part
+    2: Determination of acidity (by pH measurement) and conductivity'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60754-2-2014
+docidentifier:
+- content: EVS-EN 60754-2:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60754-2:2011 specifies the apparatus and procedure for the determination
+    of the potential corrosivity of gases evolved during the combustion of materials
+    taken from electric or optical fibre cable constructions by measuring the acidity
+    (pH) and conductivity of an aqueous solution resulting from the gases evolved
+    during the combustion. The general method specified in this standard is intended
+    for the testing of individual components used in a cable construction. Formulae
+    are given for the calculation of a weighted value for a combination of materials
+    found in a specified cable. The use of this method will enable the verification
+    of relevant requirements for either individual components or combined components
+    of a cable construction stated in the appropriate cable specification. A simplified
+    method is included for the testing of individual components where it is required
+    only to demonstrate compliance with a stated performance requirement for quality
+    control purposes. The significant technical changes with respect to the previous
+    edition are as follows:   - improved definition of safety requirements relating
+    to capture of gases;  - introduction of guidance on the preparation of test specimens
+    for more even combustion;  - better expression of tolerances and precision;  -
+    clarification of the conductivity and acidity functions;  - improved definition
+    of the heating procedure;  - greater precision in the definition of the test temperature
+    for the determination of pH value and conductivity;  - correction of the formulae
+    for the calculation of the test results.  IEC 60754-2:2011 has the status of a
+    group safety publication in accordance with IEC Guide 104.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60754-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60754-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60754'
+    partnumber: '2'

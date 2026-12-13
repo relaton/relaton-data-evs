@@ -1,0 +1,81 @@
+---
+id: EVSENV12851999
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information processing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Techniques for using SGML
+  type: title-main
+- language: en
+  script: Latn
+  content: Application for European Standards
+  type: title-part
+- language: en
+  script: Latn
+  content: Information processing - Techniques for using SGML - Application for European
+    Standards
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-env-1285-1999
+docidentifier:
+- content: EVS-ENV 1285:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard defines the formal Document Type Definition (DTD)
+    (i.e. elements required, generic identifiers, attributes, and their structure)
+    to be used in SGML applications for European Standards (EN), European Prestandards
+    (ENV) and Harmonization Documents (HD). This DTD does not apply to corrigenda
+    or amendments. It is applicable for the drafting and publication phase process.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 1285:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1285'

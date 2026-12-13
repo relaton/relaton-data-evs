@@ -1,0 +1,86 @@
+---
+id: EVSEN6246422011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Magnetic resonance equipment for medical imaging
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Classification criteria for pulse sequences'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Magnetic resonance equipment for medical imaging - Part 2: Classification
+    criteria for pulse sequences'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62464-2-2011
+docidentifier:
+- content: EVS-EN 62464-2:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies the description of PULSE SEQUENCES
+    of MAGNETIC RESONANCE imaging. NOTE The classification in this standard is suitable
+    for: - tender texts; - image annotation; - protocol definition; - technical publications.
+    This International Standard does not apply to MAGNETIC RESONANCE spectroscopy.
+    The classification does not focus on image contrast (T1, T2, proton density),
+    as this is defined by PULSE SEQUENCE parameters (e.g. repetition time, echo time)
+    and is not a property of the PULSE SEQUENCE alone. The PULSE SEQUENCE classification
+    does not specify the K-SPACE acquisition scheme, reconstruction algorithm or post-processing.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62464-2:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62464-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62464'
+    partnumber: '2'

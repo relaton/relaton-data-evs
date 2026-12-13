@@ -1,0 +1,85 @@
+---
+id: EVSEN6060352002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for frequencies below 3 MHz for use with printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Edge-socket connectors and two-part connectors for double-sided
+    printed boards with 2,54 mm (0,1 in) spacing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards - Part
+    5: Edge-socket connectors and two-part connectors for double-sided printed boards
+    with 2,54 mm (0,1 in) spacing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60603-5-2002
+docidentifier:
+- content: EVS-EN 60603-5:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard covers a range of connectors with 2.54 mm (0.1 in) spacing
+    intended to connect a double-sided printed board to another printed board or wires.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60603-5:1987
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60603-5:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60603'
+    partnumber: '5'

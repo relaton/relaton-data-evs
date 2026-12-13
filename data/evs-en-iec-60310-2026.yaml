@@ -1,0 +1,101 @@
+---
+id: EVSENIEC603102026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transformers and inductors on board rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Transformers and inductors on board rolling stock
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60310-2026
+docidentifier:
+- content: EVS-EN IEC 60310:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60310:2026 specifies the terms and definitions, classification, service
+    conditions, characteristics and test methods for transformers and inductors on
+    board rolling stock. This document is applicable to traction and auxiliary power
+    transformers installed on board rolling stock and to the various types of power
+    inductors inserted in the traction and auxiliary circuits of rolling stock, of
+    dry or liquid-immersed design. This document is also applicable to the traction
+    transformers of three-phase AC line-side powered vehicles and to the transformers
+    inserted in the single-phase or polyphase auxiliary circuits of vehicles, after
+    agreement between purchaser and manufacturer. This document does not apply to
+    instrument transformers, transformers of a rated output below 1 kVA single-phase
+    or 5 kVA poly-phase, and inductors of a rated output below 1 kVAR single-phase
+    or 5 kVAR poly-phase on board rolling stock. This document does not cover accessories
+    such as tap changers, resistors, heat exchangers, fans, etc., intended for mounting
+    on transformers or inductors, which are tested separately according to the relevant
+    rules. This fifth edition cancels and replaces the fourth edition published in
+    2016. This edition constitutes a technical revision.This edition includes the
+    following significant technical changes with respect to the previous edition:a)
+    typical circuits for transformer and inductors are added;b) letter symbols for
+    cooling methods are added;c) dielectric test table is modified;d) subclauses for
+    the tests of transformers and inductors are restructured;e) temperature test for
+    dry type transformer and dry type inductors are separated in different subclauses;f)
+    requirements for shock and vibration tests are updated according to IEC 61373:20.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60310:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60310:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60310'

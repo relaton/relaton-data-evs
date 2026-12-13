@@ -1,0 +1,89 @@
+---
+id: EVSEN6069511102001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-10: Test flames'
+  type: title-main
+- language: en
+  script: Latn
+  content: 50W horizontal and vertical flame test methods
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire hazard testing - Part 11-10: Test flames - 50W horizontal and vertical
+    flame test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60695-11-10-2001
+docidentifier:
+- content: EVS-EN 60695-11-10:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a small-scale laboratory screening procedure for comparing the
+    relative burning behaviour of vertically or horizontally oriented specimens made
+    from plastic and other non-metallic materials, exposed to a small-flame ignition
+    source of 50 W nominal power. These test methods determine the linear burning
+    rate and the afterflame/afterglow times as well as the damaged length of specimens.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60695-11-10:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-11-10:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60695'
+    partnumber: 11-10

@@ -1,0 +1,88 @@
+---
+id: EVSEN6093332002
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Audio, video and audiovisual systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interconnections and matching values
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Interface for the interconnection of ENG cameras and portable
+    VTRs using non-composite signals, for 625 line/50 field systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Audio, video and audiovisual systems - Interconnections and matching values
+    - Part 3: Interface for the interconnection of ENG cameras and portable VTRs using
+    non-composite signals, for 625 line/50 field systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60933-3-2002
+docidentifier:
+- content: EVS-EN 60933-3:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines an interface which is designed to enable the Electronic News Gathering
+    (ENG) signals produced in a non-composite form to be sent through a parallel link
+    between a camera and a portable video tape recorder (VTR) which are separated
+    by about 5 m to 10 m, instead of being combined in a camera recorder.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60933-3:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60933-3:1992
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60933'
+    partnumber: '3'

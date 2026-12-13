@@ -1,0 +1,79 @@
+---
+id: EVSISOIEC492212025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information security — Secure multiparty computation — Part 1: General
+    (ISO/IEC 4922-1:2023, identical)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information security — Secure multiparty computation — Part 1: General
+    (ISO/IEC 4922-1:2023, identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-4922-1-2025
+docidentifier:
+- content: EVS-ISO/IEC 4922-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies definitions, terminology and processes for secure
+    multiparty computation and related technology, in order to establish a taxonomy
+    and enable interoperability. In particular, this document defines the processes
+    involved in cryptographic mechanisms which compute a function on data while the
+    data are kept private; the participating parties; and the cryptographic properties.The
+    terminology contained in this document is common to the ISO/IEC 4922 series.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 4922-1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4922'
+    partnumber: '1'

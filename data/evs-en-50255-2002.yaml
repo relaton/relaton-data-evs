@@ -1,0 +1,76 @@
+---
+id: EVSEN502552002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Audio Broadcasting system
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of the Receiver Data Interface (RDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Audio Broadcasting system - Specification of the Receiver Data
+    Interface (RDI)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50255-2002
+docidentifier:
+- content: EVS-EN 50255:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Eureka 147 Digital Audio Broadcasting System (1) is able to transmit
+    data rates of up 1.8432 Mbit/s. This data rate occurs in an EEP with a coderate
+    of 0.8 is selected. Audio receivers generally will be capable to decode one or
+    several MCS Subchannels, but will not contain decoders for all possible data services.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50255:1997 + Corr:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50255'

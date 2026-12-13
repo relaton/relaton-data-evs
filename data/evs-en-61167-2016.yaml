@@ -1,0 +1,76 @@
+---
+id: EVSEN611672016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metal halide lamps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance specification
+  type: title-main
+- language: en
+  script: Latn
+  content: Metal halide lamps - Performance specification
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61167-2016
+docidentifier:
+- content: EVS-EN 61167:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61167:2015 specifies the performance requirements for metal halide
+    lamps for general lighting purposes. This third edition replaces the second edition
+    published in 2011. This third edition constitutes a technical revision. This edition
+    includes the following significant technical changes with respect to the previous
+    edition.a) A set of new lamp data sheets (20 W, 35 W, 50 W, 100 W) is introduced.b)
+    Reference to ILCOS (International lamp coding system) is removed from the lamp
+    data sheets and now located in a new annex.c) Information on outer bulb temperature
+    (and in some cases also on pin temperature and temperature adjacent to cap) is
+    replaced with an explanation on differences in manufacturers' construction; this
+    explanation is given in detail in a new annex.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61167:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61167:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.30
+    text: Fluorescent lamps. Discharge lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61167'

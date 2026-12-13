@@ -1,0 +1,79 @@
+---
+id: EVSEN501552026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Electronic equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50155-2026
+docidentifier:
+- content: EVS-EN 50155:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-05-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 50155 specifies the requirements for design, manufacturing, documentation and testing of any electronic equipment installed on-board of rolling stock.  It also describes the electrical and environmental operating conditions. This standard applies to all electronic equipment for control, regulation, protection, diagnostic, energy supply installed on railway vehicles and any relevant elements of rolling stock subsystems (for example external doors, On-Board ETCS functionality, wheel slide protection).\r\nFor the purpose of EN 50155, electronic equipment is defined as equipment composed of electronic components (for example resistors, capacitors, transistors, diodes, integrated circuits, hybrids, application specific integrated circuits, wound components and relays) and recognised associated components (for example connectors, mechanical parts). These components are mainly mounted on printed circuit boards. Sensors (like current, voltage, speed) and semiconductor drive units for power electronic devices are also covered by EN 50155. Complete semiconductor drive units and power converters are covered by EN 61287-1.\r\nSpecific requirements related to practices necessary to ensure defined safety integrity level or functional safety are not covered by EN 50155. Nevertheless, this standard applies to the hardware of all rolling stock electronic equipment or systems performing safety-related functions. The software development requirements for on-board railway equipment are specified by EN 50716."
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50155:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50155'

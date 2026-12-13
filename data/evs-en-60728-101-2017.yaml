@@ -1,0 +1,91 @@
+---
+id: EVSEN607281012017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 101: System performance of forward paths loaded with digital channels
+    only'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 101: System performance of forward paths loaded with digital channels only'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-101-2017
+docidentifier:
+- content: EVS-EN 60728-101:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60728-101:2016 is applicable to any cable network (including individual
+    receiving systems) distributing only digital channels having in the forward path
+    a coaxial cable output and primarily intended for television and sound signals
+    operating between about 30 MHz and 3 000 MHz. This standard specifies the basic
+    methods of measurement of the operational characteristics of a cable network having
+    coaxial cable outputs in order to assess the performance of these systems and
+    their performance limits.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-101:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-101:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '101'

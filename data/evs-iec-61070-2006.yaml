@@ -1,0 +1,76 @@
+---
+id: EVSIEC610702006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Compliance test procedures for steady-state availability
+  type: title-main
+- language: en
+  script: Latn
+  content: Compliance test procedures for steady-state availability
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-61070-2006
+docidentifier:
+- content: EVS-IEC 61070:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies techniques for availability performance testing of frequently
+    maintained items when the availability performance measure used is either steady-state
+    availability or steady-state unavailability. Applies to compliance testing of
+    the steady-state availability.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61070:1991
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61070'

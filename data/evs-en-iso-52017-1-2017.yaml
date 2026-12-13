@@ -1,0 +1,98 @@
+---
+id: EVSENISO5201712017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sensible and latent heat loads and internal temperatures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Generic calculation procedures (ISO 52017-1:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Sensible and latent heat loads and internal
+    temperatures - Part 1: Generic calculation procedures (ISO 52017-1:2017)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-52017-1-2017
+docidentifier:
+- content: EVS-EN ISO 52017-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 52017-1:2017 specifies the general assumptions, boundary conditions
+    and equations for the calculation, under transient hourly or subhourly conditions,
+    of the internal temperatures (air and operative) and/or the heating, cooling and
+    humidification and dehumidification loads to hold a specific (temperature, moisture)
+    set point, in a single building zone. No specific numerical techniques are imposed
+    by ISO 52017-1:2017.Specific calculation procedures based on the generic calculation
+    procedures of ISO 52017-1:2017 are given in ISO 52016-1. The specific simplifications,
+    assumptions and boundary conditions in ISO 52016-1 are tailored to the respective
+    application areas, such as the energy need for heating and cooling and for humidification
+    and dehumidification, hourly internal temperature, design heating and cooling
+    and humidification and dehumidification load.NOTE Table 1 in the Introduction
+    shows the relative position of ISO 52017-1:2017 within the set of EPB standards
+    in the context of the modular structure as set out in ISO 52000-1.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 52017-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 52017-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '52017'
+    partnumber: '1'

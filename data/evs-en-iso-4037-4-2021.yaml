@@ -1,0 +1,97 @@
+---
+id: EVSENISO403742021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: X and gamma reference radiation for calibrating dosemeters and doserate
+    meters and for determining their response as a function of photon energy
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Calibration of area and personal dosemeters in low energy X reference
+    radiation fields (ISO 4037-4:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radiological protection - X and gamma reference radiation for calibrating
+    dosemeters and doserate meters and for determining their response as a function
+    of photon energy - Part 4: Calibration of area and personal dosemeters in low
+    energy X reference radiation fields (ISO 4037-4:2019)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-4037-4-2021
+docidentifier:
+- content: EVS-EN ISO 4037-4:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document gives guidelines on additional aspects of the characterization
+    of low energy photon radiations and on the procedures for calibration and determination
+    of the response of area and personal dose(rate)meters as a function of photon
+    energy and angle of incidence. This document concentrates on the accurate determination
+    of conversion coefficients from air kerma to Hp(10), H*(10), Hp(3) and H'(3) and
+    for the spectra of low energy photon radiations. As an alternative to the use
+    of conversion coefficients the direct calibration in terms of these quantities
+    by means of appropriate reference instruments is described.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4037-4:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4037-4:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4037'
+    partnumber: '4'

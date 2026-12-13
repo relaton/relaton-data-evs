@@ -1,0 +1,85 @@
+---
+id: EVSENISO1340822011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aseptic processing of health care products
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Filtration (ISO 13408-2:2003)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aseptic processing of health care products - Part 2: Filtration (ISO 13408-2:2003)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13408-2-2011
+docidentifier:
+- content: EVS-EN ISO 13408-2:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 13408 specifies requirements for sterilizing filtration
+    as part of aseptic processing of health care products. It also offers guidance
+    to filter users concerning general requirements for set-up, validation and routine
+    operation of a sterilizing filtration process, to be used for aseptic processing
+    of health care products. This part of ISO 13408 is not applicable to removal of
+    viruses. Sterilizing filtration is not applicable to fluids containing particles
+    as effective ingredient larger than the pore size of a filter (e.g. bacterial
+    whole-cell vaccines).
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13408-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13408-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.080.01
+    text: Sterilization and disinfection in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13408'
+    partnumber: '2'

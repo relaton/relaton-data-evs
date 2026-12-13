@@ -1,0 +1,86 @@
+---
+id: EVSENISO107812015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: HL7 Electronic Health Records-System Functional Model, Release 2 (EHR FM)
+    (ISO 10781:2015)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health Informatics - HL7 Electronic Health Records-System Functional Model,
+    Release 2 (EHR FM) (ISO 10781:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10781-2015
+docidentifier:
+- content: EVS-EN ISO 10781:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The HL7 EHR System Functional Model provides a reference list of functions
+    that may be present in an Electronic Health Record System (EHR-S). The function
+    list is described from a user perspectivewith the intent to enable consistent
+    expression of system functionality. This EHR-S Functional Model, through the creation
+    of Functional Profiles for care settings and realms, enables a standardized description
+    and common understanding of functions sought or available in a given setting (e.g.
+    intensivecare, cardiology, office practice in one country or primary care in another
+    country).
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/HL7 10781:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10781:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10781'

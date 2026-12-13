@@ -1,0 +1,81 @@
+---
+id: EVSEN603102016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Traction transformers and inductors on board rolling Stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Traction transformers and inductors on board rolling
+    Stock
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60310-2016
+docidentifier:
+- content: EVS-EN 60310:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60310:2016 applies to traction and auxiliary power transformers installed
+    on board rolling stock and to the various types of power inductors inserted in
+    the traction and auxiliary circuits of rolling stock, of dry or liquid-immersed
+    design. This standard can also be applied, after agreement between purchaser and
+    manufacturer, to the traction transformers of three-phase AC line-side powered
+    vehicles and to the transformers inserted in the single-phase or poly-phase auxiliary
+    circuits of vehicles, except instrument transformers and transformers of a rated
+    output below 1 kVA single-phase or 5 kVA poly-phase. This new edition takes into
+    account the new generic railway standards, more specifically general service conditions
+    referring to IEC 62498-1 and shock and vibration considerations referring to IEC
+    61373. It also includes the following significant technical changes with regard
+    to the previous edition:- temperature limits;- temperature-rise test;- dielectric
+    tests;- partial discharge test;- inductance measurement methods;- voltage between
+    terminals withstand test, etc.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60310:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60310:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60310'

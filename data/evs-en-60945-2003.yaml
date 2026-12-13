@@ -1,0 +1,92 @@
+---
+id: EVSEN609452003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods of testing and required test results
+  type: title-part
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems - General
+    requirements - Methods of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60945-2003
+docidentifier:
+- content: EVS-EN 60945:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard assists in meeting a requirement of the International
+    Convention for Safety of Life at Sea (SOLAS), adopted by the International Maritime
+    Organization (IMO), that the radio equipment definedin chapters III and IV, and
+    the navigation equipment defined in chapter V of the Convention, be type-approved
+    by administrations to conform with performance standards not inferior to those
+    adopted by the IMO.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60945:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60945:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60945'

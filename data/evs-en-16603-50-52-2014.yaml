@@ -1,0 +1,95 @@
+---
+id: EVSEN1660350522014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: SpaceWire
+  type: title-main
+- language: en
+  script: Latn
+  content: Remote memory access protocol
+  type: title-part
+- language: en
+  script: Latn
+  content: Space engineering - SpaceWire - Remote memory access protocol
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-50-52-2014
+docidentifier:
+- content: EVS-EN 16603-50-52:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: There is a number of communication protocols that can be used in conjunction
+    with the SpaceWire Standard (ECSS-E-ST-50-12), to provide a comprehensive set
+    of services for onboard user applications. To distinguish between the various
+    protocols a protocol identifier is used, as specified in ECSS-E-ST-50-51.This
+    Standard specifies the Remote Memory Access protocol (RMAP), which is one of these
+    protocols that works over SpaceWire.The aim of RMAP is to support reading from
+    and writing to memory in a remote SpaceWire node. RMAP can be used to configure
+    aSpaceWire network, control SpaceWire nodes, and to transfer data to and from
+    SpaceWire nodes. RMAP is specified in this Standard.This standard may be tailored
+    for the specific characteristic and constrains of a space project in conformance
+    with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-50-52C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-50-52:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 50-52

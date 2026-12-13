@@ -1,0 +1,116 @@
+---
+id: EVSENIEC6007742019
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electric equipment for rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Electrotechnical components -- Rules for AC circuit-breakers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electric equipment for rolling stock - Part 4:
+    Electrotechnical components -- Rules for AC circuit-breakers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60077-4-2019
+docidentifier:
+- content: EVS-EN IEC 60077-4:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: In addition to the general requirements of IEC 60077-2, this part of IEC
+    60077 gives rules for AC circuit-breakers, the main contacts of which are connected
+    to AC overhead contact lines; the nominal voltage of these circuits being in accordance
+    with IEC 60850.This document, together with IEC 60077-2, states specifically:a)
+    the characteristics of the circuit-breakers;b) the service conditions with which
+    circuit-breakers comply with reference to:– operation and behaviour in normal
+    service;– operation and behaviour in short-circuit;– dielectric properties;c)
+    the tests for confirming the compliance of the components with the characteristics
+    under the service conditions and the methods to be adopted for these tests;d)
+    the information to be marked on, or given with the circuit-breaker.NOTE 1 Circuit-breakers
+    which are dealt with in this document can be provided with devices for automatic
+    opening under pre-determined conditions other than those of overcurrent, for example,
+    undervoltage and reversal of power flow direction. This document does not deal
+    with the verification of operation under such predeterminedconditions.NOTE 2 The
+    incorporation of electronic components or electronic sub-assemblies into electrotechnical
+    components is now common practice.Although this document is not applicable to
+    electronic equipment, the presence of electronic components does not provide a
+    reason to exclude such electrotechnical components from the scope. Electronic
+    sub-assemblies included in the circuit-breakers comply with the relevant standard
+    for electronics(IEC 60571).NOTE 3 Certain of these rules, after agreement between
+    the user and the manufacturer, are used for electrotechnical components installed
+    on vehicles other than rail rolling stock such as mine locomotives, trolleybuses,
+    etc. In this case, particular additional requirements can be necessary.This document
+    does not cover industrial circuit-breakers which comply with IEC 62271-100. For
+    these, in order to ensure satisfactory operation, this document is used to specify
+    only the particular requirements for rolling stock. In such cases, a specific
+    document states the additional requirements with which the industrial circuit-breakers
+    comply, for example:– either to be adapted (e.g. for control voltage, environmental
+    conditions, etc.);– or to be installed and used so that they do not have to endure
+    specific rolling stock conditions;– or to be additionally tested to prove that
+    these components can withstand satisfactorily the rolling stock conditions.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60077-4:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60077-4:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60077'
+    partnumber: '4'

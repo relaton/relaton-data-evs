@@ -1,0 +1,88 @@
+---
+id: EVSEN60034282013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 28: Test methods for determining quantities of equivalent circuit
+    diagrams for three-phase low-voltage cage induction motors (IEC 60034-28:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 28: Test methods for determining quantities
+    of equivalent circuit diagrams for three-phase low-voltage cage induction motors
+    (IEC 60034-28:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-28-2013
+docidentifier:
+- content: EVS-EN 60034-28:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 60034 series applies to three-phase low-voltage cage
+    induction motors of frame numbers 56 to 400 as specified in IEC 60072-1. This
+    standard establishes procedures to obtain values for elements of single phase
+    equivalent circuit diagrams from tests and defines standard elements of these
+    diagrams.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-28:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-28:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '28'

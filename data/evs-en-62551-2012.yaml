@@ -1,0 +1,95 @@
+---
+id: EVSEN625512012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Analysis techniques for dependability
+  type: title-intro
+- language: en
+  script: Latn
+  content: Petri net techniques (IEC 62551:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Analysis techniques for dependability - Petri net techniques (IEC 62551:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62551-2012
+docidentifier:
+- content: EVS-EN 62551:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard provides guidance on a Petri net based methodology
+    for dependability purposes. It supports modelling a system, analysing the model
+    and presenting the analysis results. This methodology is oriented to dependability-related
+    measures with all the related features, such as reliability, availability, production
+    availability, maintainability and safety (e.g. safety integrity level (SIL) [2]
+    related measures). This standard deals with the following topics in relation to
+    Petri nets: a) defining the essential terms and symbols and describing their usage
+    and methods of graphical representation; b) outlining the terminology and its
+    relation to dependability; c) presenting a step-by-step approach for 1) dependability
+    modelling with Petri nets, 2) guiding the usage of Petri net based techniques
+    for qualitative and quantitative dependability analyses, 3) representing and interpreting
+    the analysis results; d) outlining the relationship of Petri nets to other modelling
+    techniques; e) providing practical examples. This standard does not give guidance
+    on how to solve mathematical problems that arise when analysing a PN; such guidance
+    can be found in [3] and [4]. This standard is applicable to all industries where
+    qualitative and quantitative dependability analyses is performed.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62551:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62551:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62551'

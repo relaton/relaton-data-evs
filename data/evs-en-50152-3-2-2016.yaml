@@ -1,0 +1,96 @@
+---
+id: EVSEN50152322016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particular requirements for a.c. switchgear -- Part 3-2: Measurement,
+    control and protection devices for specific use in a.c. traction systems -- Current
+    transformers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Particular requirements for
+    a.c. switchgear -- Part 3-2: Measurement, control and protection devices for specific
+    use in a.c. traction systems -- Current transformers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50152-3-2-2016
+docidentifier:
+- content: EVS-EN 50152-3-2:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This EN 50152-3-2 is applicable to new current transformers which arefor
+    indoor or outdoor fixed installations in tractions systems, andoperated with an
+    a.c. line voltage and frequency as specified in EN 50163.NOTE 1   EN 50163 specifies
+    the a.c. traction systems 15 kV 16,7 Hz and 25 kV 50 Hz.As rails of a.c. traction
+    systems are connected to earth and included in the return current path all phase
+    to earth voltages will be within the tolerances as specified in EN 50163. Nevertheless
+    phase to phase voltages may be higher e.g. in autotransformer systems.Current
+    transformers are mainly used withmeasurement instruments,protective devices.This
+    EN 50152-3-2 shall also be applied to current transformers other than inductive
+    types as far as reasonably possible. Requirements of this EN 50152-3-2 prevail.NOTE
+    2  Combined current and voltage transformers are typically not used in fixed installations.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152-3-2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50152'
+    partnumber: 3-2

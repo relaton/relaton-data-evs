@@ -1,0 +1,83 @@
+---
+id: EVSEN72662000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunications integrated circuit(s) cards and terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Telecommunication features'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - Telecommunications integrated circuit(s)
+    cards and terminals - Part 6: Telecommunication features'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-726-6-2000
+docidentifier:
+- content: EVS-EN 726-6:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of EN 726 defines telecommunication features using IC cards.
+    These telecommunication features may be used by more than one application. This
+    part of EN 726 describes the card-terminal interface. However, when needed the
+    system is considered as well. This part of EN 726 describes the following telecommunication
+    features: - Abbreviated Dialling; - Last Number Dialling (stored within the card);
+    - Fixed Number Dialling.'
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 726-6:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '726'
+    partnumber: '6'

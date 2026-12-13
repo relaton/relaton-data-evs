@@ -1,0 +1,91 @@
+---
+id: EVSEN6271412014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Engineering data exchange format for use in industrial automation systems
+    engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Architecture and General Requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering - Part 1: Architecture and General Requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62714-1-2014
+docidentifier:
+- content: EVS-EN 62714-1:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62714-1:2014 is a solution for data exchange focusing on the domain
+    of automation engineering. The data exchange format defined in the IEC 62714 series
+    (Automation Markup Language, AML) is an XML schema based data format and has been
+    developed in order to support the data exchange in a heterogeneous engineering
+    tools landscape. The goal of AML is to interconnect engineering tools in their
+    different disciplines, e.g. mechanical plant engineering, electrical design, process
+    engineering, process control engineering, HMI development, PLC programming, robot
+    programming, etc.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62714-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62714-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.060'
+    text: Languages used in information technology
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62714'
+    partnumber: '1'

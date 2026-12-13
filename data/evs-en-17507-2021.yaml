@@ -1,0 +1,91 @@
+---
+id: EVSEN175072021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road Vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Portable Emission Measuring Systems (PEMS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Performance Assessment
+  type: title-part
+- language: en
+  script: Latn
+  content: Road Vehicles - Portable Emission Measuring Systems (PEMS) - Performance
+    Assessment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17507-2021
+docidentifier:
+- content: EVS-EN 17507:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the procedures for assessing the performance of test
+    equipment that is used for the on-road measurement of tailpipe emissions of light-duty
+    vehicles, on the basis of a common test procedure that simulates the range of
+    conditions experienced during on-road tests.This document prescribes:- the tests
+    to be conducted, and,- a procedure to determine, for any type of PEMS equipment,
+    an appropriate uncertainty margin to reflect its performance over those conditions.The
+    key test variables are as follows (but not limited to the ones mentioned):a) temperature,
+    humidity and pressure and step-wise or gradual changes,b) acceleration and deceleration
+    (longitudinal and lateral),c) vibration, inclination and shock tests,d) instrument
+    positioning on a vehicle,e) combinations of (1) to (4),f) cross-interferences,g)
+    signal-processing, data treatment and time alignment, andh) calculation methods
+    (excluding the regulatory post-processing of data).
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17507:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17507'

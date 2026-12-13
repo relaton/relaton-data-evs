@@ -1,0 +1,94 @@
+---
+id: EVSEN14908102025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Web Services for Control Networking Protocol Specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 10: Web Services for Control Networking
+    Protocol Specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14908-10-2025
+docidentifier:
+- content: EVS-EN 14908-10:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies an open and extensible standard for residential,
+    commercial, and industrial control and automation applications using the EN 14908-1
+    control network protocol and related protocols (EN 14908-2 to EN 14908-9) to provision
+    and manage IoT devices, to access and update data from the devices, and to aggregate
+    data from diverse devices and protocols for delivery to external applications
+    and services.The  web services as specified in this document are implemented on
+    a central gateway or edge server that communicates with multiple sensor, actuator,
+    and controller edge devices using one or more edge protocols such as EN 14908-1,
+    and also interfaces with one or more enterprise and cloud services or applications.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-10:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14908'
+    partnumber: '10'

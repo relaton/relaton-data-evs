@@ -1,0 +1,92 @@
+---
+id: EVSENIEC61326262025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-6: Particular requirements -- In vitro diagnostic (IVD) medical
+    electrical equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-6: Particular requirements -- In vitro diagnostic (IVD)
+    medical electrical equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61326-2-6-2025
+docidentifier:
+- content: EVS-EN IEC 61326-2-6:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61326-2-6 applies to the basic safety and essential performance of in vitro diagnostic medical electrical equipment (IVD MEE). IEC 61326-2-6 applies to the basic safety and essential performance of IVD MEE in the presence of electromagnetic disturbances and to electromagnetic disturbances emitted by IVD MEE. Basic safety with regard to electromagnetic disturbances is applied to all IVD MEE.\r\nThis edition includes the following significant technical changes with respect to the previous edition:\r\n- Update of the document with respect to test levels and documentation.\r\nIEC 61326-2-6:2025 text has been approved in Europe as EN IEC 61326-2-6:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-2-6:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-2-6:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: '2'

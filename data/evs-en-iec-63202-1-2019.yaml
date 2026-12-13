@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6320212019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic cells
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Measurement of light-induced degradation of crystalline silicon
+    photovoltaic cells'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic cells - Part 1: Measurement of light-induced degradation
+    of crystalline silicon photovoltaic cells'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63202-1-2019
+docidentifier:
+- content: EVS-EN IEC 63202-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63202 describes procedures for measuring the light-induced
+    degradation (LID) of crystalline silicon photovoltaic (PV) cells in simulated
+    sunlight. The magnitude of LID in a crystalline silicon PV cell is determined
+    by comparing maximum output power at Standard Test Conditions (STC) before, and
+    after, exposure to simulated sunlight at a specified temperature and irradiance.The
+    purpose of this document is to provide standardized PV cell LID information to
+    help PV module manufacturers in minimizing the mismatch between cells within the
+    same module, thereby maximizing power yield.When compared to PV module LID measurements
+    described in the IEC 61215 series, several extra experimental factors have been
+    found to show significant impact on the PV cell LID test, which were not considered
+    by IEC 61215-2. This document provides a conditioning and measurements procedure
+    and parameter settings required for consistent PV cell LID measurements.LID magnitude
+    is one important factor of cell quality. For cells from the same sorting bin,
+    the most important factor is the distribution of output power after LID.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63202-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63202-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63202'
+    partnumber: '1'

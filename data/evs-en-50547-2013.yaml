@@ -1,0 +1,92 @@
+---
+id: EVSEN505472013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Batteries for auxiliary power supply systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Batteries for auxiliary power supply systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50547-2013
+docidentifier:
+- content: EVS-EN 50547:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies rechargeable lead acid and NiCd-batteries
+    for 110 V voltage auxiliary power supply system for railway vehicles. This standard
+    may be applied to other rolling stock types (e.g. light rail vehicles, tramways,
+    metros…) if these are not in the scope of another specific standard. Others technologies
+    like NiMh or Lithium are not covered by this standard at present. The standard
+    focuses on:  - the description of mechanical interfaces: dimensions of the cells
+    or monobloc batteries, main terminals and preferred sizes of the mounting space
+    of the battery systems for lead acid batteries,  - the description of mechanical
+    interfaces: dimensions of the trays and main terminals for NiCd batteries (as
+    they have different characteristics depending on the technology), - description
+    of electrical interfaces: capacity, voltage and charging characteristic. This
+    standard restricts the variety of different types provided by EN 60254 and EN
+    60896 for lead acid batteries and defines the use of cells compliant to EN 60623
+    and EN 62259 for NiCd-Batteries. The main objective of this standard is to achieve
+    interchangeability of the battery cells and monobloc for lead acid batteries and
+    the interchangeability of the battery trays for NiCd batteries.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50547:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.01
+    text: Galvanic cells and batteries in general
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50547'

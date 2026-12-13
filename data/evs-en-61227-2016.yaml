@@ -1,0 +1,89 @@
+---
+id: EVSEN612272016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control rooms
+  type: title-main
+- language: en
+  script: Latn
+  content: Operator controls
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Control rooms - Operator controls
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61227-2016
+docidentifier:
+- content: EVS-EN 61227:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61227:2008 identifies the Human-Machine Interface (HMI) requirements
+    for discrete controls, multiplexed conventional systems, and soft control systems.
+    To be used with IEC 60964 and IEC 61772. Is intended for application to the design
+    of new main control rooms in nuclear power plants designed to IEC 60964. This
+    new edition takes into account the fact that computer design engineering techniques
+    have advanced significantly during recent years.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61227:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61227:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61227'

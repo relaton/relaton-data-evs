@@ -1,0 +1,94 @@
+---
+id: EVSEN3191422V1212025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Trust Infrastructures (ESI);\r\nPAdES digital signatures; \r\nPart 2: Additional PAdES signatures profiles"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Trust Infrastructures (ESI);\r\nPAdES digital signatures; \r\nPart 2: Additional PAdES signatures profiles"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-142-2-v1-2-1-2025
+docidentifier:
+- content: EVS-EN 319 142-2 V1.2.1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines multiple profiles for PAdES digital signatures
+    which are digital signatures embedded within a PDF file. The present document
+    contains a profile for the use of PDF signatures, as described in ISO 32000-2
+    and based on CMS digital signatures, that enables greater interoperability for
+    PDF signatures by providing additional restrictions beyond those of ISO 32000-2.
+    This first profile is not related to ETSI EN 319 142-1. The present document also
+    contains a second set of profiles that extend the scope of the profile in ETSI
+    EN 319 142-1, while keeping some features that enhance interoperability of PAdES
+    signatures. These profiles define three levels of PAdES extended signatures addressing
+    incremental requirements to maintain the validity of the signatures over the long
+    term, in a way that a certain level always addresses all the requirements addressed
+    at levels that are below it. These PAdES extended signatures offer a higher degree
+    of optionality than the PAdES baseline signatures specified in ETSI EN 319 142-1.
+    The present document also defines a third profile for usage of an arbitrary XML
+    document signed with XAdES signatures that is embedded within a PDF file. The
+    profiles defined in the present document provide equivalent requirements to profiles
+    found in ETSI TS 102 778. Procedures for creation, augmentation, and validation
+    of PAdES digital signatures are out of scope and specified in ETSI EN 319 102-1.
+    Guidance on creation, augmentation and validation of PAdES digital signatures
+    including the usage of the different attributes is provided in ETSI TR 119 100.
+    The present document does not repeat the base requirements of the referenced standards,
+    but instead aims to maximize interoperability of digital signatures in various
+    business areas.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 142-2 V1.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 142
+    partnumber: '2'

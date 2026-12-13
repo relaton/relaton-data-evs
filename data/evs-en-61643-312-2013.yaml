@@ -1,0 +1,103 @@
+---
+id: EVSEN616433122013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Components for low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 312: Selection and application principles for gas discharge tubes
+    (IEC 61643-312:2013 + corrigendum Jul. 2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Components for low-voltage surge protective devices - Part 312: Selection
+    and application principles for gas discharge tubes (IEC 61643-312:2013 + corrigendum
+    Jul. 2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61643-312-2013
+docidentifier:
+- content: EVS-EN 61643-312:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61643 is applicable to gas discharge tubes (GDT) used
+    for overvoltage protection in telecommunications, signalling and low-voltage power
+    distribution networks with nominal system voltages up to 1 000 V (r.m.s.) a.c.
+    and 1 500 V d.c. They are defined as a gap, or several gaps with two or three
+    metal electrodes hermetically sealed so that gas mixture and pressure are under
+    control. They are designed to protect apparatus or personnel, or both, from high
+    transient voltages. This standard provides information about the characteristics
+    and circuit applications of GDTs having two or three electrodes. This standard
+    does not specify requirements applicable to complete surge protective devices,
+    nor does it specify total requirements for GDTs employed within electronic devices,
+    where precise coordination between GDT performance and surge protective device
+    withstand capability is highly critical. This part of IEC 61643 – does not deal
+    with mountings and their effect on GDT characteristics. Characteristics given
+    apply solely to GDTs mounted in the ways described for the tests; – does not deal
+    with mechanical dimensions; – does not deal with quality assurance requirements;
+    – may not be sufficient for GDTs used on high-frequency (>30 MHz); – does not
+    deal with electrostatic voltages; – does not deal with hybrid overvoltage protection
+    components or composite GDT devices.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-312:2013 + corrigendum Jul. 2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-312:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.100'
+    text: Electronic tubes
+  - code: 33.040.99
+    text: Other equipment for telecommunication systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '312'

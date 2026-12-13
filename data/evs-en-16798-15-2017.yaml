@@ -1,0 +1,103 @@
+---
+id: EVSEN16798152017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ventilation for buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Calculation of cooling systems (Module M4-7) -- Storage'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Ventilation for buildings - Part 15:
+    Calculation of cooling systems (Module M4-7) -- Storage'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16798-15-2017
+docidentifier:
+- content: EVS-EN 16798-15:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies a calculation method for the energy performance
+    of storage systems used for ventilation systems. It takes into account the energy
+    performance of storage systems using water from phase change material (PCM) to
+    store cooling energy. This standard presents a general method applicable to the
+    different technologies of water-based storage systems or PCM related controls
+    systems. It does not cover the cooling emission, distribution and generation that
+    are covered by EN 15316 2, EN 15316 3 and EN 16798-13 respectively.The standard
+    covers typically hourly time steps but can be adapted to different time steps
+    accordingly with the scenarios used for energy use and energy delivered or to
+    bin method.A simplified method is provided for monthly or annual time step.This
+    standard does not cover:-  the cooling emission, distribution and generation systems;
+    or-  sizing or inspection of such storage systems.Table 1 shows the relative position
+    of this standard within the set of EPB standards in the context of the modular
+    structure as set out in prEN ISO 52000 1:2015.NOTE 1  In prCEN ISO/TR 52000 2
+    the same table can be found, with, for each module, the numbers of the relevant
+    EPB standards and accompanying technical reports that are published or in preparation.NOTE
+    2  The modules represent EPB standards, although one EPB standard might cover
+    more than one module and one module might be covered by more than one EPB standard,
+    for instance a simplified and a detailed method respectively. See also Clause
+    2 and Tables A.1 and B.1.Table 1 - Position of this standard (in casu M4-7) within
+    the EPB set of standards...
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16798-15:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16798'
+    partnumber: '15'

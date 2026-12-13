@@ -1,0 +1,93 @@
+---
+id: EVSENIEC629852019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods for calculating size specific dose estimates (SSDE) on computed
+    tomography
+  type: title-main
+- language: en
+  script: Latn
+  content: Methods for calculating size specific dose estimates (SSDE) on computed
+    tomography
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62985-2019
+docidentifier:
+- content: EVS-EN IEC 62985:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to– CT SCANNERS that are able to display and report
+    CTDIVOL in accordance with IEC 60601-2-44, and– RADIATION dose index monitoring
+    software (RDIMS)for the purpose of calculating, displaying and recording the SIZE
+    SPECIFIC DOSE ESTIMATE (SSDE) and its associated components.Specifically, this
+    document provides standardized methods and requirements for calculating, displaying,
+    or recording of SSDE, SSDE(z), WATER EQUIVALENT DIAMETER (DW), and DW(z), wherez
+    represents a specific longitudinal position of the scanned object.This document
+    provides a method of determining a reference WATER EQUIVALENT DIAMETER, DW,REF(z),
+    using CT scans of two cylindrical water PHANTOMS and one or more anthropomorphic
+    PHANTOM(S), which conform to the specifications defined in this document.The method
+    of calculating the WATER EQUIVALENT DIAMETER that is implemented by the MANUFACTURER,
+    DW,IMP(z), is tested and validated against DW,REF(z) using the TEST OBJECTS and
+    methods defined within this document. This document also describes the methods
+    for calculating SSDE and DW, which represent the average values of SSDE(z) and
+    DW(z) over the RECONSTRUCTION LENGTH.NOTE This standardization is important to
+    ensure that comparisons between reported SSDEs are valid.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62985:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62985:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62985'

@@ -1,0 +1,97 @@
+---
+id: EVSENIEC6031882022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Simulators of human head and ear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Acoustic coupler for high-frequency measurements of hearing aids
+    and earphones coupled to the ear by means of ear inserts'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Simulators of human head and ear - Part 8: Acoustic
+    coupler for high-frequency measurements of hearing aids and earphones coupled
+    to the ear by means of ear inserts'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60318-8-2022
+docidentifier:
+- content: EVS-EN IEC 60318-8:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60318-8:2022 describes an acoustic coupler for loading a hearing aid
+    or insert earphone with a specified acoustic impedance when testing its acoustic
+    performance, in the frequency range up to 16 kHz. It is suitable for air-conduction
+    hearing aids and earphones, coupled to the ear by means of ear inserts, earmoulds
+    or similar devices.The acoustic coupler does not simulate the human ear. However,
+    it has an effective volume of only 0,4 cm3, which is small enough not to produce
+    significant resonances in the coupler in the frequency range below 16 kHz. Therefore,
+    it will load the earphone with a known acoustic impedance, which allows repeatable
+    measurements with low uncertainty to be obtained on earphones used in extended
+    high-frequency audiometry.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60318-8:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60318-8:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60318'
+    partnumber: '8'

@@ -1,0 +1,91 @@
+---
+id: EVSENIEC6140612022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification Link
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification Link - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61406-1-2022
+docidentifier:
+- content: EVS-EN IEC 61406-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61406-1:2022 specifies minimum requirements for a globally unique
+    identification of physical objects which also constitutes a link to its related
+    digital information. This identification is designated hereinafter as "Identification
+    Link" (IL), with the encoded data designated as IL string. The IL string has the
+    data-format of a link (URL). The IL is machine-readable and is attached to the
+    physical object in a 2D symbol or NFC tag. The requirements in this standard apply
+    to physical objects: - that are provided by the manufacturer as an individual
+    unit, - and that have already been given a unique identity by the manufacturer.
+    This document does not specify any requirements on the content and the layout
+    of nameplates/typeplates (e.g. spatial arrangement, content of the plain texts,
+    approval symbols etc.)'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61406-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61406-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61406'
+    partnumber: '1'

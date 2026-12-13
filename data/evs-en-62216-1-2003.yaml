@@ -1,0 +1,82 @@
+---
+id: EVSEN6221612003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital terrestrial television receivers for the DVB-T system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Baseline receiver specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital terrestrial television receivers for the DVB-T system - Part 1:
+    Baseline receiver specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62216-1-2003
+docidentifier:
+- content: EVS-EN 62216-1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the baseline receiver for the DVB-T (Digital video broadcasting)
+    system. Concerns broadcasters and receiver manufacturers. Ensures that broadcasts
+    are correctly interpreted by receivers and indicates the features that need to
+    be implemented on receivers.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62216-1:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62216-1:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62216'
+    partnumber: '1'

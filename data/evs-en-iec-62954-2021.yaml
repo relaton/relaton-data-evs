@@ -1,0 +1,106 @@
+---
+id: EVSENIEC629542021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control rooms
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for emergency response facilities
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Control rooms - Requirements for emergency response
+    facilities
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62954-2021
+docidentifier:
+- content: EVS-EN IEC 62954:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document presents the requirements for the on-site emergency response
+    facilities (referred to hereinafter as the “ERF”) which are to be used in case
+    of incidents or accidents occurring on the associated Nuclear Power Plant (NPP).
+    The ERF consists of the Emergency Response Centre (ERC), the Technical Support
+    Centre (TSC) and the Operational Support Centre (OSC), as shown in Figure 1.It
+    establishes requirements for the ERF features and ERF I&C equipment to:• coordinate
+    on-site operational efforts with respect to safety and radioprotection;• optimize
+    the design in terms of environment control, lighting, power supplies and access
+    control of the ERF;• enhance the identification and resolution of potential conflicts
+    between the traditional operational means and emergency means (MCR/SCR and ERF,
+    operating staff and emergency teams, operational procedures and emergency procedures);•
+    aid the identification and the enhancement of the potential synergies between
+    the traditional operational means and emergency means.This document is intended
+    for application to new nuclear power plants whose conceptual design is initiated
+    after the publication of this document, but it may also be used for designing
+    and implementing ERF in existing nuclear power plants or in any other nuclear
+    facility.Detailed equipment design is outside the scope of this document.This
+    document does not define the situations (reactor plant conditions, hazards and
+    magnitudes of hazards) leading to mobilisation of emergency response teams and
+    activation / use of the ERF. These aspects are usually addressed in the NPP Emergency
+    Plan. However, the need for consistency of the ERF design and operation with the
+    NPP Emergency Plan is within scope.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62954:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62954:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62954'

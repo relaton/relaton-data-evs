@@ -1,0 +1,90 @@
+---
+id: EVSENISO1316522020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radium-226
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test method using emanometry (ISO 13165-2:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radium-226 - Part 2: Test method using emanometry (ISO
+    13165-2:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13165-2-2020
+docidentifier:
+- content: EVS-EN ISO 13165-2:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 13165-2:2014 specifies the determination of radium-226 (226Ra) activity
+    concentration in all types of water by emanometry. The method specified is suitable
+    for the determination of the soluble, suspended, and total 226Ra activity concentration
+    in all types of water with soluble 226Ra activity concentrations greater than
+    0,02 Bq l−1. In water containing high activity concentrations of 228Th, interference
+    from 220Rn decay products can lead to overestimation of measured levels.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13165-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13165-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13165'
+    partnumber: '2'

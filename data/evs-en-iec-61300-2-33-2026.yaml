@@ -1,0 +1,105 @@
+---
+id: EVSENIEC613002332026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-33: Tests -- Assembly and disassembly of fibre optic mechanical
+    splices, fibre management systems, protective housings and hardened connectors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 2-33: Tests -- Assembly and disassembly of fibre
+    optic mechanical splices, fibre management systems, protective housings and hardened
+    connectors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61300-2-33-2026
+docidentifier:
+- content: EVS-EN IEC 61300-2-33:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61300-2-33:2026 evaluates the behaviour of a fibre optic mechanical
+    splice, a fibre management system, a protective housing or a hardened connector
+    after being subjected to a specified number of assembly and disassembly operations.The
+    test procedures described in this document simulate conditions that the component
+    can encounter during its service lifetime to check the following performance characteristics:-
+    capability of an optical mechanical splice to be reinstalled after being disassembled;-
+    capability to reintroduce fibre management systems and protective housings, accessing
+    fibres and optical components and making reconfigurations without disturbing transmission
+    in adjacent fibre circuits;- sealing performance of the protective housing after
+    frequent opening and closing operations;- sealing performance of the hardened
+    connector after frequent mating and demating operations.This fourth edition cancels
+    and replaces the third edition published in 2012. This edition constitutes a technical
+    revision. This edition includes the following significant technical changes with
+    respect to the previous edition:a) update of the terms and definitions according
+    to IEC 61753-1:2018 and IEC 61756‑1:2019;b) update of the test severities according
+    to the new edition of IEC 61753-1:2018;c) addition of procedure D to verify the
+    sealing performance after frequent mating and demating of a hardened connector.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-2-33:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61300-2-33:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: '2'

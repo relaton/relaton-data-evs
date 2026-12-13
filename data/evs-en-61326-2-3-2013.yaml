@@ -1,0 +1,115 @@
+---
+id: EVSEN61326232013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-3: Particular requirements -- Test configuration, operational conditions
+    and performance criteria for transducers with integrated or remote signal conditioning
+    (IEC 61326-2-3:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-3: Particular requirements -- Test configuration, operational
+    conditions and performance criteria for transducers with integrated or remote
+    signal conditioning (IEC 61326-2-3:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61326-2-3-2013
+docidentifier:
+- content: EVS-EN 61326-2-3:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'In addition to the requirements of IEC 61326-1, this part specifies more
+    detailed test configurations, operational conditions and performance criteria
+    for transducers with integrated or remote signal conditioning. This standard applies
+    only to transducers characterized by their ability to transform, with the aid
+    of an auxiliary energy source, a non-electric quantity to a process-relevant electrical
+    signal, and to output the signal at one or more ports. This standard includes
+    transducers for electrochemical and biological measured quantities. The transducers
+    covered by this standard may be powered by a.c. or d.c. voltage and/or by battery
+    or with internal power supply. Transducers referred to by this standard comprise
+    at least the following items (see Figures 101 and 102): - one or more elements
+    for transforming a non-electrical input quantity to an electrical quantity; -
+    a transmission link for transferral of the electrical quantity to a component
+    for signal conditioning; - a unit for signal conditioning that converts the electrical
+    quantity to a process-relevant electrical signal; - an enclosure for enclosing
+    the above-stated components fully or in parts. Transducers referred to by this
+    standard may also have the following items (see Figures 101 and 102): – a communication
+    and control unit; – a display unit; – control elements such as keys, buttons,
+    switches, etc.; – transducer output signals (for example, switch outputs, alarm
+    outputs) which are clearly assigned to the input signal(s); – transducers with
+    signal conditioning which may be integrated or remote. The manufacturer specifies
+    the environment for which the product is intended to be used and utilizes the
+    corresponding test levels of IEC 61326-1. Additional requirements and exceptions
+    for specific types of transducers are given in the annexes to this standard.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-2-3:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-2-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: 2-3

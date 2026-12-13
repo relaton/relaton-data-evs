@@ -1,0 +1,88 @@
+---
+id: EVSEN30039239V1212020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 9: Transport layer independent, General design"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 9: Transport layer independent, General design"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-3-9-v1-2-1-2020
+docidentifier:
+- content: EVS-EN 300 392-3-9 V1.2.1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines the general aspects of interworking at the
+    Inter-System Interface (ISI) for Terrestrial Trunked Radio (TETRA) system supporting
+    Voice plus Data (V+D). Those specify the general concepts which are the basis
+    of the ISI operation between TETRA systems. It introduces the Additional Network
+    Features (ANFs) used at the ISI, and specifies:• the general protocol mechanism
+    upon which the definition of each ANF is based; and• the security related functions
+    over the ISI.The specification of the general transport layer independent protocol
+    mechanism applies to any TETRA Switching and Management Infrastructure (SwMI)
+    which supports the ISI. The security requirements for the ISI only apply to SwMIs
+    which support authentication or end-to-end encryption over the ISI.Besides the
+    ISI general design, the present sub-part, interworking at the Inter-System Interface
+    comprises the following other sub-parts:• General design, PSS1 over E.1;• General
+    design, SIP/IP;• Transport layer independent Additional Network Feature Individual
+    Call (ANF-ISIIC);• Transport layer independent Additional Network Feature Group
+    Call (ANF-ISIGC);• Transport layer independent Additional Network Feature Short
+    Data Service (ANF-ISISDS);• Transport layer independent Additional Network Feature,
+    Mobility Management (ANF-ISIMM); and• Generic Speech Format Implementation.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 392-3-9 V1.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: 3-9

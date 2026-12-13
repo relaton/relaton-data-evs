@@ -1,0 +1,82 @@
+---
+id: EVSEN182212026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital product passport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data storage, archiving, and data persistence
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital product passport - Data storage, archiving, and data persistence
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18221-2026
+docidentifier:
+- content: EVS-EN 18221:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements for data storage, archiving, and data
+    persistence of digital product passports, all based on a decentralized approach.
+    The archiving functionality securely stores historical passport data, preserving
+    a comprehensive record of past information. Persistence ensures that data included
+    in the digital product passport remains available even when the economic operator
+    creating the digital product passport is no longer active.This document also specifies
+    requirements for the replication between economic operators and back-up operators
+    as well as rules for data lifetime definition.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18221:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18221'

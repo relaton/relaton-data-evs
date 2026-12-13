@@ -1,0 +1,92 @@
+---
+id: EVSEN501552021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Electronic equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50155-2021
+docidentifier:
+- content: EVS-EN 50155:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to all electronic equipment for control, regulation,
+    protection, diagnostic, energysupply, etc. installed on rail vehicles.For the
+    purpose of this document, electronic equipment is defined as equipment composed
+    of electroniccomponents (e.g. resistors, capacitors, transistors, diodes, integrated
+    circuits, hybrids, applicationspecific integrated circuits, wound components and
+    relays), and recognized associated components(e.g. connectors, mechanical parts).
+    These components are mainly mounted on printed circuit boards.Sensors (e.g. current,
+    voltage, speed) and semiconductor drive units for power electronic devices arecovered
+    by this standard. Complete semiconductor drive units and power converters are
+    covered byEN 61287-1.This document covers the requirements for operating conditions,
+    design, documentation, testing andintegration of electronic equipment, as well
+    as hardware and software requirements considerednecessary for compliant and reliable
+    equipment.Specific requirements related to practices necessary to ensure defined
+    safety integrity level or functionalsafety are not covered by this document. Nevertheless,
+    this document applies to the hardware of allrolling stock electronic equipment
+    or systems performing safety-related functions.The software requirements for on-board
+    railway equipment are specified by EN 50657.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50155:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50155'

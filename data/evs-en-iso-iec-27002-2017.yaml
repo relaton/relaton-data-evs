@@ -1,0 +1,102 @@
+---
+id: EVSENISOIEC270022017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for information security controls (ISO/IEC 27002:2013
+    including Cor 1:2014 and Cor 2:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Code of practice for information
+    security controls (ISO/IEC 27002:2013 including Cor 1:2014 and Cor 2:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27002-2017
+docidentifier:
+- content: EVS-EN ISO/IEC 27002:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard gives guidelines for organizational information
+    security standards andinformation security management practices including the
+    selection, implementation and managementof controls taking into consideration
+    the organization’s information security risk environment(s).This International
+    Standard is designed to be used by organizations that intend to:a) select controls
+    within the process of implementing an Information Security Management Systembased
+    on ISO/IEC 27001;[10]b) implement commonly accepted information security controls;c)
+    develop their own information security management guidelines.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27002:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27002:2013/Cor 1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27002:2013/Cor 2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27002:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27002'

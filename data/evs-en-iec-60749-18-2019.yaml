@@ -1,0 +1,101 @@
+---
+id: EVSENIEC60749182019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 18: Ionizing radiation (total dose)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 18:
+    Ionizing radiation (total dose)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60749-18-2019
+docidentifier:
+- content: EVS-EN IEC 60749-18:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60749 provides a test procedure for defining requirements
+    for testing packaged semiconductor integrated circuits and discrete semiconductor
+    devices for ionizingradiation (total dose) effects from a cobalt-60 (60Co) gamma
+    ray source. Other suitable radiation sources can be used.There are four tests
+    presented in this procedure:a) a standard room temperature irradiation test;b)
+    an irradiation at elevated temperature/cryogenic temperature test;c) an accelerated
+    annealing test;d) an enhanced low dose rate sensitivity (ELDRS) test.The accelerated
+    annealing test estimates how dose rate ionizing radiation effects on devices is
+    important for low dose rate or certain other applications in which devices can
+    exhibit significant time-dependent effects. The ELDRS test determines if devices
+    with bipolar linear components exhibit sensitivity to enhanced radiation-induced
+    damage at low dose rates.This document addresses only steady-state irradiations,
+    and is not applicable to pulse typeirradiations.It is intended for military- and
+    aerospace-related applications.This document can produce severe degradation of
+    the electrical properties of irradiateddevices and thus is considered a destructive
+    test.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-18:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-18:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '18'

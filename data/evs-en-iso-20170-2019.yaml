@@ -1,0 +1,93 @@
+---
+id: EVSENISO201702019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Decomposition of geometrical characteristics for manufacturing control
+    (ISO 20170:2019)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Decomposition of geometrical
+    characteristics for manufacturing control (ISO 20170:2019)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-20170-2019
+docidentifier:
+- content: EVS-EN ISO 20170:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document describes principles and tools to control a manufacturing
+    process in accordance with a GPS specification. For this purpose a set of one
+    or more complementary, independent characteristics (size, form, orientation, and
+    location characteristics independent to each other) that correlate to the manufacturing
+    process parameters and to the manufacturing process coordinate system established
+    from the manufacturing datum system are used.This document describes the concept
+    of decomposition of the macro-geometrical part of the GPS specification. It does
+    not cover the micro-geometry, i.e. surface texture.The objective of the decomposition
+    presented in this document is to define correction values for manufacturing control
+    or to perform a statistical analysis of the process.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 20170:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 20170:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.01
+    text: Linear and angular measurements in general
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20170'

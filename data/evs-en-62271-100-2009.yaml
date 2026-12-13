@@ -1,0 +1,82 @@
+---
+id: EVSEN622711002009
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear -- Part 100: Alternating-current
+    circuit-breakers'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear -- Part 100: Alternating-current
+    circuit-breakers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-100-2009
+docidentifier:
+- content: EVS-EN 62271-100:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62271 is applicable to a.c. circuit-breakers designed
+    for indoor or outdoor installation and for operation at frequencies of 50 Hz and
+    60 Hz on systems having voltages above 1 000 V. It is only applicable to three-pole
+    circuit-breakers for use in three-phase systems and single-pole circuit-breakers
+    for use in single-phase systems. Two-pole circuit-breakers for use in single-phase
+    systems and application at frequencies lower than 50 Hz are subject to agreement
+    between manufacturer and user.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-100:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-100:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '100'

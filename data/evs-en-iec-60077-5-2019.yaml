@@ -1,0 +1,106 @@
+---
+id: EVSENIEC6007752019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electric equipment for rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Electrotechnical components -- Rules for HV fuses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electric equipment for rolling stock - Part 5:
+    Electrotechnical components -- Rules for HV fuses'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60077-5-2019
+docidentifier:
+- content: EVS-EN IEC 60077-5:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this part of IEC 60077 is to give additional or amended
+    rules for high voltage (HV) fuses as a supplement to those given by IEC 60077-2.NOTE
+    1 In this document the term high voltage fuses is used in the context of the voltages
+    used in the field of railway rolling stock.The high voltage fuses concerned are
+    those connected into power and/or auxiliary circuits.The nominal voltage of these
+    circuits lies between 600 V DC and 3 000 V DC, according to IEC 60850. These fuses
+    can also be used in auxiliary AC circuits up to a nominal voltage of 1 500 V.NOTE
+    2 Certain of these rules, after agreement between the user and the manufacturer,
+    are used for fuses installed on vehicles other than rail rolling stock such as
+    mine locomotives, trolleybuses, etc.This document together with IEC 60077-2 states
+    specifically:a) the characteristics of the fuses;b) the service conditions with
+    which the fuses comply with reference to:– operation and behaviour in normal service;–
+    operation and behaviour in case of short circuit;– dielectric properties.c) the
+    tests intended for confirming the compliance of the fuse with the characteristics
+    under the service conditions and the methods adopted for these tests;d) the information
+    marked on, or given with, the fuse.This document does not cover parallel connection
+    of fuses.During preparation of this document, IEC 60269-1 and IEC 60282-1 have
+    been considered and their requirements have been kept as far as possible.This
+    document makes reference to the general rules for electrotechnical components
+    given in IEC 60077-2, but for general conditions reference is made directly to
+    IEC 60077-1.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60077-5:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60077-5:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60077'
+    partnumber: '5'

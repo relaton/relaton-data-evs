@@ -1,0 +1,93 @@
+---
+id: EVSENISO11073101022014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Point-of-care medical device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10102: Nomenclature -- Annotated ECG (ISO/IEEE 11073-10102:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Point-of-care medical device communication - Part
+    10102: Nomenclature -- Annotated ECG (ISO/IEEE 11073-10102:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11073-10102-2014
+docidentifier:
+- content: EVS-EN ISO 11073-10102:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard extends the base ISO/IEEE 11073-10101:20041 to provide support
+    for ECG annotation terminology. Major subject areas addressed by the nomenclature
+    include ECG beat annotations, wave component annotations, rhythm annotations,
+    and noise annotations. It also defines additional “global” and “per-lead” numeric
+    observation identifiers, ECG lead systems, and additional ECG lead identifiers.
+    The nomenclature extensions may be used in conjunction with other IEEE 11073 standard
+    components (e.g., ISO/IEEE 11073-10201:2004 [B19]2) or independently with other
+    standards.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10102:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10102:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '10102'

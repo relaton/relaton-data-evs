@@ -1,0 +1,86 @@
+---
+id: EVSEN613344322002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Distribution automation using distribution line carrier systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Data communication protocols -- Section 32: Data link layer --
+    Logical link control (LLC)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Distribution automation using distribution line carrier systems - Part
+    4: Data communication protocols -- Section 32: Data link layer -- Logical link
+    control (LLC)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61334-4-32-2002
+docidentifier:
+- content: EVS-EN 61334-4-32:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section of IEC 1334-4 covers the services required of, or by, the
+    DCP Logical Link Control (LLC) sublayer entity at the logical interfaces with
+    the application layer and the MAC sublayer.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61334-4-32:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-32:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61334'
+    partnumber: 4-32

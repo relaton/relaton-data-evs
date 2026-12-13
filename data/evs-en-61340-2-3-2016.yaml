@@ -1,0 +1,89 @@
+---
+id: EVSEN61340232016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Methods of test for determining the resistance and resistivity
+    of solid materials used to avoid electrostatic charge accumulation'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 2-3: Methods of test for determining the resistance
+    and resistivity of solid materials used to avoid electrostatic charge accumulation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61340-2-3-2016
+docidentifier:
+- content: EVS-EN 61340-2-3:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes test methods for the determination of the electrical resistance
+    and resistivity of solid materials in the range from 10K Ohm to 1T Ohm used to
+    avoid electrostatic charge accumulation. It takes account of existing IEC/ISO
+    standards and other published information, and gives recommendations and guidelines
+    on the appropriate method.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-2-3:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-2-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: 2-3

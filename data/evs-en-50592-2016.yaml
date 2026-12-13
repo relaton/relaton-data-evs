@@ -1,0 +1,91 @@
+---
+id: EVSEN505922016
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Testing of rolling stock for electromagnetic compatibility with axle counters
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Testing of rolling stock for electromagnetic compatibility
+    with axle counters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50592-2016
+docidentifier:
+- content: EVS-EN 50592:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standard defines, for the purpose of ensuring compatibility
+    between rolling stock and axle counter systems, the measurement and evaluation
+    methods of rolling stock emissions to demonstrate compatibility. The established
+    limits for compatibility are defined as magnetic field strength that can disturb
+    the axle counter detectors, as part of the axle counter system.In the relevant
+    frequency range of the axle counter detectors the magnetic field is dominant and
+    only this type of field is considered. Experience has shown that the effects of
+    electric fields are insignificant and therefore not considered.For axle counters
+    systems whose limits are not defined in terms of magnetic fields at a detector
+    level, National Rules apply where they exist.NOTE  The influence from metal parts
+    or inductively coupled resonant circuits on the vehicle, eddy current brakes or
+    magnetic brakes is out of the scope of this EN. Compatibility is established through
+    individual testing according to the EN 50238 series or National Notified Technical
+    Rules.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50592:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50592'

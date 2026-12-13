@@ -1,0 +1,98 @@
+---
+id: EVSENIEC62680182019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal serial bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-8: Common components'
+  type: title-main
+- language: en
+  script: Latn
+  content: USB Audio 3.0 Device Class Definition Terminal Types
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power - Part 1-8: Common
+    components - USB Audio 3.0 Device Class Definition Terminal Types'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62680-1-8-2019
+docidentifier:
+- content: EVS-EN IEC 62680-1-8:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Audio Device Class Definition applies to all devices or functions embedded
+    in composite devices. All audio signals inside an audio function start at an Input
+    Terminal, pass through some Units, and leave the function through an Output Terminal.
+    Units can manipulate the signal in various ways. Terminals represent the connections
+    of the function to the outside world.As part of the Terminal descriptor, the wTerminalType
+    field specifies the vendor’s suggested use of the Terminal. For example, a pair
+    of speakers is a more suitable target for music output than a telephone line.
+    This feature allows a vendor to ensure that applications use the device in a consistent
+    and meaningful way.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-1-8:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62680-1-8:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.20
+    text: Wires and symmetrical cables
+  - code: 33.120.30
+    text: RF connectors
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: '1'

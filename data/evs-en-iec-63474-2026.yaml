@@ -1,0 +1,107 @@
+---
+id: EVSENIEC634742026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of networked standby power of edge equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and electronic household and office equipment - Measurement
+    of networked standby power of edge equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63474-2026
+docidentifier:
+- content: EVS-EN IEC 63474:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies methods of measurement of electrical power in networked
+    standby mode and the reporting of the results for edge equipment.The measurement
+    of power and energy use in non-active mode, other than networked standby mode,
+    is covered by IEC 62301, including the input voltage range.This document applies
+    to edge equipment that are powered by:– low voltage mains AC power (𝐿𝐿𝐿𝐿 ≤ 1000
+    𝑉𝑉 𝐴𝐴𝐴𝐴), or– an external power supply that provides low voltage (𝐿𝐿𝐿𝐿 ≤ 1000
+    𝑉𝑉) or extra low voltage (𝐸𝐸𝐸𝐸𝐸𝐸 ≤ 50 𝑉𝑉) AC or DC power, or– a separate source
+    of extra low voltage DC power (𝐸𝐸𝐸𝐸𝐸𝐸 ≤ 50 𝑉𝑉 𝐷𝐷𝐷𝐷), or– an internal main battery.Conditions
+    that are out of scope:– active mode (primary function),– other non-active mode
+    (which are either covered by IEC 62301 or by specific product group standards),–
+    conditions where main batteries are being charged other than maintenance mode,–
+    disconnected condition of the equipment.This document applies to the following
+    product groups where a networked standby mode is present:– edge equipment with
+    a network reactivation function, such as household appliances, information technology
+    equipment, audio, video and multimedia systems and equipment,– digital radio receivers
+    with an emergency warning function,– gas burning equipment.NOTE 1 The measurement
+    of power, energy use and performance of products during their intended use (when
+    performing their primary functions) are generally specified in product standards
+    and are not covered by this document.NOTE 2 Networked standby mode for lighting
+    equipment and the measurement of power is specified in IEC 63103.NOTE 3 interconnecting
+    equipment (equipment that provides network infrastructure and function) is out
+    of scope. Measurement of electrical power in networked standby mode for interconnecting
+    equipment is the subject of ETSI standard EN 303 423 [2].This document also provides
+    a method to test power management and to test whether it is possible to deactivate
+    wireless network connection(s).NOTE 4 Edge equipment can also include auxiliary
+    battery.This document has the status of a horizontal publication in accordance
+    with IEC Guide 108.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63474:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63474:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63474'

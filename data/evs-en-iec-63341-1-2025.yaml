@@ -1,0 +1,108 @@
+---
+id: EVSENIEC6334112025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Hydrogen and fuel cell systems for rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fuel cell power system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Hydrogen and fuel cell systems for rolling stock
+    - Part 1: Fuel cell power system'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63341-1-2025
+docidentifier:
+- content: EVS-EN IEC 63341-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63341-1:2025 applies to fuel cell power systems installed onboard rolling
+    stock for railway applications (e.g. light rail vehicles, tramways, streetcars,
+    metros, commuter trains, regional trains, high speed trains, locomotives). Fuel
+    cell power systems specified in this document are used for the traction power
+    and the auxiliary supply of railway vehicles such as hybrid vehicles, and in case
+    of use as an auxiliary onboard power source. This document applies to the fuel
+    cell technology called proton exchange membrane fuel cell (PEMFC), with the use
+    of hydrogen as fuel source and the use of air as oxidant source. This document
+    does not apply for hydrogen fuel system which is specified in IEC 63341-2, as
+    HFS is not within the scope of this document. This document does not apply for
+    power conversion equipment which is specified in IEC 61287-1 and is not within
+    the scope this document.This document specifies:- the scope of supply and the
+    description of the interfaces (fluidic, electrical, thermal and mechanical) of
+    the fuel cell power system;- the description of the environmental conditions;-
+    the specification and description of all the requirements to ensure the fuel cell
+    power system conformance with a railway application;- the process to validate
+    the fuel cell power system sizing required for a specific load profile;- the safety,
+    reliability and protection requirements to design the fuel cell power system for
+    a railway application;- the marking and labelling requirements;- the requirements
+    related to storage, transportation, installation and maintenance;- the tests (type,
+    routine and investigation) required to validate the fuel cell power system.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63341-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63341-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63341'
+    partnumber: '1'

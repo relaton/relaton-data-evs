@@ -1,0 +1,82 @@
+---
+id: EVSEN6268042014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power -- Part 4: Universal
+    Serial Bus Cables and Connectors Class Document, Revision 2.0'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power -- Part 4: Universal
+    Serial Bus Cables and Connectors Class Document, Revision 2.0'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62680-4-2014
+docidentifier:
+- content: EVS-EN 62680-4:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62680-4:2013 describes the mechanical, electrical, environmental, design
+    and performance criteria and voluntary supplier compliance requirements for USB
+    connectors, cable and fabricated cable assemblies. In addition, this document
+    provides detailed requirements for the design, approval and implementation of
+    application specific USB connectors and fabricated cable assemblies.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-4:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62680-4:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.120'
+    text: Components and accessories for telecommunications equipment
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: '4'

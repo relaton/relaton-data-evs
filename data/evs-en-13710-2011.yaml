@@ -1,0 +1,88 @@
+---
+id: EVSEN137102011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: European Ordering Rules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ordering of characters from Latin, Greek, Cyrillic, Georgian and Armenian
+    scripts
+  type: title-main
+- language: en
+  script: Latn
+  content: European Ordering Rules - Ordering of characters from Latin, Greek, Cyrillic,
+    Georgian and Armenian scripts
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13710-2011
+docidentifier:
+- content: EVS-EN 13710:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the order between two character strings
+    composed of characters from the Modern European Scripts (MES) collection of ISO/IEC
+    10646:2003 or subsets of it. NOTE Collection 283 Modern European Scripts (MES)
+    of ISO/IEC 10646:2003 was originally specified in CEN Workshop Agreement 13873:2000
+    Multilingual European Subsets of ISO/IEC 10646 as Multilingual European Subset
+    Number 3 and was subsequently incorporated as a collection in Annex A of ISO/IEC
+    10646:2003 alongside its sister collections MES-1 and MES-2. The ordering rules
+    specified in this European Standard are only applicable for lists of data in more
+    than one European language and when this data is intended for a multicultural
+    audience. They complement existing national standards or practices in the field.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13710:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13710'

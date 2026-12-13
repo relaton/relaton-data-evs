@@ -1,0 +1,85 @@
+---
+id: EVSENIEC628582019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lightning density based on lightning location systems (LLS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Lightning density based on lightning location systems (LLS) - General principles
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62858-2019
+docidentifier:
+- content: EVS-EN IEC 62858:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document introduces and discusses all necessary measures to make reliable
+    and homogeneous the values of ground flash density, NG and ground strike point
+    density, NSG, obtained from lightning location systems (LLSs) in various countries.
+    Only parameters that are relevant to risk assessment are considered.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62858:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62858:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62858'

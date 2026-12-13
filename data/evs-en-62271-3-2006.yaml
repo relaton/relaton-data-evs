@@ -1,0 +1,83 @@
+---
+id: EVSEN6227132006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear -- Part 3: Digital interfaces
+    based on IEC 61850'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear -- Part 3: Digital interfaces
+    based on IEC 61850'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-3-2006
+docidentifier:
+- content: EVS-EN 62271-3:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard is applicable to high-voltage switchgear and
+    controlgear (scope of IEC SC 17A) and assemblies thereof (scope of IEC SC 17C)
+    and specifies equipment for digital communication with other parts of the substation
+    and its impact on testing. This equipment for digital communication, replacing
+    metal parallel wiring, can be integrated into the high-voltage switchgear, controlgear,
+    and assemblies thereof, or can be an external equipment in order to provide compliance
+    for existing switchgear and controlgear and assemblies thereof with the standards
+    of the IEC 61850 series.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-3:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-3:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '3'

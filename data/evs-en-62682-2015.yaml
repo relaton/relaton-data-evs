@@ -1,0 +1,70 @@
+---
+id: EVSEN626822015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Management of alarms systems for the process industries
+  type: title-main
+- language: en
+  script: Latn
+  content: Management of alarms systems for the process industries
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62682-2015
+docidentifier:
+- content: EVS-EN 62682:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62682:2014 specifies general principles and processes for the lifecycle
+    management of alarm systems based on programmable electronic controller and computer-based
+    human-machine interface (HMI) technology for facilities in the process industries.
+    It covers all alarms presented to the operator, which includes alarms from basic
+    process control systems, annunciator panels, safety instrumented systems, fire
+    and gas systems, and emergency response systems.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62682:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62682:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62682'

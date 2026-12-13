@@ -1,0 +1,83 @@
+---
+id: EVSENIEC6172412021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic system performance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Monitoring'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic system performance - Part 1: Monitoring'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61724-1-2021
+docidentifier:
+- content: EVS-EN IEC 61724-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard outlines terminology, equipment, and methods
+    for performance monitoring and analysis of photovoltaic (PV) systems. It also
+    serves as a basis for other standards which rely upon the data collected.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61724-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61724-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61724'
+    partnumber: '1'

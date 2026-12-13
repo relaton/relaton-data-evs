@@ -1,0 +1,94 @@
+---
+id: EVSEN6258012016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: On-board multimedia and telematic subsystems for railways
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General Architecture'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - On-board multimedia and telematic subsystems
+    for railways - Part 1: General Architecture'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62580-1-2016
+docidentifier:
+- content: EVS-EN 62580-1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62580-1:2015 specifies the general architecture of the On-board Multimedia
+    and Telematic Subsystem (OMTS), which includes four categories of multimedia and
+    telematic subsystems identified as:- Video surveillance/CCTV,- driver and crew
+    orientated services,- passenger orientated services and- train operator and maintainer
+    orientated services. This part establishes:- the boundary between the OMTS and
+    the on-board communication system, as described by the IEC 61375 series,- the
+    methodology to describe an OMTS in terms of abstract model,- the general principles
+    and the basic requirements to specify the services provided/needed by each category,-
+    the approach to ensure interoperability between services.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62580-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62580-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62580'
+    partnumber: '1'

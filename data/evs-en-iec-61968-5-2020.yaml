@@ -1,0 +1,109 @@
+---
+id: EVSENIEC6196852020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Distributed energy optimization'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 5: Distributed energy optimization'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61968-5-2020
+docidentifier:
+- content: EVS-EN IEC 61968-5:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61968-5:2020 is the description of a set of functions that are needed
+    for enterprise integration of DERMS functions. These exchanges are most likely
+    between a DERMS and a DMS. However, since this is an enterprise integration standard
+    which may leverage IEC 61968-100:2013 for application integration (using web services
+    or JMS) or other loosely-coupled implementations, there are no technical limitations
+    for systems with which a DERMS might exchange information. Also, it should be
+    noted that a DERMS might communicate with individual DER using a variety of standards
+    and protocols such as IEC 61850, IEEE 2030.5, Distribution Network Protocol (DNP),
+    Sunspec Modbus, or perhaps Open Field Message Bus (OpenFMB). One role of the DERMS
+    is to manage this disparity and complexity of communications on the behalf of
+    the system operator. However, the communication to individual DER is out of scope
+    of this standard. Readers should look to those standards to understand communication
+    to individual DER’s smart inverter. The scope will be limited to the following
+    use case categories: • DER group creation – a mechanism to manage DER in aggregate
+    • DER group maintenance – a mechanism to add, remove, or modify the members and/or
+    aggregated capabilities of a given group of DER • DER group deletion – removing
+    an entire group • DER group status monitoring – a mechanism for quantifying or
+    ascertaining the current capabilities and/or status of a group of DER • DER group
+    forecast – a mechanism for predicting the capabilities and/or status of a group
+    of DER for a given time period in the future • DER group dispatch – a mechanism
+    for requesting that specified capabilities of a group of DER be dispatched to
+    the grid • DER group voltage ramp rate control – a mechanism for requesting that
+    a DER group following a ramp rate curve • DER group connect/disconnect – a mechanism
+    to request that DER either isolate themselves, or reconnect to the grid as needed.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-5:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61968-5:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61968'
+    partnumber: '5'

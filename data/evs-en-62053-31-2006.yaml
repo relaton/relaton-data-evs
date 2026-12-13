@@ -1,0 +1,91 @@
+---
+id: EVSEN62053312006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (a.c.)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Pulse output devices for electromechanical and electronic meters
+    (two wires only)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (a.c.) - Particular requirements - Part
+    31: Pulse output devices for electromechanical and electronic meters (two wires
+    only)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62053-31-2006
+docidentifier:
+- content: EVS-EN 62053-31:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-04-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to passive, two-wire, externally powered pulse output devices to
+    be used in electricity meters as defined by the relevant standards of technical
+    committee 13 as well as future standards for static VA-hour meters. Such pulse
+    output devices are used to transmit pulses to a receiver (e.g. a tariff device).
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62053-31:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-31:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62053'
+    partnumber: '31'

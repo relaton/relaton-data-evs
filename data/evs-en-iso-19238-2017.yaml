@@ -1,0 +1,95 @@
+---
+id: EVSENISO192382017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiological protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance criteria for service laboratories performing biological dosimetry
+    by cytogenetics (ISO 19238:2014)
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiological protection - Performance criteria for service laboratories
+    performing biological dosimetry by cytogenetics (ISO 19238:2014)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19238-2017
+docidentifier:
+- content: EVS-EN ISO 19238:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 19238:2014 provides criteria for quality assurance and quality control,
+    evaluation of the performance, and the accreditation of biological dosimetry by
+    cytogenetic service laboratories.ISO 19238:2014 addressesa) the confidentiality
+    of personal information, for the customer and the service laboratory,b) the laboratory
+    safety requirements,c) the calibration sources and calibration dose ranges useful
+    for establishing the reference dose-effect curves that contribute to the dose
+    estimation from chromosome aberration frequency and the minimum resolvable doses,d)
+    the scoring procedure for unstable chromosome aberrations used for biological
+    dosimetry,e) the criteria for converting a measured aberration frequency into
+    an estimate of absorbed dose,f) the reporting of results,g) the quality assurance
+    and quality control,h) informative annexes containing sample instructions for
+    customer, sample questionnaire, sample of report, fitting of the low dose-response
+    curve by the method of maximum likelihood and calculating the error of dose estimate,
+    odds ratio method for cases of suspected exposure to a low dose, and sample data
+    sheet for recording aberrations.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19238:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19238:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19238'

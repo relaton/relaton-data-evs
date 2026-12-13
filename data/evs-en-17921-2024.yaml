@@ -1,0 +1,89 @@
+---
+id: EVSEN179212024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Natural gas fuelling stations
+  type: title-intro
+- language: en
+  script: Latn
+  content: LNG unloading connector
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas fuelling stations - LNG unloading connector
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17921-2024
+docidentifier:
+- content: EVS-EN 17921:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a harmonized unloading connector for LNG road tanker
+    at LNG fuelling stations. This document is also applicable to LNG RID applications.
+    While LNG is also transported by rail, European regulations are organized through
+    the International Carriage of Dangerous Goods by Rail (RID). The same configuration
+    as defined by this document, can be utilized. This document includes requirements
+    for (at least):-  functional description of the LNG unloading receptacle and LNG
+    unloading nozzle;-  technical layout description of the LNG unloading receptacle.The
+    technical layout description of the LNG unloading nozzle is not part of this document.The
+    basic functional requirement of the LNG unloading connector are as follows:-  to
+    prevent leakage of methane during operation and in particular during disconnecting;-  easy
+    handling, no spillage and purging with nitrogen during disconnecting.The loading
+    connector between the LNG road tanker and the LNG terminal is not covered by this
+    document.See Figure 1.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17921:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 43.080.10
+    text: Trucks and trailers
+  - code: '75.200'
+    text: Petroleum products and natural gas handling equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17921'

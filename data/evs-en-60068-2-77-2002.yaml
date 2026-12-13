@@ -1,0 +1,89 @@
+---
+id: EVSEN600682772002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-77: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test 77: Body  strength and impact shock'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-77: Tests - Test 77: Body  strength and
+    impact shock'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60068-2-77-2002
+docidentifier:
+- content: EVS-EN 60068-2-77:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Provides test methods applicable to surface mounting devices made of glass
+    or sintered materials such as capacitors, resistors and inductors incorporating
+    ferrites. Two test methods exist: body strength and impact shock.  The object
+    of both tests is to evaluate the mechanical stresses applied to SMDs during and
+    after mounting; these tests look at different mechanical stresses.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-77:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-77:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: 2-77

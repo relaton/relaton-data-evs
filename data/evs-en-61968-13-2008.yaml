@@ -1,0 +1,89 @@
+---
+id: EVSEN61968132008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: CIM RDF Model exchange format for distribution'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 13: CIM RDF Model exchange format for distribution'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61968-13-2008
+docidentifier:
+- content: EVS-EN 61968-13:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61968 specifies the format and rules for exchanging modeling
+    information based upon the CIM (Common Information Model) and related to distribution
+    network data.  The intention of this part of IEC 61968 is to allow the exchange
+    of instance data in bulk. Thus, the imported network model data should be sufficient
+    to allow performing network connectivity analysis, including network tracing,
+    outage analysis, load flow calculations, etc. This part could be used for synchronizing
+    geographical information system databases with remote control system databases.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61968-13:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-13:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61968'
+    partnumber: '13'

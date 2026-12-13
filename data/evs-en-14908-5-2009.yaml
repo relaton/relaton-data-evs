@@ -1,0 +1,101 @@
+---
+id: EVSEN1490852009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls andBuilding Management
+    Implementation Guideline
+  type: title-intro
+- language: en
+  script: Latn
+  content: ControlNetwork Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Implementation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls andBuilding Management
+    Implementation Guideline - ControlNetwork Protocol - Part 5: Implementation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14908-5-2009
+docidentifier:
+- content: EVS-EN 14908-5:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-07-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification provides mechanisms through which various vendors of
+    networked control systems in commercial building automation, control, and building
+    management may exchange information in a standardised way. This specification
+    contains all the information necessary to facilitate the exchange of data and
+    control information in an interoperable fashion using EN 14908-1 and its associated
+    data-transport media specifications.  This specification establishes a minimal
+    set of rules for compliance. It does not rule-out extended services to be provided,
+    given that the rules are adhered-to within the system. It is the intention of
+    the standard to permit extended services to coexist and defines the bounds in
+    which those services function, including the format for internal device-documentation
+    of those services. Services outside purvey of this specification so long as they
+    are adherents of the system are permitted but will not necessarily be interoperable
+    with any other devices and shall not be essential for the functioning of the device.
+    Certain aspects of this standard are defined in other documents. These documents
+    are referenced where relevant. In the case where a referenced standard conflicts
+    with this document, this document will prevail.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-5:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14908'
+    partnumber: '5'

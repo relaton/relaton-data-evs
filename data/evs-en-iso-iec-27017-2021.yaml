@@ -1,0 +1,88 @@
+---
+id: EVSENISOIEC270172021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for information security controls based on ISO/IEC 27002
+    for cloud services (ISO/IEC 27017:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Code of practice for information
+    security controls based on ISO/IEC 27002 for cloud services (ISO/IEC 27017:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27017-2021
+docidentifier:
+- content: EVS-EN ISO/IEC 27017:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 27017:2015 gives guidelines for information security controls applicable
+    to the provision and use of cloud services by providing:- additional implementation
+    guidance for relevant controls specified in ISO/IEC 27002;- additional controls
+    with implementation guidance that specifically relate to cloud services.This Recommendation
+    | International Standard provides controls and implementation guidance for both
+    cloud service providers and cloud service customers.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27017:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27017:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27017'

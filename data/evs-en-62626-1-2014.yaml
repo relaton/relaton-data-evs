@@ -1,0 +1,90 @@
+---
+id: EVSEN6262612014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear enclosed equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Enclosed switch-disconnectors outside the scope of  IEC 60947-3
+    to provide isolation during repair and maintenance work'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear enclosed equipment - Part 1: Enclosed
+    switch-disconnectors outside the scope of  IEC 60947-3 to provide isolation during
+    repair and maintenance work'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62626-1-2014
+docidentifier:
+- content: EVS-EN 62626-1:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62626-1:2014 applies to enclosed switches-disconnectors with rated
+    voltages up to 1 000 V a.c. for repair and maintenance work or cleaning work in
+    load circuits. Devices within the scope of this standard are derived from switch-disconnectors
+    according to IEC 60947-3. Enclosed switch-disconnectors in this standard are suitable
+    for isolation according to IEC 60947 series and are not supposed to be equipped
+    with means for remote control or automatic switching to avoid unexpected or accidental
+    start. These devices are not intended to be used for operational switching, quick
+    start and stop or jogging.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62626-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62626-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62626'
+    partnumber: '1'

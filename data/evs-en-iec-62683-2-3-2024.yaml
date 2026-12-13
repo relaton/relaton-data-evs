@@ -1,0 +1,96 @@
+---
+id: EVSENIEC62683232024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product data and properties for information exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Engineering data -- Part 2-3: Functional safety and reliability'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Product data and properties for
+    information exchange - Engineering data -- Part 2-3: Functional safety and reliability'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62683-2-3-2024
+docidentifier:
+- content: EVS-EN IEC 62683-2-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62683-2:2024 specifies the functional safety and reliability data model
+    descriptions for low‑voltage switchgear and controlgear to be used by engineering
+    tools for the design of safety related control systems according to IEC 62061,
+    IEC 61508-2 and ISO 13849-1, and for dependability analysis of electrotechnical
+    systems.This dictionary is used to facilitate the exchange between computers of
+    data characterizing low-voltage switchgear and controlgear.Each property has an
+    unambiguously defined meaning and naming, and where relevant, a defined value
+    list, a defined format and a defined unit.The data models described in this document
+    are intended to complement the product catalogue data defined by IEC 62683-1.This
+    document does not cover:- exchange format such as defined in VDMA 66413,- explosive
+    atmosphere applications,- manufacturer specific features.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62683-2-3:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62683-2-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62683'
+    partnumber: '2'

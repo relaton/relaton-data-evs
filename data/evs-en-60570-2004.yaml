@@ -1,0 +1,82 @@
+---
+id: EVSEN605702004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical supply track systems for luminaires
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical supply track systems for luminaires
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60570-2004
+docidentifier:
+- content: EVS-EN 60570:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to track systems for ordinary interior use with two
+    or more poles and with provision for earthing (Class 1), with a rated voltage
+    not exceeding 440 V between poles (live conductors), rated frequency not exceeding
+    60 Hz and a rated current not exceeding 16 A per conductor for the connection
+    of luminaires to the electrical supply
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60570:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60570:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.060.10
+    text: Wires
+  - code: 29.140.40
+    text: Luminaires
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60570'

@@ -1,0 +1,93 @@
+---
+id: EVSEN61300392002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnection devices and passive components. Basic test
+    and measurement procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-9: Examinations and measurements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Far-end crosstalk
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnection devices and passive components. Basic test
+    and measurement procedures - Part 3-9: Examinations and measurements - Far-end
+    crosstalk'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-9-2002
+docidentifier:
+- content: EVS-EN 61300-3-9:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 1300 describes the procedure to measure the far-end crosstalk
+    of light between channels of a multiport MxN or 1xN fibre optic passive components
+    (switch, WDM or, in particular cases, fan-out). The far-end crosstalk is defined
+    as the ratio of the optical power that goes out from a given output port to an
+    optical power that goes out from another output port, nominally isolated from
+    the previous one.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-9:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-9:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-9

@@ -1,0 +1,74 @@
+---
+id: EVSIEC603192006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Presentation and specification of reliability data for electronic components
+  type: title-main
+- language: en
+  script: Latn
+  content: Presentation and specification of reliability data for electronic components
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60319-2006
+docidentifier:
+- content: EVS-IEC 60319:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes the information needed for characterizing reliability of a component,
+    and also the detailed requirements for reporting reliability data. Gives guidance
+    to component users as to how they should specify their reliability requirements
+    to component manufacturers. The data, derived from laboratory tests, should enable
+    circuit and equipment designers to evaluate the reliability of circuits and systems.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60319:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60319'

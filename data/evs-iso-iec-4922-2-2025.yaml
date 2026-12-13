@@ -1,0 +1,84 @@
+---
+id: EVSISOIEC492222025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information security — Secure multiparty computation — Part 2: Mechanisms
+    based on secret sharing (ISO/IEC 4922-2:2024, identical)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information security — Secure multiparty computation — Part 2: Mechanisms
+    based on secret sharing (ISO/IEC 4922-2:2024, identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-4922-2-2025
+docidentifier:
+- content: EVS-ISO/IEC 4922-2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the processes for secure multiparty computation
+    mechanisms based on the secret sharing techniques which are specified in ISO/IEC
+    19592-2. Secure multiparty computation based on secret sharing can be used for
+    confidential data processing. Examples of possible applications include collaborative
+    data analytics or machine learning where data are kept secret, secure auctions
+    where each bidding price is hidden, and performing cryptographic operations where
+    the secrecy of the private keys is maintained.This document specifies the mechanisms
+    including but not limited to addition, subtraction, multiplication by a constant,
+    shared random number generation, and multiplication with their parameters and
+    properties. This document describes how to perform a secure function evaluation
+    using these mechanisms and secret sharing techniques.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 4922-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4922'
+    partnumber: '2'

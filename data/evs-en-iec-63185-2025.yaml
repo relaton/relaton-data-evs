@@ -1,0 +1,92 @@
+---
+id: EVSENIEC631852025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of the complex permittivity for low-loss dielectric substrates
+    balanced-type circular disk resonator method
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of the complex permittivity for low-loss dielectric substrates
+    balanced-type circular disk resonator method
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63185-2025
+docidentifier:
+- content: EVS-EN IEC 63185:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63185:2025 relates to a measurement method for complex permittivity
+    of dielectric substrates at microwave and millimeter-wave frequencies. This method
+    has been developed to evaluate the dielectric properties of low-loss materials
+    used in microwave and millimeter-wave circuits and devices. It uses higher-order
+    modes of a balanced-type circular disk resonator and provides broadband measurements
+    of dielectric substrates by using one resonator, where the effect of excitation
+    holes and that of fringing fields are taken into account accurately on the basis
+    of the mode-matching analysis.This second edition cancels and replaces the first
+    edition published in 2020. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) the upper limit of the applicable frequency range has been
+    extended from 110 GHz to 170 GHz;b) circular disk resonators used for the measurements
+    now include one with waveguide interfaces;c) in calculating the complex permittivity
+    from the measured resonant properties, the fringing fields are now accurately
+    taken into account based on the mode-matching analysis.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63185:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63185:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63185'

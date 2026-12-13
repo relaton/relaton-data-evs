@@ -1,0 +1,94 @@
+---
+id: EVSEN62056532007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 53: COSEM application layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering - Data exchange for meter reading, tariff and load
+    control - Part 53: COSEM application layer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62056-53-2007
+docidentifier:
+- content: EVS-EN 62056-53:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62056 specifies the COSEM application layer in terms of
+    structure, services and protocols for COSEM clients and servers, and defines how
+    to use the COSEM application layer in various communication profiles. It defines
+    services for establishing and releasing application associations, and data communication
+    services for accessing the methods and attributes of COSEM interface objects,
+    defined in IEC 62056-62, using either logical name (LN) or short name (SN) referencing.
+    Annex A describes the xDLMS application service element. Annex B defines how to
+    use the COSEM application layer in various communication profiles. Annex C includes
+    encoding examples for APDUs. Annex D gives an explanation of the role of data
+    models and protocols in electricity meter data exchange.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62056-53:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-53:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62056'
+    partnumber: '53'

@@ -1,0 +1,92 @@
+---
+id: EVSENISO1457712015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumented indentation test for hardness and materials parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test method (ISO 14577-1:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic materials - Instrumented indentation test for hardness and materials
+    parameters - Part 1: Test method (ISO 14577-1:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14577-1-2015
+docidentifier:
+- content: EVS-EN ISO 14577-1:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of ISO 14577 specifies the method of instrumented indentation
+    test for determination of hardness and other materials parameters for the following
+    three ranges:— macro range: 2 N ≤ F ≤ 30 kN;— micro range: 2 N > F; h > 0,2 μm;—
+    nano range: h ≤ 0,2 μm.For the nano range, the mechanical deformation strongly
+    depends on the real shape of indenter tip and the calculated material parameters
+    are significantly influenced by the contact area function of the indenter used
+    in the testing machine. Therefore, careful calibration of both instrument and
+    indenter shape is required in order to achieve an acceptable reproducibility of
+    the materials parameters determined withdifferent machines.The macro and micro
+    ranges are distinguished by the test forces in relation to the indentation depth.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14577-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14577-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14577'
+    partnumber: '1'

@@ -1,0 +1,105 @@
+---
+id: EVSENISO223112014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Societal security
+  type: title-intro
+- language: en
+  script: Latn
+  content: Video-surveillance
+  type: title-main
+- language: en
+  script: Latn
+  content: Export interoperability (ISO 22311:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Societal security - Video-surveillance - Export interoperability (ISO 22311:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-22311-2014
+docidentifier:
+- content: EVS-EN ISO 22311:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard is mainly for societal security purposes and
+    specifies a common output file format that can be extracted from the video-surveillance
+    contents collection systems (stand alone machines or large scale systems) by an
+    exchangeable data storage media or through a network to allow end-users to access
+    digital video-surveillance contents and perform their necessary processing. The
+    means of exchange are not part of this International Standard.This common output
+    file format relies on a combination of several technical standards that individually
+    are not restrictive enough to provide the requested interoperability. These standards
+    are formally referenced to avoid duplications or divergence. When appropriate
+    to improve the interoperability, subsets or a limited number only of these standards
+    are called.Since video-surveillance recording often includes taking records of
+    citizens, requirements relating to privacy, use of the records and their disposal
+    are also considered. Based on the above mentioned technical standards, the following
+    format components are covered:— Video;— Audio;— Metadata:— Descriptive (location,
+    camera identifier, etc.)— Dynamic (date, time, pan, tilt, zoom, identification
+    results, etc.)— Encapsulation/packaging for the output file;— Data/access security
+    and integrity;— Provisions for privacy;— Informative data regarding the presentation
+    to users.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22311:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22311:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.01
+    text: Company organization and management in general
+  - code: '13.310'
+    text: Protection against crime
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '22311'

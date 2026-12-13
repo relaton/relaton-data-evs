@@ -1,0 +1,86 @@
+---
+id: EVSEN6204032011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Uninterruptible power systems (UPS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Method of  specifying the performance and test requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Uninterruptible power systems (UPS) - Part 3: Method of  specifying the
+    performance and test requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62040-3-2011
+docidentifier:
+- content: EVS-EN 62040-3:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to movable, stationary and fixed electronic
+    uninterruptible power systems (UPS) that deliver single or three-phase fixed frequency
+    a.c. output voltage not exceeding 1 000 V a.c. and that incorporate an energy
+    storage system, generally connected through a d.c. link. This standard is intended
+    to specify performance and test requirements of a complete UPS and not of individual
+    UPS functional units. The individual UPS functional units are dealt with in IEC
+    publications referred to in the bibliography that apply so far that they are not
+    in contradiction with this standard.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62040-3:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62040-3:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62040'
+    partnumber: '3'

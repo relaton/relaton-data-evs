@@ -1,0 +1,84 @@
+---
+id: EVSEN164542015
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: ESafety
+  type: title-main
+- language: en
+  script: Latn
+  content: ECall end to end conformance testing
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - ESafety - ECall end to end conformance
+    testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16454-2015
+docidentifier:
+- content: EVS-EN 16454:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard defines the key actors in the eCall chain of serviceprovision
+    as:1) In-Vehicle System (IVS)/vehicle,2) Mobile network Operator (MNO),3) Public
+    safety assistance point [provider](PSAP), in some circumstances may alsoinvolve:4)
+    Third Party Service Provider (TPSP), and to provide conformance tests for actorgroups
+    1) - 4).NOTE Conformance tests are not appropriate nor required for vehicle occupants,although
+    they are the recipient of the service. The Scope covers conformancetesting (and
+    approval) of new engineering developments, products and systems,and does not imply
+    testing associated with individual installations in vehicles orlocations.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16454:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16454'

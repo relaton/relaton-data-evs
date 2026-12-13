@@ -1,0 +1,91 @@
+---
+id: EVSENIEC6311922022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information exchange for Electric Vehicle charging roaming service
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Use cases'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information exchange for Electric Vehicle charging roaming service - Part
+    2: Use cases'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63119-2-2022
+docidentifier:
+- content: EVS-EN IEC 63119-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The Standard specifies roaming use cases of information exchange between
+    EV Charge Service Providers (CSP), Charging Station Operators (CSOs) and Clearing
+    House platforms through roaming endpoints. The elementary use cases defined in
+    this document of IEC 63119-2 are designed to support the user to have access to
+    the EV supply equipment which doesn’t belong to the Home-CSP.IEC 63119 series
+    are applicable to high-level communication involved in information exchange/interaction
+    between different CSPs, as well as between a CSP and CSO with or without Clearing
+    House platform through the roaming endpoint.IEC 63119 series do not specify the
+    communication either between Charging Station (CS) and Charging Station Operator
+    (CSO) or between EV and CS.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63119-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63119-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63119'
+    partnumber: '2'

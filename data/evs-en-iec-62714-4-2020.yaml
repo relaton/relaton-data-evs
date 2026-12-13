@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6271442020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering '
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automation Markup Language
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part  4: Logic'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Engineering data exchange format for use in industrial automation systems
+    engineering  - Automation Markup Language - Part  4: Logic'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62714-4-2020
+docidentifier:
+- content: EVS-EN IEC 62714-4:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62714-4:2020 specifies the integration of logic information as part
+    of an AML model for the data exchange in a heterogenous engineering tool landscape
+    of production systems.This document specifies three types of logic information:
+    sequencing, behaviour, and interlocking information.This document deals with the
+    six following sequencing and behaviour logic models (covering the different phases
+    of the engineering process of production systems) and how they are integrated
+    in AML: Gantt chart, activity-on-node network, timing diagram, Sequential Function
+    Chart (SFC), Function Block Diagram (FBD), and mathematical expression.This document
+    specifies how to model Gantt chart, activity-on-node network, and timing diagram
+    and how they are stored in Intermediate Modelling Layer (IML).This document specifies
+    how interlocking information is modelled (as interlocking source and target groups)
+    in AML. The interlocking logic model is stored in Function Block Diagram (FBD).This
+    document specifies the AML logic XML schema that stores the logic models by using
+    IEC 61131-10.This document specifies how to reference PLC programs stored in PLCopen
+    XML documents.This document does not define details of the data exchange procedure
+    or implementation requirements for the import/export tools.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62714-4:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62714-4:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62714'
+    partnumber: '4'

@@ -1,0 +1,96 @@
+---
+id: EVSENISO1114622021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Lasers and laser-related equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test methods for laser beam widths, divergence angles and beam propagation
+    ratios
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: General astigmatic beams (ISO 11146-2:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Lasers and laser-related equipment - Test methods for laser beam widths,
+    divergence angles and beam propagation ratios - Part 2: General astigmatic beams
+    (ISO 11146-2:2021)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11146-2-2021
+docidentifier:
+- content: EVS-EN ISO 11146-2:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies methods for measuring beam widths (diameter), divergence
+    angles and beam propagation ratios of laser beams. This document is applicable
+    to general astigmatic beams or unknown types of beams. For stigmatic and simple
+    astigmatic beams, ISO 11146‑1 is applicable.Within this document, the description
+    of laser beams is accomplished by means of the second order moments of the Wigner
+    distribution rather than physical quantities such as beam widths and divergence
+    angles. However, these physical quantities are closely related to the second order
+    moments of the Wigner distribution. In ISO/TR 11146‑3, formulae are given to calculate
+    all relevant physical quantities from the measured second order moments.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11146-2:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11146-2:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11146'
+    partnumber: '2'

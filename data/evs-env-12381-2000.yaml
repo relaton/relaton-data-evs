@@ -1,0 +1,79 @@
+---
+id: EVSENV123812000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health care informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Time standards for healthcare specific problems
+  type: title-main
+- language: en
+  script: Latn
+  content: Health care informatics - Time standards for healthcare specific problems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-env-12381-2000
+docidentifier:
+- content: EVS-ENV 12381:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard specifies a set of representational primitives
+    and semantic relations required for an unambiguous representation of explicit
+    time-related expressions in medical informatics. This Prestandard does not introduce
+    or force a specific ontology of time, nor does it force the use of a fixed representation
+    scheme for such an ontology. Rather this Prestandard provides a set of principles
+    for syntactic and semantic representation that allow the comparability of specific
+    ontologies on time, and the exchange of time-related information that is expressed
+    explicitly.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12381:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12381'

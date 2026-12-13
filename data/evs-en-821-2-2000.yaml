@@ -1,0 +1,83 @@
+---
+id: EVSEN82122000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Advanced technical ceramics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Monolithic ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thermo-physical properties Part 2: Determination of thermal diffusivity
+    by the laser flash (or heat pulse) method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Advanced technical ceramics - Monolithic ceramics - Thermo-physical properties
+    Part 2: Determination of thermal diffusivity by the laser flash (or heat pulse)
+    method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-821-2-2000
+docidentifier:
+- content: EVS-EN 821-2:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of EN 821 describes a method for the determination of thermal
+    diffusivity of advanced monolithic technical ceramics, to an accuracy of approximately
+    +/- 5%. It is suitable for the measurement of thermal diffusivity values in the
+    range 0.1 mm2/s to 1000 mm2/s at temperatures greater than -180°C.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 821-2:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '821'
+    partnumber: '2'

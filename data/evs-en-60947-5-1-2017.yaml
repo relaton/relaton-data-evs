@@ -1,0 +1,90 @@
+---
+id: EVSEN60947512017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Control circuit devices and switching elements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromechanical control circuit devices
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 5-1: Control circuit devices
+    and switching elements - Electromechanical control circuit devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-5-1-2017
+docidentifier:
+- content: EVS-EN 60947-5-1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60947-5-1 applies to control circuit devices and switching elements intended for controlling, signalling, interlocking, of switchgear and controlgear. It applies to control circuit devices having a rated voltage not exceeding 1 000 V a.c. (at a frequency not exceeding 1 000 Hz) or 600 V d.c.\r\nIEC 60947-5-1:2016 text has been approved in Europe as EN 60947-5-1:2017 without any changes.\r\nIEC 60947-5-1 applies to specific types of control circuit devices such as:\r\n— manual control switches, such as push-buttons, rotary switches, foot switches, etc.— electromagnetically operated control switches, either time-delayed or instantaneous, for example contactor relays,— pilot switches, such as pressure switches, temperature-sensitive switches (thermostats), programmers, etc.— position switches, for example control switches operated by part of a machine or Mechanism,— associated control circuit equipment, for example indicator lights, etc.\r\nIt also applies to specific types of switching elements associated with other devices (whose main circuits are covered by other standards) such as:\r\n— auxiliary contacts of a switching device (e.g. contactor, circuit breaker. etc.) which are not dedicated exclusively for use with the coil of that device,— interlocking contacts of enclosure doors,— control circuit contacts of rotary switches,— control circuit contacts of overload relays.\r\nThe object of IEC 60947-5-1 is to state:\r\na) the characteristics of control circuit devices,\r\nb) the electrical and mechanical requirements with respect to:\r\n1) the various duties to be performed,2) the significance of the rated characteristics and of the markings,3) the tests to verify the rated characteristics,\r\nc) the functional requirements to be satisfied by the control circuit devices with respect to:\r\n1) environmental conditions, including those of enclosed equipment,2) dielectric properties,3) terminals."
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-5-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-5-1:2016/COR1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-5-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: 5-1

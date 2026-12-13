@@ -1,0 +1,92 @@
+---
+id: EVSEN6110812004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Global navigation satellite systems (GNSS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Global positioning system (GPS) -- Receiver equipment -- Performance
+    standards, methods of testing and required test results'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Global
+    navigation satellite systems (GNSS) - Part 1: Global positioning system (GPS)
+    -- Receiver equipment -- Performance standards, methods of testing and required
+    test results'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61108-1-2004
+docidentifier:
+- content: EVS-EN 61108-1:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the minimum performance standards, methods of testing and required
+    test results for GPS shipborne receiver equipment, based on the relevant IMO Resolution,
+    which uses the signals from the United States of America, Department of Defence
+    (US DOD), Global Positioning System (GPS) in order to determine position.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61108-1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61108-1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61108'
+    partnumber: '1'

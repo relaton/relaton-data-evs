@@ -1,0 +1,96 @@
+---
+id: EVSENIEC62541122026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Discovery and global services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 12: Discovery and global services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-12-2026
+docidentifier:
+- content: EVS-EN IEC 62541-12:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-12:2025 specifies how OPC Unified Architecture (OPC UA) Clients
+    and Servers interact with DiscoveryServers when used in different scenarios. It
+    specifies the requirements for the LocalDiscoveryServer, LocalDiscoveryServer-ME
+    and GlobalDiscoveryServer. It also defines information models for Certificate
+    management, KeyCredential management and AuthorizationServices.Annex A informatively
+    discusses deployment and configuration aspects.Annex B defines NodeSet and numeric
+    NodeIds.Annex F provides installation rules for the LDS.Annex H compares the Certificate
+    management defined in this document with IETF RFC 7030.This second edition cancels
+    and replaces the first edition published in 2020. This edition constitutes a technical
+    revision.This edition includes the following significant technical changes with
+    respect to the previous edition:a) addition of a "Quantity Model" which can be
+    referenced from EngineeringUnit Properties. The model defines quantities and assigned
+    units. In addition it provides alternative units and the conversion to them;b)
+    addition of rules for ValuePrecision Property:• can also be used for other subtypes
+    like Duration and Decimal.• additional rules when ValuePrecision has negative
+    values.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-12:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-12:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '12'

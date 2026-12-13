@@ -1,0 +1,91 @@
+---
+id: EVSENIEC6276952021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field Device Integration (FDI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Information Model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field Device Integration (FDI) - Part 5: Information Model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62769-5-2021
+docidentifier:
+- content: EVS-EN IEC 62769-5:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62769 defines the FDI Information Model. One of the main
+    tasks of the Information Model is to reflect the topology of the automation system.
+    Therefore, it represents the devices of the automation system as well as the connecting
+    communication networks including their properties, relationships, and the operations
+    that can be performed on them. The types in the AddressSpace of the FDI Server
+    constitute a catalogue, which is built from FDI Packages.The fundamental types
+    for the FDI Information Model are well defined in OPC UA for Devices (IEC 62541-100).
+    The FDI Information Model specifies extensions for a few special cases and otherwise
+    explains how these types are used and how the contents are built from elements
+    of DevicePackages.The overall FDI architecture is illustrated in Figure 1. The
+    architectural components that are within the scope of this document have been
+    highlighted in this illustration.[Figure 1 - FDI architecture diagram]
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62769-5:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62769-5:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62769'
+    partnumber: '5'

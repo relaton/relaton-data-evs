@@ -1,0 +1,98 @@
+---
+id: EVSENISO112392012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of medicinal products
+  type: title-main
+- language: en
+  script: Latn
+  content: Data elements and structures for the unique identification and exchange
+    of regulated information on pharmaceutical dose forms, units of presentation,
+    routes of administration and packaging (ISO 11239:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Health informatics - Identification of medicinal products - Data elements
+    and structures for the unique identification and exchange of regulated information
+    on pharmaceutical dose forms, units of presentation, routes of administration
+    and packaging (ISO 11239:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11239-2012
+docidentifier:
+- content: EVS-EN ISO 11239:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies: — the data elements, structures
+    and relationships between the data elements required for the exchange of information,
+    which uniquely and with certainty identify pharmaceutical dose forms, units of
+    presentation, routes of administration and packaging items (containers, closures
+    and administration devices) related to medicinal products; — a mechanism for the
+    association of translations of a single concept into different languages, which
+    is an integral part of the information exchange; — a mechanism for the versioning
+    of the concepts in order to track their evolution; — rules to allow regional authorities
+    to map existing regional terms to the terms created using this International Standard,
+    in a harmonized and meaningful way. In addition, to support the successful application
+    of this International Standard, references to standards concerned with identification
+    of medicinal products (IDMP) and messaging for medicinal product information are
+    provided as required.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11239:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11239:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11239'

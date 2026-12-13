@@ -1,0 +1,84 @@
+---
+id: EVSEN5012312002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'D.C. switchgear -- Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - D.C. switchgear -- Part 1:
+    General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50123-1-2002
+docidentifier:
+- content: EVS-EN 50123-1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard, consisting of seven parts, specifies requirements
+    for d.c. switchgear and controlgear and is intended to be used in fixed electrical
+    installations, with nominal voltage not exceeding 3000 V d.c., which supply electrical
+    power to vehicles for public guided transport, i.e. railway vehicles, tramway
+    vehicles, underground vehicles and trolleybuses.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50123-1:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50123'
+    partnumber: '1'

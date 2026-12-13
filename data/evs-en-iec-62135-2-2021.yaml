@@ -1,0 +1,89 @@
+---
+id: EVSENIEC6213522021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Electromagnetic compatibility (EMC) requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Resistance welding equipment - Part 2: Electromagnetic compatibility (EMC)
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62135-2-2021
+docidentifier:
+- content: EVS-EN IEC 62135-2:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62135-2:2020 is applicable to equipment for resistance welding and
+    allied processes which are connected to mains supplies with rated voltages up
+    to 1 000 V AC RMS. This document does not define safety requirements. This third
+    edition cancels and replaces the second edition published in 2015. This edition
+    constitutes a technical revision. This edition includes the following significant
+    technical changes with respect to the previous edition:- update of the applicable
+    limits related to the updated references;- implementation of radiated magnetic
+    field requirements.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62135-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62135-2:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62135'
+    partnumber: '2'

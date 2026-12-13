@@ -1,0 +1,91 @@
+---
+id: EVSENISO2661999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Preferred frequencies
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics - Preferred frequencies
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-266-1999
+docidentifier:
+- content: EVS-EN ISO 266:1999
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies preferred frequencies for acoustical
+    measurements. The preferred frequencies are based on the R10 series of preferred
+    numbers in ISO 3 and the reference frequency of 1 000 Hz.For most acoustical measurements
+    and presentations of data, a frequency spacing based on a constant percentageincrement
+    is generally preferred and the test frequencies then form a geometric series.
+    For certain acousticalmeasurements, a constant frequency increment is a suitable
+    spacing.The International Standard deals with the geometric series and is not
+    intended to apply to cases where a constantfrequency increment, or other particular
+    spacing, would be more suitable, or where there may be good reasons forthe adoption
+    or retention of other frequencies.This International Standard does not deal with:-
+    frequencies for music;- all audiometric frequencies;- series other than R 10 from
+    ISO 3.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 266:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 266:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '266'

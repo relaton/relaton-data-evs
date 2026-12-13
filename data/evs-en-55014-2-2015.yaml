@@ -1,0 +1,99 @@
+---
+id: EVSEN5501422015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for household appliances, electric tools and similar apparatus
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Immunity -- Product family standard'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility - Requirements for household appliances,
+    electric tools and similar apparatus - Part 2: Immunity -- Product family standard'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55014-2-2015
+docidentifier:
+- content: EVS-EN 55014-2:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of CISPR 14 deals with the electromagnetic immunity of appliances
+    and similar apparatus for household and similar purposes that use electricity,
+    as well as electric toys and electric tools, the rated voltage of the apparatus
+    being not more than 250 V for single-phase apparatus to be connected to phase
+    and neutral, and 480 V for other apparatus.Apparatus may incorporate motors, heating
+    elements or their combination, may contain electric or electronic circuitry, and
+    may be powered by the mains, by transformer, by batteries, or by any other electrical
+    power source.Apparatus not intended for household use, but which nevertheless
+    may require the immunity level, such as apparatus intended to be used by laymen
+    in shops, in light industry and on farms, are within the scope of this standard,
+    as far as they are included in CISPR 14-1. In addition, the following are also
+    included in the scope of this standard:”– microwave ovens for domestic use and
+    catering;– cooking hobs and cooking ovens, heated by means of r.f. energy,– (single-
+    and multiple-zone) induction cooking appliances;– appliances for personal care
+    equipped with radiators in the range from UV to IR, inclusive (this includes visible
+    light);– power supplies and battery chargers provided with or intended for apparatus
+    within the scope of this standard.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55014-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 14-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55014'
+    partnumber: '2'

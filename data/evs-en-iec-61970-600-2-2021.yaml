@@ -1,0 +1,104 @@
+---
+id: EVSENIEC6197060022021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management system application program interface (EMS-API)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 600-2: Common Grid Model Exchange Specification (CGMES)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Exchange profiles specification
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) - Part
+    600-2: Common Grid Model Exchange Specification (CGMES) - Exchange profiles specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61970-600-2-2021
+docidentifier:
+- content: EVS-EN IEC 61970-600-2:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61970-600-2:2021 defines the profiles included in the Common Grid Model
+    Exchange Standard (CGMES) that are based on IEC 61970-450-series and IEC 61968-13
+    profiles. This document refers to the IEC 61970-450-series and IEC 61968-13 profiles
+    only in cases where they are identical. If the referenced profile is not yet published,
+    this document includes the profile definition and related constraints’ definitions.
+    In the case where a CGMES profile makes restriction on the referenced profile,
+    the restriction is defined in this document.The equipment boundary profile (EQBD)
+    is the only profile that is not part of IEC 61970-450-series and IEC 61968-13
+    profiles. This profile is deprecated as modifications have been made to align
+    between EQBP and the equipment profile (EQ). Although the updated EQBD is addressing
+    the requirement that boundary also can be located inside a substation, which will
+    be the case for many Distribution System Operators (DSOs), additional information
+    would need to be exchanged. For instance, system integrity protection schemes,
+    that can be shared by multiple utility would require another way of boundary handling.
+    In this document EQBD is included in CGMES only to create better backwards compatibility
+    with previous version of the CGMES.The machine-readable documentation that supports
+    model driven development of the profiles defined in this part are generated as
+    Resource Description Framework Schema (RDFS) according to IEC 61970-501:2006 (with
+    some extension) and IEC 61970-501:ED2 when published.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-600-2:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61970-600-2:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '600'

@@ -1,0 +1,82 @@
+---
+id: EVSEN22342012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable, electrical, fire resistant
+  type: title-main
+- language: en
+  script: Latn
+  content: Technical specification
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Cable, electrical, fire resistant - Technical specification
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-2234-2012
+docidentifier:
+- content: EVS-EN 2234:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the required characteristics and test
+    procedures for fire resistant or fireproof electrical cables for use in aircraft
+    electrical systems. These cables should also maintain a specific surface resistance
+    when they are subjected to a flame of 1 100 °C after 5 minutes (fire resistant)
+    or 15 minutes (fire-proof) exposure. They should be rated at an a.c. voltage of
+    600 V r.m.s., a frequency of maximum 2 000 Hz and a long term temperature of up
+    to 260 °C (ambient temperature plus temperature rise in conductor).
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 2234:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2234'

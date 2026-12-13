@@ -1,0 +1,77 @@
+---
+id: EVSEN604372003
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio interference test on high-voltage insulators
+  type: title-main
+- language: en
+  script: Latn
+  content: Radio interference test on high-voltage insulators
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60437-2003
+docidentifier:
+- content: EVS-EN 60437:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies the procedure for a radio interference (R.I.) test
+    carried out in a laboratory on clean and dry insulators at a frequency of 0,5
+    MHz or 1 MHz or alternatively at other frequencies between 0,5 MHz and 2 MHz.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60437:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60437:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.10
+    text: Insulators
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60437'

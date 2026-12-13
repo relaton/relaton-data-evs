@@ -1,0 +1,85 @@
+---
+id: EVSEN506072015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Satellite signal distribution over a single coaxial cable
+  type: title-intro
+- language: en
+  script: Latn
+  content: Second generation
+  type: title-main
+- language: en
+  script: Latn
+  content: Satellite signal distribution over a single coaxial cable - Second generation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50607-2015
+docidentifier:
+- content: EVS-EN 50607:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard describes:▪ the system physical structure;▪ the
+    system control signals, which implement a set of messages using DiSEqC physical
+    layer but not the DiSEqC message structure;▪ the definition of identified configurations;▪
+    the management of the potential collisions in the control signals traffic.Figure
+    1 illustrates the physical system configuration considered in this standard.Several
+    satellite signal demodulators can receive signals from any of the input signal
+    banks (Bank 1, Bank 2, Bank M, with M ≤ 256) of the LNB or the switch. The signals
+    selected by the demodulators (or receivers) are transported via a single cable
+    to these demodulators (Receiver 1, Receiver 2, Receiver N, with N ≤ 32).To achieve
+    these single cable distributions, the Single Cable Interface (SCIF, likely embedded
+    in a LNB or a Switch) features some specific functions and characteristics.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50607:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50607'

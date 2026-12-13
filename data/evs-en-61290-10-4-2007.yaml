@@ -1,0 +1,89 @@
+---
+id: EVSEN612901042007
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Test methods -- Part 10-4: Multichannel parameters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Interpolated source subtraction method using an optical spectrum analyzer
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods -- Part 10-4: Multichannel parameters
+    - Interpolated source subtraction method using an optical spectrum analyzer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61290-10-4-2007
+docidentifier:
+- content: EVS-EN 61290-10-4:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-10-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61290 applies to all commercially available optical amplifiers
+    (OAs) and optically amplified subsystems. It applies to OAs using optically pumped
+    fibres (OFAs based on either rare-earth doped fibres or on the Raman effect),
+    semiconductor optical amplifiers (SOAs) and waveguides (POWA).
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-10-4:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-10-4:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: 10-4

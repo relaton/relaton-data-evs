@@ -1,0 +1,83 @@
+---
+id: EVSEN168152019
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CleANopen
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application profile for municipal vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: CleANopen - Application profile for municipal vehicles
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16815-2019
+docidentifier:
+- content: EVS-EN 16815:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard provides a set of CANopen application profile specifications
+    that describes the CleANopen embedded body control network of municipal vehicles,
+    e.g. refuse collecting trucks. It specifies the CANopen communication interfaces
+    and the application functionality of several functional elements (virtual devices).It
+    does not specify CANopen devices. The CleANopen application profile specifications
+    consist of several parts dealing with the following:- general definitions;- functionality
+    of the virtual devices;- pre defined PDOs and SDOs;- application objects.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16815:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '43.160'
+    text: Special purpose vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16815'

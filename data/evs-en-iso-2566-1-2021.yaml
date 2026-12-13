@@ -1,0 +1,96 @@
+---
+id: EVSENISO256612021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Steel
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conversion of elongation values
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Carbon and low-alloy steels (ISO 2566-1:2021, Corrected version
+    2022-06)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Steel - Conversion of elongation values - Part 1: Carbon and low-alloy
+    steels (ISO 2566-1:2021, Corrected version 2022-06)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-2566-1-2021
+docidentifier:
+- content: EVS-EN ISO 2566-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a method of converting room temperature percentage
+    elongations after fracture obtained on various proportional and non-proportional
+    gauge lengths to other gauge lengths.Formula (1), on which conversions are based,
+    is considered to be reliable when applied to carbon, carbon manganese, molybdenum
+    and chromium molybdenum steels within the tensile strength range 300 N/mm2 to
+    700 N/mm2 and in the hot-rolled, hot-rolled and normalized or annealed conditions,
+    with or without tempering.These conversions are not applicable to:a) cold reduced
+    steels;b) quenched and tempered steels;c) austenitic steels.These conversions
+    are not applicable when the gauge length exceeds  or where the width to thickness
+    ratio of the test piece exceeds 20.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2566-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 2566-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2566'
+    partnumber: '1'

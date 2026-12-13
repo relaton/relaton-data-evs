@@ -1,0 +1,84 @@
+---
+id: EVSENIEC615582162025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of transformers, reactors, power supply units and combinations thereof
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-16: Particular requirements and tests for switch mode power supply
+    units and transformers for switch mode power supply units for general applications'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of transformers, reactors, power supply units and combinations
+    thereof - Part 2-16: Particular requirements and tests for switch mode power supply
+    units and transformers for switch mode power supply units for general applications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61558-2-16-2025
+docidentifier:
+- content: EVS-EN IEC 61558-2-16:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61558-2-16 deals with the safety of switch mode power supply units and transformers for switch mode power supply units. SMPS covered by IEC 61558-2-16 are air cooled (natural or forced) independent, associated, stationary, portable, single-phase or polyphase with the rated supply voltage not exceeding 1 000 V AC, the rated supply frequency not exceeding 500 Hz, the rated internal operating frequency exceeding 500 Hz, but not exceeding 100 MHz, and the rated output not exceeding 1 kVA or 1 kW, incorporating dry-type transformers with encapsulated or non-encapsulated windings.\r\nIEC 61558-2-16 applies to SMPS, converters and inverters without limitation of the rated output, subject to an agreement between the purchaser and the manufacturer.\r\nIt applies to:\r\na) SMPS incorporating safety isolating transformers providing SELV, PELV, AC or DC output voltage(s) or a combination thereof by IEC 61140 and IEC 60364-4-41 for use with household and other consumer products,\r\nb) SMPS with a maximum output voltage not exceeding 1 000 V AC or 1 415 V ripple-free DC for use with household and other consumer products, except for products covered in a),\r\nc) This document can be used for transformers for use in SMPS (see Annex BB).\r\nIt can also be used for guidance for products not covered by the scope of this document. IEC 60086-4:2025 text has been approved in Europe as EN IEC 60086-4:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61558-2-16:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61558-2-16:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61558'
+    partnumber: '2'

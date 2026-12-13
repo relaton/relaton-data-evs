@@ -1,0 +1,99 @@
+---
+id: EVSENIEC60034152025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 15: Impulse voltage withstand levels of form-wound stator coils for
+    rotating a.c. machines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 15: Impulse voltage withstand levels
+    of form-wound stator coils for rotating a.c. machines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60034-15-2025
+docidentifier:
+- content: EVS-EN IEC 60034-15:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60034-15: 2025 relates to AC machines incorporating form-wound stator
+    coils that are intended to be connected to a standard grid supply. It specifies
+    the test procedures and voltages to be applied to sample coils, as well as routine
+    tests performed on coils mounted in the stator core. The purpose of this document
+    is to show the ability of a stator winding to resist voltage transients originating
+    from the grid the machine is connected to. Annex A gives further information.
+    The stator windings and coils for converter-fed machines are excluded from the
+    scope of this document. This document is not intended for use on complete windings
+    since it is difficult to determine when the turn insulation has failed due to
+    the test.This fourth edition cancels and replaces the third edition published
+    in 2009. This edition constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:-
+    harmonize the standard test levels with IEEE Std 522TM [2];- introduce an enhanced
+    surge impulse voltage withstand level;- introduce the option to test up to the
+    point of electrical breakdown;- improve the evaluation of the recorded impulses
+    in case of oscillations and overshoot;- indicate that converter fed machines are
+    excluded from the scope;- provide guidance on the execution of impulse tests.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-15:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-15:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '15'

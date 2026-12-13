@@ -1,0 +1,89 @@
+---
+id: EVSEN622711012013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 101: Synthetic testing (IEC 62271-101:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 101: Synthetic testing
+    (IEC 62271-101:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-101-2013
+docidentifier:
+- content: EVS-EN 62271-101:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62271 mainly applies to a.c. circuit-breakers within the
+    scope of IEC 62271-100. It provides the general rules for testing a.c. circuit-breakers,
+    for making and breaking capacities over the range of test duties described in
+    6.102 to 6.111 of IEC 62271-100:2008, by synthetic methods. It has been proven
+    that synthetic testing is an economical and technically correct way to test high-voltage
+    a.c. circuit-breakers according to the requirements of IEC 62271-100 and that
+    it is equivalent to direct testing. The methods and techniques described are those
+    in general use. The purpose of this standard is to establish criteria for synthetic
+    testing and for the proper evaluation of results. Such criteria will establish
+    the validity of the test method without imposing restraints on innovation of test
+    circuitry.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-101:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-101:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '101'

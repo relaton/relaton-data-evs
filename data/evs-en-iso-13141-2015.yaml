@@ -1,0 +1,86 @@
+---
+id: EVSENISO131412015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Localisation augmentation communication for autonomous systems (ISO 13141:2015)
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic fee collection - Localisation augmentation communication for
+    autonomous systems (ISO 13141:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13141-2015
+docidentifier:
+- content: EVS-EN ISO 13141:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes requirements for short-range communication
+    for the purposesof augmenting the localization in autonomous electronic fee collection
+    (EFC) systems. Localizationaugmentation serves to inform on-board equipment (OBE)
+    about geographical location and the identification of a charge object. This International
+    Standard specifies the provision of location andheading information and security
+    means to protect from the manipulation of the OBE with false roadside equipment
+    (RSE).
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13141:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13141:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13141'

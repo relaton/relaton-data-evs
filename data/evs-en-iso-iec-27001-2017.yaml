@@ -1,0 +1,104 @@
+---
+id: EVSENISOIEC270012017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security management systems -- Requirements (ISO/IEC 27001:2013
+    including Cor 1:2014 and Cor 2:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Information security management
+    systems -- Requirements (ISO/IEC 27001:2013 including Cor 1:2014 and Cor 2:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27001-2017
+docidentifier:
+- content: EVS-EN ISO/IEC 27001:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 27001 specifies the requirements for establishing, implementing,
+    maintaining and continually improving an information security management system
+    within the context of the organization. ISO/IEC 27001  also includes requirements
+    for the assessment and treatment of information security risks tailored to the
+    needs of your organization.The requirements set out in ISO/IEC 27001 are generic
+    and are intended to be applicable to all organizations, regardless of type, size
+    or nature. In uncertain times, an information security system will help to secure
+    information in all forms in one place and increase resilience to cyber-attacks.The
+    text of ISO/IEC 27001:2013 has been approved in Europe as EN ISO/IEC 27001:2017
+    without any changes.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27001:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27001:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27001:2013/Cor 1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27001:2013/Cor 2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27001'

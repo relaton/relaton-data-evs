@@ -1,0 +1,100 @@
+---
+id: EVSEN1660270302014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wire wrapping of high-reliability electrical connections
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Wire wrapping of high-reliability electrical
+    connections
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-30-2014
+docidentifier:
+- content: EVS-EN 16602-70-30:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard specifies requirements for preparing and assembling parts
+    to be joined by wire wrapping, as well as the selection, calibration, use and
+    certification of wire wrapping tools.The covered wire­wrapped connections are
+    illustrated in Figure 1 1. This type of connection is similar to “Class A preferred”
+    or “modified” connection detailed in MIL STD 1130, and NASA NHB 5300.4(3H).Only
+    previously tested and qualified wire­wrapped connections are covered by this Standard,
+    which includes four wire sizes from 24 AWGto 30 AWG, and three terminal post sizes
+    up to 1,78 mm maximum diagonal. A step-by step procedure is covered in the informativeAnnex
+    A.The use of heavier gauge wire and larger terminals is not generally prohibited,
+    but it is considered unlikely that for such dimensions the method of wire­wrapping
+    would be chosen as the electrical interconnection technique. Instead it is assumed
+    that wire larger than 24 AWGwill be multi-stranded and terminated by soldering
+    in conformance with ECSS-Q-ST-70-08, or by crimping in conformance with ECSS-Q-ST-70-26.Training
+    and certification requirements for operators and inspectors are defined in clause
+    5.6.7 and in ECSS-Q-ST-20.With effect from the date of approval, this Standard
+    announces the adoption of the external document on a restricted basis for use
+    in the European Cooperation for Space Standardization (ECSS) system.This standard
+    may be tailored for the specific characteristic and constraints of a space project
+    in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-30C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-30:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-30

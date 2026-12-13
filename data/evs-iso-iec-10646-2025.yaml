@@ -1,0 +1,92 @@
+---
+id: EVSISOIEC106462025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology — Universal coded character set (UCS) (ISO/IEC 10646:2020,
+    identical + ISO/IEC 10646:2020/Amd 1:2023, identical)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology — Universal coded character set (UCS) (ISO/IEC 10646:2020,
+    identical + ISO/IEC 10646:2020/Amd 1:2023, identical)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-10646-2025
+docidentifier:
+- content: EVS-ISO/IEC 10646:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-03-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document— specifies the architecture of the UCS;— defines terms used
+    for the UCS;— describes the general structure of the UCS codespace;— specifies
+    the assigned planes of the UCS: the Basic Multilingual Plane (BMP) of the UCS,
+    theSupplementary Multilingual Plane (SMP), the Supplementary Ideographic Plane
+    (SIP), theTertiary Ideographic Plane (TIP), and the Supplementary Special-purpose
+    Plane (SSP);— defines a set of graphic characters used in scripts and the written
+    form of languages on a worldwide scale;— specifies the names for the graphic characters
+    and format characters of the BMP, SMP, SIP, TIP,SSP and their coded representations
+    within the UCS codespace;— specifies the coded representations for control characters
+    and private use characters;— specifies three encoding forms of the UCS: UTF-8,
+    UTF-16, and UTF-32;— specifies seven encoding schemes of the UCS: UTF-8, UTF-16,
+    UTF-16BE, UTF-16LE, UTF-32, UTF32BE, and UTF-32LE;— specifies the management of
+    future additions to this coded character set.NOTE The determination of suitability
+    of these characters for use as identifiers in programming languages is notspecified
+    by this document but can be found in an external reference. See Annex U.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10646:2020/Amd 1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.10
+    text: Coding of character sets
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10646'

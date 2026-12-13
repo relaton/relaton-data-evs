@@ -1,0 +1,115 @@
+---
+id: EVSENIEC635522026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Switching device for islanding (SDFI)
+  type: title-main
+- language: en
+  script: Latn
+  content: Switching device for islanding (SDFI)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63552-2026
+docidentifier:
+- content: EVS-EN IEC 63552:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to switching device for islanding, hereafter referred
+    to as SDFI, for household and similar uses, primarily intended to be used for
+    energy efficiency (EE) purposes with local production or local storage of energy,
+    or with both.SDFI are intended to be installed in low voltage prosumer electrical
+    installations (PEI) able to operate in island mode as defined in IEC 60364-8-82,
+    so called islandable PEI.SDFI are used to disconnect the PEI from the grid to
+    allow operating the PEI in island mode and further reconnect the PEI to the grid.They
+    are intended to be used in islandable PEI which operate:– in connected mode (direct
+    feeding mode or reverse feeding mode), and– in island mode,as defined in IEC 60364-8-82.NOTE
+    1 See definitions 3.10 and 3.13 of island mode and for connected mode respectively.NOTE
+    2 Switching of a PEI to island mode can be subject to local regulations (grid
+    codes) or to specific agreement with system operators. Reverse feeding is also
+    usually subject to local regulations (grid codes).SDFI are part of the electrical
+    installation.This document applies to SDFI for operation in AC single or multiphase
+    main circuits with rated voltages not exceeding 440 V AC, frequencies of 50 Hz,
+    60 Hz or 50/60 Hz. They are intended to be used in installations with prospective
+    short circuit currents not exceeding 25 000 A.NOTE 3 DC operations are not covered
+    by this edition and are kept under consideration for a future revision of this
+    document.The SDFI is composed at least of one switching unit (SU) and a control
+    unit (CU) to monitor its switching operations from grid connected to island mode
+    and reverse wise.The SDFI can be provided with a communication interface for exchange
+    with external systems such as the Customer Energy Manager (CEM) defined in IEC
+    63402 series.According to the intended use, the SDFI can be interlocked with a
+    system referencing conductor switching device (SRCSD) according to IEC 63445 or
+    it can be integrated with a SRCSD in a single unit.NOTE 4 According to its intended
+    use, the SDFI can also be used as an interface switch with the interface protection
+    (integrated or not). See 3.19 and 3.20.SDFI are intended for use in circuits where
+    protection against electrical shock and overcurrent is provided according to installation
+    rules for low voltage electrical installations, unless the SDFI already contains
+    such protective function. SDFI are not requested to provide isolation function
+    and overcurrent protection according to IEC 60364-8-82. However, the isolation
+    function can be provided by a SDFI fulfilling the requirements of the relevant
+    product standards.SDFI are installed by instructed persons (IEC 60050-195:2021,
+    195-04-02) or skilled persons (IEC 60050-195:2021, 195-04-01). They are intended
+    to be used by ordinary persons (IEC 60005-195:2021, 195-04-03) and do not require
+    maintenance.It is important to note that the main overcurrent protective device
+    of installations cannot be used as a SDFI in single dwellings or similar islandable
+    PEI (see Clause D.5 of IEC 60364-8-82:2022)
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63552:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63552:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63552'

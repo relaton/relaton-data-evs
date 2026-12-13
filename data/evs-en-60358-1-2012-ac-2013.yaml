@@ -1,0 +1,99 @@
+---
+id: EVSEN6035812012AC2013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Corrigendum 1
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coupling capacitors and capacitor dividers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General rules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Corrigendum 1 - Coupling capacitors and capacitor dividers - Part 1: General
+    rules'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60358-1-2012-ac-2013
+docidentifier:
+- content: EVS-EN 60358-1:2012/AC:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60358-1:2012 applies to capacitors, with rated voltage >1 000 V, connected
+    line to ground with the low voltage terminal either permanently earthed or connected
+    to devices, for applications listed hereunder and other similar uses. This standard
+    serves as basic standard for the coupling capacitor, the different parts of this
+    standard will present the supplementary specifications and tests, for example
+    IEC 60358-2, IEC 60358-3 or IEC 60358-4. This standard cancels and replaces the
+    second edition of IEC 60358 (1990), and constitutes a technical revision. This
+    edition of IEC 60358-1 includes the following significant technical changes with
+    respect to the former edition of IEC 60358: - the standard has been split into
+    different parts; Part 1 is the general rules and Parts 2, 3, 4 will be specific
+    to the PLC, filters and dividers applications. - the routine and type test have
+    been reviewed and are presented in Figure 2. Keywords: coupling capacitor, capacitor
+    dividers'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60358-1/Cor 1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60358-1:2012/AC:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60358'
+    partnumber: '1'

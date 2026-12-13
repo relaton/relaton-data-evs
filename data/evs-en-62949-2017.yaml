@@ -1,0 +1,92 @@
+---
+id: EVSEN629492017
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Particular safety requirements for equipment to be connected to information
+    and communication networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Particular safety requirements for equipment to be connected to information
+    and communication networks
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62949-2017
+docidentifier:
+- content: EVS-EN 62949:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62949:2017 applies to the interface of equipment designed and intended
+    to be connected as a communication terminal to an information and communication
+    technology (ICT) network termination.This document does not apply to:- equipment
+    covered by IEC 62368-1; or- interfaces to other networks.This document specifies
+    the safety requirements of the interface to the ICT network only. Requirements
+    additional to those specified in this document may be necessary for equipment
+    intended for operation while exposed, for example, to extremes of temperature,
+    to excessive dust, moisture, or vibration, to flammable gases, to corrosive or
+    explosive atmospheres and electro medical applications with physical connections
+    to the patient. The following requirements are not covered by this document:-
+    functional safety of equipment;- functional reliability of equipment;- communication
+    facilities with remote supply using hazardous voltage;- protection of equipment
+    connected to ICT networks from functional damage.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62949:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62949:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62949'

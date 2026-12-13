@@ -1,0 +1,87 @@
+---
+id: EVSEN614002532007
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Wind turbines -- Part 25-3: Communications for monitoring and control
+    of wind power plants'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information exchange models
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind turbines -- Part 25-3: Communications for monitoring and control
+    of wind power plants - Information exchange models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-25-3-2007
+docidentifier:
+- content: EVS-EN 61400-25-3:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The focus of the IEC 61400-25 series is on the communications between
+    wind power plant components such as wind turbines and actors such as SCADA Systems.
+    Internal communication within wind power plant components is outside the scope
+    of the IEC 61400-25 series. The IEC 61400-25 series is designed for a communication
+    environment supported by a clientserver model. Three areas are defined, that are
+    modelled separately to ensure the scalability of implementations: (1) wind power
+    plant information models, (2) information exchange model, and (3) mapping of these
+    two models to a standard communication profile.'
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-25-3:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-3:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: 25-3

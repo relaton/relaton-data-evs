@@ -1,0 +1,111 @@
+---
+id: EVSEN6220922010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Human exposure to radio frequency fields from hand-held and body-mounted
+    wireless communication devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Human models, instrumentation, and procedures- Part 2: Procedure to determine
+    the specific absorption rate (SAR) for wireless communication devices used in
+    close proximity to the human body (frequencyrange of 30 MHz to 6 GHz)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Human exposure to radio frequency fields from hand-held and body-mounted
+    wireless communication devices - Human models, instrumentation, and procedures-
+    Part 2: Procedure to determine the specific absorption rate (SAR) for wireless
+    communication devices used in close proximity to the human body (frequencyrange
+    of 30 MHz to 6 GHz)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62209-2-2010
+docidentifier:
+- content: EVS-EN 62209-2:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62209 series is applicable to any wireless communication
+    device capable of transmitting electromagnetic fields (EMF) intended to be used
+    at a position near the human body, in the manner described by the manufacturer,
+    with the radiating part(s) of the device at distances up to and including 200
+    mm from a human body, i.e. when held in the hand or in front of the face, mounted
+    on the body, combined with other transmitting  or non-transmitting devices or
+    accessories (e.g. belt-clip, camera or Bluetooth add-on), or embedded in garments.
+    For transmitters used in close proximity to the human ear, the procedures of IEC
+    62209-1:2005 are applicable.  This standard is applicable for radio frequency
+    exposure in the frequency range of 30 MHz to 6 GHz, and may be used to measure
+    simultaneous exposures from multiple radio sources used in close proximity to
+    human body. Definitions and evaluation procedures are provided for the following
+    general categories of device types: body-mounted, body-supported, desktop, front-of-face,
+    hand-held, laptop, limb-mounted, multi-band, push-to-talk, clothing-integrated.
+    The types of devices considered include but are not limited to mobile telephones,
+    cordless microphones, auxiliary broadcast devices and radio transmitters in personal
+    computers.  This International Standard gives guidelines for a reproducible and
+    conservative measurement methodology for determining the compliance of wireless
+    devices with the SAR limits. Because studies suggest that exclusion of features
+    to represent a hand in human models constitutes a conservative case scenario for
+    SAR in the trunk and the head, a representation of a hand is not included if the
+    device is intended to be used next to the head or supported on or near the torso
+    [73], [80]. This standard does not apply for exposures from transmitting or non-transmitting
+    implanted medical devices. This standard does not apply for exposure from devices
+    at distances greater than 200 mm away from the human body. IEC 62209-2 makes cross-reference
+    to IEC 62209-1:2005 where complete clauses or subclauses apply, along with any
+    changes specified.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62209-2:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62209-2:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.050.10
+    text: Telephone equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62209'
+    partnumber: '2'

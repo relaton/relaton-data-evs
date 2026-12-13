@@ -1,0 +1,106 @@
+---
+id: EVSEN6128712014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Power converters installed on board rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Characteristics and test methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Power converters installed on board rolling stock
+    - Part 1: Characteristics and test methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61287-1-2014
+docidentifier:
+- content: EVS-EN 61287-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61287 defines terminology, service conditions, general
+    characteristics and test methods of electronic power converters onboard of rolling
+    stock.This International Standard is applicable to power electronic converters
+    mounted on board railway rolling-stock and intended for supplying– traction circuits;–
+    auxiliary circuits of power vehicles, coaches and trailers.The application of
+    this standard extends as far as possible to all other traction vehicles, including
+    trolley-buses, for example.This standard covers the complete converter assembly
+    together with its mounting arrangements containing– semiconductor device assemblies;–
+    integrated cooling systems;– integrated components like inductors, capacitors,
+    transformers, resistors, contactors,switches;– semiconductor drive units (SDU)
+    and related sensors;– incorporated protection circuits.The following types of
+    power sources are taken into consideration:– AC contact lines,– DC contact lines,–
+    on-board supplies such as generators, batteries and other electric power sources.This
+    standard excludes converters which provide the electronic control supply forsemiconductor
+    drive units (SDU) and other supplies relevant to the converter operation such
+    as sensors.NOTE 1 Electronic control equipment of converters and those sensors
+    not related to semiconductor drive unitsand the printed circuit board assemblies
+    of semiconductor drive units (SDU) are covered by IEC 60571.NOTE 2 Combined tests
+    with the whole traction system or auxiliary supply system are not within the scope
+    ofthis standard. E.g. rules for combined tests of a motor fed by a converter are
+    given in the IEC 61377 series.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61287-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61287-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61287'
+    partnumber: '1'

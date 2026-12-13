@@ -1,0 +1,93 @@
+---
+id: EVSEN302296V2112018
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Terrestrial TV Transmitters;Harmonised Standard covering the essential
+    requirements of article 3.2 of Directive 2014/53/EU
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Terrestrial TV Transmitters;Harmonised Standard covering the essential
+    requirements of article 3.2 of Directive 2014/53/EU
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-302-296-v2-1-1-2018
+docidentifier:
+- content: EVS-EN 302 296 V2.1.1:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for digital terrestrial television transmitters as defined in table
+    1.1 and in table 1.2. The output power classification (table 1.1) and emission
+    classification (table 1.2) are combined to define a transmitter category. For
+    example, power classification H and emission classification 0 denotes a high power
+    transmitter (category H0) whose OOB emissions comply with a non-critical mask.Table
+    1.1: Transmitter power classificationPower Class Description NotesH High power
+    transmitter Transmitter with an output power ≥ 25 W operating in the VHF band
+    (174 MHz to 230 MHz) or UHF band (470 MHz to 694 MHz).L Low power transmitter
+    Transmitter with an output power < 25 W operating in the VHF band (174 MHz to
+    230 MHz) or UHF band (470 MHz to 694 MHz).Table 1.2: Transmitter emission classificationEmission
+    Classification Conformance approach Notes0 Non critical mask For high power transmitters,
+    the mask defines the level of the OOB relative to the channel power (dBc). For
+    low power transmitters the mask defines the absolute power limit of the OOB (dBm).
+    The former approach is mandated by RRC-06 (non-critical case) [i.4] for transmitters
+    subject to coordination.1 Critical mask A similar but more stringent approach
+    based on RRC-06 (sensitive case).2 Non-critical ACLR A set of ACLR limits defining
+    permitted relative emission levels into adjacent channels.3 Critical ACLR A set
+    of more stringent ACLR limits defining permitted relative emission levels into
+    adjacent channels.The present document covers the essential requirements of article
+    3.2 of Directive 2014/53/EU under the conditions identified in annex A.'
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 302 296 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 302 296

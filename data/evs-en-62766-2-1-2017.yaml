@@ -1,0 +1,88 @@
+---
+id: EVSEN62766212017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consumer terminal function for access to IPTV and open internet multimedia
+    services
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Media formats'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Consumer terminal function for access to IPTV and open internet multimedia
+    services - Part 2-1: Media formats'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62766-2-1-2017
+docidentifier:
+- content: EVS-EN 62766-2-1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62766-2-1:2016 specifies formats for the audio/video content provided
+    by IPTV services using fixed line access networks or mobile access networks and
+    voice and video telephony services. It does not apply to the broadcast channel
+    input of hybrid devices except where explicitly specified.It defines formats for
+    the delivery of 3D video. At the present time, delivery to fixed terminals is
+    targeted. It defines the media formats utilised on the UNI reference point UNIT-17
+    of the Open IPTV Forum functional architecture.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62766-2-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62766-2-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  - code: 35.240.95
+    text: Internet applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62766'
+    partnumber: 2-1

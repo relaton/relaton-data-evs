@@ -1,0 +1,93 @@
+---
+id: EVSENISO131632019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Lead-210
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting (ISO 13163:2013)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Lead-210 - Test method using liquid scintillation counting
+    (ISO 13163:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13163-2019
+docidentifier:
+- content: EVS-EN ISO 13163:2019
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 13163 specifies the determination of lead-210 (210Pb) activity concentration
+    in samples of all types of water using liquid scintillation counting (LSC). For
+    raw and drinking water, the sample should be degassed in order to minimize the
+    ingrowth of 210Pb from radon-222 (222Rn).Using currently available liquid scintillation
+    counters, this test method can measure the 210Pb activity concentrations in the
+    range of less than 20 mBq⋅l-1 to 50 mBq⋅l-1. These values can be achieved with
+    a counting time between 180 min and 720 min for a sample volume from 0,5 l to
+    1,5 l.Higher 210Pb activity concentrations can be measured by either diluting
+    the sample or using smaller sample aliquots or both.It is the laboratory's responsibility
+    to ensure the suitability of this test method for the water samples tested.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13163:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13163:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13163'

@@ -1,0 +1,81 @@
+---
+id: EVSEN612932001
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Marking of electrical equipment with rating related to electrical supply
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Marking of electrical equipment with rating related to electrical supply
+    - Safety requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61293-2001
+docidentifier:
+- content: EVS-EN 61293:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes minimum requirements and general
+    rules on marking electrical equipment with ratings and other characteristics to
+    enable the proper and safe selection and installation of electrical equipment
+    related to any supply of electricity.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1293:1994
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61293:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61293'

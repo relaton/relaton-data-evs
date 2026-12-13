@@ -1,0 +1,97 @@
+---
+id: EVSENIEC622712122022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 212: Compact Equipment Assembly for Distribution Substation (CEADS)
+    for AC voltages up to 52 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 212: Compact Equipment
+    Assembly for Distribution Substation (CEADS) for AC voltages up to 52 kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62271-212-2022
+docidentifier:
+- content: EVS-EN IEC 62271-212:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62271-212;2022 specifies the service conditions, rated characteristics,
+    general structural requirements and test methods of the assemblies of the main
+    electrical functional units of a high-voltage transformer substation, duly interconnected,
+    for AC voltages up to and including 52 kV on the high-voltage side and service
+    frequency 50 Hz or 60 Hz. The CEADS is cable‑connected to the high-voltage network
+    for indoor and outdoor applications of restricted access. This second edition
+    cancels and replaces the first edition published in 2016. This edition constitutes
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition:- clause numbering aligned with IEC
+    62271-1:2017,- rewording of title and scope of the document,- implement changes
+    on internal arc definition and testing following the evolution of prefabricated
+    substation concept according to IEC 62271-202,- general review of main test procedures
+    such as temperature rise or dielectric test on interconnections, considering control
+    equipment, communication, smart grid devices and integration of components,- general
+    review of installation, operation, safety and maintenance requirements.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-212:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-212:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '212'

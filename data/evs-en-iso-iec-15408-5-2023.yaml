@@ -1,0 +1,87 @@
+---
+id: EVSENISOIEC1540852023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation criteria for IT security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Pre-defined packages of security requirements (ISO/IEC 15408-5:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information security, cybersecurity and privacy protection - Evaluation
+    criteria for IT security - Part 5: Pre-defined packages of security requirements
+    (ISO/IEC 15408-5:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-15408-5-2023
+docidentifier:
+- content: EVS-EN ISO/IEC 15408-5:2023
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides packages of security assurance and security functional
+    requirements that have been identified as useful in support of common usage by
+    stakeholders.EXAMPLE Examples of provided packages include the evaluation assurance
+    levels (EAL) and the composed assurance packages (CAPs).
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15408-5:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15408-5:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15408'
+    partnumber: '5'

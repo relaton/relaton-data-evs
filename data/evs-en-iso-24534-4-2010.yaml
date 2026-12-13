@@ -1,0 +1,103 @@
+---
+id: EVSENISO2453442010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic Registration Identification (ERI) for vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Secure communications using asymmetrical techniques'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Automatic vehicle and equipment identification - Electronic Registration
+    Identification (ERI) for vehicles - Part 4: Secure communications using asymmetrical
+    techniques'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-24534-4-2010
+docidentifier:
+- content: EVS-EN ISO 24534-4:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of ISO 24534 provides requirements for electronic registration
+    identification (ERI) that are based on an identifier assigned to a vehicle (e.g.
+    for recognition by national authorities) suitable to be used for: - electronic
+    identification of local and foreign vehicles by national authorities; - vehicle
+    manufacturing, in-life maintenance and end-of-life identification (vehicle life
+    cycle management); - adaptation of vehicle data (e.g. for international resales);
+    - safety-related purposes; - crime reduction; - commercial services. It adheres
+    to privacy and data protection regulations. This part of ISO 24534 specifies the
+    interfaces for a secure exchange of data between an ERT and an ERI reader or ERI
+    writer in or outside the vehicle using asymmetric encryption techniques. NOTE
+    1 The onboard device containing the ERI data is called the electronic registration
+    tag (ERT). This part of ISO 24534 includes: - the application layer interface
+    between an ERT and an onboard ERI reader or writer; - the application layer interface
+    between the onboard ERI equipment and external ERI readers and writers; - security
+    issues related to the communication with the ERT.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 24534-4:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 24534-4:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24534'
+    partnumber: '4'

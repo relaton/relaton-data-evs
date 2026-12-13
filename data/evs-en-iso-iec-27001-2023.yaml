@@ -1,0 +1,87 @@
+---
+id: EVSENISOIEC270012023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information security management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements (ISO/IEC 27001:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Information
+    security management systems - Requirements (ISO/IEC 27001:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27001-2023
+docidentifier:
+- content: EVS-EN ISO/IEC 27001:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-08-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO/IEC 27001 specifies the requirements for establishing, implementing, maintaining and continually improving an information security management system within the organisation's context. ISO/IEC 27001 also includes requirements for assessing and treating information security risks tailored to the organisation's needs. The requirements set out in this standard are generic and are intended to apply to all organizations, regardless of type, size or nature.\r\nISO/IEC 27001 handbook guides SMEs in developing and implementing the standard. More information on how to find the right information security standards can be found here. \r\nThe text has been aligned with the harmonized structure for management system standards and ISO/IEC 27002:2022."
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27001:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27001:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27001'

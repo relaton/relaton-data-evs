@@ -1,0 +1,64 @@
+---
+id: EVS5972004
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Registration plates of motor vehicles and their trailers
+  type: title-main
+- language: en
+  script: Latn
+  content: Registration plates of motor vehicles and their trailers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-597-2004
+docidentifier:
+- content: EVS 597:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "-"
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.020'
+    text: Road vehicles in general
+  - code: 65.060.10
+    text: Agricultural tractors and trailed vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '597'

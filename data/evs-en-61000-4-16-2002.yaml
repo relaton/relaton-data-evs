@@ -1,0 +1,89 @@
+---
+id: EVSEN610004162002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic Compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-16: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test for immunity to conducted, common mode disturbances in the frequency
+    range 0 Hz to 150 kHz
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic Compatibility (EMC) - Part 4-16: Testing and measurement
+    techniques - Test for immunity to conducted, common mode disturbances in the frequency
+    range 0 Hz to 150 kHz'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-16-2002
+docidentifier:
+- content: EVS-EN 61000-4-16:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 relates to the immunity requirements and the test
+    methods for electrical and electronic equipment to conducted, common mode disturbance
+    in the range DC to 150 kHz. The immunity of the AC power port to harmonics of
+    the mains is dealt within another IEC Publication, and the immunity to mains signalling
+    voltages is under consideration.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-16:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-16:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-16

@@ -1,0 +1,92 @@
+---
+id: EVSENIEC608391152020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-5: Electronic access control systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Open Supervised Device Protocol (OSDP)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm and electronic security systems - Part 11-5: Electronic access control
+    systems - Open Supervised Device Protocol (OSDP)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60839-11-5-2020
+docidentifier:
+- content: EVS-EN IEC 60839-11-5:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60839-11-5:2020 specifies the Open supervised device protocol (OSDP)
+    for electronic access control systems. This includes communication settings, commands
+    and replies between the ACU and the peripheral devices. It also includes a mapping
+    of mandatory and optional requirements as per IEC 60839-11-1:2013 as covered by
+    Annex. This document applies to physical security only. Physical security prevents
+    unauthorized personnel, attackers or accidental intruders from physically accessing
+    a building, room, etc.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60839-11-5:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60839-11-5:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60839'
+    partnumber: '11'

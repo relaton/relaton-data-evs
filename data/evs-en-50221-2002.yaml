@@ -1,0 +1,78 @@
+---
+id: EVSEN502212002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Common interface specification for conditional access and other digital
+    video broadcasting decoder applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Common interface specification for conditional access and other digital
+    video broadcasting decoder applications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50221-2002
+docidentifier:
+- content: EVS-EN 50221:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: A set of standards has been designed to be used in digital video broadcasting.
+    These standards include source coding, channel coding service information and
+    decoder interfaces. In addition, a conditional access system is used when there
+    is a need to control access to a broadcast service. This specification only defines
+    those aspects of the host that are required to completely specify the interactions
+    across the interface.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50221:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50221'

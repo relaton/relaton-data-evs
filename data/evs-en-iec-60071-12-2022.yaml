@@ -1,0 +1,93 @@
+---
+id: EVSENIEC60071122022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Insulation co-ordination
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 12: Application guidelines for LCC HVDC converter stations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Insulation co-ordination - Part 12: Application guidelines for LCC HVDC
+    converter stations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60071-12-2022
+docidentifier:
+- content: EVS-EN IEC 60071-12:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60071-12:2022 applies guidelines on the procedures for insulation co-ordination
+    of line commutated converter (LCC) stations for high-voltage direct current (HVDC)
+    project, whose aim is evaluating the overvoltage stresses on the converter station
+    equipment subjected to combined DC, AC power frequency, harmonic and impulse voltages,
+    and determining the specified withstand voltages for equipment.This document deals
+    only with metal-oxide surge arresters, without gaps, which are used in modern
+    HVDC converter stations. The criteria for determining the protective levels of
+    series and/or parallel combinations of surge arresters used to ensure optimal
+    protection are also presented. Typical arrester protection schemes and stresses
+    of arresters are presented.Annex A contains examples of insulation co-ordination
+    for LCC HVDC converters which support the concepts described in the main text,
+    and the basic analytical techniques used.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60071-12:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60071-12:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60071'
+    partnumber: '12'

@@ -1,0 +1,95 @@
+---
+id: EVSEN620593112009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dependability
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31-1: Accelerated reliability testing -- Elevated temperature and
+    humidity'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - Dependability - Part 31-1: Accelerated
+    reliability testing -- Elevated temperature and humidity'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62059-31-1-2009
+docidentifier:
+- content: EVS-EN 62059-31-1:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-02-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62059 provides one of several possible methods for estimating
+    product life characteristics by accelerated reliability testing. Acceleration
+    can be achieved in a number of different ways. In this particular standard, elevated,
+    constant temperature and humidity is applied to achieve acceleration. The method
+    also takes into account the effect of voltage and current variation. Of course,
+    failures not (or not sufficiently) accelerated by temperature and humidity will
+    not be detected by the application of the test method specified in this standard.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62059-31-1:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62059-31-1:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62059'
+    partnumber: 31-1

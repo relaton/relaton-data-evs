@@ -1,0 +1,96 @@
+---
+id: EVSEN6248812013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power line communication systems for power utility applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Planning of analogue and digital power line carrier systems operating
+    over EHV/HV/MV electricity grids (IEC 62488-1:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power line communication systems for power utility applications - Part
+    1: Planning of analogue and digital power line carrier systems operating over
+    EHV/HV/MV electricity grids (IEC 62488-1:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62488-1-2013
+docidentifier:
+- content: EVS-EN 62488-1:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62488 applies to the planning of analogue and digital
+    power line carrier systems operating over EHV/HV/MV electricity grids. The object
+    of this standard is to establish the planning of the services and performance
+    parameters for the operational requirements to transmit and receive data efficiently
+    over Power Networks. The transmission media used by the different electricity
+    supply industries will include analogue and digital systems together with more
+    common communication services including national telecommunications authorities,
+    radio links and fibre optic networks and satellite networks. With the developments
+    in communication infrastructures over the last two decades and the ability of
+    devices connected in the electricity communications network to internally and
+    externally communicate, there is a variety of architectures to use in the electricity
+    distribution network to provide efficient seamless communications. These series
+    of standards for the planning of power line carrier systems will also be an integral
+    part of the development of the overall architecture, standard IEC 61850 developed
+    within IEC TC57 which provides the fundamental architecture for the formation
+    of the smart grid.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62488-1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62488-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62488'
+    partnumber: '1'

@@ -1,0 +1,95 @@
+---
+id: EVSEN302583V1212012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Video Broadcasting (DVB);Framing Structure, channel coding and
+    modulation for Satellite Services to Handheld devices (SH) below 3 GHz
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Video Broadcasting (DVB);Framing Structure, channel coding and
+    modulation for Satellite Services to Handheld devices (SH) below 3 GHz
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-302-583-v1-2-1-2012
+docidentifier:
+- content: EVS-EN 302 583 V1.2.1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document specifies a transmission system for hybrid satellite
+    and terrestrial digital television broadcasting to mobile terminals. It is derived
+    from the DVB-T [1] and DVB-H [6] system specification, respectively designed for
+    digital television terrestrial broadcasting towards fixed and mobile terminals
+    and DVB-S2, [2] designed for digital satellite broadcasting towards fixed terminals.
+    The purpose of the DVB-SH standard is to provide an efficient transmission system
+    using frequencies below 3 GHz suitable for Satellite Services to Handheld devices,
+    in terms of reception threshold and resistance to mobile satellite channel impairments.The
+    system relies on a hybrid satellite/terrestrial infrastructure. The signals are
+    broadcast to mobile terminals on two paths:• A direct path from a broadcast station
+    to the terminals via the satellite.• An indirect path from a broadcast station
+    to terminals via terrestrial repeaters that form the Complementary Ground Component
+    (CGC) to the satellite. The CGC can be fed through satellite and/or terrestrial
+    distribution networks.The system includes two transmission modes:• An OFDM mode
+    based on DVB-T standard [1] with enhancements. This mode can be used on both the
+    direct and indirect paths; the two signals are combined in the receiver to strengthen
+    the reception in a SFN configuration.• A TDM mode partly derived from DVB-S2 standard
+    [2], in order to optimize transmission through satellite towards mobile terminals.
+    This mode is used on the direct path only. The system supports code diversity
+    recombination between satellite TDM and terrestrial OFDM modes so as to increase
+    the robustness of the transmission in relevant areas (mainly suburban).The present
+    document specifies the digital signal format and the digital signal modulation
+    and coding in order to allow compatibility between pieces of equipment developed
+    by different manufacturers. Signal processing at the modulator side is described
+    in details, while processing at receiver side is left open to a particular implementation
+    (as far as it complies with the present document).
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 302 583 V1.2.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 302 583

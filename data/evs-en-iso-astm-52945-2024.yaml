@@ -1,0 +1,104 @@
+---
+id: EVSENISOASTM529452024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing for automotive
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualification principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Generic machine evaluation and specification of key performance indicators
+    for PBF-LB/M processes (ISO/ASTM 52945:2023)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing for automotive - Qualification principles - Generic
+    machine evaluation and specification of key performance indicators for PBF-LB/M
+    processes (ISO/ASTM 52945:2023)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-astm-52945-2024
+docidentifier:
+- content: EVS-EN ISO/ASTM 52945:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the methodology for generic AM-machine evaluation
+    in automotive environment using objective test criteria and provides the framework
+    for an objective AM-machine evaluation and comparison. This document finds application
+    in benchmarks, in the preparation of purchase decisions, but also in AM-machine
+    evaluation within the machine procurement, acceptance, and qualification processes.
+    This document is specific to automotive, as it is related to existing series part
+    requirements of various original equipment manufacturers, but the content can
+    be transferred to other industries if necessary.Furthermore, this document specifies
+    machine KPIs in the context of machine procurement, production planning and production
+    of PBF-LB/M components. It aims to reach a detailed understanding between machine
+    supplier and machine user with respect to the acceptance criteria during the procurement
+    process and evaluation of machine performance during running production. For using
+    this document, all process parameters, such as scanning speed, laser power, etc.,
+    are fixed, since changing these parameters can affect the entire process performance
+    and its stability. Therefore, variables are not changed any more during or after
+    qualification. This document and the determination of the KPIs help in the evaluation
+    of machine properties, but do not replace an application-specific approval process.This
+    document is applicable to the additive manufacturing technology PBF-LB/M.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52945:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/ASTM 52945:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '52945'

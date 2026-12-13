@@ -1,0 +1,93 @@
+---
+id: EVSENIEC62541172026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 17: Alias names'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 17: Alias names'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-17-2026
+docidentifier:
+- content: EVS-EN IEC 62541-17:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification provides a definition of AliasNames functionality. AliasNames
+    provide a manner of configuring and exposing an alternate well-defined name for
+    any Node in the system. This is analogous to the way domain names are used as
+    an alias to IP addresses in IP networks. Like a DNS Server, an OPC UA Server that
+    supports AliasNames provides a lookup Method that will translate an AliasName
+    to a NodeId of the related Node on a Server. An aggregating Server can collect
+    these AliasNames from multiple Servers and provide a lookup Method to allow Client
+    applications to discover NodeIds on a system wide basis. An aggregating Server
+    might also define AliasNames for Nodes in other Servers that do not support AliasNames.
+    A GDS may be constructed that would automatically aggregate all AliasNames that
+    are defined on any Server that has registered with the GDS. In this case the GDS
+    also provides the lookup mechanism for Clients at a well-known endpoint and address.The
+    GDS functionality for AliasNames is formally defined in Annex B.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-17:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-17:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '17'

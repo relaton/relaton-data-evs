@@ -1,0 +1,69 @@
+---
+id: EVSEN605802003
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dose area product  meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical electrical equipment - Dose area product  meters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60580-2003
+docidentifier:
+- content: EVS-EN 60580:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the performance and testing of DOSE
+    AREA PRODUCT METERS with IONIZATION CHAMBERS intended to measure DOSE AREA PRODUCT
+    and/or DOSE AREA PRODUCT RATE to the PATIENT during MEDICAL RADIOLOGICAL EXAMINATIONS.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60580:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60580:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60580'

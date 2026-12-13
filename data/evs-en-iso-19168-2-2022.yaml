@@ -1,0 +1,95 @@
+---
+id: EVSENISO1916822022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geospatial API for features
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Coordinate Reference Systems by Reference (ISO 19168-2:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Geospatial API for features - Part 2: Coordinate
+    Reference Systems by Reference (ISO 19168-2:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19168-2-2022
+docidentifier:
+- content: EVS-EN ISO 19168-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies an extension to the Geospatial API for Features —
+    Part 1: Core standard that defines the behaviour of a server that supports the
+    ability to present geometry valued properties in a response document in one from
+    a list of supported Coordinates Reference Systems (CRS).Each supported CRS is
+    specified by reference using a uniform resource identifier (URI).This document
+    specifies:—    how, for each offered feature collection, a server advertises the
+    list of supported CRS identifiers;—    how the coordinates of geometry valued
+    feature properties can be accessed in one of the supported CRSs;—    how features
+    can be accessed from the server using a bounding box specified in one of the supported
+    CRSs; and—    how a server can declare the CRS used to present feature resources.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19168-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19168-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19168'
+    partnumber: '2'

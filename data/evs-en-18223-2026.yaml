@@ -1,0 +1,83 @@
+---
+id: EVSEN182232026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Product Passport
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interoperability
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Product Passport - System interoperability
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-18223-2026
+docidentifier:
+- content: EVS-EN 18223:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of this document includes:-  the semantic description of a product,
+    including its properties where relevant and the semantic aspects to represent
+    the product lifecycle;-  a common information model allowing for the implementation
+    of data dictionary systems;-  metadata models and formats to be used in exchange
+    and representation, allowing for the integration of dictionaries;-  rules on how
+    to systematically use such metadata models when developing product group specific
+    data models and dictionaries;-  technical and organizational interoperability.This
+    document follows the approach of standard interoperability layers and proposes
+    the following aspects in this regard.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 18223:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.020.20
+    text: Environmental economics. Sustainability
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18223'

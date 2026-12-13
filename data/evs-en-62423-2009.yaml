@@ -1,0 +1,81 @@
+---
+id: EVSEN624232009
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Type B residual current operated circuit-breakers with and without integral
+    overcurrent protection for household and similar uses (Type B RCCBs and Type B
+    RCBOs)
+  type: title-main
+- language: en
+  script: Latn
+  content: Type B residual current operated circuit-breakers with and without integral
+    overcurrent protection for household and similar uses (Type B RCCBs and Type B
+    RCBOs)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62423-2009
+docidentifier:
+- content: EVS-EN 62423:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of IEC 61008-1 and IEC 61009-1 applies. This standard specifies
+    requirements and tests for type B RCDs. Requirements and tests given in this standard
+    are in addition to the requirements of type A residual current devices. Type B
+    RCCBs and Type B RCBOs are able to provide protection in case of alternating residual
+    sinusoidal currents up to 1 000 Hz, pulsating direct residual currents and smooth
+    direct residual currents in case of three phase supply. Type B RCCBs and Type
+    B RCBOs according to this standard are not intended to be used in d.c. supply
+    systems. Further requirements and tests for products to be used in situations
+    where the residual current was not intended to be covered in IEC 61008-1 or IEC
+    61009-1 are under consideration. For the purpose of manufacturer’s declaration
+    or verification of conformity type tests should be carried out in test sequences
+    in compliance with Annex A or Annex B of this standard. The complete test sequence
+    for type test of Type B RCCBs and Type B RCBOs is given in Tables A.1 or B.1.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62423:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62423:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.120'
+    text: Electrical accessories
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62423'

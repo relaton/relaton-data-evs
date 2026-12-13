@@ -1,0 +1,86 @@
+---
+id: EVSEN6169012003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Design Interchange Format (EDIF)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Version 3 0 0
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic Design Interchange Format (EDIF) - Version 3 0 0
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61690-1-2003
+docidentifier:
+- content: EVS-EN 61690-1:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the syntax and semantics for EDIF Version 3 0 0,
+    IEC 61690-1. EDIF Version 3 0 0 addresses EDIF Level 0 and Level 1. EDIF Version
+    3 0 0 completely addresses the Connectivity and Schematic views, including at
+    Level 1 the ability to represent frames. It includes capabilities formerly found
+    in the Document and Graphics views. A series of releases is planned in the near
+    future to address those views not completely addressed in this version.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61690-1:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61690-1:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61690'
+    partnumber: '1'

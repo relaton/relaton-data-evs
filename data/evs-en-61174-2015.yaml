@@ -1,0 +1,103 @@
+---
+id: EVSEN611742015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic chart display and information system (ECDIS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Operational and performance requirements, methods of testing and required
+    test results
+  type: title-part
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems - Electronic
+    chart display and information system (ECDIS) - Operational and performance requirements,
+    methods of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61174-2015
+docidentifier:
+- content: EVS-EN 61174:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61174:2015(E) specifies the performance requirements, methods of testing
+    and required test results of equipment conforming to performance standards not
+    inferior to those  adopted by the IMO in resolution MSC.232(82). This standard
+    is based upon the performance standards of IMO resolution MSC.232(82), and is
+    also associated with IMO resolution  A.694(17) and IEC 60945. Reference is made,
+    where appropriate, to IMO resolution MSC.232(82), and all subclauses whose wording
+    is identical to that in the resolution are printed in italics. The requirements
+    of this standard are not intended to prevent the use of new techniques in equipment
+    and systems, provided the facilities  offered  are not inferior to those stated.
+    This edition  includes the following significant technical changes with respect
+    to the previous edition:- updated references are provided to IHO publications
+    and test methods are updated to IHO test data sets;- requirements have been added
+    for display of radar and AIS information;- new interface requirements have been
+    added for BNWAS, VDR, BAM, MSI, INS and route transfer;- a requirement for an
+    anchor watch has been added;- additional test methods are specified for operation
+    of ECDIS beyond the normal range between 85 degrees South latitude and 85 degrees
+    North latitude.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61174:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61174:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61174'

@@ -1,0 +1,93 @@
+---
+id: EVSENIEC63563112025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Qi Specification version 2.0
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: MPP Communications Protocol'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Qi Specification version 2.0 - Part 11: MPP Communications Protocol'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63563-11-2025
+docidentifier:
+- content: EVS-EN IEC 63563-11:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 63563-11:2025 describes Magnetic power profile (MPP) which is a protocol
+    extension that provides additional messages, new power states/modes, new power
+    transfer contract elements, and aims to provide the following functionalities:
+    • Operating Frequency Negotiation • Cloaking (Power Pause) • Generic Information
+    Exchange • Simultaneous Data Stream Transactions • Fast PTx to PRx communication
+    • Maximum Power and Power Control Profiles Determination • Extended Power Negotiation
+    • Extended PTx/PRx Identification and Capabilities • Extended Control Error Packets
+    and Received Power Packets • Power Transmitter Battery Level Reporting • Ecosystem
+    Scalability MPP extension allows devices to operate under Restricted mode (no
+    PTx communication) at 360kHz without performing any explicit negotiation with
+    the Power Transmitter. This flexibility enables devices with limited resources
+    (e.g., devices with no FSK support) to take advantage of the frequency change
+    feature.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63563-11:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63563-11:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.100.10
+    text: Magnetic components
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63563'
+    partnumber: '11'

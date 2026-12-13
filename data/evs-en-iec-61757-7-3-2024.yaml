@@ -1,0 +1,94 @@
+---
+id: EVSENIEC61757732024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic sensors
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-3: Voltage measurement'
+  type: title-main
+- language: en
+  script: Latn
+  content: Polarimetric method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic sensors - Part 7-3: Voltage measurement - Polarimetric method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61757-7-3-2024
+docidentifier:
+- content: EVS-EN IEC 61757-7-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61757-7-3:2024 defines the terminology, structure, and performance
+    characteristics of fibre optic voltage sensors using a polarimetric measurement
+    method. The document specifies test methods and procedures for measuring key performance
+    parameters of these sensors. It addresses only the voltage sensing element and
+    not the additional devices that are unique to each application. The document does
+    not specify the required performance values of optical polarimetric fibre optic
+    voltage sensors, because these specifications depend on the designated application
+    of the sensor and are typically defined by the user of the sensor. The required
+    performance values are usually defined when designing a sensor for a specific
+    application.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61757-7-3:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61757-7-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.99
+    text: Other fibre optic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61757'
+    partnumber: '7'

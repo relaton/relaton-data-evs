@@ -1,0 +1,81 @@
+---
+id: EVSETS3003944102000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Conformance testing specification;
+    Part 4: Protocol testing specification for Direct Mode Operation (DMO); Sub-part
+    10: Abstract Test Suite (ATS) for Direct Mode Gateway (DM-GATE)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Conformance testing specification;
+    Part 4: Protocol testing specification for Direct Mode Operation (DMO); Sub-part
+    10: Abstract Test Suite (ATS) for Direct Mode Gateway (DM-GATE)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-394-4-10-2000
+docidentifier:
+- content: EVS-ETS 300 394-4-10:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This ETS contains the Abstract Test Suites (ATS) to test the Terrestrial
+    Trunked Radio (TETRA) Direct Mode Operation (DMO) Gateway V+D interface at layer
+    3, i.e. the GateWay Call Control (GWCC) and the GateWay Mobility Management (GWMM)
+    protocol. The GWCC and GWMM protocols are specified in ETS 300 396-1 [1] and in
+    ETS 300 396-5 [2]. The Test Suite Structure and Test Purposes (TSS&TPs) for these
+    ATSs are defined in ETS 300 394-4-8 [4].The objective of this test specification
+    is to provide a basis for approval tests for TETRA equipment giving a high probability
+    of air interface inter-operability between different manufacturer's TETRA equipment.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300 394-4-10
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

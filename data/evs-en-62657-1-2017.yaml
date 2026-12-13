@@ -1,0 +1,100 @@
+---
+id: EVSEN6265712017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Wireless communication requirements and spectrum considerations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Wireless communication networks -
+    Part 1: Wireless communication requirements and spectrum considerations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62657-1-2017
+docidentifier:
+- content: EVS-EN 62657-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62657-1:2017 provides the wireless communication requirements dictated
+    by the applications of wireless communication systems in industrial automation,
+    and requirements of related context. The requirements are specified in a way that
+    is independent of the wireless technology employed. The requirements are described
+    in detail and in such a way as to be understood by a large audience, including
+    readers who are not familiar with the industry applications.This first edition
+    cancels and replaces the first edition of IEC TS 62657-1 published in 2014. This
+    edition constitutes a technical revision.This edition includes the following significant
+    technical changes with respect to IEC TS 62657‑1:2014:a) update of requirements
+    for wireless industrial applications;b) addition of performance indicators and
+    their measurement.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62657-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62657-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: 33.040.40
+    text: Data communication networks
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62657'
+    partnumber: '1'

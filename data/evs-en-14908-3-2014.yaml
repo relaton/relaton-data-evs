@@ -1,0 +1,94 @@
+---
+id: EVSEN1490832014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control Network Protocol
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Power Line Channel Specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Control Network Protocol - Part 3: Power Line Channel Specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14908-3-2014
+docidentifier:
+- content: EVS-EN 14908-3:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies all the information necessary to facilitate
+    the exchange of data and control information over the power line medium for networked
+    control systems in commercial Building Automation, Controls and Building Management.This
+    European Standard establishes a minimal set of rules for compliance. It does not
+    rule out extended services to be provided, given that the rules are adhered to
+    within the system. It is the intention of the standard to permit extended services
+    (defined by users) to coexist.Certain aspects of this standard are defined in
+    other documents. These documents are referenced where relevant. In the case where
+    a referenced standard conflicts with this European Standard, this part of EN 14908
+    will prevail.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14908-3:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.140.01
+    text: Installations in buildings in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14908'
+    partnumber: '3'

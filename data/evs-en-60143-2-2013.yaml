@@ -1,0 +1,95 @@
+---
+id: EVSEN6014322013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Series capacitors for power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Protective equipment for series capacitor banks (IEC 60143-2:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Series capacitors for power systems - Part 2: Protective equipment for
+    series capacitor banks (IEC 60143-2:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60143-2-2013
+docidentifier:
+- content: EVS-EN 60143-2:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60143 covers protective equipment for series capacitor
+    banks, with a size larger than 10 Mvar per phase. Protective equipment is defined
+    as the main circuit apparatus and ancillary equipment, which are part of a series
+    capacitor installation, but which are external to the capacitor part itself. The
+    recommendations for the capacitor part are given in IEC 60143-1:2004. The protective
+    equipment is mentioned in Clause 3 and 10.6 of IEC 60143-1:2004. The protective
+    equipment, treated in this standard, comprises the following items listed below:
+    - overvoltage protector, - protective spark gap, - varistor, - bypass switch,
+    - disconnectors and earthing switches, - discharge current-limiting and damping
+    equipment, - voltage transformer, - current sensors, - coupling capacitor, - signal
+    column, - fibre optical platform links, - relay protection, control equipment
+    and platform-to-ground communication equipment.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60143-2:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60143-2:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60143'
+    partnumber: '2'

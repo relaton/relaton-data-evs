@@ -1,0 +1,94 @@
+---
+id: EVSEN612512016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: A.C. voltage endurance evaluation
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical insulating materials and systems - A.C. voltage endurance evaluation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61251-2016
+docidentifier:
+- content: EVS-EN 61251:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61251:2015 describes many of the factors involved in voltage endurance
+    tests on electrical insulating materials and systems. It describes the voltage
+    endurance graph, lists test methods illustrating their limitations and gives guidance
+    for evaluating the sinusoidal a.c. voltage endurance of insulating materials and
+    systems from the results of the tests. This International Standard is applicable
+    over the voltage frequency range 20 Hz to 1 000 Hz. The general principles can
+    also be applicable to other voltage shapes, including impulse voltages. The terminology
+    to be used in voltage endurance is defined and explained. This first edition of
+    IEC 61251 cancels and replaces the second edition of IEC TS 61251, published in
+    2008. This edition constitutes a technical revision and includes the following
+    significant technical changes with respect to the second edition of IEC TS 61251:a)
+    upgrade from Technical Specification to an International Standard;b) clarification
+    of issues raised since publication of IEC TS 61251.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61251:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61251:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61251'

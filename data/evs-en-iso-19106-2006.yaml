@@ -1,0 +1,84 @@
+---
+id: EVSENISO191062006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Profiles
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19106-2006
+docidentifier:
+- content: EVS-EN ISO 19106:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard is intended to define the concept of a profile
+    of the ISO geographic information standards developed by ISO/TC 211 and to provide
+    guidance for the creation of such profiles. Only those components of specifications
+    that meet the definition of a profile contained herein can be established and
+    managed through the mechanisms described in this International Standard.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19106:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19106:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19106'

@@ -1,0 +1,92 @@
+---
+id: EVSEN614002532015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 25-3: Communications for monitoring and control of wind power plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: Information exchange models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 25-3: Communications for monitoring and control of
+    wind power plants - Information exchange models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-25-3-2015
+docidentifier:
+- content: EVS-EN 61400-25-3:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-25-3:2015 specifies an abstract communication  service interface  describing
+    the information  exchange  between a client and a server for:- data access and
+    retrieval,- device control,- event reporting and logging,- self-description of
+    devices (device data dictionary),- data typing and discovery of data types.Main
+    changes with respect to the previous edition consist of:- harmonization with newer
+    editions of IEC 61850 standards;- reduction of overlap between standards and simplification
+    by increased referencing, etc.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-25-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: 25-3

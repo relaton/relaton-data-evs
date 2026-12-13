@@ -1,0 +1,100 @@
+---
+id: EVSENISO151942026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for certified reference materials and the content of supporting
+    documentation (ISO 15194:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: In vitro diagnostic medical devices - Requirements for certified reference
+    materials and the content of supporting documentation (ISO 15194:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15194-2026
+docidentifier:
+- content: EVS-EN ISO 15194:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements for certified reference materials
+    (CRMs) of higher metrological order and the content of the supporting documentation
+    and the calibration hierarchies as described in ISO 17511:2020, 5.2.1, 5.3.1,
+    5.4.1, 5.5.1, 5.6.1, 5.7.1. It is applicable to CRMs intended for use as either
+    primary reference materials (PRMs), secondary calibrators or international conventional
+    calibrators within calibration hierarchies appropriate for measurands used in
+    laboratory medicine, or for applications as trueness controls. It also specifies
+    requirements for determining the certified value of a CRM, including evaluation,
+    and reporting of the assigned uncertainty.This document is applicable primarily
+    to CRMs with assigned property values where the property has a magnitude that
+    can be expressed as a quantitative scalar number or ratio to a reference or refers
+    to a counting scale as also described in ISO 17511:2020, Clause 1.When a CRM includes
+    multiple measurands, this document is applied to each of the certified quantity
+    values present in the CRM.Although intended to be applicable to producers of CRMs,
+    this document is also useful for reference materials (RMs) that are not in conformity
+    with the full metrological requirements of CRMs. For example, this document does
+    not apply to an RM created by an in vitro diagnostic medical device (IVD MD) manufacturer
+    for use as working calibrator or end-user calibrator within a calibration hierarchy
+    traceable to a CRM, although some content can be useful in assessing its performance.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15194:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15194:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.100.10
+    text: In vitro diagnostic test systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15194'

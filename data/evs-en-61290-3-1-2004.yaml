@@ -1,0 +1,93 @@
+---
+id: EVSEN61290312004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical amplifiers
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Test methods Part 3-1: Noise figure parameters'
+  type: title-main
+- language: en
+  script: Latn
+  content: Optical spectrum analyzer method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical amplifiers - Test methods Part 3-1: Noise figure parameters -
+    Optical spectrum analyzer method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61290-3-1-2004
+docidentifier:
+- content: EVS-EN 61290-3-1:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applies to commercially available optical amplifiers (OAs) such as optical
+    fibre amplifiers (OFAs), semiconductor optical amplifiers (SOAs) and planar wageguide
+    apmlifiers (PWOAs) as classified in IEC 61292-3.The object is to establish uniform
+    requirements for accurate and reliable measurements, by means of optical spectrum
+    analyzer (OSA) test method, of the following OA parameters, as defined in IEC
+    61291-1: a) signal-spontaneous noise figure; b) forward amplified spontaneous
+    emission (ASE) power level. The methods outlined in this part of IEC 61290 apply
+    to single-channel stimulus only.'
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61290-3-1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61290-3-1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.30
+    text: Optic amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61290'
+    partnumber: 3-1

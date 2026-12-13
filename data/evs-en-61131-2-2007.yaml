@@ -1,0 +1,85 @@
+---
+id: EVSEN6113122007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Programmable controllers -- Part 2: Equipment requirements and tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Programmable controllers -- Part 2: Equipment requirements and tests'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61131-2-2007
+docidentifier:
+- content: EVS-EN 61131-2:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61131 specifies requirements and related tests for programmable
+    controllers (PLCs) and their associated peripherals (for example, programming
+    and debugging tools (PADTs), human-machine interfaces (HMIs), etc.) which have
+    as their intended use the control and command of machines and industrial processes.
+    PLCs and their associated peripherals are intended to be used in an industrial
+    environment and may be provided as open or enclosed equipment. If a PLC or its
+    associated peripherals are intended for use in other environments (light industrial,
+    commercial, residential), then the specific requirements, standards and installation
+    practices for those other environments should be additionally applied to the PLC
+    and its associated peripherals.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61131-2:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-2:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61131'
+    partnumber: '2'

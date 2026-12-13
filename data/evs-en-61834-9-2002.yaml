@@ -1,0 +1,93 @@
+---
+id: EVSEN6183492002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recording
+  type: title-intro
+- language: en
+  script: Latn
+  content: Helical-scan digital video cassette recording system using 6,35 mm magnetic
+    tape for consumer use (525-60, 625-50, 1125-60 and 1250-50  systems)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: DVB format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Recording - Helical-scan digital video cassette recording system using
+    6,35 mm magnetic tape for consumer use (525-60, 625-50, 1125-60 and 1250-50  systems)
+    - Part 9: DVB format'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61834-9-2002
+docidentifier:
+- content: EVS-EN 61834-9:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This international standard specifies the content, format and recording
+    method for the data blocks forming the helical records on the tape containing
+    audio, video and system data. This part describes the specifications for the recording
+    of single DVB Programs. The DVB data is delivered to the digital video cassette
+    recorder via a Digital Interface or by a built-in tuner (IRD). The DVB data consists
+    of an MPEG2 Transport Stream containing one or more programs.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61834-9:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61834-9:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61834'
+    partnumber: '9'

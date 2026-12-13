@@ -1,0 +1,96 @@
+---
+id: EVSEN607931442011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-44: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Cut-off wavelength
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-44: Measurement methods and test procedures -
+    Cut-off wavelength'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60793-1-44-2011
+docidentifier:
+- content: EVS-EN 60793-1-44:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60793 establishes uniform requirements for measuring
+    the cut-off wavelength of single-mode optical fibre, thereby assisting in the
+    inspection of fibres and cables for commercial purposes. This standard gives the
+    methods for measuring the cut-off wavelength of fibre and cable There are two
+    methods for measuring cable cut-off wavelength, λ cc: - Method A: using uncabled
+    fibre; - Method B: using cabled fibre. There is only one method (Method C) for
+    measuring fibre cut-off wavelength, λ c. The test method in this standard describes
+    procedures for determining the cut-off wavelength of a sample fibre in either
+    an uncabled condition (λ c) or in a cable (λ cc). Three default configurations
+    are given here: any different configuration will be given in a detail specification.
+    These procedures apply to all category B and C fibre types (see Normative references).
+    All methods require a reference measurement. There are two reference-scan techniques,
+    either or both of which may be used with all methods: - bend-reference technique;
+    - multimode-reference technique using category A1 multimode fibre.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793-1-44:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60793-1-44:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60793'
+    partnumber: 1-44

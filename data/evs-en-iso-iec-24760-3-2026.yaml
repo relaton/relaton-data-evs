@@ -1,0 +1,98 @@
+---
+id: EVSENISOIEC2476032026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: A framework for identity management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Practice (ISO/IEC 24760-3:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information security, cybersecurity and privacy protection - A framework
+    for identity management - Part 3: Practice (ISO/IEC 24760-3:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-24760-3-2026
+docidentifier:
+- content: EVS-EN ISO/IEC 24760-3:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document:— provides requirements and guidance for the management of
+    identity information and for ensuring that an identity management system conforms
+    to ISO/IEC 24760-1 and ISO/IEC 24760-2;— is applicable to any information system
+    where information relating to identity is processed or stored;— is considered
+    to be a horizontal document for the following reasons:-- it applies concepts such
+    as distinguishing the term “identity” from the term “identifier” on the implementation
+    of systems for the management of identity information and on the requirements
+    for the implementation and operation of a framework for identity management, --
+    it provides an important contribution to assess identity management systems with
+    regard to their privacy-friendliness and their ability to assure the relevant
+    attributes of an identity, and consequently it provides a foundation and a common
+    understanding for any other standard addressing identity, identity information,
+    and identity management.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 24760-3:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 24760-3:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '24760'
+    partnumber: '3'

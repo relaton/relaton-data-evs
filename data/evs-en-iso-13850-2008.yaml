@@ -1,0 +1,87 @@
+---
+id: EVSENISO138502008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Emergency stop
+  type: title-main
+- language: en
+  script: Latn
+  content: Principles for design
+  type: title-part
+- language: en
+  script: Latn
+  content: Safety of machinery - Emergency stop - Principles for design
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13850-2008
+docidentifier:
+- content: EVS-EN ISO 13850:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies functional requirements and design
+    principles for the emergency stop function on machinery, independent of the type
+    of energy used to control the function. It is applicable to all machinery except
+    for:  machines in which the provision of emergency stop would not lessen the risk;  hand-held
+    portable machines and hand-guided machines. It does not deal with functions such
+    as reversal or limitation of motion, deflection, shielding, braking or disconnecting,
+    which can be part of the emergency stop function.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13850:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13850:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13850'

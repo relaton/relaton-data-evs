@@ -1,0 +1,94 @@
+---
+id: EVSEN166562014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio frequency identification for item management
+  type: title-main
+- language: en
+  script: Latn
+  content: RFID Emblem (ISO/IEC 29160:2012, modified)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Radio frequency identification for item management
+    - RFID Emblem (ISO/IEC 29160:2012, modified)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16656-2014
+docidentifier:
+- content: EVS-EN 16656:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies the design and use of the RFID Emblem:
+    an easily identified visual guide that indicates the presence of radio frequency
+    identification (RFID). It does not address location of the RFID Emblem on a label.
+    Specific placement requirements are left to application standards developers.It
+    also specifies an RFID Index, which can be included in the RFID Emblem and which
+    addresses the complication added by the wide range of RFID tags (frequency, protocol
+    and data structure). The RFID Index is a two-character code that provides specific
+    information about compliant tags and interrogators. Successful reading of RFID
+    tags requires knowledge of the frequency, protocol and data structure information
+    provided by the RFID Index.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16656:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 29160:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16656'

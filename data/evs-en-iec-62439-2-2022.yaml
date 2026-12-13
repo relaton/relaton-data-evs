@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6243922022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Media Redundancy Protocol (MRP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 2: Media Redundancy Protocol (MRP)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62439-2-2022
+docidentifier:
+- content: EVS-EN IEC 62439-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62439-2:2021 is applicable to high-availability automation networks
+    based on the ISO/IEC/IEEE 8802-3 (IEEE Std 802.3) (Ethernet) technology.The IEC
+    62439-2:2021 specifies a recovery protocol based on a ring topology, designed
+    to react deterministically on a single failure of an inter-switch link or switch
+    in the network, under the control of a dedicated media redundancy manager node.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62439-2:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62439-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62439'
+    partnumber: '2'

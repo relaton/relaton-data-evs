@@ -1,0 +1,81 @@
+---
+id: EVSEN41921142013
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection profiles for secure signature creation device
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Extension for device with key generation and trusted channel to
+    certificate generation application'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Protection profiles for secure signature creation device - Part 4: Extension
+    for device with key generation and trusted channel to certificate generation application'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-419211-4-2013
+docidentifier:
+- content: EVS-EN 419211-4:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies a protection profile for a secure signature
+    creation device that may generate signing keys internally and export the public
+    key in protected manner: secure signature creation device with key generation
+    and trusted communication with certificate generation application (SSCD KG TCCGA).'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419211-4:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '419211'
+    partnumber: '4'

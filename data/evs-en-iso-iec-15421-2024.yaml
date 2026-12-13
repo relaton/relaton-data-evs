@@ -1,0 +1,89 @@
+---
+id: EVSENISOIEC154212024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic identification and data capture techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar code master test specifications (ISO/IEC 15421:2010)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Automatic identification and data capture techniques
+    - Bar code master test specifications (ISO/IEC 15421:2010)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-15421-2024
+docidentifier:
+- content: EVS-EN ISO/IEC 15421:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 15421:2010 specifies the requirements and test methods for physical
+    and related attributes of a bar code master. It covers all forms of bar code master,
+    irrespective of the mode of origination of the initial image, intended for reproduction
+    by conventional printing processes. ISO/IEC 15421:2010 does not cover processes
+    in which there is no master, such as computer to plate (CTP).
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 15421:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 15421:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15421'

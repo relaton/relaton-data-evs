@@ -1,0 +1,81 @@
+---
+id: EVSENISO40662000
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Construction drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Bar scheduling
+  type: title-main
+- language: en
+  script: Latn
+  content: Construction drawings - Bar scheduling
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-4066-2000
+docidentifier:
+- content: EVS-EN ISO 4066:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard establishes a system for the scheduling of
+    reinforcing bars, and comprises: The method of indicating dimensions; a coding
+    system for bar shapes; a list of preferred shapes; the bar schedule. This Intenational
+    Standard applies to all types of steel bars for the reinforcement of concrete.
+    It does not apply to steel fabric and prestressing steel reinforcement.'
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 4066:1994
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 4066:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.30
+    text: Construction drawings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4066'

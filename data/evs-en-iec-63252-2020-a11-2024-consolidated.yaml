@@ -1,0 +1,92 @@
+---
+id: EVSENIEC632522020A112024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy consumption of vending machines (IEC 63252:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy consumption of vending machines (IEC 63252:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63252-2020-a11-2024-consolidated
+docidentifier:
+- content: EVS-EN IEC 63252:2020+A11:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines methods for the measurement of energy consumption
+    of vending machines, whether or not fitted with refrigerating appliances.The standard
+    applies (but is not limited) to the categories of machines shown in Table 1.The
+    following types of vending machine are excluded from this document:–  drink machines
+    dispensing hot and/or cold drinks into cups;–  machines with a food-heating function;–  vending
+    machines operating at temperatures below 0 °C; or–  any machine including one
+    or more of these compartments.For verification purposes, it is essential to apply
+    all of the tests specified to a single unit. The tests can also be made individually
+    for the study of a particular characteristic.This document does not deal with
+    any characteristics of machine design other than energy consumption.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63252:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63252:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63252:2020/A11:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: 97.130.20
+    text: Commercial refrigerating appliances
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63252'

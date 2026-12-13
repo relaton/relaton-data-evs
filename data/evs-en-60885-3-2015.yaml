@@ -1,0 +1,98 @@
+---
+id: EVSEN6088532015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical test methods for electric cables
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Test methods for partial discharge measurements on lengths of
+    extruded power cables'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical test methods for electric cables - Part 3: Test methods for
+    partial discharge measurements on lengths of extruded power cables'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60885-3-2015
+docidentifier:
+- content: EVS-EN 60885-3:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60885-3:2015 specifies the test methods for partial discharge (PD)  measurements
+    on lengths  of extruded power cable, but  does not include measurements made on
+    installed cable systems. Reference is made to IEC 60270 which gives the techniques
+    and considerations applicable to partial discharge measurements in general. This
+    second      edition  of  IEC 60885-3 cancels and replaces  the  first edition,
+    published  in 1988 and constitutes a  technical revision. This edition includes  
+    the following significant  technical changes   with  respect to the previous edition:-
+    The definition of sensitivity as twice the background noise level has been removed
+    and replaced by a practical assessment of sensitivity based on the minimum level
+    of detectable discharge.- References to measurements of pulse heights in mm on
+    an oscilloscope have been replaced by measurements of partial discharge magnitude
+    in pC.- The order of the clauses has been revised in line with the general numbering
+    scheme of IEC standards and to provide clarity in order to facilitate its practical
+    use. Section 3 of the first edition (Application guide) has been removed as it
+    is considered that background information is better obtained from the original
+    references as listed in the bibliography.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60885-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60885-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60885'
+    partnumber: '3'

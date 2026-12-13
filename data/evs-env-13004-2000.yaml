@@ -1,0 +1,80 @@
+---
+id: EVSENV130042000
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nomenclature system for medical devices for the purposes of regulatory
+    data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Recommendations for an interim system and rules for a future system
+  type: title-main
+- language: en
+  script: Latn
+  content: Nomenclature system for medical devices for the purposes of regulatory
+    data exchange - Recommendations for an interim system and rules for a future system
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-env-13004-2000
+docidentifier:
+- content: EVS-ENV 13004:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard gives guidance for the nomenclature of medical devices for
+    regulatory data exchange. It is intended foruse by Competent Authorities, Notified
+    bodies and manufacturers of medical devices.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13004:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.11
+    text: Health care technology (Vocabularies)
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13004'

@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6205732024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical energy meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test equipment, techniques and procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Automatic meter testing system (AMTS)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical energy meters - Test equipment, techniques and procedures -
+    Part 3: Automatic meter testing system (AMTS)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62057-3-2024
+docidentifier:
+- content: EVS-EN IEC 62057-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62057-3:2024 applies to an automatic meter testing system (AMTS) permanently
+    installed in a controlled environment. It covers the functions, technical requirements
+    and acceptance methods of an AMTS. It also applies to a newly manufactured AMTS
+    to test static active or reactive energy meters on 50 Hz or 60 Hz networks with
+    an AC voltage up to 600 V (phase to neutral).This document defines the kind of
+    AMTS that can continuously and automatically carry out all the test items specified
+    in IEC 62058-31, including visual inspection, AC voltage test, no-load condition,
+    starting current, accuracy and meter constant test.This document does not apply
+    to:• data interfaces to the meter and test procedures of data interface;• industrial
+    controllers, industrial personal computers, and servers supplied along with the
+    AMTS.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62057-3:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62057-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62057'
+    partnumber: '3'

@@ -1,0 +1,94 @@
+---
+id: EVSENISO26922015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum material requirement (MMR), least material requirement (LMR) and
+    reciprocity requirement (RPR) (ISO 2692:2014)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Geometrical tolerancing - Maximum
+    material requirement (MMR), least material requirement (LMR) and reciprocity requirement
+    (RPR) (ISO 2692:2014)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-2692-2015
+docidentifier:
+- content: EVS-EN ISO 2692:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the maximum material requirement, the
+    least material requirement and the reciprocity requirement. These requirements
+    can only be applied to features of size.These requirements are used to control
+    specific functions of workpieces where size and geometry are interdependent, e.g.
+    to fulfil the functions “assembly of parts” (for maximum material requirement)
+    or “minimum wall thickness” (for least material requirement). However, the maximum
+    material requirement and least material requirement are also used to fulfil other
+    functional design requirements.Considering this interdependence between size and
+    geometry, the principle of independency defined in ISO 8015 does not apply when
+    the maximum material requirement, least material requirement, or reciprocity requirement,
+    are used.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2692:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 2692:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2692'

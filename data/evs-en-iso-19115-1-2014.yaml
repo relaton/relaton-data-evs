@@ -1,0 +1,102 @@
+---
+id: EVSENISO1911512014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fundamentals (ISO 19115-1:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Metadata - Part 1: Fundamentals (ISO 19115-1:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19115-1-2014
+docidentifier:
+- content: EVS-EN ISO 19115-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard defines the schema required for describing
+    geographic information and services by means of metadata. It provides information
+    about the identification, the extent, the quality, the spatial and temporal aspects,
+    the content, the spatial reference, the portrayal, distribution, and other properties
+    of digital geographic data and services. This International Standard is applicable
+    to:  - the cataloguing of all types of resources, clearinghouse activities, and
+    the full description of datasets and services; - geographic services, geographic
+    datasets, dataset series, and individual geographic features and feature properties.
+    This International Standard defines: - mandatory and conditional metadata sections,
+    metadata entities, and metadata elements; - the minimum set of metadata required
+    to serve the full range of metadata applications (data discovery, determining
+    data fitness for use, data access, data transfer, and use of digital data and
+    services); - optional metadata elements – to allow for a more extensive standard
+    description of resources, if required; - a method for extending metadata to fit
+    specialized needs. Though this International Standard is applicable to digital
+    data and services, its principles can be extended to many other types of resources
+    such as maps, charts, and textual documents as well as non-geographic data. Certain
+    conditional metadata elements may not apply to these other forms of data.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19115-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19115'
+    partnumber: '1'

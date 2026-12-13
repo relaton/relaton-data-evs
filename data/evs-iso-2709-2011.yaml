@@ -1,0 +1,82 @@
+---
+id: EVSISO27092011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Format for information exchange (ISO 2709:2008)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation - Format for information exchange (ISO 2709:2008)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-2709-2011
+docidentifier:
+- content: EVS-ISO 2709:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the requirements for a generalized
+    exchange format which will hold records describing all forms of material capable
+    of bibliographic description as well as other types of records. It does not define
+    the length or the content of individual records and does not assign any meaning
+    to tags, indicators or identifiers, these specifications being the functions of
+    an implementation format. This International Standard describes a generalized
+    structure, a framework designed specially for communications between data processing
+    systems and not for use as a processing format within systems.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2709:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2709'

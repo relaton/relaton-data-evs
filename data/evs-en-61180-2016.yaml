@@ -1,0 +1,106 @@
+---
+id: EVSEN611802016
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage test techniques for low-voltage equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Definitions, test and procedure requirements, test equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage test techniques for low-voltage equipment - Definitions, test
+    and procedure requirements, test equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61180-2016
+docidentifier:
+- content: EVS-EN 61180:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61180:2016 is applicable to dielectric tests with direct voltage;
+    dielectric tests with alternating voltage; dielectric tests with impulse voltage
+    and test equipment used for dielectric tests on low-voltage equipment. This standard
+    is applicable only to tests on equipment having a rated voltage of not more than
+    1 kV a.c. or 1,5 kV d.c. This standard is applicable to type and routine tests
+    for objects which are subjected to high voltage tests as specified by the technical
+    committee. The test equipment comprises a voltage generator and a measuring system.
+    This standard covers test equipment in which the measuring system is protected
+    against external interference and coupling by appropriate screening, for example
+    a continuous conducting shield. Therefore, simple comparison tests are sufficient
+    to ensure valid results. This standard is not intended to be used for electromagnetic
+    compatibility tests on electric or electronic equipment. Tests with the combination
+    of impulse voltages and currents are covered by IEC 61000-4-5. This standard provides
+    the relevant technical committees as far as possible with:- defined terms of both
+    general and specific applicability;- general requirements regarding test objects
+    and test procedures;- methods for generation and measurement of test voltages;-
+    test procedures;- methods for the evaluation of test results and to indicate criteria
+    for acceptance;- requirements concerning approved measuring devices and checking
+    methods and measurement uncertainty. Alternative test procedures may be required
+    and these should be specified by the relevant technical committees. Care should
+    be taken if the test object has voltage limiting devices, as they may influence
+    the results of the test. The relevant technical committees should provide guidance
+    for testing objects equipped with voltage limiting devices. This 1st edition of
+    IEC 61180 cancels and replaces the 1st edition of IEC 61180-1, issued in 1992,
+    and the 1st edition of IEC 61180-2, issued in 1994.Key words: High Voltage Test
+    Techniques, Dielectric Tests, Disruptive Discharge, Withstand Voltage.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61180:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61180:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61180'

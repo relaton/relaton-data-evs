@@ -1,0 +1,82 @@
+---
+id: EVSEN60603102002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for frequencies below 3 MHz for use with printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Two-part connectors for printed boards for basic grid of 2,54
+    mm (0,1 in), inverted type'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards - Part
+    10: Two-part connectors for printed boards for basic grid of 2,54 mm (0,1 in),
+    inverted type'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60603-10-2002
+docidentifier:
+- content: EVS-EN 60603-10:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification covers a group of related two-part connectors for printed
+    boards, with 32, 48, 64 and 96 contacts for low-voltage applications.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60603-10:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60603-10:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60603'
+    partnumber: '10'

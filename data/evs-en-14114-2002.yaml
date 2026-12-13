@@ -1,0 +1,85 @@
+---
+id: EVSEN141142002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building equipment and industrial installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of water vapour diffusion
+  type: title-main
+- language: en
+  script: Latn
+  content: Cold pipe insulation systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Hygrothermal performance of building equipment and industrial installations
+    - Calculation of water vapour diffusion - Cold pipe insulation systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14114-2002
+docidentifier:
+- content: EVS-EN 14114:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies a method to calculate the density of water vapour
+    flow rate in cold pipe insulation systems, and the total amount of water diffused
+    into the insulation over time. This calculation method presupposes that water
+    vapour can only migrate into the insulation system by diffusion, with no contribution
+    from airflow. It also assumes the use of homogeneous, isotropic insulation materials
+    so that the water vapour partial pressure is constant at all points equidistant
+    from the axis of the pipe. The standard is applicable when the temperature of
+    the medium in the pipe is above 0 C. It applies to pipes inside buildings as well
+    as in the open air.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14114:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14114'

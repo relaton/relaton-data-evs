@@ -1,0 +1,103 @@
+---
+id: EVSEN503771412021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connector sets and interconnect components to be used in optical fibre
+    communication systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Product specifications Part 14-1: Simplex and duplex cords made from simplex
+    plugs with cylindrical ferrules, using EN 60793-2-50 single-mode B-652 ou B-657
+    fibre for Category C according to EN 61753-1'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connector sets and interconnect components to be used in optical fibre
+    communication systems - Product specifications Part 14-1: Simplex and duplex cords
+    made from simplex plugs with cylindrical ferrules, using EN 60793-2-50 single-mode
+    B-652 ou B-657 fibre for Category C according to EN 61753-1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50377-14-1-2021
+docidentifier:
+- content: EVS-EN 50377-14-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1  Product definitionThis document contains the initial, start of life,
+    dimensional, optical, mechanical and environmental performance requirements that
+    an assembled single mode cord with cylindrical ferruled connectors will meet in
+    order for it to be categorized as an EN standard product.Since different variants
+    and grades of performance are permitted, product marking details are given in
+    4.5 and Clause 5.1.2  Intermateability of the plugsWhere the products conforming
+    to the requirements of this document are intermateable, the resulting level of
+    random attenuation performance will be in accordance with Table 1. The intention
+    is that this will be true irrespective of the manufacturing source(s) of the product.When
+    intermating plug variants having different attenuation grades (as specified in
+    EN 61755 1) the resulting level of attenuation cannot be any better than the worst
+    attenuation grade of the individual plugs.Intermating a grade C plug with a grade
+    B plug will result in a grade C level of random attenuation performance.Table
+    1 — Attenuation grade matrixPlug 1 grade  Plug 2 grade  Ensured attenuation gradeB  B  BC  C  CB  C  CC  B  C1.3  Operating
+    environmentThe tests selected, combined with the severities and durations, are
+    representative of an EN IEC 61753 1 Category C environment.1.4  ReliabilityWhilst
+    the anticipated service life expectancy of the product in this environment is
+    20 years, compliance with this standard does not guarantee the reliability of
+    the product. This is predicted using a recognized reliability assessment program.1.5  Quality
+    assuranceCompliance with this standard does not guarantee the manufacturing consistency
+    of the product. This is expected to be maintained using a recognized quality assurance
+    program.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50377-14-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50377'
+    partnumber: 14-1

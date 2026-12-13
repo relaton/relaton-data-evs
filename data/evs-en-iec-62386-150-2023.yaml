@@ -1,0 +1,86 @@
+---
+id: EVSENIEC623861502023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface – Part 150: Particular requirements'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Auxiliary power supply
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface – Part 150: Particular requirements
+    - Auxiliary power supply'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62386-150-2023
+docidentifier:
+- content: EVS-EN IEC 62386-150:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62386-150:2023 specifies the minimum requirements for an auxiliary
+    (AUX) power supply that can be used to power a load, such as a sensor or communication
+    device.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-150:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-150:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62386'
+    partnumber: '150'

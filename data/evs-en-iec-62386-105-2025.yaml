@@ -1,0 +1,101 @@
+---
+id: EVSENIEC623861052025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 105: Particular requirements for control gear and control devices
+    -- Firmware transfer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 105: Particular requirements
+    for control gear and control devices -- Firmware transfer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62386-105-2025
+docidentifier:
+- content: EVS-EN IEC 62386-105:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62386-105:2024 applies to control gear and control devices for control
+    by digital signals of electronic lighting equipment. Typically, a bus unit according
+    to the IEC 62386 series contains firmware. There are circumstances where it can
+    be necessary to change the firmware after production or shipping of the product,
+    for example if the bus unit does not operate as intended. In such a case, a firmware
+    update of a bus unit via the interface is beneficial. This firmware update process
+    is primarily designed to be a bug fix process, not a feature extension process.
+    Nevertheless, the firmware update process can be used for feature extensions.
+    But it is important that the risk of negative effects to the complete system be
+    considered in detail. This second edition cancels and replaces the first edition
+    published in 2020. This edition constitutes a technical revision.This edition
+    includes the following significant technical changes with respect to the previous
+    edition:a) several commands have been modified, renamed and added;b) variables
+    have been modified and added;c) recommendations for implementation within emergency
+    control gear have been added;d) requirements for block acceptance have been changed;e)
+    example process-flow diagrams have been added;f) requirements for restarting and
+    power-on have been changed.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-105:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62386-105:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62386'
+    partnumber: '105'

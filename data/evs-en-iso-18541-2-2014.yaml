@@ -1,0 +1,91 @@
+---
+id: EVSENISO1854122014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standardized access to automotive repair and maintenance information (RMI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Technical requirements (ISO 18541-2:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Standardized access to automotive repair and maintenance
+    information (RMI) - Part 2: Technical requirements (ISO 18541-2:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-18541-2-2014
+docidentifier:
+- content: EVS-EN ISO 18541-2:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the CEN standard shall deliver all "Technical Requirements"
+    related to an RMI system These requirements will reflect the deriving needs from
+    the use cases as specified in part 1. The following are examples (not a complete
+    list):  Vehicle Identification requirements,  Product Information Structure and
+    Navigational Pathway requirements,  Diagnostic Configuration Scenarios and Communication
+    Interface require-ments,  Security Access related requirements,  Re-programing
+    requirements
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18541-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18541-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18541'
+    partnumber: '2'

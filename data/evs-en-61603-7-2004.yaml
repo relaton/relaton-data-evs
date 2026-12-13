@@ -1,0 +1,87 @@
+---
+id: EVSEN6160372004
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transmission systems of audio and/or video and related signals using infra-red
+    radiation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Digital audio signals for conference and similar applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Transmission systems of audio and/or video and related signals using infra-red
+    radiation - Part 7: Digital audio signals for conference and similar applications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61603-7-2004
+docidentifier:
+- content: EVS-EN 61603-7:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: describes the characteristics of a digital multiple channel, multiple carrier
+    audio transmission system as an extension to conference interpretation or similar
+    systems using the frequency ranges 45 kHz to 1 MHz and 2 MHz to 6 MHz.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61603-7:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61603-7:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61603'
+    partnumber: '7'

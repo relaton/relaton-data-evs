@@ -1,0 +1,106 @@
+---
+id: EVSEN62052112003A12017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (AC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements, tests and test conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Metering equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (AC) - General requirements, tests and
+    test conditions - Part 11: Metering equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62052-11-2003-a1-2017-consolidated
+docidentifier:
+- content: EVS-EN 62052-11:2003+A1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62052 covers type tests for electricity metering equipment
+    for indoor and outdoor application and applies to newly manufactured equipment
+    designed to measure the electrical energy on 50 Hz or 60 Hz networks, with a voltage
+    up to 600 V.It applies to electromechanical or static meters for indoor and outdoor
+    application consisting of a measuring element and register(s) enclosed together
+    in a meter case. It also applies to operation indicator(s) and test output(s).
+    If the meter has a measuring element for more than one type of energy (multi-energy
+    meters), or when other functional elements, such as maximum demand indicators,
+    electronic tariff registers, time switches, ripple control receivers, data communication
+    interfaces, etc. are enclosed in the meter case, then the relevantstandards for
+    these elements apply.It does not apply to:a) portable meters;b) data interfaces
+    to the register of the meter;c) reference meters.For rack-mounted meters, the
+    mechanical properties are not covered in this standard.The safety aspect is covered
+    by IEC 62052-31:2015.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62052-11:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-11:2003/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62052-11:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62052-11:2003/A1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62052'
+    partnumber: '11'

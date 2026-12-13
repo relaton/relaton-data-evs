@@ -1,0 +1,83 @@
+---
+id: EVSENIEC61851242024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 24: Digital communication between a DC EV supply equipment and an
+    electric vehicle for control of DC charging'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 24: Digital communication
+    between a DC EV supply equipment and an electric vehicle for control of DC charging'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61851-24-2024
+docidentifier:
+- content: EVS-EN IEC 61851-24:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61851-24 applies to digital communication between DC EV supply equipment and electric road vehicles (EVs) for controlling conductive DC power transfer. It covers equipment with a rated supply voltage of up to 1 000 V AC or 1 500 V DC and a rated output voltage of up to 1 500 V DC.\r\nIEC 61851-24 also applies to digital communication between the DC EV charging or discharging station and the EV for system A, as specified in Annex A. Annex A, Annex B, and Annex C give descriptions of digital communications for control of DC charging specific to DC EV charging systems A, B anc C.\r\nThis edition includes the following significant technical changes:\r\n— Annex A and Annex B have been updated in line with IEC 61851-23:2023 and relevant standards.\r\nEN IEC 61851-24:2024 text has been approved in Europe as EN IEC 61851-24:2024 without any changes"
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61851-24:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61851-24:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61851'
+    partnumber: '24'

@@ -1,0 +1,94 @@
+---
+id: EVSEN60728102014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: System performance for return paths'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 10: System performance for return paths'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-10-2014
+docidentifier:
+- content: EVS-EN 60728-10:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60728-10:2014 specifies the transparent return path of cable networks
+    operated in the frequency range between 5 MHz and 85 MHz or parts thereof. The
+    upper frequency limit of the return path is reduced to 65 MHz where FM radio signals
+    are transmitted in a cable network. Higher frequencies may be used in fibre based
+    networks. This third edition cancels and replaces the second edition published
+    in 2005 and constitutes a technical revision. It includes the following changes:
+    - update on the state-of-the-art of return path transmission in cable networks;
+    - provisions for DOCSIS 3.0 and EuroDOCSIS 3.0 transmission standards; - revision
+    of subclause 4.3 on measurement of channel level; - new subclause 4.12 for method
+    of measurement of noise power ratio (NPR) on return paths; - new subclause 4.13
+    for 10-tone measurements; - new subclause 4.14 for method of measurement of modulation
+    error ratio (MER); - revision of subclause 5.2 on analogue parameters influencing
+    system performance.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-10:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-10:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '10'

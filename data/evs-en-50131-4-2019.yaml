@@ -1,0 +1,88 @@
+---
+id: EVSEN5013142019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intrusion and hold-up systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Warning devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Intrusion and hold-up systems - Part 4: Warning devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50131-4-2019
+docidentifier:
+- content: EVS-EN 50131-4:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document includes requirements for warning devices used for notification
+    in intrusion and hold up alarm systems installed in buildings. Four grades of
+    warning device are described corresponding to each of the four security grades
+    given in EN 50131-1. Requirements are also given for four environmental classes
+    covering applications in indoor and outdoor locations as specified in EN 50130-5.This
+    document does not deal with requirements for compliance with EC regulatory Directives,
+    such as the EMC Directive, Low Voltage Directive, etc. except that it specifies
+    the equipment operating conditions for EMC susceptibility testing as required
+    by EN 50130-4.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50131-4:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50131'
+    partnumber: '4'

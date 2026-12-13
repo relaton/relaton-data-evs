@@ -1,0 +1,83 @@
+---
+id: EVSENISO1021822011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Robots for industrial environments
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Robot system and integration (ISO 10218-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Robots for industrial environments - Safety requirements - Part 2: Robot
+    system and integration (ISO 10218-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10218-2-2011
+docidentifier:
+- content: EVS-EN ISO 10218-2:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 10218-2 specifies safety requirements for the integration of industrial robots and industrial robot systems as it is defined in ISO 10218-1. The integration includes the following:\r\na) the design, manufacturing, installation, operation, maintenance and decommissioning of the industrial robot system or cell,b) necessary information for the design, manufacturing, installation, operation, maintenance and decommissioning of the industrial robot system or cell,c) component devices of the industrial robot system or cell.\r\nISO 10218-2 describes the basic hazards and hazardous situations identified with these systems and provides requirements to eliminate or adequately reduce the risks associated with these hazards. Although noise has been identified to be a significant hazard with industrial robot systems, it is not considered in this standard. ISO 10218-2 also specifies requirements for the industrial robot system as part of an integrated manufacturing system. This part of ISO 10218 does not deal specifically with hazards associated with processes (e.g. laser radiation, ejected chips, welding smoke). Other standards can apply to these process hazards.\r\nThe text of ISO 10218-2:2011 has been approved in Europe as EN ISO 10218-2:2011 without any changes."
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10218-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10218-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10218'
+    partnumber: '2'

@@ -1,0 +1,92 @@
+---
+id: EVSEN50600312016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data centre facilities and infrastructures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-1: Management and operational information'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Data centre facilities and infrastructures -
+    Part 3-1: Management and operational information'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50600-3-1-2016
+docidentifier:
+- content: EVS-EN 50600-3-1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies processes for the management and operation
+    of data centres. The primary focus of this standard is the operational processes
+    necessary to deliver the expected level of resilience, availability, risk management,
+    risk mitigation, capacity planning, security and energy efficiency.The secondary
+    focus is on management processes to align the actual and future demands of users.
+    Figure 2 shows an overview of related processes.The transition from planning and
+    building to operation of a data centre is considered as part of the acceptance
+    test process in Clause 6. (...)NOTE 1  Only processes specific for data centres
+    are in the scope of this document. Business processes like people management,
+    financial management, etc. are out of scope.NOTE 2  Specific skill sets are required
+    of those working in and operating a data centre.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50600-3-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.020'
+    text: Information technology (IT) in general
+  - code: '35.110'
+    text: Networking
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50600'
+    partnumber: 3-1

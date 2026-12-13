@@ -1,0 +1,88 @@
+---
+id: EVSENISO191332007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Location-based services
+  type: title-main
+- language: en
+  script: Latn
+  content: Tracking and navigation
+  type: title-part
+- language: en
+  script: Latn
+  content: Geographic information - Location-based services - Tracking and navigation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19133-2007
+docidentifier:
+- content: EVS-EN ISO 19133:2007
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-07-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes the data types, and operations associated
+    with those types, for the implementation of tracking and navigation services.
+    This International Standard is designed to specify web services that can be made
+    available to wireless devices through web-resident proxy applications, but is
+    not restricted to that environment.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19133:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19133:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19133'

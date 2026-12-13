@@ -1,0 +1,140 @@
+---
+id: EVSEN5047042023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Particular requirements -- Static meters for DC active energy
+    (class indexes A, B and C)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment - Part 4: Particular requirements -- Static
+    meters for DC active energy (class indexes A, B and C)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50470-4-2023
+docidentifier:
+- content: EVS-EN 50470-4:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies only to static watt-hour meters of accuracy classes
+    A, B and C for the measurement ofdirect current electrical active energy in DC
+    systems and it applies to their type tests.NOTE 1 For general requirements, such
+    as construction, EMC, safety, dependability etc., see the relevantEN 62052 series
+    or EN 62059 series.This document applies to electricity metering equipment designed
+    to:— measure and control electrical energy on DC electrical networks with voltages
+    up to 1 500 V;NOTE 2 Meters for unearthed DC supplies and meters for three-wire
+    DC networks are within the scope of thisdocument.— form a complete meter including
+    the legally relevant display of measured values;NOTE 3 Electrical energy meters
+    constructed from separate parts as described in WELMEC Guide 11.7:2017 areincluded.—
+    operate with integrated or detached legally relevant displays;— optionally, provide
+    additional functions other than those for measurement of electrical energy.They
+    can be used for measuring DC electrical energy, amongst others, in the following
+    application areas:— in EV (electrical vehicle) charging stations or in EV charging
+    infrastructure (also called EVSE, electricvehicle supply equipment), if energy
+    is measured on the DC side;— in solar PV (photovoltaic) systems where DC power
+    generation is measured;— in low voltage DC networks for residential or commercial
+    areas, if energy is measured on the DC side,including similar applications like
+    information technology (IT) server farms or DC supply points forcommunication
+    equipment;— in DC supply points for public transport networks (e.g. for trolleybuses);—
+    in mobile applications on vehicles for e-road (electric road) systems.Meters designed
+    for operation with external DC instrument transformers, transducers or shunts
+    can be testedfor compliance with this document only if such meters and their transformers,
+    transducers or shunts are testedtogether and meet the requirements for directly
+    connected meters. Requirements in this document and inEN IEC 62052-11:20211 applying
+    to meters designed for operation with DC LPITs also apply to meters designedfor
+    operation with external instrument transformers, transducers or shunts.NOTE 4
+    Modern electricity meters typically contain additional functions such as measurement
+    of voltage magnitude,current magnitude, power, etc.; measurement of power quality
+    parameters; load control functions; delivery, time, test,accounting, recording
+    functions; data communication interfaces and associated data security functions.
+    The relevantstandards for these functions could apply in addition to the requirements
+    of this document. However, the requirements forsuch functions are outside the
+    scope of this document.NOTE 5 Product requirements for power metering and monitoring
+    devices (PMDs) and measurement functions such asvoltage magnitude, current magnitude,
+    power, etc., are covered in EN IEC 61557-12:20227. However, devices compliantwith
+    EN IEC 61557-12:20227 are not intended to be used as billing meters unless they
+    are also compliant withEN IEC 62052-11:20211 and this document.NOTE 6 Requirements
+    for DC power quality (PQ) instruments, DC PQ measuring techniques, and DC PQ instrumenttesting
+    are under discussion and will be specified in other standards.This document does
+    not apply to:— portable meters;NOTE 7 Portable meters are meters that are not
+    permanently connected.— meters used in rolling stock (railway applications), ships
+    and airplanes;NOTE 8 DC meters for rolling stock are covered by other standards,
+    e.g. by the EN 50463 series.— laboratory and meter test equipment;— reference
+    standard meters;— data interfaces to the register of the meter;— matching sockets
+    or racks used for installation of electricity metering equipment;— any additional
+    functions provided in electrical energy meters.This document does not cover measures
+    for the detection and prevention of fraudulent attempts to compromisemeter’s performance
+    (tampering).NOTE 9 Nevertheless, specific tampering detection and prevention requirements,
+    and test methods, as relevant for aparticular market are subject to the agreement
+    between the manufacturer and the purchaser.NOTE 10 Specifying requirements and
+    test methods for fraud detection and prevention would be counterproductive, assuch
+    specifications would provide guidance for potential fraudsters.NOTE 11 There are
+    many types of meter tampering reported from various markets; therefore, designing
+    meters to detectand prevent all types of tampering could lead to unjustified increase
+    in costs of meter design, verification, and validation.NOTE 12 Billing systems,
+    such as smart metering systems, are capable of detecting irregular consumption
+    patterns andirregular network losses which enable discovery of suspected meter
+    tampering.NOTE 13 This document does not specify emission requirements. These
+    are specified in EN IEC 62052-11:20211, 9.3.14.NOTE 14 Some aspects of meters
+    for EVSE included in this document are expected to be covered by future documentsbeing
+    worked on in WG 03 of CLC/TC 13 (EN 50732), so they may be removed in future editions
+    of this standard.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50470-4:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50470'
+    partnumber: '4'

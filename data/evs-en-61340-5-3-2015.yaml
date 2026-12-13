@@ -1,0 +1,97 @@
+---
+id: EVSEN61340532015
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Protection of electronic devices from electrostatic phenomena'
+  type: title-main
+- language: en
+  script: Latn
+  content: Properties and requirements classification for packaging intended for electrostatic
+    discharge sensitive devices
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 5-3: Protection of electronic devices from electrostatic
+    phenomena - Properties and requirements classification for packaging intended
+    for electrostatic discharge sensitive devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61340-5-3-2015
+docidentifier:
+- content: EVS-EN 61340-5-3:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61340-5-3:2015 defines the ESD protective packaging properties needed
+    to protect electrostatic discharge sensitive devices (ESDS) through all  phases
+    of production, rework/maintenance, transport and storage. Test methods are referenced
+    to evaluate packaging and packaging materials for these product and material properties.
+    Performance limits are provided. This standard does not address protection from
+    electromagnetic interference (EMI), electromagnetic pulsing (EMP) or protection
+    of volatile materials. This edition includes the following significant technical
+    changes with respect to the previous edition:a) removal of all  references to
+    ANSI/ESD STM11.13, replaced by normative reference IEC 61340-4-10;b) additional
+    notes added to Table 1;c) addition of a new Table 3 related to the "ESD classification
+    symbol" and the "primary function code".
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-5-3:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-5-3:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: 5-3

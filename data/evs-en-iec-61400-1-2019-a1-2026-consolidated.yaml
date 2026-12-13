@@ -1,0 +1,110 @@
+---
+id: EVSENIEC6140012019A12026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Design requirements (IEC 61400-1:2019 + IEC 61400-1:2019/AMD1:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 1: Design requirements (IEC 61400-1:2019
+    + IEC 61400-1:2019/AMD1:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-1-2019-a1-2026-consolidated
+docidentifier:
+- content: EVS-EN IEC 61400-1:2019+A1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61400 specifies essential design requirements to ensure
+    the structural integrity of wind turbines. Its purpose is to provide an appropriate
+    level of protection against damage from all hazards during the planned lifetime.This
+    document is concerned with all subsystems of wind turbines such as control and
+    protection functions, internal electrical systems, mechanical systems and support
+    structures.This document applies to wind turbines of all sizes. For small wind
+    turbines, IEC 61400-2 can be applied. IEC 61400-3-1 provides additional requirements
+    to offshore wind turbine installations.This document is intended to be used together
+    with the appropriate IEC and ISO standards mentioned in Clause 2.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-1:2019/COR1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-1:2019/AC:2019-10
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-1:2019/AMD1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-1:2019/A1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '1'

@@ -1,0 +1,112 @@
+---
+id: EVSEN300386V2112016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecommunication network equipment; ElectroMagnetic Compatibility (EMC)
+    requirements; Harmonised Standard covering the essential requirements of the Directive
+    2014/30/EU
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecommunication network equipment; ElectroMagnetic Compatibility (EMC)
+    requirements; Harmonised Standard covering the essential requirements of the Directive
+    2014/30/EU
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-386-v2-1-1-2016
+docidentifier:
+- content: EVS-EN 300 386 V2.1.1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Telecommunications network, which provides telecommunications between
+    Network Termination Points (NTPs)(i.e. excluding terminal equipment beyond the
+    NTPs). Examples of such equipment are:• Switching equipment. Such equipment includes:-
+    local telephone exchanges;- remote switching concentrators;- international switches;-
+    telex switches;- network packet switches;- base station controllers, radio network
+    controllers;- network servers and gateways.• Non-radio transmission equipment
+    and ancillary equipment. Such equipment includes:- multiplexers;- line equipment
+    and repeaters, e.g. equipment for:- Synchronous Digital Hierarchy (SDH);- Plesiochronous
+    Digital Hierarchy (PDH);- Asynchronous Transfer Mode (ATM);such as:- Digital Cross
+    Connect systems;- network terminations;- transmission equipment used in the access
+    network like xDSL.• Power supply equipment. Such equipment includes:- central
+    power plant;- end of suite power supplies;- uninterruptible power supplies;- stabilized
+    AC power supplies; and- other dedicated telecommunication network power supplies;but
+    excludes equipment which is uniquely associated with or integrated in other equipment.•
+    Supervisory equipment. Such equipment includes:- network management equipment;-
+    operator access maintenance equipment;- traffic measurement systems;- line test
+    units;- functional test units.ETSI8 ETSI EN 300 386 V2.1.1 (2016-07)NOTE: The
+    function of supervision may either be performed by independent equipment or form
+    part of othertelecommunication network equipment. If the function of supervision
+    forms part of a telecommunication network equipment, the performance may be evaluated
+    simultaneously with other functions (such as switching and transmission) during
+    EMC testing.• Data centre equipment which is intended to be used within telecommunication
+    network infrastructure:- Storage.- Processor.- Server.The environmental classification
+    locations used in the present document refers to ETSI TR 101 651 [i.22].The requirements
+    of the present document have been selected to ensure an adequate level of immunity
+    for the apparatus covered by the scope of the present document. The levels do
+    not, however, cover extreme cases which may occur at any location but with a low
+    probability of occurrence. In special cases, situations may arise where the levels
+    of disturbance may exceed the immunity test levels specified in the present document.
+    In these instances, special mitigation measures may have to be employed.General
+    purpose equipment, which is used as a part of a telecommunication network, may
+    be covered by the scope ofother standards. For such equipment, if those other
+    standards fully cover the requirements of the present document, nofurther assessment
+    is necessary. Equipment which also fall within the scope of CENELEC EN 50083-2
+    [3] may require additional testing on the relevant RF ports. See clause 9.2 and
+    annex D.Equipment may provide different functions, i.e. switching equipment may
+    also provide transmission functions and transmission equipment may provide storage
+    capabilities etc. All available functions of the EUT are to be tested.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 386 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.040'
+    text: Telecommunication systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 386

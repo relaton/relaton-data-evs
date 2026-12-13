@@ -1,0 +1,94 @@
+---
+id: EVSEN1680312016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space
+  type: title-intro
+- language: en
+  script: Latn
+  content: Use of GNSS-based positioning for road Intelligent Transport Systems (ITS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions and system engineering procedures for the establishment
+    and assessment of performances'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space - Use of GNSS-based positioning for road Intelligent Transport Systems
+    (ITS) - Part 1: Definitions and system engineering procedures for the establishment
+    and assessment of performances'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16803-1-2016
+docidentifier:
+- content: EVS-EN 16803-1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EN 16803-1 addresses the final stage of the performance management approach,
+    i.e. the assessment of the whole Road ITS system performance equipped with a given
+    GBPT, using the Sensitivity analysis method.EN 16803-1 addresses the assessment
+    of GBPT performance, since it identifies and defines the positioning performance
+    features and metrics to be used in the definition of the GBPT performance requirements.This
+    EN gives definitions of the various items to be considered when specifying an
+    Operational scenario and provides a method to compare finely two environments
+    with respect to their effects on GNSS positioning performance.This EN gives definition
+    of the most important terms used all along the document and describes the architecture
+    of a Road ITS system based on GNSS as it is intended in this standard.This EN
+    does not address:-  the performance metrics to be used to define the Road ITS
+    system performance requirements, highly depending on the use case and the will
+    of the owner of the system;-  the performance requirements of the various kinds
+    of Road ITS systems;-  the tests that are necessary to assess GBPT performances
+    (field tests for this purpose will be addressed by EN 16803-2  and EN 16803-3).
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16803-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16803'
+    partnumber: '1'

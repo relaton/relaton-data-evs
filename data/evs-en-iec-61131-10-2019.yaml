@@ -1,0 +1,99 @@
+---
+id: EVSENIEC61131102019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Programmable controllers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: PLC open XML exchange format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Programmable controllers - Part 10: PLC open XML exchange format'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61131-10-2019
+docidentifier:
+- content: EVS-EN IEC 61131-10:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61131 specifies an XML-based exchange format for the export
+    and import of IEC 61131-3 projects. A complete IEC 61131-3 project implemented
+    in an IEC 61131-3 environment can be transferred between different programming
+    environments. It allows for the exchange of configuration elements, data types,
+    and POUs written in:• the textual language, instruction list (IL),• the textual
+    language, structured text (ST),• the graphical language, ladder diagram (LD),•
+    the graphical language, function block diagram (FBD), and• sequential function
+    chart (SFC).The exchange format is specified as a corresponding XML schema. The
+    XML schema is an independent file with the .xsd extension and as such part of
+    this specification. The specification of this schema is contained in Annex A.
+    Annex B provides recommended schemata for extensions. An example XML document
+    is given in Annex C. It is assumed that the reader of this document is familiar
+    with XML technology.Figure 1 provides an example overview of the usage of the
+    XML exchange format. Different tools may produce and consume XML based IEC 61131-3
+    information.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61131-10:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61131-10:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61131'
+    partnumber: '10'

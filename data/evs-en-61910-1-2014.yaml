@@ -1,0 +1,101 @@
+---
+id: EVSEN6191012014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radiation dose documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Radiation dose structured reports for radiography and radioscopy'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Radiation dose documentation - Part 1:
+    Radiation dose structured reports for radiography and radioscopy'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61910-1-2014
+docidentifier:
+- content: EVS-EN 61910-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-12-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61910-1:2014 applies to radiation dose structured reports produced
+    by X ray equipment that falls within the scope of IEC 60601-2-43:2010 or IEC 60601-2-54:2009.
+    This document does not impose specific requirements on the accuracy of the reported
+    or displayed data. Existing standards or regulations can have applicable requirements
+    for accuracy and precision. This standard provides specific units and quantities
+    and prescribes data storage formats. This document does not present any requirements
+    on the form of display of dose information to operators or other individuals.
+    The objective of this International Standard is to specify the minimum dataset
+    to be used for reporting dosimetric and related information associated with the
+    production of projection radiological images. This first edition cancels and replaces
+    IEC/PAS 61910-1, published in 2007. It constitutes a technical revision which
+    includes the following significant technical changes with respect to IEC/PAS 61910-1:2007:-
+    the previously defined three conformance levels have been restructured to two;-
+    the mapping between DICOM and IEC terms is explicitly described in an annex and
+    is decoupled from the conformance level content requirements;- and a general update
+    to the revised contents of the DICOM RDSR definition has occurred.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61910-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61910-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61910'
+    partnumber: '1'

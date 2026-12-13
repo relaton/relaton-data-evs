@@ -1,0 +1,79 @@
+---
+id: EVSEN6140012005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Wind turbines Part 1: Design requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind turbines Part 1: Design requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-1-2005
+docidentifier:
+- content: EVS-EN 61400-1:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies essential design requirements to ensure the engineering integrity
+    of wind turbines. Provides an appropriate level of protection against damage from
+    all hazards during the planned lifetime. Is concerned with all subsystems of wind
+    turbines such as control and protection mechanisms, internal electrical systems,
+    mechanical systems and support structures. Applies to wind turbines of all sizes.
+    See IEC 61400-2 for small wind turbines.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-1:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '1'

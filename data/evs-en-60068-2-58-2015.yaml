@@ -1,0 +1,101 @@
+---
+id: EVSEN600682582015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-58: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test Td: Test methods for solderability, resistance to dissolution of
+    metallization and to soldering heat of surface mounting devices (SMD)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-58: Tests - Test Td: Test methods for solderability,
+    resistance to dissolution of metallization and to soldering heat of surface mounting
+    devices (SMD)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60068-2-58-2015
+docidentifier:
+- content: EVS-EN 60068-2-58:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60068 outlines test Td, applicable to surface mounting
+    devices (SMD).This standard provides procedures for determining the solderability
+    and resistance to soldering heat of devices in applications using solder alloys,
+    which are eutectic or near eutectic tin lead (Pb), or lead-free alloys.The procedures
+    use either a solder bath or reflow method and are applicable only to specimens
+    or products designed to withstand short term immersion in molten solder or limited
+    exposure to reflow systems.The solder bath method is applicable to SMDs designed
+    for flow soldering and SMDs designed for reflow soldering when the solder bath
+    (dipping) method is appropriate.The reflow method is applicable to the SMD designed
+    for reflow soldering, to determine the suitability of SMDs for reflow soldering
+    and when the solder bath (dipping) method is notappropriate.The objective of this
+    standard is to ensure solderability of component lead or termination. In addition,
+    test methods are provided to ensure that the component body can resist against
+    the heat load to which it is exposed during soldering.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60068-2-58:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-58:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19'
+    text: Testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: 2-58

@@ -1,0 +1,85 @@
+---
+id: EVSENISO191032024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conceptual schema language (ISO 19103:2024)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Conceptual schema language (ISO 19103:2024)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19103-2024
+docidentifier:
+- content: EVS-EN ISO 19103:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies provisions for the use of a conceptual schema language
+    within the context of modelling geographic information. The chosen conceptual
+    schema language is a subset of the Unified Modeling Language (UML).This document
+    specifies a UML profile for modelling geographic information.This document specifies
+    a set of core data types for use in conceptual schemas.The standardization target
+    type of this document is conceptual schemas describing geographic information.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19103:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19103:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19103'

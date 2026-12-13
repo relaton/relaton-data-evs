@@ -1,0 +1,94 @@
+---
+id: EVSEN6118927212015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test methods for electrical materials, printed boards and other interconnection
+    structures and assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-721: Test methods for materials for interconnection structures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Measurement of Relative Permittivity and Loss Tangent for Copper Clad Laminate
+    at Microwave Frequency Using Split Post Dielectric Resonator
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Test methods for electrical materials, printed boards and other interconnection
+    structures and assemblies - Part 2-721: Test methods for materials for interconnection
+    structures - Measurement of Relative Permittivity and Loss Tangent for Copper
+    Clad Laminate at Microwave Frequency Using Split Post Dielectric Resonator'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61189-2-721-2015
+docidentifier:
+- content: EVS-EN 61189-2-721:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61189-2-721:2015 outlines a way to determine the relative permittivity
+    and loss tangent (also called dielectric constant and dissipation factor) of copper
+    clad laminates at microwave frequencies (from 1,1 GHz to 20 GHz) using a split
+    post dielectric resonator (SPDR). IEC 61189-2-721:2015 is applicable to copper
+    clad laminates and dielectric base materials.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61189-2-721:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61189-2-721:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61189'
+    partnumber: 2-721

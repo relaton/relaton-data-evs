@@ -1,0 +1,95 @@
+---
+id: EVSEN300392315V1512026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 15: Transport layer independent Additional Network Feature, Mobility Management (ANF-ISIMM)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 3: Interworking at the Inter-System Interface (ISI);\r\nSub-part 15: Transport layer independent Additional Network Feature, Mobility Management (ANF-ISIMM)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-3-15-v1-5-1-2026
+docidentifier:
+- content: EVS-EN 300 392-3-15 V1.5.1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document defines the mobility management of interworking at
+    the Inter-System Interface (ISI) for Terrestrial Trunked Radio (TETRA) system
+    supporting Voice plus Data (V+D).The TETRA V+D Inter-working - basic operation
+    part defines the Inter-System Interface (ISI) between the SwMIs as specified in
+    the following sub-parts:• Transport layer independent, General design.• General
+    design, PSS1 over E.1.• General design, SIP/IP.• Transport layer independent Additional
+    Network Feature Individual Call (ANF-ISIIC).• Transport layer independent Additional
+    Network Feature Group Call (ANF-ISIGC).• Transport layer independent Additional
+    Network Feature Short Data Service (ANF-ISISDS).• Transport layer independent
+    Additional Network Feature, Mobility Management (ANF-ISIMM) (the present document).•
+    Generic Speech Format Implementation.NOTE: These TSs are produced in analogy with
+    Recommendation ITU-T I.130.The present document contains the ANF-ISIMM part. The
+    ANF-ISIMM part defines additional Mobility Management (MM) services to the SwMIs.
+    If supported, the ANF-ISIMM services complement the intra-SwMI-MM, authentication
+    and key management services. In support of these, the ANF-ISIMM enables the invocation
+    and operation of these services between the SwMIs over the ISI. Thus, ANF-ISIMM
+    offers the following services:• Migration and restricted migration.• Individual
+    subscriber and group profile update.• Supplementary Service profile update.• De-registration.•
+    Group attachment/detachment.• Linked group attachment/detachment.• Individual
+    subscriber and group database recovery.• Authentication, one-directionally or
+    mutually between the individual subscriber and the home SwMI.• Over-The-Air-Re-keying
+    (OTAR) for Static Cipher Key (SCK) generation and SCK delivery.For the following
+    service are only included in the stage 1 descriptions:• Group Linking/unlinking.•
+    GTSI attachment/detachment to a linking participating group from another SwMI.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 392-3-15 V1.5.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: 3-15

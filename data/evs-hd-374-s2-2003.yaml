@@ -1,0 +1,81 @@
+---
+id: EVSHD374S22003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: CAMAC; Organisation of multi-crate systems;  Specification of the branch-highway
+    and CAMAC  crate controller type A1
+  type: title-main
+- language: en
+  script: Latn
+  content: CAMAC; Organisation of multi-crate systems;  Specification of the branch-highway
+    and CAMAC  crate controller type A1
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-374-s2-2003
+docidentifier:
+- content: EVS-HD 374 S2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Characteristics of the ''parallel highway'' for the CAMAC instrumentation
+    and interface system described in IEC 60516. This highway provides for the high-speed
+    transfer of data between CAMAC crates and computers or other controllers and for
+    the interconnection of CAMAC crates in multicrate systems. Signal, timing and
+    logical organization. Appendix: specifications of a standard crate controller.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60552:1977+A1:1984
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 374 S2:1986
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '374'

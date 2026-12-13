@@ -1,0 +1,103 @@
+---
+id: EVSEN600793222015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 32-1: Electrostatics hazards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Tests
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 32-1: Electrostatics hazards - Tests'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60079-32-2-2015
+docidentifier:
+- content: EVS-EN 60079-32-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60079 describes test methods concerning the equipment,
+    product and process properties necessary to avoid ignition and electrostatic shock
+    hazards arising fromstatic electricity. It is intended for use in a risk assessment
+    of electrostatic hazards or for the preparation of product family or dedicated
+    product standards for electrical or non-electrical machines or equipment.The purpose
+    of this part of IEC 60079 is to provide standard test methods used for the control
+    of static electricity, such as surface resistance, earth leakage resistance, powder
+    resistivity, liquid conductivity, capacitance and evaluation of the incendivity
+    of provoked discharges. It is especially intended for use with existing standards
+    of the IEC 60079 series.NOTE IEC TS 60079-32-1, Explosive atmospheres – Part 32-1:
+    Electrostatic hazards, guidance, was published in2013. This international standard
+    is not intended to supersede standards that cover specific products and industrial
+    situations.This part of IEC 60079 presents the latest state of knowledge which
+    may, however, slightly differ from requirements in other standards, especially
+    concerning test climates. When a requirement of this standard conflicts with a
+    requirement specified in IEC 60079-0, to avoid the possibility of re-testing previously
+    approved equipment, the requirement in IEC 60079-0 applies only for equipment
+    within the scope of IEC 60079-0. In all other cases, the statements in this part
+    of IEC 60079 apply.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-32-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079-32-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60079'
+    partnumber: 32-2

@@ -1,0 +1,77 @@
+---
+id: EVSEN14932010
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vehicle lifts
+  type: title-main
+- language: en
+  script: Latn
+  content: Vehicle lifts
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1493-2010
+docidentifier:
+- content: EVS-EN 1493:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to stationary, mobile and movable vehicle
+    lifts, which are not intended to lift persons but which are designed to raise
+    vehicles totally, for the purpose of examining and working on or under the vehicles
+    whilst in a raised position. The vehicle lift may consist of one or more lifting-units.
+    Power supply to the vehicle lift by internal combustion engines is not considered.
+    The floor or ground supporting the vehicle lift in use is assumed to be horizontal.
+    This document is applicable to vehicle lifts which are manufactured ½ year after
+    the date of its publication as EN.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1493:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  - code: 53.020.99
+    text: Other lifting equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1493'

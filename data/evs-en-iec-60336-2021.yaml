@@ -1,0 +1,98 @@
+---
+id: EVSENIEC603362021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: X-ray tube assemblies for medical diagnosis
+  type: title-main
+- language: en
+  script: Latn
+  content: Focal spot dimensions and related characteristics
+  type: title-part
+- language: en
+  script: Latn
+  content: Medical electrical equipment - X-ray tube assemblies for medical diagnosis
+    - Focal spot dimensions and related characteristics
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60336-2021
+docidentifier:
+- content: EVS-EN IEC 60336:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60336:2020 applies to FOCAL SPOTS in medical diagnostic X-RAY TUBE
+    ASSEMBLIES for medical use, operating at X-RAY TUBE VOLTAGES up to and including
+    150 kV. This document describes the test methods employing digital detectors for
+    determining: a) FOCAL SPOT dimensions in terms of NOMINAL FOCAL SPOT VALUES, ranging
+    from 0,1 to 3,0; b) LINE SPREAD FUNCTIONS; c) one-dimensional MODULATION TRANSFER
+    FUNCTIONS; d) FOCAL SPOT PINHOLE RADIOGRAMS, and the means for indicating compliance.
+    In informative annexes, STAR PATTERN imaging and BLOOMING VALUE are described.
+    IEC 60336:2020 cancels and replaces the fourth edition published in 2005. This
+    edition constitutes a technical revision. The significant changes of this fifth
+    edition with respect to the previous edition are detailed in Clause E.6. These
+    changes are: a) introduction of digital detectors and discretization errors; b)
+    fewer normative requirements; c) support for both SLIT CAMERA and PINHOLE CAMERA;
+    d) reintroduction of distorted (skewed) FOCAL SPOT; e) keeping of STAR PATTERNS
+    and BLOOMING VALUE as informative.'
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60336:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60336:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60336'

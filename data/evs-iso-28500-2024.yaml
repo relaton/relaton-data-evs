@@ -1,0 +1,81 @@
+---
+id: EVSISO285002024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. WARC file format (ISO 28500:2017, identical)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. WARC file format (ISO 28500:2017, identical)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-28500-2024
+docidentifier:
+- content: EVS-ISO 28500:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the WARC file format:— to store both the payload
+    content and control information from mainstream Internet applicationlayer protocols,
+    such as the HTTP, DNS, and FTP;— to store arbitrary metadata linked to other stored
+    data (e.g. subject classifier, discovered language,encoding);— to support data
+    compression and maintain data record integrity;— to store all control information
+    from the harvesting protocol (e.g. request headers), not just responseinformation;—
+    to store the results of data transformations linked to other stored data;— to
+    store a duplicate detection event linked to other stored data (to reduce storage
+    in the presence ofidentical or substantially similar resources);— to be extended
+    without disruption to existing functionality;— to support handling of overly long
+    records by truncation or segmentation, where desired.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 28500:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '28500'

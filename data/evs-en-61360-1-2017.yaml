@@ -1,0 +1,97 @@
+---
+id: EVSEN6136012017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard data element types with associated classification scheme
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions -- Principles and methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Standard data element types with associated classification scheme - Part
+    1: Definitions -- Principles and methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61360-1-2017
+docidentifier:
+- content: EVS-EN 61360-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61360-1:2017 specifies principles for the definition of the properties
+    and associated attributes and explains the methods for representing verbally defined
+    concepts with appropriate data constructs available from IEC 61360-2. It also
+    specifies principles for establishing a hierarchy of classification from a collection
+    of classes, each of which represents a technical concept in the electrotechnical
+    domain or a domain related to electrotechnology. This fourth edition cancels and
+    replaces the third edition published in 2009. This edition constitutes a technical
+    revision. This edition includes the following significant technical changes with
+    respect to the previous edition:- support of advanced constructs such as conditions
+    and constraints, blocks, cardinality, polymorphism, generic and restricted enumerations,
+    and mapping;- extended list of data types;- harmonization with IEC 62656-1;- support
+    of IEC TS 62720 and of coded units;- harmonization of semantic and administrative
+    data among the various information objects;- use of UML for data modelling;- enhanced
+    definitions and descriptions;- introduction of examples of higher level constructs
+    such as block, cardinality, or polymorphism as guidance for the user of the IEC
+    61360 series.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61360-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61360-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61360'
+    partnumber: '1'

@@ -1,0 +1,80 @@
+---
+id: EVSIEC600501312013A32021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 131: Circuit theory'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary - Part 131: Circuit theory'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60050-131-2013-a3-2021
+docidentifier:
+- content: EVS-IEC 60050-131:2013/A3:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment to EVS-IEC 60050-131:2013.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-131:2002/AMD4:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.17
+    text: Metrology and measurement. Physical phenomena (Vocabularies)
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60050'
+    partnumber: '131'

@@ -1,0 +1,99 @@
+---
+id: EVSEN606011112010
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-11: General requirements for basic safety and essential performance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Collateral standard: Requirements for medical electrical equipment and
+    medical electrical systems used in the home healthcare environment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1-11: General requirements for basic
+    safety and essential performance - Collateral standard: Requirements for medical
+    electrical equipment and medical electrical systems used in the home healthcare
+    environment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-11-2010
+docidentifier:
+- content: EVS-EN 60601-1-11:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to the basic safety and essential performance
+    of medical electrical equipment and medical electrical  systems, hereafter referred
+    to as ME EQUIPMENT and ME SYSTEMS, which are intended by their manufacturer for
+    use in the home healthcare environment, as defined in 3.2, regardless of whether
+    the ME EQUIPMENT or ME SYSTEM is intended for use by a lay operator or by trained
+    healthcare personnel. NOTE 1  home healthcare environment ME EQUIPMENT and ME
+    SYSTEMS can also be intended for use in other environments, for example, in a
+    professional healthcare facility. This International Standard does not apply to
+    ME EQUIPMENT and ME SYSTEMS intended solely for use by emergency medical services
+    or solely for use in professional healthcare facilities. NOTE 2 home healthcare
+    environment ME EQUIPMENT and ME SYSTEMS can frequently be used in locations with
+    unreliable electrical sources and poor electrical grounding.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1-11:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-11:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.020.10
+    text: Health care services in general
+  - code: 11.040.01
+    text: Medical equipment in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 1-11

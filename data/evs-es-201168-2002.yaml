@@ -1,0 +1,85 @@
+---
+id: EVSES2011682002
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Speech processing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Transmission and quality aspects (STQ)
+  type: title-main
+- language: en
+  script: Latn
+  content: Transmission characteristics of digital Private Branch eXchanges (PBXs)
+    for interconnection to private networks, to the public switched network or to
+    IP gateways
+  type: title-part
+- language: en
+  script: Latn
+  content: Speech processing - Transmission and quality aspects (STQ) - Transmission
+    characteristics of digital Private Branch eXchanges (PBXs) for interconnection
+    to private networks, to the public switched network or to IP gateways
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-es-201168-2002
+docidentifier:
+- content: EVS-ES 201168:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: See dokument kirjeldab edastusnõudeid digitaalsetele PABXdele (vahendusjaam,
+    kodukeskjaam, Private Branch eXchange, PBX) (läbiva ühendusega telekommunikatsiooni
+    seadmetele).
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ES 201168
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.20
+    text: Transmission systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '201168'

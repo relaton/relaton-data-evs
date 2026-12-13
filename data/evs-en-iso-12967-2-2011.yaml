@@ -1,0 +1,93 @@
+---
+id: EVSENISO1296722011
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Information viewpoint (ISO 12967-2:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 2: Information viewpoint
+    (ISO 12967-2:2009)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-12967-2-2011
+docidentifier:
+- content: EVS-EN ISO 12967-2:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 12967 specifies the fundamental characteristics of the
+    information model to be implemented by a specific architectural layer (i.e. the
+    middleware) of the information system to provide a comprehensive and integrated
+    storage of the common enterprise data and to support the fundamental business
+    processes of the healthcare organization, as defined in ISO 12967-1. The information
+    model is specified without any explicit or implicit assumption on the physical
+    technologies, tools or solutions to be adopted for its physical implementation
+    in the various target scenarios. The specification is nevertheless formal, complete
+    and non-ambiguous enough to allow implementers to derive an efficient design of
+    the system in the specific technological environment that will be selected for
+    the physical implementation.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12967-2:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12967'
+    partnumber: '2'

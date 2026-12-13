@@ -1,0 +1,92 @@
+---
+id: EVSEN6213742014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronics assembly technology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Endurance test methods for solder joint of area array type package
+    surface mount devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronics assembly technology - Part 4: Endurance test methods for solder
+    joint of area array type package surface mount devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62137-4-2014
+docidentifier:
+- content: EVS-EN 62137-4:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-01-12'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62137-4:2014 specifies the test method for the solder joints of area
+    array type packages mounted on the printed wiring board to evaluate solder joint
+    durability against thermo-mechanical stress.This part of IEC 62137 applies to
+    the surface mounting semiconductor devices with area array type packages (FBGA,
+    BGA, FLGA and LGA) including peripheral termination type packages (SON and QFN)
+    that are intended to be used in industrial and consumer electrical or electronic
+    equipment. IEC 62137-4 includes the following significant technical changes with
+    respect to IEC 62137:2004:- test conditions for use of lead-free solder are included;-
+    test conditions for lead-free solders are added;- accelerations of the temperature
+    cycling test for solder joints are added.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62137-4:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62137-4:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62137'
+    partnumber: '4'

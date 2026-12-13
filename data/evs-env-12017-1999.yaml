@@ -1,0 +1,79 @@
+---
+id: EVSENV120171999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical Informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Medical Informatics Vocabulary (MIVoc)
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical Informatics - Medical Informatics Vocabulary (MIVoc)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-env-12017-1999
+docidentifier:
+- content: EVS-ENV 12017:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Prestandard is applicable to international communication
+    in the field of Medical Informatics standardization. It presents a core list of
+    concepts with their definitions which have been approved in CEN/TC 251 prestandards.
+    Although this version contains only English terms, provision has been made for
+    the accomodation of European language and culture specific concepts of Medical
+    Informatics.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 12017:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12017'

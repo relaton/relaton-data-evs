@@ -1,0 +1,82 @@
+---
+id: EVSISOIEC2703342015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information technology -- Security techniques -- Network security -- Part
+    4: Securing communications between networks using security gateways (ISO/IEC 27033-4:2014)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology -- Security techniques -- Network security -- Part
+    4: Securing communications between networks using security gateways (ISO/IEC 27033-4:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-27033-4-2015
+docidentifier:
+- content: EVS-ISO/IEC 27033-4:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO/IEC 27033 gives guidance for securing communications between
+    networks using security gateways (firewall, application firewall, Intrusion Protection
+    System, etc.) in accordance with a documented information security policy of the
+    security gateways, including:a) identifying and analysing network security threats
+    associated with security gateways;b) defining network security requirements for
+    security gateways based on threat analysis;c) using techniques for design and
+    implementation to address the threats and control aspects associated with typical
+    network scenarios; andd) addressing issues associated with implementing, operating,
+    monitoring and reviewing network security gateways controls.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27033-4:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27033'
+    partnumber: '4'

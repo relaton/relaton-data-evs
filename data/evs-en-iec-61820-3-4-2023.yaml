@@ -1,0 +1,101 @@
+---
+id: EVSENIEC61820342023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations for lighting and beaconing of aerodromes
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-4: Safety secondary circuits in series circuits'
+  type: title-main
+- language: en
+  script: Latn
+  content: General safety requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations for lighting and beaconing of aerodromes - Part
+    3-4: Safety secondary circuits in series circuits - General safety requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61820-3-4-2023
+docidentifier:
+- content: EVS-EN IEC 61820-3-4:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-07-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61820-3-4:2023 specifies protective provisions for the operation of
+    lamp systems powered by series circuits in aeronautical ground lighting.The protective
+    provisions described here refer only to secondary supply systems for loads that
+    are electrically separated from the series circuit.This document specifies the
+    level of SELV, and alternatively PELV, under consideration of additional personnel
+    protection during work on live secondary circuits by electrically skilled persons.
+    This document also covers the special operational features of aeronautical ground
+    lighting and addresses the level of training and the requirements for maintenance
+    procedures detailed in IEC 61821 and other national or regional regulation.The
+    requirements and tests are intended to set a specification framework for system
+    designers, system installers, users, and maintenance personnel to ensure a safe
+    and economic use of electrical systems in installations for the beaconing of aerodromes.This
+    document complements existing IEC aeronautical ground lighting (AGL) standards
+    and can be used as a design specification.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61820-3-4:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61820-3-4:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: '93.120'
+    text: Construction of airports
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61820'
+    partnumber: '3'

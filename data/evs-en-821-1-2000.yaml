@@ -1,0 +1,85 @@
+---
+id: EVSEN82112000
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Advanced technical ceramics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Monolithic ceramics
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thermo-physical properties -- Part 1: Determination of thermal expansion'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Advanced technical ceramics - Monolithic ceramics - Thermo-physical properties
+    -- Part 1: Determination of thermal expansion'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-821-1-2000
+docidentifier:
+- content: EVS-EN 821-1:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of EN 821 desribes the method for the determination of the linear
+    thermal expansion characteristics of advanced monolithic technical ceramics up
+    to a maximum temperature of 1500°C and to a specified level of accuracy A or B
+    as defined in table 1. The method describes general principles of construction,
+    calibration and operation of suitable apparatus. Specific details, including test
+    piece dimensions, depend on the design of the apparatus. Methods of calibration
+    are given in annexes A and B. Thermal expansion reference data are given in annex
+    C.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 821-1:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 81.060.30
+    text: Advanced ceramics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '821'
+    partnumber: '1'

@@ -1,0 +1,102 @@
+---
+id: EVSEN178932024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Temperature-controlled systems using flammable refrigerants for transport
+    of goods
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements and risk analysis process
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal road vehicles - Temperature-controlled systems using flammable
+    refrigerants for transport of goods - Requirements and risk analysis process
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17893-2024
+docidentifier:
+- content: EVS-EN 17893:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies requirements for the use of flammable refrigerants
+    class A2L, A2 and A3 as defined in ISO 817 with regard to:-  design and construction
+    of the refrigerating system (as far as not specified in EN 378-2);-  operation;-  in
+    all anticipated operational modes and locations;-  including continuous idling
+    during standstill;-  service, maintenance and decommissioning;-  for the investigation
+    and mitigation of risk for thermally insulated means of transport, including:
+    trucks, trailers, tanks, vans (light commercial vehicles), wagons, containers
+    for land transport, small containers, packaging.This document describes an Operational
+    Mode Risk Assessment (OMRA), which uses methods such as Hazard and Operability
+    Analysis (HAZOP), Failure Mode and Effects and Criticality Analysis (FMECA), or
+    Fault Tree Analysis (FTA) or a combination of these methods.The document specifies
+    requirements:-  for the validation of possible safety concepts and protective
+    devices within the OMRA process, including charge release tests, simulation, and
+    function tests of the associated protective equipment;-  for tests related to
+    the application;-  using methodologies to achieve tolerable risk values.Mobile
+    air conditioning systems in cars are covered in ISO 13043 and refrigerated containers
+    conforming to ISO 20854 are excluded.This document could be used for class "B"
+    refrigerants providing the OMRA is adjusted to account for their specific properties.'
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17893:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.200'
+    text: Refrigerating technology
+  - code: 43.080.10
+    text: Trucks and trailers
+  - code: 71.100.45
+    text: Refrigerants and antifreezes
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17893'

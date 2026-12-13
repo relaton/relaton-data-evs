@@ -1,0 +1,76 @@
+---
+id: EVSISOIEC65922002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for the documentation of computer-based application systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology - Guidelines for the documentation of computer-based
+    application systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-6592-2002
+docidentifier:
+- content: EVS-ISO/IEC 6592:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard gives guidelines for the documentation of information systems
+    (ISs) and is intended for use in that area. This standard is applicable to the
+    software of IS. However, some aspects of hardware, e.g. configuration of the system,
+    are included.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 6592:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.080'
+    text: Software
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6592'

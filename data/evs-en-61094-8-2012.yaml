@@ -1,0 +1,105 @@
+---
+id: EVSEN6109482012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement microphones
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Methods for free-field calibration of working standard microphones
+    by comparison (IEC 61094-8:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Measurement microphones - Part 8: Methods for free-field
+    calibration of working standard microphones by comparison (IEC 61094-8:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61094-8-2012
+docidentifier:
+- content: EVS-EN 61094-8:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61094 is applicable to working standard microphones meeting
+    the requirements of IEC 61094-4. It describes methods of determining the free-field
+    sensitivity by comparison with a laboratory standard microphone or working standard
+    microphone (where applicable) that has been calibrated according to either, -
+    IEC 61094-3 - IEC 61094-2 or IEC 61094-5, and where factors given in IEC/TS 61094-7
+    have been applied - IEC 61094-6 - to this part of IEC 61094. Methods performed
+    in an acoustical environment that is a good approximation to an ideal free-field
+    (e.g. a high quality free-field chamber), and methods that use post processing
+    of results to minimise the effect of imperfections in the acoustical environment,
+    to simulate free field conditions, are both covered by this part of IEC 61094.
+    Comparison methods based on the principles described in IEC 61094-3 are also possible
+    but beyond the scope of this part of IEC 61094. NOTE 1 This part of IEC 61094
+    is also applicable to laboratory standard microphones meeting the requirements
+    of IEC 61094-1, noting that these microphones also meet the electroacoustic specifications
+    for working standard microphones. NOTE 2 This part of IEC 61094 is also applicable
+    to combinations of microphone and preamplifier where the determined sensitivity
+    is referred to the unloaded output voltage of the preamplifier. NOTE 3 Other devices,
+    for example, sound level meters can be calibrated using the principles of this
+    part of IEC 61094, but are not within the scope of this standard.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61094-8:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61094-8:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61094'
+    partnumber: '8'

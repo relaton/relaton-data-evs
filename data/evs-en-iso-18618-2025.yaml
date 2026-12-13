@@ -1,0 +1,81 @@
+---
+id: EVSENISO186182025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Dentistry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability of CAD/CAM systems (ISO 18618:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Dentistry - Interoperability of CAD/CAM systems (ISO 18618:2025)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-18618-2025
+docidentifier:
+- content: EVS-EN ISO 18618:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies an extensible markup language (XML) format to facilitate
+    the transfer of dental case data and CAD/CAM data between software systems.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18618:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18618:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.060.01
+    text: Dentistry in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18618'

@@ -1,0 +1,99 @@
+---
+id: EVSENIEC6116322020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability stress screening
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Reliability stress screening - Part 2: Components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61163-2-2020
+docidentifier:
+- content: EVS-EN IEC 61163-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61163-2:2020 provides guidance on RSS techniques and procedures for
+    electrical, electronic, and mechanical components. This document is procedural
+    in nature and is not, and cannot be, exhaustive with respect to component technologies
+    due to the rapid rate of developments in the component industry. This document
+    is:a) intended for component manufacturers as a guideline;b) intended for component
+    users as a guideline to negotiate with component manufacturers on RSS requirements;c)
+    intended to allow the planning of an RSS process in house to meet reliability
+    requirements or to allow the re-qualification of components for specific, upgraded,
+    environments;d) intended as a guideline to sub-contractors who provide RSS as
+    a service.This document is not intended to provide test plans for specific components
+    or for delivery of certificates of conformance for batches of components. The
+    use of bi-modal Weibull analysis to select and optimize an RSS process without
+    having to estimate the reliability and life time of all items is described. This
+    second edition cancels and replaces the first edition published in 1998. This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:a) this version
+    of the document is a complete rewrite and restructure from the previous version
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61163-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61163-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: '31.020'
+    text: Electronic components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61163'
+    partnumber: '2'

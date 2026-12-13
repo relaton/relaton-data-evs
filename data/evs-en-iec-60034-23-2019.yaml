@@ -1,0 +1,99 @@
+---
+id: EVSENIEC60034232019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23: Repair, overhaul and reclamation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 23: Repair, overhaul and reclamation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60034-23-2019
+docidentifier:
+- content: EVS-EN IEC 60034-23:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60034 covers the procedures necessary to ensure the satisfactory
+    repair, overhaul, and reclamation of all types and sizes of rotating electrical
+    machines covered by the IEC 60034 series. The standard creates a generic industry
+    procedure covering common aspects of a complete repair. The scope of work depends
+    on the machine type, rating, condition, and the importance of plant reliability
+    and safety. It includes- determining cause of failure, where necessary;- determining
+    the extent of repair, as applicable;- defining revised performance, operating
+    and ambient conditions, if required;- reviewing the original design, and upgrading
+    the specification of the design, if required;- proving the quality and performance
+    of the repaired machine, maintaining or improving the rated energy efficiency;-
+    ensuring environmental considerations are taken into account.This document does
+    not supersede the requirements prescribed in IEC 60079-19 or elsewhere concerning
+    the repair and overhaul for machines used in explosive atmospheres.Machines for
+    special applications such as hermetic, submersible, nuclear, hydrogen cooled machines,
+    military, aviation and traction motors might have additional requirements, which
+    are the subject of agreement between the service facility and user.This document
+    is not intended to take the place of the original machine manufacturer’s instructions
+    and recommendations.Re-designs and performance changes requiring machine designer
+    input are beyond the scope of this document.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-23:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-23:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '23'

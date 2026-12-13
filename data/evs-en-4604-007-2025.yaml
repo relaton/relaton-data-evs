@@ -1,0 +1,85 @@
+---
+id: EVSEN46040072025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable, electrical, for signal transmission
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 007: Cable, coaxial, 50 Ohms, 200 °C, type WN -- Product standard'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Cable, electrical, for signal transmission - Part 007:
+    Cable, coaxial, 50 Ohms, 200 °C, type WN -- Product standard'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4604-007-2025
+docidentifier:
+- content: EVS-EN 4604-007:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the required characteristics of coaxial cables,
+    50 Ω, type WN, for use in aircraft electrical systems at operating temperatures
+    between −55 °C and 200 °C and specially for high frequency up to 6 GHz.The document
+    encloses also a reinforced cable version (code R) which is used for sensitive
+    systems with controlled VSWR.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4604-007:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4604'
+    partnumber: '007'

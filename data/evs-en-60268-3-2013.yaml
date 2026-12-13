@@ -1,0 +1,90 @@
+---
+id: EVSEN6026832013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sound system equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Amplifiers (IEC 60268-3:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Sound system equipment - Part 3: Amplifiers (IEC 60268-3:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60268-3-2013
+docidentifier:
+- content: EVS-EN 60268-3:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60268 applies to analogue amplifiers, and the analogue
+    parts of analogue/digital amplifiers, which form part of a sound system for professional
+    or household applications. It specifies the characteristics which should be included
+    in specifications of amplifiers and the corresponding methods of measurement.
+    NOTE The methods of measurement for digital amplifiers and similar equipment are
+    given in IEC 61606. [6] 1) In general, the specified methods of measurement are
+    those which are seen to be most directly related to the characteristics. This
+    does not exclude the use of other methods which give equivalent results. In general,
+    the methods are based on the simplest measuring equipment which can provide useful
+    results. This does not exclude the use of more complex equipment which can give
+    higher accuracy and/or allow automatic measurement and recording of results. Rated
+    conditions and standard measuring conditions are specified in order to allow measurements
+    to be reliably repeated.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60268-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60268-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.10
+    text: Amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60268'
+    partnumber: '3'

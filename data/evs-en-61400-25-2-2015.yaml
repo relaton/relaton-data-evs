@@ -1,0 +1,95 @@
+---
+id: EVSEN614002522015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 25-2: Communications for monitoring and control of wind power plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: Information models
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 25-2: Communications for monitoring and control of
+    wind power plants - Information models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-25-2-2015
+docidentifier:
+- content: EVS-EN 61400-25-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-25-2:2015 specifies the information model of devices and functions
+    related to wind power plant applications. In particular, it specifies the compatible
+    logical node names, and data names for communication between wind power plant
+    components. This includes the relationship between logical devices, logical nodes
+    and data. The names defined in the IEC 61400-25 series are used to build the hierarchical
+    object references applied for communicating with components in wind power plants.
+    Main changes with respect to the previous edition consist of:- harmonization with
+    newer editions of IEC 61850 standards;- reduction of overlap between standards
+    and simplification by increased referencing,- extension of data objects for operation
+    of smart grids,- extended and enhanced semantics for existing data objects, etc.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-25-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: 25-2

@@ -1,0 +1,86 @@
+---
+id: EVSEN61851232014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electric vehicle conductive charging system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 23: DC electric vehicle charging station'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electric vehicle conductive charging system - Part 23: DC electric vehicle
+    charging station'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61851-23-2014
+docidentifier:
+- content: EVS-EN 61851-23:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61851-23:2014, together with IEC 61851-1:2010, gives the requirements
+    for d.c. electric vehicle (EV) charging stations, herein also referred to as 'DC
+    charger', for conductive connection to the vehicle, with an a.c. or d.c. input
+    voltage up to 1 000 V a.c. and up to 1 500 V d.c. according to IEC 60038. It provides
+    the general requirements for the control communication between a d.c. EV charging
+    station and an EV. The requirements for digital communication between d.c. EV
+    charging station and electric vehicle for control of d.c. charging are defined
+    in IEC 61851-24.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61851-23:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61851-23:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61851'
+    partnumber: '23'

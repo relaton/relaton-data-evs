@@ -1,0 +1,87 @@
+---
+id: EVSEN1375752015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Wireless M-Bus relaying'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 5: Wireless M-Bus relaying'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13757-5-2015
+docidentifier:
+- content: EVS-EN 13757-5:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the protocols to use when performing relaying
+    in wireless meter readout networks. This European Standard is an extension to
+    wireless meter readout specified in EN 13757-4. It supports the routing of modes
+    P and Q, and simple single-hop repeating of modes S, T, C, F and N. The main use
+    of this standard is to support simple retransmission as well as routed wireless
+    networks for the readout of meters. NOTE  Electricity meters are not covered by
+    this standard, as the standardisation of remote readout of electricity meters
+    is a task for IEC/CENELEC.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-5:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13757'
+    partnumber: '5'

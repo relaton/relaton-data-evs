@@ -1,0 +1,83 @@
+---
+id: EVSISO158362011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: The Dublin Core metadata element set
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation - The Dublin Core metadata element set
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-15836-2011
+docidentifier:
+- content: EVS-ISO 15836:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes a standard for cross-domain resource
+    description, known as theDublin Core Metadata Element Set. Like RFC 3986, this
+    International Standard does not limit what might be aresource.This International
+    Standard defines the elements typically used in the context of an application
+    profile whichconstrains or specifies their use in accordance with local or community-based
+    requirements and policies.However, it does not define implementation detail, which
+    is outside the scope of this International Standard.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15836:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15836:2009/Cor 1:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15836'

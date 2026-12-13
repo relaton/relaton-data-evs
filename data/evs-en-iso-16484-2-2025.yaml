@@ -1,0 +1,91 @@
+---
+id: EVSENISO1648422025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building automation and control systems (BACS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Hardware (ISO 16484-2:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Building automation and control systems (BACS) - Part 2: Hardware (ISO
+    16484-2:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16484-2-2025
+docidentifier:
+- content: EVS-EN ISO 16484-2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the hardware requirements needed to carry out building
+    automation tasks.This document is applicable to physical devices, i.e.:—     devices
+    that require human interaction, such as management stations or operator panels;—    
+    devices for data storage and analysis, such as edge or cloud servers;—     devices
+    for control applications, such as automation stations;—     devices for physical
+    quantities acquisition, such as sensors and actuators.This document provides a
+    generic system topology based on a building network infrastructure, which includes
+    both the devices inside the building envelope and those outside the building envelope.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16484-2:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16484-2:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16484'
+    partnumber: '2'

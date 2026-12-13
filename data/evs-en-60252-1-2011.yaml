@@ -1,0 +1,92 @@
+---
+id: EVSEN6025212011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: AC motor capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General -- Performance, testing and rating -- Safety requirements
+    -- Guidance for installation and operation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'AC motor capacitors - Part 1: General -- Performance, testing and rating
+    -- Safety requirements -- Guidance for installation and operation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60252-1-2011
+docidentifier:
+- content: EVS-EN 60252-1:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60252 applies to motor capacitors intended for connection
+    to windings of asynchronous motors supplied from a single-phase system having
+    a frequency up to and including 100 Hz, and to capacitors to be connected to three-phase
+    asynchronous motors so that these motors may be supplied from a single-phase system.
+    This standard covers impregnated or unimpregnated capacitors having a dielectric
+    of paper, plastic film, or a combination of both, either metallized or with metal-foil
+    electrodes, with rated voltages up to and including 660 V. Motor start capacitors
+    are covered by IEC 60252-2.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60252-1:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60252-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.060.30
+    text: Paper and plastics capacitors
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60252'
+    partnumber: '1'

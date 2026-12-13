@@ -1,0 +1,83 @@
+---
+id: EVSEN612172010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiotherapy equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coordinates, movements and scales
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiotherapy equipment - Coordinates, movements and scales
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61217-2010
+docidentifier:
+- content: EVS-EN 61217:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to equipment and data related to the
+    process of tele-radiotherapy, including patient image data used in relation with
+    radiotherapy treatment planning systems, radiotherapy simulators, isocentric gamma
+    beam therapy equipment, isocentric medical electron accelerators, and non-isocentric
+    equipment when relevant.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61217:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61217:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61217'

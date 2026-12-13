@@ -1,0 +1,100 @@
+---
+id: EVSENIEC6105812026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Switches for appliances
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Switches for appliances - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61058-1-2026
+docidentifier:
+- content: EVS-EN IEC 61058-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61058 applies to switches or switching devices for appliances.
+    The switches are intended to control electrical appliances and other equipment
+    for household or similar purposes with a rated voltage not exceeding 600 V and
+    a rated current not exceeding 63 A. In the IEC 61058 series the terms "switching
+    devices" and "switches" are used interchangeably. Switches for appliances are
+    intended to be operated by – a person via an actuating member, – indirect actuation,
+    – an actuating sensing unit. Transmission of a signal between the actuating member
+    or sensing unit and the switch can be connected by optical, acoustic, thermal,
+    electrical or other relevant connection and can include remote controlled units.
+    This document applies to switches for appliances with additional control functions
+    provided by the switch using electronic circuits. This document applies to circuitry
+    when evaluated with a switch and necessary for the switching function. This part
+    document applies in general to switches for appliances in conjunction with the
+    following parts: – Part 1-1: Requirements for mechanical switches, and/or – Part
+    1-2: Requirements for electronic switches. This document does not apply to switches
+    covered by: – IEC 60669 (all parts), Switches for household and similar fixed-electrical
+    installations, and – IEC 60730 (all parts), Automatic electrical controls. NOTE
+    1 Attention is drawn to the fact that the end product standards for appliances
+    can contain additional or alternative requirements for switches (see Annex O).
+    NOTE 2 Throughout this document, the word "appliance" means "appliance or equipment".'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61058-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61058-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61058'
+    partnumber: '1'

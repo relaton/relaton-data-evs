@@ -1,0 +1,104 @@
+---
+id: EVSEN1660230022014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Failure modes, effects (and criticality) analysis (FMEA/FMECA)
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Failure modes, effects (and criticality) analysis
+    (FMEA/FMECA)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-30-02-2014
+docidentifier:
+- content: EVS-EN 16602-30-02:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard is part of a series of ECSS Standards belonging to the ECSS-Q-ST-30
+    “Space product assurance - Dependability”.This Standard defines the principles
+    and requirements to be adhered to with regard to failure modes, effects (and criticality)
+    analysis(FMEA/FMECA) implementations in all elements of space projects in order
+    to meet the mission performance requirements as well as the dependability and
+    safety objectives, taking into account the environmental conditions.This Standard
+    defines requirements and procedures for performing a FMEA/FMECA.This Standard
+    applies to all elements of space projects where FMEA/FMECA is part of the dependability
+    programme.Complex integrated circuits, including Application Specific Integrated
+    Circuits (ASICs) and Field Programmable Gate Arrays (FPGAs), and software are
+    analysed using the functional approach. Software reactions to hardware failures
+    are addressed by the Hardware-Software Interaction Analysis (HSIA).Human errors
+    are addressed in the process FMECA. Human errors may also be considered in the
+    performance of a functional FMEA/FMECA.The extent of the effort and the sophistication
+    of the approach used in the FMEA/FMECA depend upon the requirements of a specific
+    programme and should be tailored on a case by case basis.The approach is determined
+    in accordance with the priorities and ranking afforded to the functions of a design
+    (including operations) by risk analyses performed in accordance with ECSS-M-ST-80,
+    beginning during the conceptual phase and repeated throughout the programme. Areas
+    of greater risk, in accordance with the programme risk policy, should be selectively
+    targeted for detailed analysis. This is addressedin the RAMS and risk management
+    plans.This standard may be tailored for the specific characteristic and constrains
+    of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-30-02C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-30-02:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 30-02

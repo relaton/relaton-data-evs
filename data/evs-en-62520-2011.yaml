@@ -1,0 +1,96 @@
+---
+id: EVSEN625202011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electric traction
+  type: title-main
+- language: en
+  script: Latn
+  content: Short-primary type linear induction motors (LIM) fed by power converters
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Electric traction - Short-primary type linear induction
+    motors (LIM) fed by power converters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62520-2011
+docidentifier:
+- content: EVS-EN 62520:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International standard applies to short-primary type linear induction
+    motors (LIM) for propelling rail and road vehicles. This standard applies to a
+    specific configuration of LIM that has the primary mounted on either the vehicle
+    body or trucks and a secondary that is fixed to the track and that is connected
+    only by a magnetic field with the primary. The object of this standard is to allow
+    the performance of a LIM to be confirmed by tests and o provide a basis for assessment
+    of its suitability for a specified duty. The rating of LIMs fed in parallel by
+    a common converter should take into account the effect on load-sharing due to
+    differences of gap length and of LIM characteristics. The user should be informed
+    of the maximum permissible difference in gap length for the particular application.
+    The electrical input to LIMs covered by this standard should come from an electronic
+    converter.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62520:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62520:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62520'

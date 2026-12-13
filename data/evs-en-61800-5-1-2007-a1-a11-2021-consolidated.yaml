@@ -1,0 +1,113 @@
+---
+id: EVSEN61800512007A1A112021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: "Part 5-\r\n1: Safety requirements"
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical, thermal and energy (IEC 61800-5-1:2007 + IEC 61800-5-1:2007/A1:2016)
+  type: title-part
+- language: en
+  script: Latn
+  content: "Adjustable speed electrical power drive systems - Part 5-\r\n1: Safety requirements - Electrical, thermal and energy (IEC 61800-5-1:2007 + IEC 61800-5-1:2007/A1:2016)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61800-5-1-2007-a1-a11-2021-consolidated
+docidentifier:
+- content: EVS-EN 61800-5-1:2007+A1+A11:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61800 specifies requirements for adjustable speed power
+    drive systems, ortheir elements, with respect to electrical, thermal and energy
+    safety considerations. It does notcover the driven equipment except for interface
+    requirements. It applies to adjustable speedelectric drive systems which include
+    the power conversion, drive control, and motor or motors.Excluded are traction
+    and electric vehicle drives. It applies to d.c. drive systems connected toline
+    voltages up to 1 kV a.c., 50 Hz or 60 Hz and a.c. drive systems with converter
+    input voltagesup to 35 kV, 50 Hz or 60 Hz and output voltages up to 35 kV.Other
+    parts of IEC 61800 cover rating specifications, EMC, functional safety, etc.The
+    scope of this part of IEC 61800 does not include devices used as component parts
+    of aPDS if they comply with the safety requirements of a relevant product standard
+    for the sameenvironment. For example, motors used in PDS shall comply with the
+    relevant parts ofIEC 60034.Unless specifically stated, the requirements of this
+    International Standard apply to all parts ofthe PDS, including the CDM/BDM (see
+    Figure 1).NOTE In some cases, safety requirements of the PDS (for example, protection
+    against direct contact) cannecessitate the use of special components and/or additional
+    measures.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-5-1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-5-1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-5-1:2007/A1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-5-1:2007/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61800-5-1:2007/A11:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.130'
+    text: Switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61800'
+    partnumber: 5-1

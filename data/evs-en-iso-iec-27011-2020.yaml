@@ -1,0 +1,94 @@
+---
+id: EVSENISOIEC270112020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Code of practice for Information security controls based on ISO/IEC 27002
+    for telecommunications organizations (ISO/IEC 27011:2016)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Code of practice for Information
+    security controls based on ISO/IEC 27002 for telecommunications organizations
+    (ISO/IEC 27011:2016)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27011-2020
+docidentifier:
+- content: EVS-EN ISO/IEC 27011:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of this Recommendation | ISO/IEC 27011:2016 is to define guidelines
+    supporting the implementation of information security controls in telecommunications
+    organizations.The adoption of this Recommendation | ISO/IEC 27011:2016 will allow
+    telecommunications organizations to meet baseline information security management
+    requirements of confidentiality, integrity, availability and any other relevant
+    security property.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27011:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27011:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27011'

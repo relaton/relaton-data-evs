@@ -1,0 +1,90 @@
+---
+id: EVSENIEC616433322024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Components for low-voltage surge protection
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 332: Selection and application principles for metal oxide varistors
+    (MOV)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Components for low-voltage surge protection - Part 332: Selection and
+    application principles for metal oxide varistors (MOV)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61643-332-2024
+docidentifier:
+- content: EVS-EN IEC 61643-332:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61643-332:2024 describes the theory of operation, principles for the
+    selection and application of MOVs to be connected to power lines or telecommunication
+    or signalling circuits, up to 1 000 V AC or 1 500 V DC. These SPCs are designed
+    to protect apparatus or personnel, or both, from high transient voltages. This
+    document applies to MOVs having two electrodes and voltage dependents elements
+    with or without disconnectors. It does not apply to assemblies that include MOVs
+    and their influence on the MOV's characteristics. This standard specifically discusses
+    the zinc-oxide type of MOVs.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-332:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61643-332:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.040.20
+    text: Potentiometers, variable resistors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '332'

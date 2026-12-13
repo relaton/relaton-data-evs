@@ -1,0 +1,98 @@
+---
+id: EVSEN163142013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Additional functionalities
+  type: title-main
+- language: en
+  script: Latn
+  content: Gas meters - Additional functionalities
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16314-2013
+docidentifier:
+- content: EVS-EN 16314:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies the additional requirements and tests
+    for gas meters with a maximum capacity of 40 m3/h and a maximum operating pressure
+    of not exceeding 500 mbar, conforming to EN 1359, EN 12261, EN 12480, EN 12405
+    and EN 14236, which have battery powered devices providing additional functionalities
+    that form part of the gas meter (hereafter referred to as meter) or contained
+    in an Additional Functionality Device. It also covers the additional requirements
+    when an electronic index is used rather that a mechanical one. Where the option
+    of an integral valve to the meter is specified, this standard only gives requirements
+    for meters having a maximum capacity not exceeding 10 m3/h. This European Standard
+    is applicable to 1st, 2nd and 3rd family gases according to EN 437. This European
+    Standard specifies the construction requirements for electronic components but
+    communication protocols are dealt within other European standards, e.g. appropriate
+    parts of EN 13757. NOTE This European Standard covers connections to auxiliary
+    devices but not the requirements for these devices. This European Standard applies
+    to AFDs that are installed in locations with vibration and shocks of low significance
+    and in: — closed locations (indoor or outdoor with protection as specified by
+    the manufacturer) with condensing or with non-condensing humidity; or, if specified
+    by the manufacturer: — open locations (outdoor without any covering) with condensing
+    humidity or with non-condensing humidity; — locations liable to temporary saturation,
+    and in locations with electromagnetic disturbances corresponding to those likely
+    to be found in residential, commercial buildings or similar buildings. This European
+    Standard does not cover the changing of metrological software within the meter
+    or the upload/download of metrological software. This European Standard only covers
+    valves integral to the meter.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16314:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16314'

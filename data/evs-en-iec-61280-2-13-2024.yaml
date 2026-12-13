@@ -1,0 +1,98 @@
+---
+id: EVSENIEC612802132024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic communication subsystem test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'part 2-13: Digital systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: measurement of error vector magnitude
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures - part 2-13: Digital
+    systems - measurement of error vector magnitude'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61280-2-13-2024
+docidentifier:
+- content: EVS-EN IEC 61280-2-13:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61280-2-13:2024 series defines a procedure for calculating the root-mean-square
+    error vector magnitude of optical n-APSK signals from a set of measured symbols.
+    It specifically defines the normalization of the reference states and a procedure
+    for optimal scaling of the measured symbol states. The procedure described in
+    this document applies to single-polarized optical signals as well as to conventional
+    polarization-multiplexed signals with independently modulated polarization tributaries.
+    In general, it is not advisable to apply these procedures without modification
+    to signals, in which optical amplitude, phase, and polarization state are simultaneously
+    modulated to encode the information data. This document does not specify any signal
+    processing steps for extracting the symbols from the received optical signals,
+    because these steps depend on the optical receiver and can vary with the type
+    of the transmitted n-APSK signal. These and optional additional signal processing
+    steps are defined in application-specific documents.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61280-2-13:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61280-2-13:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61280'
+    partnumber: '2'

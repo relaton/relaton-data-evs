@@ -1,0 +1,101 @@
+---
+id: EVSEN60601122015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-2: General requirements for basic safety and essential performance'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Collateral standard: Electromagnetic disturbances -- Requirements and
+    tests'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1-2: General requirements for basic
+    safety and essential performance - Collateral standard: Electromagnetic disturbances
+    -- Requirements and tests'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-2-2015
+docidentifier:
+- content: EVS-EN 60601-1-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-12-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EN 60601-1-2 applies to the basic safety and essential performance of medical
+    electrical equipment and medical electrical systems (ME equipment and ME systems).
+    Medical electrical equipment and medical electrical systems are expected to provide
+    their basic safety and essential performance without interfering with other equipment
+    and systems in the electromagnetic environments in which they are intended by
+    their manufacturer to be used.EN 60601-1-2 applies to basic safety and essential
+    performance regarding electromagnetic disturbances of ME equipment and ME systems.
+    The applicability of this collateral standard includes ME equipment and ME systems
+    that have been found to have no essential performance. The text of IEC 60601-1-2:2014
+    has been approved in Europe as EN 60601-1-2:2015 without any changes.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: 33.100.10
+    text: Emission
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 1-2

@@ -1,0 +1,95 @@
+---
+id: EVSEN50152312017A12025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particular requirements for a.c. switchgear -- Part 3-1: Measurement,
+    control and protection devices for specific use in a.c. traction systems -- Devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Particular requirements for
+    a.c. switchgear -- Part 3-1: Measurement, control and protection devices for specific
+    use in a.c. traction systems -- Devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50152-3-1-2017-a1-2025
+docidentifier:
+- content: EVS-EN 50152-3-1:2017/A1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is applicable to new low voltage devices for measurement,
+    control and protection which are:—  for indoor or outdoor fixed installations
+    in traction systems, and—  operated in conjunction with high voltage equipment
+    with an a.c. line voltage and frequency as specified in EN 50163.This European
+    Standard also applies to measurement, control and protective devices other than
+    low voltage devices and not covered by a specific railway product standard as
+    far as reasonably possible. Requirements of this document prevail.Scope of amendmentImplementation
+    of 2 technical changes:—  Modification of subclause 5.4, second item in list of
+    protection functions.—  Aligning the value for short-circuit current of 50 Hz
+    traction systems given in Annex A subclause A.2.1 ‘Line testing – General’ with
+    EN 50388-1:2022 Table 7
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152-3-1:2017/A1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50152'
+    partnumber: 3-1

@@ -1,0 +1,95 @@
+---
+id: EVSENISO137912012
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of internal temperatures of a room in summer without mechanical
+    cooling
+  type: title-main
+- language: en
+  script: Latn
+  content: General criteria and validation procedures (ISO 13791:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal performance of buildings - Calculation of internal temperatures
+    of a room in summer without mechanical cooling - General criteria and validation
+    procedures (ISO 13791:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13791-2012
+docidentifier:
+- content: EVS-EN ISO 13791:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the assumptions, boundary conditions,
+    equations and validation tests for a calculation procedure, under transient hourly
+    conditions, of the internal temperatures (air and operative) during warm periods,
+    of a single room without any cooling/heating equipment in operation. No specific
+    numerical techniques are imposed by this International Standard. Validation tests
+    are included in Clause 8. An example of a solution technique is given in Annex
+    A. This International Standard does not contain sufficient information for defining
+    a procedure able to determine the internal conditions of special zones such as
+    attached sun spaces, atria, indirect passive solar components (trombe walls, solar
+    panels) and zones in which the solar radiation may pass through the room. For
+    such situations different assumptions and more detailed solution models are needed
+    (see Bibliography).
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13791:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13791:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13791'

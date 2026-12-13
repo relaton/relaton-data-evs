@@ -1,0 +1,105 @@
+---
+id: EVSEN507152022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio frequency emission
+  type: title-main
+- language: en
+  script: Latn
+  content: Statistical considerations in the determination of compliance for mass-produced
+    products with requirements for unwanted radio frequency emission
+  type: title-part
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility - Radio frequency emission - Statistical
+    considerations in the determination of compliance for mass-produced products with
+    requirements for unwanted radio frequency emission
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50715-2022
+docidentifier:
+- content: EVS-EN 50715:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies statistical considerations for the evaluation of
+    unwanted radio frequency emissions of mass-produced products.NOTE 1  It is based
+    on CISPR TR 16-4-3.The reasons for such statistical considerations are:a)  that
+    the abatement of interference aims that the majority of the products to be approved
+    shall not cause interference;b)  that the CISPR limits should be suitable for
+    the purpose of type approval of mass-produced products as well as approval of
+    single-produced products;c)  that to ensure compliance of mass-produced products
+    with the CISPR limits, statistical techniques have to be applied;d)  that it is
+    important for international trade that the limits shall be interpreted in the
+    same way in every country.Therefore, this document specifies requirements and
+    provides guidance based on statistical techniques. EMC compliance of mass-produced
+    products with the requirements of this document are based on the application of
+    statistical techniques that reassure the consumer, with an 80 % degree of confidence,
+    that 80 % of the products of a type being investigated comply with the limits
+    for unintended radio frequency emission.This document does not define limits or
+    measuring methods. It can be used only after measurements of unwanted radio frequency
+    emissions have been performed according to the applicable standard for the unwanted
+    radio frequency emissions.NOTE 2  Clause 4 gives some general requirements on
+    the interpretation of CISPR radio disturbance limits and specifies different methods,
+    which can be used alternatively. Clause 5 gives some specific requirements for
+    certain product groups.NOTE 3   This document does not give a calculation method
+    about the manufacturer’s risk, whether a type of products will be accepted during
+    a second statistical evaluation. More information on the acceptance probability
+    for a repeated measurement is given in CISPR TR 16 4 3, Edition 2.1, Annex D.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50715:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50715'

@@ -1,0 +1,91 @@
+---
+id: EVSEN605121042002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromechanical components for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic testing procedures and measuring methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Impact tests (free components), static load tests (fixed components),
+    endurance tests and overload tests -- Section 4: Test 10d: Electrical overload
+    (connectors)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromechanical components for electronic equipment - Basic testing
+    procedures and measuring methods - Part 10: Impact tests (free components), static
+    load tests (fixed components), endurance tests and overload tests -- Section 4:
+    Test 10d: Electrical overload (connectors)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-10-4-2002
+docidentifier:
+- content: EVS-EN 60512-10-4:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present section of IEC 512-10 applies to the electrical overload test
+    of mated contact pairs of connectors. The object of this test is to detail a standard
+    method to asses the performance of mated contactpairs of connectors with an electrical
+    overload current flowing through them for a limited period of time, in the order
+    of 1 ms to 1 s.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-10-4:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-10-4:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.220'
+    text: Electromechanical components for electronic and telecommunications equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 10-4

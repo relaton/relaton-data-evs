@@ -1,0 +1,100 @@
+---
+id: EVSENISO172612012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic vehicle and equipment identification
+  type: title-main
+- language: en
+  script: Latn
+  content: Intermodal goods transport architecture and terminology (ISO 17261:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Automatic vehicle and equipment identification
+    - Intermodal goods transport architecture and terminology (ISO 17261:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-17261-2012
+docidentifier:
+- content: EVS-EN ISO 17261:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard describes the conceptual and logical architecture
+    for automatic vehicle and equipment identification (AVI/AEI) and supporting services
+    in an intermodal/multimodal environment. It presents a high level view of AEI
+    intermodal and multimodal system architecture, and describes the key sub systems,
+    their associated interfaces and interactions and how they fit into system wide
+    functions such as management, security and information flow. This International
+    Standard identifies the context of intermodal/multimodal AEI within the overall
+    AVI/AEI context and key external inter-dependencies and interfaces to the intermodal/multimodal
+    sector IT infrastructure. These include interfaces to the external and internal
+    users of the intermodal/multimodal system services and their associated IT systems,
+    interfaces to intermodal/multimodal management systems, existing intermodal/multimodal
+    networks and system operations, and specifically interfaces to item identification
+    and the domain of JTC 1/SC 31, item logistics International Standards. As an architecture
+    it is designed to be complementary and interlocking to that domain.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17261:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17261:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17261'

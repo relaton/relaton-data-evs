@@ -1,0 +1,99 @@
+---
+id: EVSENIEC625012024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for high-voltage direct current
+    (HVDC) power transmission
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for high-voltage direct current
+    (HVDC) power transmission - Electrical testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62501-2024
+docidentifier:
+- content: EVS-EN IEC 62501:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62501:2024 applies to self-commutated converter valves, for use in
+    a three-phase bridge voltage sourced converter (VSC) for high voltage DC power
+    transmission or as part of a back-to-back link, and to dynamic braking valves.
+    It is restricted to electrical type and production tests. This document can be
+    used as a guide for testing of high-voltage VSC valves used in energy storage
+    systems (ESS). The tests specified in this document are based on air insulated
+    valves. The test requirements and acceptance criteria can be used for guidance
+    to specify the electrical type and production tests of other types of valves.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:a) Conditions for use of evidence in lieu are inserted
+    as a new Table 1;b) Test parameters for valve support DC voltage test, 7.3.2,
+    and MVU DC voltage test, 8.4.1, updated;c) AC-DC voltage test between valve terminals,
+    Clause 9, is restructured and alternative tests, by individual AC and DC voltage
+    tests, added in 9.4.2;d) Partial discharge test in routine test program is removed;e)
+    More information on valve component fault tolerance, Annex B, is added;f) Valve
+    losses determination is added as Annex C.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62501:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62501:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62501'

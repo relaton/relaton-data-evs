@@ -1,0 +1,107 @@
+---
+id: EVSEN620312008A12013
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: LED modules for general lighting
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety specifications (IEC 62031:2008 + IEC 62031:2008/A1:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: LED modules for general lighting - Safety specifications (IEC 62031:2008
+    + IEC 62031:2008/A1:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62031-2008-a1-2013-consolidated
+docidentifier:
+- content: EVS-EN 62031:2008+A1:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies general and safety requirements for
+    light-emitting diode (LED) modules:  - LED modules without integral control gear
+    for operation under constant voltage, constant current or constant power;  - self-ballasted
+    LED modules for use on d.c. supplies up to 250 V or a.c. supplies up to 1 000
+    V at 50 Hz or 60 Hz.   NOTE 1 The safety requirements for separate control gear
+    are specified in IEC 61347-2-13. The performance requirements for separate control
+    gear are specified in IEC 62384.  NOTE 2 Requirements for LED modules with integrated
+    control gear and equipped with a lamp cap (self-ballasted lamp), intended for
+    mains voltage general lighting service retrofit applications (thereby replacing
+    existing lamps with identical lamp caps) are specified in IEC 60968 (an amendment
+    to the present edition or a new edition with extended scope is in preparation).  Requirements
+    for LED modules with integrated control gear and equipped with a lamp cap (self-ballasted
+    lamp), intended for non-mains voltage general lighting service retrofit applications
+    (thereby replacing existing lamps with identical lamp caps) are under consideration.  NOTE
+    3 Where in the requirements of this standard both types of LED modules, with and
+    without integral control gear, are addressed, the word “modules” is used instead.
+    Where only the expression “LED module(s)” is used, it is understood to refer to
+    the type without integral control gear.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62031:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62031:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62031/Amd 1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62031:2008/A1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.99
+    text: Other standards related to lamps
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62031'

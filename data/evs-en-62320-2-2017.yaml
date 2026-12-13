@@ -1,0 +1,102 @@
+---
+id: EVSEN6232022017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic identification system (AIS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: AIS AtoN Stations -- Operational and performance requirements,
+    methods of testing and required test results'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Maritime navigation and radiocommunication equipment and systems - Automatic
+    identification system (AIS) - Part 2: AIS AtoN Stations -- Operational and performance
+    requirements, methods of testing and required test results'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62320-2-2017
+docidentifier:
+- content: EVS-EN 62320-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62320-2:2016(E) specifies the operational and performance requirements,
+    methods of testing and required test results for AIS AtoN Stations compatible
+    with the performance standards adopted by IMO Resolution MSC.74(69), Annex 3,
+    Universal AIS. It incorporates the technical characteristics of non-shipborne
+    AIS AtoN equipment, included in Recommendation ITU-R M.1371 and IALA Recommendation
+    A-126. Where applicable, it also takes into account the ITU Radio Regulations.
+    This standard takes into account other associated IEC International Standards
+    and existing national standards, as applicable. This document is applicable for
+    automatic identification system (AIS) installations on aids to navigation (AtoN).
+    This edition includes the following significant technical changes with respect
+    to the previous edition:- additional cyber security measures;- updated description
+    of configuration via VDL;- updated VDL access scheme requirements;- new PI sentences
+    and VDL message structures with added description for optional TAG blocks;- added
+    requirement for at least one standard method for configuration using Standard
+    PI sentences;- updated test methods and updated Annexes.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62320-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62320-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62320'
+    partnumber: '2'

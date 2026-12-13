@@ -1,0 +1,92 @@
+---
+id: EVSENIEC600682132021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-13: Tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Test M: Low air pressure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Environmental testing - Part 2-13: Tests - Test M: Low air pressure'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60068-2-13-2021
+docidentifier:
+- content: EVS-EN IEC 60068-2-13:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60068 specifies methods of test applicable to specimens
+    which, during transportation, storage or in service, can be subjected to low air
+    pressure.The object of the low air pressure test is to determine the ability of
+    components, equipment or other articles to be used, transported or stored at low
+    air pressure.Components, equipment or other articles to be used, transported or
+    stored under a simultaneous combination of high or low temperature and low air
+    pressure, where the combination is important for the stresses imposed on the articles
+    or for the failure mechanisms, are then tested in accordance with IEC 60068-2-39.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60068-2-13:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60068-2-13:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.040'
+    text: Environmental testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60068'
+    partnumber: '2'

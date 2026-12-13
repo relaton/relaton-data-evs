@@ -1,0 +1,90 @@
+---
+id: EVSEN612802112006
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures Part 2-11: Digital
+    systems'
+  type: title-intro
+- language: en
+  script: Latn
+  content: Averaged Q-factor determination using amplitude histogram evaluation for
+    optical signal quality monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures Part 2-11: Digital
+    systems - Averaged Q-factor determination using amplitude histogram evaluation
+    for optical signal quality monitoring'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61280-2-11-2006
+docidentifier:
+- content: EVS-EN 61280-2-11:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-08-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61280 defines the averaged Q-factor and provides a procedure
+    to measure it by using amplitude histogram parameters such as the standard deviation
+    and average level. The averaged Q-factor and amplitude histogram parameters are
+    useful for monitoring changes in optical signal quality in installed optical networks.
+    The average Q-factor is correlated with the traditional Q parameter of a given
+    optical channel.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61280-2-11:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61280-2-11:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61280'
+    partnumber: 2-11

@@ -1,0 +1,92 @@
+---
+id: EVSEN61375252015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Train communication network (TCN)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-5: Ethernet train backbone'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - Train communication network (TCN) - Part
+    2-5: Ethernet train backbone'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61375-2-5-2015
+docidentifier:
+- content: EVS-EN 61375-2-5:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61375-2-5:2014 defines Ethernet Train Backbone (ETB) requirements to
+    fulfil open train data communication system based on Ethernet technology. Respect
+    of this standard ensures interoperability between local Consist subnets whatever
+    Consist network technology (see IEC 61375-1 for more details). All Consist network
+    definitions should take into account this standard to preserve interoperability.
+    This standard may be additionally applicable to closed trains and multiple-unit
+    trains when so agreed between purchaser and supplier.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61375-2-5:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61375-2-5:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61375'
+    partnumber: 2-5

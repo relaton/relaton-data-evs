@@ -1,0 +1,85 @@
+---
+id: EVSEN6150822010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Functional safety of electrical/electronic/programmable electronic safety-related
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Requirements for electrical/electronic/programmable electronicsafety-related
+    systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Functional safety of electrical/electronic/programmable electronic safety-related
+    systems - Part 2: Requirements for electrical/electronic/programmable electronicsafety-related
+    systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61508-2-2010
+docidentifier:
+- content: EVS-EN 61508-2:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61508-2 sets out a generic approach for all safety lifecycle activities for systems comprised of electrical, electronic or programmable electronic elements that are used to perform safety functions. This unified approach has been adopted so that a rational and consistent technical policy be developed for all electrically based safety-related systems. IEC 61508-2 applies to any safety-related system, that contains at least one electrical, electronic or programmable electronic element. \r\nSystems comprised of electrical or electronic elements have been used for many years to perform safety functions in most application sectors. Computer-based systems (generically referred to as programmable electronic systems) are being used in all application sectors to perform non-safety functions and, increasingly, to perform safety functions. If computer system technology is to be effectively and safely exploited, those responsible for making decisions must have sufficient guidance on the safety aspects on which to make these decisions.\r\nIEC 61508-2 specifies the requirements for activities that are to be applied during the design and manufacture of safety-related systems except software. These requirements include the application of techniques and measures that are graded against the safety integrity level, for the avoidance of, and control of, faults and failures. It also specifies the information necessary for carrying out the installation, commissioning and final safety validation of the safety-related systems.\r\nThe text of IEC 61508-2:2010 has been approved in Europe as EN 61508-2:2010 without any changes."
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61508-2:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61508-2:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61508'
+    partnumber: '2'

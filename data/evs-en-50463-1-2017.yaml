@@ -1,0 +1,89 @@
+---
+id: EVSEN5046312017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Energy measurement on board trains
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Energy measurement on board trains - Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50463-1-2017
+docidentifier:
+- content: EVS-EN 50463-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard describes the primary purpose of the EMS, which
+    is to meter energy consumption for billing and provide compiled energy billing
+    data (CEBD) to a DCS. The EMS may also be used for other functions such as energy
+    management. In addition, this European Standard also describes the primary purpose
+    of a DCS and its interactions with an EMS and settlement system.This part of EN
+    50463:-  gives requirements for the complete Energy Measurement System and also
+    requirements for all devices implementing one or more functions of the Energy
+    Measurement System;-  applies to newly manufactured Energy Measurement Systems
+    for use on board railway traction units, powered by AC. and/or DC. supply voltages
+    as listed in EN 50163;-  does not apply to portable Energy Measurement Systems.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50463-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.10
+    text: Tractive stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50463'
+    partnumber: '1'

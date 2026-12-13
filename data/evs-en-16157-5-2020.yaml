@@ -1,0 +1,90 @@
+---
+id: EVSEN1615752020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Measured and elaborated data publications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 5: Measured and elaborated data
+    publications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16157-5-2020
+docidentifier:
+- content: EVS-EN 16157-5:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is the fifth part of the DATEX II European Standard which
+    deals with the publication sub-models within the DATEX II model that support the
+    exchange of measured and elaborated information.These publications are intended
+    to support the exchange of informational content from the organization having
+    the measured data and creating elaborated data to other organisations providing
+    ITS services or onward information exchange. It also includes the exchange of
+    static information about measurement sites.This is specified in three sub-models,
+    a DATEX II Measurement Site Table Publication sub-model, a DATEX II Measured Data
+    Publication sub-model and a DATEX II Elaborated Data Publication sub-model.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-5:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16157'
+    partnumber: '5'

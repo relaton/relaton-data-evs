@@ -1,0 +1,96 @@
+---
+id: EVSENIEC610003112019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-11: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limitation of voltage changes, voltage fluctuations and flicker in public
+    low-voltage supply systems -- Equipment with rated current ≤ 75 A and subject
+    to conditional connection
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-11: Limits - Limitation of
+    voltage changes, voltage fluctuations and flicker in public low-voltage supply
+    systems -- Equipment with rated current ≤ 75 A and subject to conditional connection'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-3-11-2019
+docidentifier:
+- content: EVS-EN IEC 61000-3-11:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61000-3-11:2017 is concerned with the emission of voltage changes,
+    voltage fluctuations and flicker produced by equipment and impressed on the public
+    low-voltage supply system. It specifies the limits of voltage changes produced
+    by equipment tested under specified conditions.This edition includes the following
+    significant technical changes with respect to the previous edition:a) addition
+    of a new Annex A which explains the limitations and effectiveness of IEC 61000‑3-11
+    regarding the connection of multiple items of similar equipment at the same location
+    in the supply network.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-11:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-3-11:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '3'

@@ -1,0 +1,86 @@
+---
+id: EVSEN6087142002
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shunt capacitors for a.c. power systems having a rated voltage above 1
+    kV
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Internal fuses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Shunt capacitors for a.c. power systems having a rated voltage above 1
+    kV - Part 4: Internal fuses'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60871-4-2002
+docidentifier:
+- content: EVS-EN 60871-4:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 871 applies to internal fuses which are designed to isolate
+    faulty capacitor elements, in order to allow operation of the remaining parts
+    of that capacitor unit and the bank in which the capacitor unit is connected.
+    Such fuses are not a substitute for a switching device such  as a circuit-breaker,
+    or for external protection of the capacitor bank or any part thereof. The object
+    of this part of IEC 871 is to formulate requirements regarding performance and
+    testing and to provide a guide for co-ordination of fuse protection.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60871-4:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60871-4:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60871'
+    partnumber: '4'

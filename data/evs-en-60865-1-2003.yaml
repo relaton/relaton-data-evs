@@ -1,0 +1,88 @@
+---
+id: EVSEN6086512003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Short-circuit currents
+  type: title-intro
+- language: en
+  script: Latn
+  content: Calculation of effects
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Definitions and calculation methods'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Short-circuit currents - Calculation of effects - Part 1: Definitions
+    and calculation methods'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60865-1-2003
+docidentifier:
+- content: EVS-EN 60865-1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Contains standardized procedures for the calculation of the effects of
+    short-circuit currents in two sections as follows: - the electromagnetic effect
+    on rigid conductors and flexible conductors; the thermal effect on bare conductors.
+    Only a.c. systems for rated voltages up to and including 420 kV are dealt with.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60865-1:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60865-1:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60865'
+    partnumber: '1'

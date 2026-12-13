@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6222862022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuit
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC Evaluation of transceivers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: PSI5 transceivers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuit - EMC Evaluation of transceivers - Part 6: PSI5 transceivers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62228-6-2022
+docidentifier:
+- content: EVS-EN IEC 62228-6:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies test and measurement methods for EMC evaluation
+    of Peripheral Sensor Interface 5 (PSI5) transceiver integrated circuits (ICs)
+    under network condition. It defines test configurations, test conditions, test
+    signals, failure criteria, test procedures, test setups and test boards. It is
+    applicable for PSI5 satellite ICs (e.g. sensors) and ICs with embedded PSI5 transceivers
+    (e.g. PSI5 Electronic control unit IC). The document covers- the emission of RF
+    disturbances,- the immunity against RF disturbances,- the immunity against impulses
+    and- the immunity against electrostatic discharges (ESD).
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62228-6:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62228-6:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62228'
+    partnumber: '6'

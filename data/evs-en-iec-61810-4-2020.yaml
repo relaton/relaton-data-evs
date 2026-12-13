@@ -1,0 +1,88 @@
+---
+id: EVSENIEC6181042020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromechanical elementary relays
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: General and safety requirements for reed relays'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromechanical elementary relays - Part 4: General and safety requirements
+    for reed relays'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61810-4-2020
+docidentifier:
+- content: EVS-EN IEC 61810-4:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61810-4:2020 applies to electromechanical elementary relays with reed
+    switches (reed contacts) incorporated into general control circuits. It defines
+    the basic functional and safety requirements in all areas of electrical engineering
+    or electronics in accordance with the parts of IEC 61810 series and IEC 62246
+    series. IEC 61810-4:2020 defines technical deviations/additions to IEC 61810-1.
+    It specifies type tests, routine tests, special tests and environmental tests
+    to confirm the service conditions for applications.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61810-4:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61810-4:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61810'
+    partnumber: '4'

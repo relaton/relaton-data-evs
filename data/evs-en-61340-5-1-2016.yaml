@@ -1,0 +1,97 @@
+---
+id: EVSEN61340512016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Protection of electronic devices from electrostatic phenomena'
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 5-1: Protection of electronic devices from electrostatic
+    phenomena - General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61340-5-1-2016
+docidentifier:
+- content: EVS-EN 61340-5-1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applies to activities that: manufacture, process, assemble, install, package,
+    label, service, test, inspect, transport or otherwise handle electrical or electronic
+    parts, assemblies and equipment susceptible to damage by electrostatic discharges
+    greater than or equal to 100 V human body model (HBM). Provides the requirements
+    for an ESD control program. The user should refer to IEC 61340-5-2 for guidance
+    on the implementation of this standard. Does not apply to electrically initiated
+    explosive devices, flammable liquids, gases and powders. The purpose of this standard
+    is to provide the administrative and technical requirements for establishing,
+    implementing and maintaining an ESD control program (hereinafter referred to as
+    the ''program''). The main changes with respect to the previous edition are listed
+    below: This version of IEC 61340-5-1 focuses on the requirements for an ESD control
+    program. In addition, this version of IEC 61340-5-1 has been aligned with other
+    major ESD control program standards used throughout the world.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-5-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61340-5-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.200.99
+    text: Other standards related to thermodynamics
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: 5-1

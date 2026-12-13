@@ -1,0 +1,101 @@
+---
+id: EVSEN3003921V1612020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 1: General network design"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Terrestrial Trunked Radio (TETRA);\r\nVoice plus Data (V+D);\r\nPart 1: General network design"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-392-1-v1-6-1-2020
+docidentifier:
+- content: EVS-EN 300 392-1 V1.6.1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document defines addressing for Terrestrial Trunked Radio
+    system (TETRA) supporting Voice plus Data (V+D). It also gives background information
+    of the air interface, the interworking between TETRA systems and to other systems
+    via gateways, the terminal equipment interface on the Mobile Station (MS), the
+    security aspects in TETRA networks, the management services offered to the operator,
+    the performance objectives, and the supplementary services that come in addition
+    to the basic and tele-services used as a basis for TETRA standardization.The present
+    document defines and specifies the TETRA addressing and identities and their organization
+    in groups corresponding to the different functions.It establishes the background
+    of the TETRA general network design for standardization purposes:• it gives information
+    about the circuit mode and packet mode reference points for the MS and switching
+    and management infrastructure;• it gives information about a model of the air
+    interface protocol stack, different functions of layers and sublayers;• it gives
+    information about the functions provided by the circuit mode teleservices used
+    for speech and basic services used for data transfer;• it gives information about
+    the functions related to the management of the users'' mobility across networks
+    and inside a network including roaming and migration;• it gives information about
+    the functions related to the transport of short data messages as a service specific
+    to TETRA;• it gives information about the functions related to the support of
+    packet data service in a way specific to TETRA;• it gives information about the
+    supplementary services that mainly extend the capabilities of the circuit mode
+    basic and teleservices;• it gives information about the various possibilities
+    of individual circuit mode call scenarios and provides guidance on priority concepts
+    for packet data and circuit mode services and on the service quality.NOTE: This
+    part of the multi-part document may, by its nature as a general design statement,
+    require updating when later parts of the multi-part document are completed and
+    maintained (in order to avoid any non-alignment). If a discrepancy occurs between
+    this part and any other part of the multi-part document, then the other part will
+    take precedence. The present document may be maintained mainly on those clauses,
+    which are referred from other parts or standards.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 392-1 V1.6.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 392
+    partnumber: '1'

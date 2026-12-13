@@ -1,0 +1,89 @@
+---
+id: EVSENISO584512000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Simplified representation of the assembly of parts with fasteners
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Technical drawings - Simplified representation of the assembly of parts
+    with fasteners - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-5845-1-2000
+docidentifier:
+- content: EVS-EN ISO 5845-1:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 5845 establishes general principles for the simplified
+    representation of holes, bolts (screws), rivets, etc. on technical drawings
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 5845-1:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 5845-1:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: 21.060.01
+    text: Fasteners in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '5845'
+    partnumber: '1'

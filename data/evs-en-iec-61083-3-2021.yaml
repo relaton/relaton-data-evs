@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6108332021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Instruments and software used for measurement in high-voltage and high-current
+    tests
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Requirements for hardware for tests with alternating and direct
+    voltages and currents'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Instruments and software used for measurement in high-voltage and high-current
+    tests - Part 3: Requirements for hardware for tests with alternating and direct
+    voltages and currents'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61083-3-2021
+docidentifier:
+- content: EVS-EN IEC 61083-3:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61083-3:2020 is applicable to digital recording instruments used for
+    measurements during tests with high alternating and direct voltages and currents.
+    It specifies the measuring characteristics and calibrations required to meet the
+    measuring uncertainties and procedures specified in the relevant IEC standards
+    (e.g. IEC 60060-1, IEC 60060-2, IEC 60060-3, IEC 62475, IEC 61180). This document
+    is applicable to those digital recording instruments that will be designed and
+    type tested according to this document. This document • defines performance requirements
+    for digital recording instruments used during tests with alternating voltages
+    and currents (AC) or direct voltages and currents (DC); • specifies the necessary
+    requirements for such instruments to ensure their suitability for use under the
+    relevant standards; • establishes the tests and procedures necessary to demonstrate
+    their compliance; • defines the terms related to digital recording instruments
+    with recording function and access to raw data. Examples of relevant alternating
+    and direct voltages and currents to be measured are listed in Annex D. This International
+    Standard has the status of a horizontal standard in accordance with IEC Guide
+    108.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61083-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61083-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61083'
+    partnumber: '3'

@@ -1,0 +1,87 @@
+---
+id: EVSEN170712019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Automatic identification and data capture techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic identification plate
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Automatic identification and data capture techniques
+    - Electronic identification plate
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17071-2019
+docidentifier:
+- content: EVS-EN 17071:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-03-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a concept for building data structures (including
+    data elements, syntax and semantics) for type plates with a RFID transponder (including
+    HF, UHF, NFC), 2D symbol (including DataMatrix, QR-Code) and human readable text
+    in a consistent way.This document also defines a minimum set of consistent data
+    that are needed on the data carriers when multiple data carrier techniques are
+    used on the same item.This document also gives guidance for creating specific
+    applications standards, to support interoperability and backward compatibility.The
+    processes related to the usage of type plates are not in scope of this document.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17071:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17071'

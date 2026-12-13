@@ -1,0 +1,101 @@
+---
+id: EVSEN61755252015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Connector optical interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-5: Connection parameters of non-dispersion shifted single-mode
+    physically contacting fibres -- Angled for reference connection applications'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Connector
+    optical interfaces - Part 2-5: Connection parameters of non-dispersion shifted
+    single-mode physically contacting fibres -- Angled for reference connection applications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61755-2-5-2015
+docidentifier:
+- content: EVS-EN 61755-2-5:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61755-2-5:2015(E) defines a set of prescribed conditions that should
+    be maintained in order to satisfy the requirements of angled polished reference
+    connections. The prescribed conditions include dimensional limits and optical
+    fibre requirements of the optical interface to meet specific requirements for
+    reference connection (plugs and adaptors) used for attenuation measurements. Two
+    different grades for reference connections are defined in this standard. The use
+    of each of these grades depends on the application and on the targeted attenuation
+    measurement uncertainty. The model uses a Gaussian distribution of light intensity
+    over the specified restricted mode field diameter (MFD) range. This standard is
+    intended to be used for shipping and acceptance inspections. The reference connector
+    plug is specified for B1.1, B1.3 and B6 fibres as specified in IEC 60793-2-50.
+    The use of the reference connector plug would not be recommended where classification
+    of fibre is difficult, for example construction and maintenance of cable plant.Keywords:
+    angled polished reference connections, plugs and adaptors, attenuation measurements'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61755-2-5:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61755-2-5:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61755'
+    partnumber: 2-5

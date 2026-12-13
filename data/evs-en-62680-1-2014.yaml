@@ -1,0 +1,85 @@
+---
+id: EVSEN6268012014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power -- Part 1: Universal
+    serial bus specification, revision 2.0'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Universal serial bus interfaces for data and power -- Part 1: Universal
+    serial bus specification, revision 2.0'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62680-1-2014
+docidentifier:
+- content: EVS-EN 62680-1:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-02-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62680-1:2013 defines an industry-standard USB. The specification describes
+    the bus attributes, the protocol definition, types of transactions, bus management,
+    and the programming interface required to design and build systems and peripherals
+    that are compliant with this standard. The text of this standard is based on documents
+    prepared by the USB Implementers Forum (USB-IF). The structure and editorial rules
+    used in this publication reflect the practice of the organization which submitted
+    it.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62680-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: '1'

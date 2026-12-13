@@ -1,0 +1,79 @@
+---
+id: EVSEN503432024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for installation of cabling
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Rolling stock - Rules for installation of cabling
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50343-2024
+docidentifier:
+- content: EVS-EN 50343:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 50343 specifies requirements for the installation of cabling on railway vehicles and within electrical enclosures on railway vehicles, including magnetic levitation trains and trolley buses. With respect to trolley buses, EN 50343 applies to the whole electric traction system, including current collecting circuits, power converters and the respective control circuits. The installation of other circuits is covered by street vehicle standards for example those for combustion driven buses.\r\nIt covers cabling for making electrical connections between items of electrical equipment, including cables, busbars, terminals and plug or socket devices. It does not cover special effect conductors like fibre optic cables or hollow conductors (waveguides). The material selection criteria given here apply to cables with copper conductors.\r\nEN 50343 does not apply to the following:\r\n— special purpose vehicles, such as track-laying machines, ballast cleaners and personnel carriers,— vehicles used for entertainment on fairgrounds,— vehicles used in mining,— electric cars,— funicular railways.\r\nAs the field of cabling in rolling stock is also dealt with in the cable makers’ standard, references are made to EN 50264 series, EN 50306 series, EN 50382 series and EN 50355. EN 50343 applies in conjunction with the relevant product and installation standards and describes minimum requirements."
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50343:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50343'

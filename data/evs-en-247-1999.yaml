@@ -1,0 +1,81 @@
+---
+id: EVSEN2471999
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat exchangers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat exchangers - Terminology
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-247-1999
+docidentifier:
+- content: EVS-EN 247:1999
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of this European Standard is to establish heat exchanger terminology
+    so that consistent terms are used. For the purposes of this European Standard
+    a heat exchanger is a device, the main function of which is to transfer heat between
+    two fluids, with physical separation by a wall. Heat exchange between a fluid
+    and a solid material (in the case of ovens in particular) is therefore excluded.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 247:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.27
+    text: Energy and heat transfer engineering (Vocabularies)
+  - code: 27.060.30
+    text: Boilers and heat exchangers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '247'

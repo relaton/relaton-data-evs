@@ -1,0 +1,99 @@
+---
+id: EVSENIEC62153472021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic cables and other passive components test methods
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-7: Electromagnetic compatibility (EMC) -Test method for measuring
+    of transfer impedance ZT and screening attenuation aS or coupling attenuation
+    aC of connectors and assemblies'
+  type: title-main
+- language: en
+  script: Latn
+  content: Triaxial tube in tube method
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic cables and other passive components test methods - Part 4-7:
+    Electromagnetic compatibility (EMC) -Test method for measuring of transfer impedance
+    ZT and screening attenuation aS or coupling attenuation aC of connectors and assemblies
+    - Triaxial tube in tube method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62153-4-7-2021
+docidentifier:
+- content: EVS-EN IEC 62153-4-7:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62153 deals with the triaxial tube in tube method. This
+    triaxial method is suitable to determine the surface transfer impedance and/or
+    screening attenuation and coupling attenuation of mated screened connectors (including
+    the connection between cable and connector) and cable assemblies. This method
+    could also be extended to determine the transfer impedance, coupling or screening
+    attenuation of balanced or multipin connectors and multicore cable assemblies.
+    For the measurement of transfer impedance and screening- or coupling attenuation,
+    only one test set-up is needed.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62153-4-7:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62153-4-7:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62153'
+    partnumber: '4'

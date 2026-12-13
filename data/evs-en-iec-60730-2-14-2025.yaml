@@ -1,0 +1,128 @@
+---
+id: EVSENIEC607302142025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic electrical controls
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-14: Particular requirements for electric actuators'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls - Part 2-14: Particular requirements for
+    electric actuators'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60730-2-14-2025
+docidentifier:
+- content: EVS-EN IEC 60730-2-14:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60730-2-14:2025 applies to automatic electric actuators• for use in,
+    on, or in association with equipment for household appliance and similar use;NOTE
+    1 Throughout this document, the word "equipment" means "appliance and equipment"
+    and "control" means "electric actuator".EXAMPLE 1 Electric actuators for appliances
+    within the scope of IEC 60335.• for building automation within the scope of ISO
+    16484 series and IEC 63044 series (HBES/BACS);EXAMPLE 2 Independently mounted
+    electric actuators for use in smart grid systems and for building automation systems
+    within the scope of ISO 16484-2.• for equipment that is used by the public, such
+    as equipment intended to be used in shops, offices, hospitals, farms and commercial
+    and industrial applications;EXAMPLE 3 Electric actuators for commercial catering,
+    heating, and air-conditioning equipment.• that are smart enabled;• that are AC
+    or DC powered electric actuators with a rated voltage not exceeding 690 V AC or
+    600 V DC;• used in, on, or in association with equipment that use electricity,
+    gas, oil, solid fuel, solar thermal energy, etc., or a combination thereof;• utilized
+    as part of a control system or controls which are mechanically integral with multifunctional
+    controls having non-electrical outputs;• using NTC or PTC thermistors and to discrete
+    thermistors, requirements for which are contained in Annex J;• that are mechanically
+    or electrically operated, responsive to or controlling such characteristics as
+    temperature, pressure, passage of time, humidity, light, electrostatic effects,
+    flow, or liquid level, current, voltage, acceleration, or combinations thereof;
+    as well as manual controls when such are electrically and/or mechanically integral
+    with automatic controls.NOTE 2 Requirements for manually actuated mechanical switches
+    not forming part of an automatic control are contained in IEC 61058-1-1.This document
+    applies to– the inherent safety of automatic electric actuators, and– functional
+    safety of automatic electric actuators and safety related systems,– controls where
+    the performance (for example the effect of EMC phenomena) of the product can impair
+    the overall safety and performance of the controlled system,– the operating values,
+    operating times, and operating sequences where such are associated with equipment
+    safety.This document specifies the requirements for construction, operation and
+    testing of automatic electric actuators used in, on, or in association with an
+    equipment.This document does not• apply to automatic electric actuators intended
+    exclusively for industrial process applications unless explicitly mentioned in
+    the relevant part 2 or the equipment standard. However, this document can be applied
+    to evaluate automatic electric actuators intended specifically for industrial
+    applications in cases where no relevant safety standard exists;• take into account
+    the response value of an automatic action of an electric actuator, if such a response
+    value is dependent upon the method of mounting the electric actuator in the equipment.
+    Where a response value is of significant purpose for the protection of the user,
+    or surroundings, the value defined in the appropriate equipment standard or as
+    determined by the manufacturer will apply;• address the integrity of the output
+    signal to the network devices, such as interoperabilitywith other devices unless
+    it has been evaluated as part of the control system;• apply to electric actuators
+    which are mechanically integrated with valves covered by aseparate part 2 (e.g.
+    IEC 60730-2-8);• apply to electric motors, requirements for which are contained
+    in IEC 60034.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60730-2-14:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-2-14:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.01
+    text: Electrical accessories in general
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60730'
+    partnumber: '2'

@@ -1,0 +1,99 @@
+---
+id: EVSENIEC61784132023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1-3: Fieldbus profiles -- Communication Profile Family 3'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Profiles - Part 1-3: Fieldbus profiles -- Communication
+    Profile Family 3'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61784-1-3-2023
+docidentifier:
+- content: EVS-EN IEC 61784-1-3:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61784-1 defines Communication Profile Family 3 (CPF 3).
+    CPF 3 specifies a set of protocol specific communication profiles (CPs) based
+    on the IEC 61158 series (Type 3 and Type 10) and other standards, to be used in
+    the design of devices involved in communications in factory manufacturing and
+    process control.NOTE 1 All CPs are based on standards or draft standards or International
+    Standards published by the IEC or on standards or International Standards established
+    by other standards bodies or open standards processes. NOTE 2 Some CPs of CPF
+    3 are specified in IEC 61784-2-3. Each CP selects an appropriate consistent and
+    compatible subset of services and protocols from the relevant set that is defined
+    and modelled in the IEC 61158 series. For the selected subset of services and
+    protocols, the profile also describes any possible or necessary constraints in
+    parameter values.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61784-1-3:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-1-3:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.20
+    text: Data link layer
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: '1'

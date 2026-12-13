@@ -1,0 +1,83 @@
+---
+id: EVSEN1375752008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters and remote reading of meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Wireless relaying'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters and remote reading of meters - Part 5:
+    Wireless relaying'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13757-5-2008
+docidentifier:
+- content: EVS-EN 13757-5:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard defines the requirements for the protocols to use when performing
+    relaying in wireless meter readout networks. This document is an extension to
+    Part 4 of EN 13757, Wireless meter readout (Radio meter reading for operation
+    in the 868 MHz to 870 MHz SRD band). It supports the routing of mode R2, but the
+    routing of mode S and T is not supported.  The main use of this standard is to
+    support routed wireless networks for the readout of meters.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-5:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13757'
+    partnumber: '5'

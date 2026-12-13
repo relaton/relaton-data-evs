@@ -1,0 +1,104 @@
+---
+id: EVSENISO1518622010
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of sound insulation in buildings and of building elements using
+    sound intensity
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Field measurements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Acoustics - Measurement of sound insulation in buildings and of building
+    elements using sound intensity - Part 2: Field measurements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15186-2-2010
+docidentifier:
+- content: EVS-EN ISO 15186-2:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 15186 specifies a sound intensity method to determine
+    the  in-situ sound insulation of walls, floors, doors, windows and small building
+    elements. It is intended for measurements that have to be made in the presence
+    of flanking transmission. It can be used to provide sound power data for diagnostic
+    analysis of flanking transmission or to measure flanking sound insulation parameters.
+    This part of ISO 15186 can be used by laboratories that could not satisfy the
+    requirements of ISO 15186-1, which deals with laboratory measurements with no
+    or little flanking transmission. ISO 15186-3 deals with measurements under laboratory
+    conditions, at low frequencies. This part of ISO 15186 also describes the effect
+    of flanking transmission on measurements made using the specified method, and
+    how intensity measurements can be used - to compare the  in-situ sound insulation
+    of a building element with laboratory measurements where flanking has been suppressed
+    (i.e. ISO 140-3), - to rank the partial contributions for building elements, and
+    - to measure the flanking sound reduction index for one or more transmission paths
+    (for validation of prediction models such as those given in EN 12354-1). This
+    method gives values for airborne sound insulation, which are frequency dependent.
+    They can be converted into a single number, characterizing the acoustic performance,
+    by application of ISO 717-1.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15186-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15186-2:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15186'
+    partnumber: '2'

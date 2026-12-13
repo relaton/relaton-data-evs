@@ -1,0 +1,88 @@
+---
+id: EVSENISO103702000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Petroleum products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dermination of carbon residue
+  type: title-main
+- language: en
+  script: Latn
+  content: Micro method
+  type: title-part
+- language: en
+  script: Latn
+  content: Petroleum products - Dermination of carbon residue - Micro method
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10370-2000
+docidentifier:
+- content: EVS-EN ISO 10370:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The principle of the method specified is placing a weighed aliquot of the
+    oil sample in a glas vial, heating it to 500 °C under an inert (nitrogen) gas
+    stream in a controlled manner for a specific time, sweeping away the volatiles
+    formed during the reactions by the inert gas, weighing the carbonaceous residue
+    remaining. The method may be used to determine amounts of carbon residues in the
+    range of 0,10 % (m/m) to 30,0 % (m/m), left after evaporation and pyrolysis. On
+    materials, which may yield a carbon residue below 0,10 % (m/m), a 10 % (V/V) distillation
+    residue is prepared by the procedure described in ISO 3405 before analysis.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10370:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10370:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '75.080'
+    text: Petroleum products in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10370'

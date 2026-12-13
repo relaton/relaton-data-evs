@@ -1,0 +1,89 @@
+---
+id: EVSEN6193512010
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Specification for the testing of balanced  and coaxial information technology
+    cabling
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 1: Installed balanced cabling as specified  in the standards series EN 50173"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Specification for the testing of balanced  and coaxial information technology
+    cabling -  Part 1: Installed balanced cabling as specified  in the standards series
+    EN 50173'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61935-1-2010
+docidentifier:
+- content: EVS-EN 61935-1:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61935 specifies reference measurement procedures for cabling
+    parameters and the requirements for field tester accuracy to measure cabling parameters
+    identified in ISO/IEC 11801. References in this standard to ISO/IEC 11801 mean
+    ISO/IEC 11801 or equivalent cabling standards. This International Standard applies
+    when the cable assemblies are constructed of cables complying with the IEC 61156
+    family of standards, and connecting hardware as specified in IEC 60603-7 family
+    of standards or IEC 61076-3-104 and IEC 61076-3-110. In the case where cables
+    and/or connectors do not comply with these standards, then additional tests may
+    be required.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61935-1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61935-1:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61935'
+    partnumber: '1'

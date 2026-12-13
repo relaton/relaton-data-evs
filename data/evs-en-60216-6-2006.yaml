@@ -1,0 +1,98 @@
+---
+id: EVSEN6021662006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal endurance properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Determination of thermal endurance indices (TI and RTE) of an
+    insulating material using the fixed time frame method'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties - Part
+    6: Determination of thermal endurance indices (TI and RTE) of an insulating material
+    using the fixed time frame method'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60216-6-2006
+docidentifier:
+- content: EVS-EN 60216-6:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60216 specifies the experimental and calculation procedures
+    for deriving the thermal endurance characteristics, temperature index (TI) and
+    relative thermal endurance index (RTE) of a material using the “fixed time frame
+    method (FTFM)”. In this protocol, the ageing takes place for a small number of
+    fixed times, using the appropriate number of ageing temperatures throughout each
+    time, the properties of the specimens being measured at the end of the relevant
+    time interval. This differs from the procedure of IEC 60216-1, where ageing is
+    conducted at a small number of fixed temperatures, property measurement taking
+    place after ageing times dependent on the progress of ageing.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60216-6:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-6:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60216'
+    partnumber: '6'

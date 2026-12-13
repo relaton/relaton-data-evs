@@ -1,0 +1,83 @@
+---
+id: EVSEN6070012002A22009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Thyristor valves for high voltage direct current (HVDC) power transmission
+    -- Part 1: Electrical testing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thyristor valves for high voltage direct current (HVDC) power transmission
+    -- Part 1: Electrical testing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60700-1-2002-a2-2009
+docidentifier:
+- content: EVS-EN 60700-1:2002/A2:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to thyristor valves with metal oxide surge arresters
+    directly connected between the valve terminals, for use in a line commutated converter
+    for high voltage d.c. power transmission or as part of a back-to-back link. It
+    is restricted to electrical type and production tests. The tests specified in
+    this standard are based on air insulated valves. For other types of valves, the
+    test requirements and acceptance criteria must be agreed.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60700-1:1998/A2:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60700-1:1998/A2:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 31.080.20
+    text: Thyristors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60700'
+    partnumber: '1'

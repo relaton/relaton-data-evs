@@ -1,0 +1,91 @@
+---
+id: EVSEN300744V1612009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Video Broadcasting (DVB); Framing structure, channel coding and
+    modulation for digital terrestrial television
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Video Broadcasting (DVB); Framing structure, channel coding and
+    modulation for digital terrestrial television
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-744-v1-6-1-2009
+docidentifier:
+- content: EVS-EN 300 744 V1.6.1:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document describes a baseline transmission system for digital
+    terrestrial TeleVision (TV) broadcasting. It specifies the channel coding/modulation
+    system intended for digital multi-programme LDTV/SDTV/EDTV/HDTV terrestrial services.
+    The scope is as follows: - it gives a general description of the Baseline System
+    for digital terrestrial TV; - it identifies the global performance requirements
+    and features of the Baseline System, in order to meet the service quality targets;
+    - it specifies the digitally modulated signal in order to allow compatibility
+    between pieces of equipment developed by different manufacturers. This is achieved
+    by describing in detail the signal processing at the modulator side, while the
+    processing at the receiver side is left open to different implementation solutions.
+    However, it is necessary in this text to refer to certain aspects of reception.
+    In order to address Handheld terminals (DVB-H) in annexes are provided: - an additional
+    4K Mode offering supplementary options for network planning (annex F); - an optional
+    in-depth inner interleaver, to mitigate the effects of the high level of man-made
+    noise affecting the reception of DVB-H services (annex F); - an extension of the
+    Transmission Parameter Signalling (TPS) information for signalling DVB-H Services
+    (annex F); - the transmission parameters to operate the transmission system in
+    5 MHz channel bandwidth, even outside of the traditional broadcasting bands (annex
+    G).'
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 744 V1.6.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 744

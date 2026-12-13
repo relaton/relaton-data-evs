@@ -1,0 +1,79 @@
+---
+id: EVSEN625912010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication network and communication pofiles
+  type: title-main
+- language: en
+  script: Latn
+  content: WirelessHART
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial communication networks - Wireless communication network and
+    communication pofiles - WirelessHART
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62591-2010
+docidentifier:
+- content: EVS-EN 62591:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies an additional Type 20 communication
+    network to IEC 61158-5-20, IEC 61158-6-20 and a Communication Profile CP 9/2 in
+    addition to IEC 61784-1 CPF 9. This standard specifies the following: Physical
+    layer service definition and protocol specification; Data-link layer service and
+    protocol; Application layer service and protocol; Network management; Security;
+    Communication profile; Wireless procedures; Gateway.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62591:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62591:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62591'

@@ -1,0 +1,86 @@
+---
+id: EVSENISO191262021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Feature concept dictionaries and registers (ISO 19126:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Feature concept dictionaries and registers (ISO
+    19126:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19126-2021
+docidentifier:
+- content: EVS-EN ISO 19126:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a schema for feature concept dictionaries to be
+    established and managed as registers. It does not specify schemas for feature
+    catalogues or for the management of feature catalogues as registers. However,
+    as feature catalogues are often derived from feature concept dictionaries, this
+    document does specify a schema for a hierarchical register of feature concept
+    dictionaries and feature catalogues. These registers are in accordance with ISO 19135‑1.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19126:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19126:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19126'

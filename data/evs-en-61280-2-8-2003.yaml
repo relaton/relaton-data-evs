@@ -1,0 +1,86 @@
+---
+id: EVSEN61280282003
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic communication subsystem test procedures
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-8: Determination of low BER using Q-factor measurements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic communication subsystem test procedures - Digital systems
+    - Part 2-8: Determination of low BER using Q-factor measurements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61280-2-8-2003
+docidentifier:
+- content: EVS-EN 61280-2-8:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides two main methods for the determination of low BER values by making
+    accelerated measurements. The two main methods are the variable decision threshold
+    method (clause 4) and the variable optical method (clause 5). In addition a third
+    method, the sinusodial interference method, is described in Annex B
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61280-2-8:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61280-2-8:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61280'
+    partnumber: 2-8

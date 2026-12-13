@@ -1,0 +1,82 @@
+---
+id: EVSEN606222003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non-acid electrolytes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sealed nickel-cadmium prismatic rechargeable single cells
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non-acid electrolytes
+    - Sealed nickel-cadmium prismatic rechargeable single cells
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60622-2003
+docidentifier:
+- content: EVS-EN 60622:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International standard specifies marking, tests and requirements for
+    sealed nickel-cadmium prismatic secondary single cells. NOTE  this context “prismatic”
+    refers to cells having rectangular sides and bases. Where there exists an IEC
+    standard specifying test conditions and requirements for cells used in special
+    applications and which is in conflict with this standard, the former takes precedence.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60622:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60622:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.30
+    text: Alkaline secondary cells and batteries
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60622'

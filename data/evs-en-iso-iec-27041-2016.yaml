@@ -1,0 +1,97 @@
+---
+id: EVSENISOIEC270412016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Security techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidance on assuring suitability and adequacy of incident investigative
+    method (ISO/IEC 27041:2015)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology - Security techniques - Guidance on assuring suitability
+    and adequacy of incident investigative method (ISO/IEC 27041:2015)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27041-2016
+docidentifier:
+- content: EVS-EN ISO/IEC 27041:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO/IEC 27041:2015 provides guidance on mechanisms for ensuring that methods
+    and processes used in the investigation of information security incidents are
+    "fit for purpose". It encapsulates best practice on defining requirements, describing
+    methods, and providing evidence that implementations of methods can be shown to
+    satisfy requirements. It includes consideration of how vendor and third-party
+    testing can be used to assist this assurance process.This document aims to-provide
+    guidance on the capture and analysis of functional and non-functional requirements
+    relating to an Information Security (IS) incident investigation,-give guidance
+    on the use of validation as a means of assuring suitability of processes involved
+    in the investigation,-provide guidance on assessing the levels of validation required
+    and the evidence required from a validation exercise,-give guidance on how external
+    testing and documentation can be incorporated in the validation process.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27041:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27041:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27041'

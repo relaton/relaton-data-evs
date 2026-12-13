@@ -1,0 +1,89 @@
+---
+id: EVSEN627312013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Text-to-speech for television
+  type: title-intro
+- language: en
+  script: Latn
+  content: General requirements (IEC 62731:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Text-to-speech for television - General requirements (IEC 62731:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62731-2013
+docidentifier:
+- content: EVS-EN 62731:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the text-to-speech functionality
+    for a (broadcast) receiver with a text-to-speech system. Such a system may be
+    one device, i.e. a receiver with an integrated text-to-speech generator, or may
+    be two devices, i.e. a receiver interfacing with an external text-to-speech device.
+    This International Standard applies only to completely functional stationary (or
+    semi-stationary) digital TV receivers such as set top boxes, integrated digital
+    TVs, recorders and other products whose primary function is to receive TV content.
+    Where this standard refers to TV, this will be shorthand for all such receivers.
+    This International Standard does not apply to products that are capable of receiving
+    TV as a secondary function (e.g. PCs or game consoles with digital television
+    receivers). It also does not apply to sub-assemblies (e.g. PC tuner cards).
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62731:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62731:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  - code: 33.160.99
+    text: Other audio, video and audiovisual equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62731'

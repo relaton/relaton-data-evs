@@ -1,0 +1,88 @@
+---
+id: EVSEN6107641152004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-115: Printed board connectors'
+  type: title-main
+- language: en
+  script: Latn
+  content: Backplane connector for InfiniBand equipment
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Part 4-115: Printed board connectors
+    - Backplane connector for InfiniBand equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61076-4-115-2004
+docidentifier:
+- content: EVS-EN 61076-4-115:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes a single-part hybrid connector, with a section for high-speed
+    on a 3 mm grid and a low-speed section with power and ground connections on a
+    2 mm grid, for printed boards and backplanes in accordance with IEC 60917-2-2
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-4-115:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-4-115:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: 4-115

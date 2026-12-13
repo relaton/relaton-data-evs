@@ -1,0 +1,93 @@
+---
+id: EVSEN62676232014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications -- Part 2-3:
+    Video transmission protocols'
+  type: title-intro
+- language: en
+  script: Latn
+  content: IP interoperability implementation based on Web services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Video surveillance systems for use in security applications -- Part 2-3:
+    Video transmission protocols - IP interoperability implementation based on Web
+    services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62676-2-3-2014
+docidentifier:
+- content: EVS-EN 62676-2-3:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62676-2-3:2013 defines procedures for communication between network
+    video clients and video transmitter devices based on Web Services. This new set
+    of specifications makes it possible to build network video systems with devices
+    and receivers from different manufacturers using common and well defined interfaces.
+    The management and control interfaces defined in this standard are described as
+    Web services. This international standard also contains full XML schema and Web
+    Service Description Language (WSDL) definitions for the introduced network video
+    services. Furthermore, appropriate protocol extensions have been introduced in
+    order to make it possible for network video manufacturers to offer a fully standardized
+    network video transfer solution to its customers and integrators. A video transmission
+    device supporting compliance to the requirements of this standard with the help
+    of Web services according to the specification of this part is declared as compatible
+    to IEC 62676-2-1 Web service Interoperability.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62676-2-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62676-2-3:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62676'
+    partnumber: 2-3

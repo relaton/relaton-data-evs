@@ -1,0 +1,104 @@
+---
+id: EVSENIEC6208732023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Audio, video, and related equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of power consumption
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Television sets'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Audio, video, and related equipment - Determination of power consumption
+    - Part 3: Television sets'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62087-3-2023
+docidentifier:
+- content: EVS-EN IEC 62087-3:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62087-3:2023 specifies the determination of the power consumption and
+    related characteristics of television sets. Television sets include, but are not
+    limited to, those with LCD, OLED, or projection technologies. The operating modes
+    and functions, as they specifically apply to television sets, are defined in detail
+    in this part of IEC 62087. This document is limited to television sets that can
+    be connected to an external power source. Television sets that include a non-removable,
+    main battery are not covered by this document. Television sets can include any
+    number of auxiliary batteries. The measuring conditions in this document represent
+    the normal use of the equipment and can differ from specific conditions, for example
+    as specified in safety standards. IEC 62087-3:2023 cancels and replaces the first
+    edition published in 2015. This edition constitutes a technical revision. This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) it introduces measuring procedures for the determination of
+    power consumption in the On mode while viewing static metadata HDR video content;b)
+    all tests for On mode power determination are performed with MDD disabled;c) only
+    progressive video signals are used for testing;d) a dimmable LED reflector lamp
+    is used as a light source for illuminating the ABC sensor to achieve specific
+    illuminance levels;e) a dynamic box and outline video signal is used for determining
+    the ratio of peak luminance.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62087-3:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62087-3:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.10
+    text: Amplifiers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62087'
+    partnumber: '3'

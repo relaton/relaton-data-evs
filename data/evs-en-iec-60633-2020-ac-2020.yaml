@@ -1,0 +1,80 @@
+---
+id: EVSENIEC606332020AC2020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage direct current (HVDC) transmission
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: High-voltage direct current (HVDC) transmission - Vocabulary
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60633-2020-ac-2020
+docidentifier:
+- content: EVS-EN IEC 60633:2020/AC:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum for EN IEC 60633:2019
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60633:2019/COR1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60633:2019/AC:2020-04
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60633'

@@ -1,0 +1,99 @@
+---
+id: EVSEN550122008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Vehicles, boats and internal combustion engines
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio disturbance characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of measurement for the protection of off-board receivers
+  type: title-part
+- language: en
+  script: Latn
+  content: Vehicles, boats and internal combustion engines - Radio disturbance characteristics
+    - Limits and methods of measurement for the protection of off-board receivers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55012-2008
+docidentifier:
+- content: EVS-EN 55012:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The limits in this International Standard are designed to provide protection
+    for broadcast receivers in the frequency range of 30 MHz to 1 000 MHz when used
+    in the residential environment. Compliance with this standard may not provide
+    adequate protection for new types of radio transmissions or receivers used in
+    the residential environment nearer than 10 m to the vehicle, boat or device. NOTE
+    1 Experience has shown that compliance with this standard may provide satisfactory
+    protection for receivers of other types of ransmissions when used in the residential
+    environment, including radio transmissions in frequency ranges other than that
+    specified. This standard applies to the emission of electromagnetic energy which
+    may cause interference to radio reception and which is emitted from a) vehicles
+    propelled by an internal combustion engine, electrical means or both (see 3.1);
+    b) boats propelled by an internal combustion engine, electrical means or both
+    (see 3.2). Boats are to be tested in the same manner as vehicles except where
+    they have unique characteristics as explicitly stated in this standard; c) devices
+    equipped with internal combustion engines (see 3.3). See Annex G for a flow chart
+    to help determine the applicability of CISPR 12.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 12:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55012:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.020'
+    text: Internal combustion engines
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55012'

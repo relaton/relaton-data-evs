@@ -1,0 +1,84 @@
+---
+id: EVSENISO92832001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Manipulating industrial robots
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance criteria and related test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Manipulating industrial robots - Performance criteria and related test
+    methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-9283-2001
+docidentifier:
+- content: EVS-EN ISO 9283:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard describes methods of specifying and testing the following
+    performance characteristics of manipulating industrial robots: - pose accuracy
+    and pose repeatebility; multi-directional pose accuracyvariation; distance accuracy
+    and distance repeatebility; position; stabilization time; position overshoot;
+    drift of pose characteristics; exchangeability; path accuracy and path repeatebility;
+    path accuracy on reorientation; cornering deviations; path velocity characteristics;
+    minimum posing time; static compliance; weaving deviations.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9283:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 9283:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.30
+    text: Industrial robots. Manipulators
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9283'

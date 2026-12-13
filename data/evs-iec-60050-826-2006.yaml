@@ -1,0 +1,81 @@
+---
+id: EVSIEC600508262006
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary (IEV)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 826: Electrical installations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary (IEV) - Part 826: Electrical
+    installations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60050-826-2006
+docidentifier:
+- content: EVS-IEC 60050-826:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Part 828 of IEC 60050 deals with electrical installations such as those
+    of residential, industrial or commercial premises. It doesn't cover systems for
+    distribution of energy to the public or power generation and transmission for
+    such systems.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-826:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60050'
+    partnumber: '826'

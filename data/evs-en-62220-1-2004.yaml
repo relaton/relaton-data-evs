@@ -1,0 +1,90 @@
+---
+id: EVSEN6222012004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Characteristics of digital X-ray imaging devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Determination of the detective quantum efficiency'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Characteristics of digital X-ray imaging
+    devices - Part 1: Determination of the detective quantum efficiency'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62220-1-2004
+docidentifier:
+- content: EVS-EN 62220-1:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the method for the determination of the detective quantum efficiency
+    (DQE) of digital X-ray imaging devices as a function of exposure and of spatial
+    frequency for the working conditions in the range of the medical application as
+    specified by the manufacturer.   Is applicable to projection digital X-ray imaging
+    devices producing images in digital format that are used for medical diagnosis.
+    It is restricted to digital X-ray imaging devices that are used for radiographic
+    imaging, such as CR systems, selenium-based systems, flat panel detectors, optically
+    coupled CCD detectors, and digital X-ray image intensifiers used for single exposures.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62220-1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62220-1:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62220'
+    partnumber: '1'

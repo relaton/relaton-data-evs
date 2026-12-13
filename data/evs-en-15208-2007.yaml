@@ -1,0 +1,90 @@
+---
+id: EVSEN152082007
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Tanks for transport of dangerous goods
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sealed parcel delivery systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Working principles and interface specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: Tanks for transport of dangerous goods - Sealed parcel delivery systems
+    - Working principles and interface specifications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15208-2007
+docidentifier:
+- content: EVS-EN 15208:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is applicable to sealed parcel delivery systems
+    used with transport tanks and specifies the performance requirements, critical
+    safety aspects, data transfer methods between loading gantries and transport tank,
+    transport tank and delivery points, other optional communications and tests to
+    provide functional and compatible systems. Sealed parcel delivery systems covered
+    by this European Standard is for bottom loaded transport tanks. The systems specified
+    by this European Standard are suitable for use with liquid petroleum products
+    and other dangerous substances of Class 3 of ADR which have a vapour pressure
+    not exceeding 110 kPa at 50 °C and petrol, and which have no sub-classification
+    as toxic or corrosive.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15208:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.300'
+    text: Protection against dangerous goods
+  - code: 23.020.20
+    text: Vessels and containers mounted on vehicles
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15208'

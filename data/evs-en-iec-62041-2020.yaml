@@ -1,0 +1,93 @@
+---
+id: EVSENIEC620412020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Transformers, power supplies, reactors and similar products
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Transformers, power supplies, reactors and similar products - EMC requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62041-2020
+docidentifier:
+- content: EVS-EN IEC 62041:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62041: 2017(E) is applicable to transformers, reactors and power supply
+    units covered by the IEC 61558 series of standards. This document deals with the
+    electromagnetic compatibility requirements for emission and immunity within the
+    frequency range 0 Hz to 400 GHz. No tests need to be performed at frequencies
+    where no requirements are specified.This third edition cancels and replaces the
+    second edition published in 2010. It constitutes a technical revision.This edition
+    includes the following significant technical changes with respect to the previous
+    edition: - the inclusion of a clause on tests in series production; - the inclusion
+    of a new clause on measurement uncertainly, and - the status of a harmonized standard
+    for this third edition.It has the status of a product family EMC standard in accordance
+    with IEC Guide 107:2009, Electromagnetic compatibility – Guide to the drafting
+    of electromagnetic compatibility publications.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62041:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62041:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62041'

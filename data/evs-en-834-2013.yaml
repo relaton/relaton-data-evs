@@ -1,0 +1,98 @@
+---
+id: EVSEN8342013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heat cost allocators for the determination of the consumption of room heating
+    radiators
+  type: title-intro
+- language: en
+  script: Latn
+  content: Appliances with electrical energy supply
+  type: title-main
+- language: en
+  script: Latn
+  content: Heat cost allocators for the determination of the consumption of room heating
+    radiators - Appliances with electrical energy supply
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-834-2013
+docidentifier:
+- content: EVS-EN 834:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'NOTE See Clause 3 for a definition of the terms used below. This European
+    standard applies to heat cost allocators which are used to capture  the proportionate
+    thermal output of radiators in consumer units. If an account unit comprises consumer
+    units of different types (e.g. technically different types of heating systems
+    or differences due to the consumer behaviour, e.g. industrial plants as opposed
+    to private apartments), it could be necessary to divide this account unit into
+    groups of users. Heat cost allocators enable the determination of the heat consumption
+    only of each radiator in a consumer unit as a share of the total heat consumption
+    of the account unit or user group (see Clause 4); it is therefore necessary to
+    determine this total heat consumption either by measuring the consumed fuel quantity
+    or the amount of heat delivered (the latter by means of a heat meter, for example).
+    For the appropriate use of the heat cost allocators in accordance with this standard,
+    the heating system needs to: - correspond to the state of the art at the time
+    of installation of the heat cost allocators; - be operated in accordance with
+    the state of the art (see A.2). This standard specifies that heat cost allocators
+    shall not be used for heating systems where the temperature of the heating system
+    falls below or exceeds the temperature limits of the heat cost allocators, where
+    the rating factor for the thermal output, KQ, cannot be clearly specified or where
+    the heating surface is inaccessible. This applies usually to the following heating
+    systems: - floor heating; - radiant ceiling heating; - flap-controlled radiators;
+    - radiators with ventilators; - fan-assisted air heaters; - heating systems with
+    steam-operated radiators.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 834:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.10
+    text: Central heating systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '834'

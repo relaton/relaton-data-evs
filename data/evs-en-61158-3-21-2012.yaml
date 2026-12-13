@@ -1,0 +1,102 @@
+---
+id: EVSEN611583212012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fieldbus specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-21: Data-link layer service definition -- Type 21 elements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus specifications - Part 3-21:
+    Data-link layer service definition -- Type 21 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61158-3-21-2012
+docidentifier:
+- content: EVS-EN 61158-3-21:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61158 provides the common elements for basic time-critical
+    messaging communications between devices in an automation environment. The term
+    “time-critical” in this context means the prioritized full-duplex collision-free
+    time-deterministic communication, of which one or more specified actions are required
+    to be completed with some defined level of certainty. Failure to complete specified
+    actions within the required time risks the failure of the applications requesting
+    the actions, with attendant risk to equipment, plant, and possibly human life.
+    This standard defines in an abstract way the externally visible service provided
+    by the Type 21 data-link layer in terms of: a) the primitive actions and events
+    of the service; b) the parameters associated with each primitive action and event,
+    and the form that they take; and c) the interrelationships between these actions
+    and events, and their valid sequences. The purpose of this standard is to define
+    the services provided to: - The Type 21 application layer at the boundary between
+    the application and DLLs of the fieldbus reference model; - Systems management
+    at the boundary between the DLL and the systems management of the fieldbus reference
+    model.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-3-21:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61158-3-21:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.20
+    text: Data link layer
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: 3-21

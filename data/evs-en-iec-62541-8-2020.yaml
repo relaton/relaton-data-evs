@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6254182020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Data Access'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 8: Data Access'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-8-2020
+docidentifier:
+- content: EVS-EN IEC 62541-8:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-8:2020 is part of the overall OPC Unified Architecture (OPC UA)
+    standard series and defines the information model associated with Data Access
+    (DA). It particularly includes additional VariableTypes and complementary descriptions
+    of the NodeClasses and Attributes needed for Data Access, additional Properties,
+    and other information and behaviour.The complete address space model, including
+    all NodeClasses and Attributes is specified in IEC 62541-3. The services to detect
+    and access data are specified in IEC 62541-4.This third edition cancels and replaces
+    the second edition published in 2015. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) added new VariableTypes for AnalogItems;b) added an Annex
+    that specifies a recommended mapping of OPC UA Dataccess to OPC COM DataAccess;c)
+    changed the ambiguous description of "Bad_NotConnected";d) updated description
+    for EUInformation to refer to latest revision of UNCEFACT units.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-8:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-8:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '8'

@@ -1,0 +1,109 @@
+---
+id: EVSENIEC623142024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Solid-state relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Solid-state relays - Safety requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62314-2024
+docidentifier:
+- content: EVS-EN IEC 62314:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to particular all-or-nothing electrical
+    relays denominated solid-state relays intended for performing electrical operations
+    by single step function changes to the state of electric circuits between the
+    OFF-state and the ON-state and vice versa.This document deals with solid-state
+    relays which are intended for incorporation in other products or equipment. As
+    such, solid-state relays are considered to be components and this document defines
+    the basic safety-related and functional requirements for solid-state relays as
+    stand-alone components.Such solid-state relays are incorporated in products or
+    equipment which themselves have to comply with the relevant product and/or application
+    standard(s) to meet their intended application. The following are examples of
+    such applications:- general industrial equipment;- electrical facilities;- electrical
+    machines;- electrical appliances;- office communications;- building automation
+    and environmental control;- automation and process control;- electrical installation
+    engineering;- medical engineering;- telecommunications;- vehicle engineering;-
+    transportation engineering;- lighting control.Where the component is intended
+    to be incorporated into the equipment by the final user without EMC knowledge,
+    an assessment for EMC compliance is available. There are no EMC requirements for
+    solid state relays intended for incorporation into the equipment by the equipment
+    manufacturer, because the performance strongly depends on the application into
+    the equipment.Solid-state switching devices with monolithic structures fall within
+    the scope of IEC sub195 committee 47E and are not covered in this document.Semiconductor
+    controllers and contactors fall within the scope of the IEC 60947 series of standards
+    - Low-voltage switchgear and controlgear - developed by IEC subcommittee 121A
+    and are not covered in this document.Compliance with the requirements of this
+    document is verified by the type tests and routine tests indicated.The object
+    of this document is to state:- the characteristics of solid-state relays;- the
+    requirements which solid-state relays shall comply with reference toa) their operation
+    and behaviour;b) their 205 dielectric properties;- the tests verifying that the
+    requirements have been met, and the test methods to be adopted;- the information
+    to be given with the solid-state relay or in the manufacturer’s documentation.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62314:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62314:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62314'

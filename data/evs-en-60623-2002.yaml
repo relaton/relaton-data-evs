@@ -1,0 +1,72 @@
+---
+id: EVSEN606232002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline  or other non-acid electrolytes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vented nickel- cadmium prismatic rechargeable single cells
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline  or other non-acid electrolytes
+    - Vented nickel- cadmium prismatic rechargeable single cells
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60623-2002
+docidentifier:
+- content: EVS-EN 60623:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This international standard specifies tests and requirements for vented
+    nickel-cadmium prismatic secondary single cells. NOTE - In this context, "prismatic"
+    refers to cells having rectangular sides and base. When there exsists an IEC standard
+    specifying test conditions and requirements for cells usd in special applications
+    and which is in conflict with this standard, the former shall take precedence.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60623:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60623:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60623'

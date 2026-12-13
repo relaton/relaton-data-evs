@@ -1,0 +1,95 @@
+---
+id: EVSEN61784362008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-6: Functional safety fieldbuses -- Additional specifications for
+    CPF 6'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-6: Functional safety
+    fieldbuses -- Additional specifications for CPF 6'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-6-2008
+docidentifier:
+- content: EVS-EN 61784-3-6:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61784-3 series specifies a safety communication layer
+    (services and protocol) based on CPF 6 of IEC 61784-1, IEC 61784-2 and IEC 61158
+    Type 8. It identifies the principles for functional safety communications defined
+    in IEC 61784-3 that are relevant for this safety communication layer. This part1
+    defines mechanisms for the transmission of safety-relevant messages among participants
+    within a distributed network using fieldbus technology in accordance with the
+    requirements of IEC 61508 for functional safety. These mechanisms may be used
+    in various industrial applications such as process control, manufacturing automation
+    and machinery. This part provides guidelines for both developers and assessors
+    of compliant devices and systems.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3-6:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-6:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: 3-6

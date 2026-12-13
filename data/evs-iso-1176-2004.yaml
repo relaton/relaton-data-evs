@@ -1,0 +1,89 @@
+---
+id: EVSISO11762004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Masses
+  type: title-main
+- language: en
+  script: Latn
+  content: Vocabulary and codes (ISO 1176:1990)
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles - Masses - Vocabulary and codes (ISO 1176:1990)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-1176-2004
+docidentifier:
+- content: EVS-ISO 1176:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-09-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard defines terms and codes for masses of road
+    vehicles as defined in IS0 3333, with the exclusions indicated below, where these
+    road vehicles are in a condition as first manufactured; they may be complete road
+    vehicles or otherwise. The codes are intended to be used for the exchange of vehicle
+    data and electronic processing. The following vehicle types are excluded: - specially
+    designed vehicles for uses other than the transport of passengers and/or goods;
+    - motorcycles and mopeds, which are covered by IS0 6726[‘]; - towed caravans,
+    which are covered by IS0 7237[*]. This International Standard does not specify
+    measuring  procedures, units to be used or tolerances.'
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1176:1990
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: '43.020'
+    text: Road vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1176'

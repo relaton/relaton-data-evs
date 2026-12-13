@@ -1,0 +1,83 @@
+---
+id: EVSEN626062013A12017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: General requirements for arc fault detection devices
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements for arc fault detection devices
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62606-2013-a1-2017
+docidentifier:
+- content: EVS-EN 62606:2013/A1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62606:2013 applies to arc fault detection devices (AFDD) for household
+    and similar uses in a.c. circuits. An AFDD is designed by the manufacturer: -
+    either as a single device having opening means able to open the protected circuit
+    in specified conditions; or - as a single device integrating a protective device;
+    or - as a separate unit, according to Annex D assembled on site with a declared
+    protective device.'
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62606:2013/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62606:2013/A1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.120'
+    text: Electrical accessories
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62606'

@@ -1,0 +1,101 @@
+---
+id: EVSEN5012122017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Emission of the whole railway system to the outside world'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility - Part 2: Emission
+    of the whole railway system to the outside world'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50121-2-2017
+docidentifier:
+- content: EVS-EN 50121-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is intended to define the electromagnetic environment
+    of the whole railway system including urban mass transit and light rail system.
+    It describes the measurement method to verify the emissions, and gives the cartography
+    values of the fields most frequently encountered.This European Standard specifies
+    the emission limits of the whole railway system to the outside world.The emission
+    parameters refer to the particular measuring points defined in Clause 5. These
+    emissions should be assumed to exist at all points in the vertical planes which
+    are 10 m from the centre lines of the outer electrified railway tracks, or 10
+    m from the fence of the substations.Also, the zones above and below the railway
+    system may be affected by electromagnetic emissions and particular cases need
+    to be considered individually.These specific provisions need to be used in conjunction
+    with the general provisions in EN 50121-1.For existing railway lines, it is assumed
+    that compliance with the emission requirements of EN 50121-3-1, EN 50121-3-2,
+    EN 50121-4 and EN 50121 5 will ensure the compliance with the emission values
+    given in this part.For newly build railway systems it is best practice to provide
+    compliance to the emission limits given in this part of the standard (as defined
+    in the EMC plan according to EN 50121-1).
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 33.100.10
+    text: Emission
+  - code: '45.020'
+    text: Railway engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50121'
+    partnumber: '2'

@@ -1,0 +1,112 @@
+---
+id: EVSENIEC61340512024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrostatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Protection of electronic devices from electrostatic phenomena'
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrostatics - Part 5-1: Protection of electronic devices from electrostatic
+    phenomena - General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61340-5-1-2024
+docidentifier:
+- content: EVS-EN IEC 61340-5-1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61340-5-1:2024 applies to organizations that: manufacture, process,
+    assemble, install, package, label, service, test, inspect, transport, or otherwise
+    handle electrical or electronic parts, assemblies and equipment with withstand
+    voltages greater than or equal to 100 V human body model (HBM) and 200 V charge
+    device model (CDM). Also, protection from isolated conductors is addressed by
+    limiting the voltage on isolated conductors to less than 35 V. ESDS with lower
+    withstand voltages can require additional control elements or adjusted limits.
+    Processes designed to handle items that have lower ESD withstand voltage(s) can
+    still claim compliance to this document. This document provides the requirements
+    for an ESD control program. IEC TR 61340-5-2 provides guidance on the implementation
+    of this document. This document does not apply to electrically initiated explosive
+    devices, flammable liquids, gases, and powders. The purpose of this document is
+    to provide the administrative and technical requirements for establishing, implementing,
+    and maintaining an ESD control program (hereinafter referred to as the “program”).
+    This edition includes the following significant technical changes with respect
+    to the previous edition:a) definitions have been added to the document;b) updates
+    to product qualification requirements;c) subclause 5.3.3 now includes a reference
+    to groundable static control garment systems;d) Table 2 was replaced;e) subclause
+    5.3.4.2 was updated to define what an insulator is;f) subclause 5.3.4.3 was updated
+    to include a definition for isolated conductor;g) Table 3 was updated, technical
+    items added, including a reference to IEC 61340-5-4 for compliance verification
+    testing;h) Table 4 was added as a summary of the requirements in IEC 61340-5-3
+    and to include requirements for compliance verification of packaging;i) Annex
+    A was replaced: the former Annex is no longer required. Annex A are examples of
+    tailoring.'
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61340-5-1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61340-5-1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.99
+    text: Other standards related to electricity and magnetism
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61340'
+    partnumber: '5'

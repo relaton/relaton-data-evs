@@ -1,0 +1,101 @@
+---
+id: EVSENISO137862017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of building components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dynamic thermal characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Calculation methods (ISO 13786:2017, Corrected version 2018-03)
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal performance of building components - Dynamic thermal characteristics
+    - Calculation methods (ISO 13786:2017, Corrected version 2018-03)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13786-2017
+docidentifier:
+- content: EVS-EN ISO 13786:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 13786:2017 specifies the characteristics related to the dynamic thermal
+    behaviour of a complete building component and provides methods for their calculation.
+    It also specifies the information on building materials required for the use of
+    the building component. Since the characteristics depend on the way materials
+    are combined to form building components, ISO 13786:2017 is not applicable to
+    building materials or to unfinished building components.The definitions given
+    in ISO 13786:2017 are applicable to any building component. A simplified calculation
+    method is provided for plane components consisting of plane layers of substantially
+    homogeneous building materials.Annex C provides simpler methods for the estimation
+    of the heat capacities in some limited cases. These methods are suitable for the
+    determination of dynamic thermal properties required for the estimation of energy
+    consumption. These approximations are not appropriate, however, for product characterization.NOTE
+    Table 1 in the Introduction shows the relative position of ISO 13786:2017 within
+    the set of EPB standards in the context of the modular structure as set out in
+    ISO 52000-1.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13786:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13786:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.060.01
+    text: Elements of buildings in general
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13786'

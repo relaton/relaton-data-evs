@@ -1,0 +1,89 @@
+---
+id: EVSEN6044452002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measurement of quartz crystal unit parameters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Methods for the determination of equivalent electrical parameters
+    using automatic network analyzer techniques and error correction'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measurement of quartz crystal unit parameters - Part 5: Methods for the
+    determination of equivalent electrical parameters using automatic network analyzer
+    techniques and error correction'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60444-5-2002
+docidentifier:
+- content: EVS-EN 60444-5:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The objective of this International Standard is to give methods for determining
+    the best representations of modes in quartz crystal resonators by linear equivalent
+    circuits. Circuit representations are based on electricalparameters measured with
+    vector network analyzer equipment using automatic error correction. Determination
+    of the equivalent parameters by the method of this standard is based on the measurement
+    of device immittance in the vicinity of series resonance.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60444-5:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60444-5:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.140'
+    text: Piezoelectric devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60444'
+    partnumber: '5'

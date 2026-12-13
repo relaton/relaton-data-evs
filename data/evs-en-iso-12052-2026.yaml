@@ -1,0 +1,94 @@
+---
+id: EVSENISO120522026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital imaging and communication in medicine (DICOM) including workflow
+    and data management (ISO 12052:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Digital imaging and communication in medicine (DICOM)
+    including workflow and data management (ISO 12052:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-12052-2026
+docidentifier:
+- content: EVS-EN ISO 12052:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the field of health informatics, the DICOM (digital imaging and
+    communication in medicine) standard addresses the exchange of digital images,
+    and information related to the production and management of those images, between
+    both medical imaging equipment and systems concerned with the management and communication
+    of that information, such as Picture Archiving anc Communication System (PACS),
+    Hospital Information System (HIS) and Radiology Information System (RIS).This
+    document is equivalent to part 1 of DICOM. As such, it normatively describes the
+    content of DICOM (Clause 6) and the requirements to make a claim of conformance
+    (Clause 5).The DICOM standard is applicable to diagnostic medical imaging as practiced
+    in radiology, cardiology, pathology, dentistry, ophthalmology and related disciplines,
+    and image-based therapies such as interventional radiology, radiotherapy and surgery.
+    It is also applicable to a wide range of image and non-image related information
+    exchanged in clinical, research, veterinary, and other medical environments.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12052:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12052:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12052'

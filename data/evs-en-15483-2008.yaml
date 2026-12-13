@@ -1,0 +1,80 @@
+---
+id: EVSEN154832008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ambient air quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Atmospheric measurements near ground with FTIR spectroscopy
+  type: title-main
+- language: en
+  script: Latn
+  content: Ambient air quality - Atmospheric measurements near ground with FTIR spectroscopy
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15483-2008
+docidentifier:
+- content: EVS-EN 15483:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2009-01-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard is applicable to open-path absorption measurements
+    of 'concentration × path length' product using the Fourier transform infrared
+    (FTIR) technique with an artificial radiation source. It is applicable to the
+    continuous measurement of infrared active organic and inorganic compounds in the
+    gaseous state in ambient air using fixed tropospheric open paths up to approximately
+    1 km in length and provides a spatial average.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15483:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15483'

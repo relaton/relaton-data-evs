@@ -1,0 +1,95 @@
+---
+id: EVSEN6003418212013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 18-21: Functional evaluation of insulation systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedures for wire-wound windings -- Thermal evaluation and classification
+    (IEC 60034-18-21:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 18-21: Functional evaluation of insulation
+    systems - Test procedures for wire-wound windings -- Thermal evaluation and classification
+    (IEC 60034-18-21:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-18-21-2013
+docidentifier:
+- content: EVS-EN 60034-18-21:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-05-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60034 gives test procedures for the thermal evaluation
+    and classification of insulation systems used or proposed for use in wire-wound
+    alternating current (a.c.) or direct current (d.c.) rotating electrical machines.
+    The test performance of a candidate insulation system is compared to the test
+    performance of a reference insulation system with proven service experience. IEC
+    60034-18-1 describes general testing principles applicable to thermal endurance
+    testing of insulation systems used in rotating electrical machines. The principles
+    of IEC 60034-18-1 are followed unless otherwise stated in IEC 60034-18-21.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-18-21:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-18-21:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: 18-21

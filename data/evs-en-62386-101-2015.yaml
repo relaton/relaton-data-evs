@@ -1,0 +1,85 @@
+---
+id: EVSEN623861012015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 101: General requirements -- System components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface - Part 101: General requirements
+    -- System components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62386-101-2015
+docidentifier:
+- content: EVS-EN 62386-101:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62386 is applicable to system components in a bus system
+    for control bydigital signals of electronic lighting equipment. This electronic
+    lighting equipment should be inline with the requirements of IEC 61347, with the
+    addition of d.c. supplies.NOTE Tests in this standard are type tests. Requirements
+    for testing individual bus units during production arenot included.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-101:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-101:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.140'
+    text: Lamps and related equipment
+  - code: 29.140.50
+    text: Lighting installation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62386'
+    partnumber: '101'

@@ -1,0 +1,85 @@
+---
+id: EVSEN6169022003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic Design Interchange Format (EDIF)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Version 4.0.0
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic Design Interchange Format (EDIF) - Version 4.0.0
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61690-2-2003
+docidentifier:
+- content: EVS-EN 61690-2:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the syntax and semantics for EDIF Version 4 0 0.
+    EDIF Version 4 0 0 addresses EDIF Level 0 and Level 1. EDIF Version 3 0 0 provided
+    support for Connectivity and Schematics; EDIF Version 4 0 0 offers additional
+    capability by providing support for the representation of Printed Circuit Boards
+    (PCBs) and Multi-chip Modules (MCMs) including technology rules and assembly drawings.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61690-2:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61690-2:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61690'
+    partnumber: '2'

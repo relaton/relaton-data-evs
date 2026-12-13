@@ -1,0 +1,81 @@
+---
+id: EVSENISO67092010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates
+  type: title-main
+- language: en
+  script: Latn
+  content: Standard representation of geographic point location by coordinates
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-6709-2010
+docidentifier:
+- content: EVS-EN ISO 6709:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard is applicable to the interchange of coordinates
+    describing geographic point location. It specifies the representation of coordinates,
+    including latitude and longitude, to be used in data interchange. It additionally
+    specifies representation of horizontal point location using coordinate types other
+    than latitude and longitude. It also specifies the representation of height and
+    depth that may be associated with horizontal coordinates. Representation includes
+    units of measure and coordinate order. This International Standard is not applicable
+    to the representation of information held within computer memories during processing
+    and in their use in registers of geodetic codes and parameters.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6709:2008+Cor 1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6709:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6709'

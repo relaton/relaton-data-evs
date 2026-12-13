@@ -1,0 +1,89 @@
+---
+id: EVSENIEC6035812026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Coupling capacitors and capacitor dividers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General rules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Coupling capacitors and capacitor dividers - Part 1: General rules'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60358-1-2026
+docidentifier:
+- content: EVS-EN IEC 60358-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60358-1:2025 This part of IEC 60358 applies to:Coupling capacitors
+    and capacitor dividers, with rated voltage > 1 000 V, connected line to ground
+    with the low-voltage terminal either permanently earthed or connected to devices,
+    for applications listed hereunder and other similar uses.This document serves
+    as a basic standard for the coupling capacitors and capacitor dividers.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60358-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60358-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.99
+    text: Other electrical accessories
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60358'
+    partnumber: '1'

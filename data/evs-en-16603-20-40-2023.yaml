@@ -1,0 +1,85 @@
+---
+id: EVSEN1660320402023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: ASIC, FPGA and IP Core engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - ASIC, FPGA and IP Core engineering
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-20-40-2023
+docidentifier:
+- content: EVS-EN 16603-20-40:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This activity w ill be the parallel development of EN 16603-20-40 and
+    ECSS-E-ST-20-40C.The scope shall cover the areas of existing ASIC and FPGA engineering
+    chapter 5 of ECSS-Q-ST-60-02C, but w ith w ider breadth and greater depth, covering
+    engineering requirements of end-to-end development flow s, from specification
+    of requirements to validation of prototypes, of the follow ing monolithic devices
+    for its use in space:• ASICs (distinguishing digital, analogue and mixed-signal
+    development flow s)• FPGAs (distinguishing three technology families: SRAM, FLASH
+    and anti-fuse technologies)• ASIC and FPGA System-on-Chip embedding processor
+    cores w hich have external “softw are programme” dependencies to be addressed
+    during the SoC development, resulting in SW-HW co-design requirements.'
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-20-40:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 20-40

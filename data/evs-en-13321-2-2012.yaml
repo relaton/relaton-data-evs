@@ -1,0 +1,97 @@
+---
+id: EVSEN1332122012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Data Communication in Building Automation, Controls and Building Management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home and Building Electronic Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: KNXnet/IP Communication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Open Data Communication in Building Automation, Controls and Building
+    Management - Home and Building Electronic Systems - Part 2: KNXnet/IP Communication'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13321-2-2012
+docidentifier:
+- content: EVS-EN 13321-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard defines the integration of KNX protocol implementations
+    on top of Internet Protocol (IP) networks, called KNXnet/IP. It describes a standard
+    protocol for KNX devices connected to an IP network, called KNXnet/IP devices.
+    The IP network acts as a fast (compared to KNX transmission speed) backbone in  KNX
+    installations. Widespread deployment of data networks using the Internet Protocol
+    (IP) presents an opportunity to expand building control communication beyond the
+    local KNX control bus, providing: remote configuration; remote operation (including
+    control and annunciation); fast interface from LAN to KNX and vice versa;  WAN
+    connection between KNX systems (where an installed KNX system is at least one
+    line). A KNXnet/IP system contains at least these elements: one EIB line with
+    up to 64 (255) EIB devices; OR one KNX segment (KNX-TP1, KNX-TP0, KNX-RF, KNX-PL110,
+    KNX-PL132); a KNX-to-IP network connection device (called KNXnet/IP server); and
+    typically additional software for remote functions residing on e.g. a workstation
+    (may be data base application, BACnet Building Management System, browser, etc.).
+    Figure 1 shows a typical scenario where a KNXnet/IP client (e.g. running ETS)
+    accesses multiple KNX installed systems or KNX subnetworks via an IP network.
+    The KNXnet/IP client may access one or more KNXnet/IP servers at a time. For subnetwork,
+    routing server-to-server communication is possible.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13321-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13321'
+    partnumber: '2'

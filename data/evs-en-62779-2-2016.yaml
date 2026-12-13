@@ -1,0 +1,91 @@
+---
+id: EVSEN6277922016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Semiconductor interface for human body communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Characterization of interfacing performances'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Semiconductor interface for human body communication
+    - Part 2: Characterization of interfacing performances'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62779-2-2016
+docidentifier:
+- content: EVS-EN 62779-2:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62779-2:2016 defines a measurement method on electrical performances
+    of an electrode that composes a semiconductor interface for human body communication
+    (HBC). In the measurement method, a signal transmitter is electrically isolated
+    from a signal receiver, so an isolation condition between the transmitter and
+    receiver is maintained to accurately measure the electrode's performances. This
+    part includes general and functional specifications of the measurement method.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62779-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62779-2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62779'
+    partnumber: '2'

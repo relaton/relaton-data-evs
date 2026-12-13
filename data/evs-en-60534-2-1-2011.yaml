@@ -1,0 +1,104 @@
+---
+id: EVSEN60534212011
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control valves
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Flow capacity'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sizing equations for fluid flow under installed conditions
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control valves - Part 2-1: Flow capacity - Sizing equations
+    for fluid flow under installed conditions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60534-2-1-2011
+docidentifier:
+- content: EVS-EN 60534-2-1:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60534 includes equations for predicting the flow of compressible
+    and incompressible fluids through control valves. The equations for incompressible
+    flow are based on standard hydrodynamic equations for Newtonian incompressible
+    fluids. They are not intended for use when non-Newtonian fluids, fluid mixtures,
+    slurries or liquid-solid conveyance systems are encountered. The equations for
+    incompressible flow may be used with caution for non-vaporizing multi-component
+    liquid mixtures. Refer to Clause 6 for additional information. At very low ratios
+    of pressure differential to absolute inlet pressure (Δp/p1), compressible fluids
+    behave similarly to incompressible fluids. Under such conditions, the sizing equations
+    for compressible flow can be traced to the standard hydrodynamic equations for
+    Newtonian incompressible fluids. However, increasing values of Δp/p1 result in
+    compressibility effects which require that the basic equations be modified by
+    appropriate correction factors. The equations for compressible fluids are for
+    use with ideal gas or vapor and are not intended for use with multiphase streams
+    such as gas-liquid, vapor-liquid or gas-solid mixtures. Reasonable accuracy can
+    only be maintained when the specific heat ratio, γ , is restricted to the range
+    1,08 < γ < 1,65. Refer to Clause 7.2 for more information.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60534-2-1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60534-2-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 23.060.40
+    text: Pressure regulators
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60534'
+    partnumber: 2-1

@@ -1,0 +1,90 @@
+---
+id: EVSEN610052017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Neutron ambient dose equivalent (rate) meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation - Neutron ambient dose equivalent
+    (rate) meters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61005-2017
+docidentifier:
+- content: EVS-EN 61005:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard is applicable to assemblies designed to measure
+    the ambient dose equivalent (rate) due to neutron radiation in fields that contain
+    neutrons with energies below 20 MeV, and which comprise at least: a)  a detection
+    assembly, which may, for example, consist of a detector probe for thermal neutrons
+    and an arrangement of neutron moderating and absorbing media surrounding the detector;
+    b)  a measuring assembly with a display for the measured quantity, which may be
+    incorporated into a single assembly with the detector or connected to it by means
+    of a flexible cable. Instruments with energy range up to 20 MeV are covered by
+    this standard. If the instrument also provides indication of the neutron dose,
+    it should meet the neutron dose requirements stated in this standard.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61005:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61005:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61005'

@@ -1,0 +1,81 @@
+---
+id: EVSEN500562001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical apparatus for the detection and measurement of combustible gases
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance requirements for Group I apparatus indicating up to 100 % (v/v)
+    methane in air
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical apparatus for the detection and measurement of combustible gases
+    - Performance requirements for Group I apparatus indicating up to 100 % (v/v)
+    methane in air
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50056-2001
+docidentifier:
+- content: EVS-EN 50056:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies performance requirements for Group I (as
+    defined in European Standard EN 50054) portable, transportable and fixed apparatus
+    for the detection and measurement of methane concentrations in mine air.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50056:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.230'
+    text: Explosion protection
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50056'

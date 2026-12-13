@@ -1,0 +1,89 @@
+---
+id: EVSENISO141892016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Enumeration of Clostridium perfringens
+  type: title-main
+- language: en
+  script: Latn
+  content: Method using membrane filtration (ISO 14189:2013)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Enumeration of Clostridium perfringens - Method using membrane
+    filtration (ISO 14189:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14189-2016
+docidentifier:
+- content: EVS-EN ISO 14189:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-09-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 14189:2013 specifies a method for the enumeration of vegetative cells
+    and spores of Clostridium perfringens by the membrane filtration method in samples
+    of water intended for human consumption. However, the method can be applied to
+    all types of water samples provided they do not contain particulate or colloidal
+    matter that interferes with filtration.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14189:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14189:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 07.100.20
+    text: Microbiology of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14189'

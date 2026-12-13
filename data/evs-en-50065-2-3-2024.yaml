@@ -1,0 +1,111 @@
+---
+id: EVSEN50065232024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-3: Immunity requirements for mains communicating equipment operating
+    in the range of frequencies 3 kHz to 95 kHz and intended for use by electricity
+    suppliers and distributors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz - Part 2-3: Immunity requirements for mains communicating equipment
+    operating in the range of frequencies 3 kHz to 95 kHz and intended for use by
+    electricity suppliers and distributors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50065-2-3-2024
+docidentifier:
+- content: EVS-EN 50065-2-3:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to electrical equipment using signals in the frequency
+    range 3 kHz to 95 kHz to transmit or receive information on low voltage electrical
+    systems, for electricity suppliers and distributors. In the case of equipment
+    which includes functions other than the transmission or reception of information
+    on LV distribution networks or installations of network users connected to the
+    public electricity distribution network, this document applies only to that part
+    of the equipment intended for such transmission or reception of information. Other
+    parts of the equipment are expected to comply with the immunity standard or standards
+    relevant to the functions of those other parts.The object of this document is
+    to contribute to ensuring EMC in general. It specifies essential immunity requirements
+    and test methods, including those tests which are to be performed during type-testing
+    of MCE, for electromagnetic interference (EMI) generated on LV installations.It
+    defines the methods and requirements for testing immunity concerning the basic
+    function of an MCE, in relation to continuous and transient disturbances, both
+    conducted and radiated, and electrostatic discharges. Test requirements are specified
+    for each port considered.Furthermore it provides guidelines for the assessment
+    of the performance of the communication function of an MCE. Normative specifications
+    are under consideration.This document gives limits which are applicable to MCE
+    used by electricity suppliers and distributors (e.g. DSOs) for purposes like energy
+    management and network monitoring and automation. The levels do not however cover
+    extreme cases which could occur in any location but with a low probability of
+    occurrence. In special cases situations will arise where the level of disturbances
+    could exceed the levels specified in this document, e.g. where a hand-held transmitter
+    is used in proximity of an apparatus. In these instances special mitigation measures
+    might have to be employed.It does not specify immunity between MCE operating in
+    the same nominal frequency band or immunity to signals originating from power
+    line carrier systems operating on high or medium-voltage networks.Safety considerations
+    are not included in this document.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-3:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50065'
+    partnumber: 2-3

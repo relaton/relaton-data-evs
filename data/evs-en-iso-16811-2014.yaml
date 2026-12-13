@@ -1,0 +1,87 @@
+---
+id: EVSENISO168112014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-destructive testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ultrasonic testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Sensitivity and range setting (ISO 16811:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Non-destructive testing - Ultrasonic testing - Sensitivity and range setting
+    (ISO 16811:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16811-2014
+docidentifier:
+- content: EVS-EN ISO 16811:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 16811:2012 specifies the general rules for setting the timebase range
+    and sensitivity (i.e. gain adjustment) of a manually operated ultrasonic flaw
+    detector with A-scan display in order that reproducible measurements may be made
+    of the location and echo height of a reflector.ISO 16811:2012 is applicable to
+    techniques employing a single contact probe with either a single or twin transducers,
+    but excludes the immersion technique and techniques employing more than one probe.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16811:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16811:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.100'
+    text: Non-destructive testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16811'

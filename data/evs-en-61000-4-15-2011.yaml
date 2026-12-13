@@ -1,0 +1,100 @@
+---
+id: EVSEN610004152011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-15: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Flickermeter -- Functional and design specifications
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-15: Testing and measurement
+    techniques - Flickermeter -- Functional and design specifications'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-15-2011
+docidentifier:
+- content: EVS-EN 61000-4-15:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 gives a functional and design specification for
+    flicker measuring apparatus intended to indicate the correct flicker perception
+    level for all practical voltage fluctuation waveforms. Information is presented
+    to enable such an instrument to be constructed. A method is given for the evaluation
+    of flicker severity on the basis of the output of flickermeters complying with
+    this standard. The flickermeter specifications in this part of IEC 61000 relate
+    only to measurements of 120 V and 230 V, 50 Hz and 60 Hz inputs. Characteristics
+    of some incandescent lamps for other voltages are sufficiently similar to the
+    values in Table 1 and Table 2, that the use of a correction factor can be applied
+    for those other voltages. Some of these correction factors are provided in the
+    Annex B. Detailed specifications for voltages and frequencies other than those
+    given above, remain under consideration. The object of this part of IEC 61000
+    is to provide basic information for the design and the instrumentation of an analogue
+    or digital flicker measuring apparatus. It does not give tolerance limit values
+    of flicker severity.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-15:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-15:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-15

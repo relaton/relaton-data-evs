@@ -1,0 +1,87 @@
+---
+id: EVSEN6107641002002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-100: Printed  board connectors with assessed quality; Detail specification  for
+    two-part connector modules having a grid of 2, 5 mm for  printed boards and backplanes'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Part 4-100: Printed  board connectors
+    with assessed quality; Detail specification  for two-part connector modules having
+    a grid of 2, 5 mm for  printed boards and backplanes'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61076-4-100-2002
+docidentifier:
+- content: EVS-EN 61076-4-100:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification contains a range of modular two-part connectors having
+    a grid of 2,5 mm for printed boards and backplanes. The connectors cover a variety
+    of multiple modules n x 25 mm, with n=1, 2, 4, 9, 10, in five rows (1 to 475 contacts)
+    with optional coding, shielding and special contacts.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-4-100:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-4-100:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: 4-100

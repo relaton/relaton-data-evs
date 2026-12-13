@@ -1,0 +1,88 @@
+---
+id: EVSEN5012422017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Insulation coordination
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Overvoltages and related protection'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Insulation coordination - Part 2: Overvoltages
+    and related protection'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50124-2-2017
+docidentifier:
+- content: EVS-EN 50124-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to:-  fixed installations (downstream of
+    the secondary of the substation transformer) and rolling stock equipment linked
+    to the contact line of one of the systems defined in EN 50163;-  rolling stock
+    equipment linked to a train line.This European Standard gives simulation and/or
+    test requirements for protection against transient overvoltages of such equipment.Long-term
+    overvoltages are not addressed in this document.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50124-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.01
+    text: Electrical insulation in general
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50124'
+    partnumber: '2'

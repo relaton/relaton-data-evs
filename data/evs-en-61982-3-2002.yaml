@@ -1,0 +1,90 @@
+---
+id: EVSEN6198232002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Secondary batteries for the propulsion of electric road vehicles '
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Performance and life testing (traffic compatible, urban  use vehicles)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Secondary batteries for the propulsion of electric road vehicles  - Part
+    3: Performance and life testing (traffic compatible, urban  use vehicles)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61982-3-2002
+docidentifier:
+- content: EVS-EN 61982-3:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61982 is applicable to performance and life testing of
+    electrical energy storage systems for general purpose, traffic compatible, light
+    urban use electric road vehicles that are designed for transportation of passengers
+    or goods in city centre driving.   For the purposes of this standard, the electrical
+    energy storage system is defined as one that is recharged electrically though
+    some of the test procedures may be applicable to fuel cells and other "mechanically"
+    rechargeable systems.   The test procedures may also be applicable to electrical
+    energy storage systems used in some types of hybrid-electric vehicle though detailed
+    consideration of electrical energy storage systems for hybrid vehicles will be
+    addressed separately
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61982-3:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61982-3:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.220'
+    text: Galvanic cells and batteries
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61982'
+    partnumber: '3'

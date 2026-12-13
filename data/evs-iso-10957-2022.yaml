@@ -1,0 +1,90 @@
+---
+id: EVSISO109572022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: International standard music number (ISMN) (ISO 10957:2021, identical)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation - International standard music number (ISMN)
+    (ISO 10957:2021, identical)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-10957-2022
+docidentifier:
+- content: EVS-ISO 10957:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the International standard music number (ISMN),
+    which is a means of uniquely identifying editions of notated music. It specifies
+    the assignment of a unique ISMN on such editions to distinguish one edition of
+    a title or one separate component of an edition from all other editions. This
+    document also specifies the construction of an ISMN and its location on editions
+    of notated music.This document is applicable to editions of notated music. The
+    ISMN can also be used to identify editions of notated music that are presented
+    with other media to form an integrated whole (e.g. an edition that, together with
+    a sound recording, forms a single product).The ISMN is not suitable for the identification
+    of material in other media that are issued separately, such as sound or audiovisual
+    products (e.g., CDs or DVDs), for which other standards such as ISO 3901 (International
+    Standard Recording Code) and ISO 15706 (International Standard Audiovisual Number)
+    are applicable.The ISMN is not suitable for the identification of the products
+    themselves (CDs or DVDs), for which the European article numbering (EAN) 13-digit
+    bar code can be used.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10957:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10957'

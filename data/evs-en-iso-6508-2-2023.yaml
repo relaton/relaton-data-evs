@@ -1,0 +1,87 @@
+---
+id: EVSENISO650822023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rockwell hardness test
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Verification and calibration of testing machines and indenters
+    (ISO 6508-2:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic materials - Rockwell hardness test - Part 2: Verification and
+    calibration of testing machines and indenters (ISO 6508-2:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-6508-2-2023
+docidentifier:
+- content: EVS-EN ISO 6508-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 6508-2 specifies two separate methods of verification of testing machines (direct and indirect) for determining Rockwell hardness by ISO 6508-1, together with a method for verifying Rockwell hardness indenters.\r\nThe direct verification method is used to determine whether the main parameters associated with the machine function, such as applied force, depth measurement, and testing cycle timing, fall within specified tolerances. The indirect verification method uses several calibrated reference hardness blocks to determine how well the machine can measure a material of known hardness.\r\nISO 6508-2 applies to stationary and portable hardness testing machines. The text of ISO 6508-2:2023 has been approved in Europe as EN ISO 6508-2:2023 without any changes."
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6508-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6508-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6508'
+    partnumber: '2'

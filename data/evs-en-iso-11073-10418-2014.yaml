@@ -1,0 +1,100 @@
+---
+id: EVSENISO11073104182014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: "Part\r\n10418: Device specialization -- International Normalized Ratio\r\n(INR) monitor (ISO/IEEE 11073-10418:2014, Corrected version 2014-05-01)"
+  type: title-part
+- language: en
+  script: Latn
+  content: "Health informatics - Personal health device communication - Part\r\n10418: Device specialization -- International Normalized Ratio\r\n(INR) monitor (ISO/IEEE 11073-10418:2014, Corrected version 2014-05-01)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11073-10418-2014
+docidentifier:
+- content: EVS-EN ISO 11073-10418:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of this standard is to establish a normative definition of communication
+    between personal telehealth International Normalized Ratio (INR) devices (agents)
+    and managers (e.g. cell phones, personal computers, personal health appliances,
+    and set top boxes) in a manner that enables plug-and-play interoperability. It
+    leverages work done in other ISO/IEEE 11073 standards including existing terminology,
+    information profiles, application profile standards, and transport standards.
+    It specifies the use of specific term codes, formats, and behaviors in telehealth
+    environments restricting optionality in base frameworks in favor of interoperability.
+    This standard defines a common core of functionality of INR devices. In the context
+    of personal health devices, INR monitoring refers to the measurement of the prothrombin
+    time (PT) that is used to assess the level of anticoagulant therapy and its presentation
+    as the International Normalized Ratio compared to the prothrombin time of normal
+    blood plasma. Applications of the INR monitor include the management of the therapeutic
+    level of anticoagulant used in the treatment of a variety of conditions. This
+    standard provides the data modeling and its transport shim layer according to
+    IEEE Std 11073-20601aTM-20101 and does not specify the measurement method.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10418:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10418:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '10418'

@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6290912025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bi-directional grid-connected power converters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General and safety requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Bi-directional grid-connected power converters - Part 1: General and safety
+    requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62909-1-2025
+docidentifier:
+- content: EVS-EN IEC 62909-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62909-1:2025 specifies general and safety aspects of bi-directional
+    grid-connected power converters (GCPC), consisting of a grid-side inverter with
+    two or more types of DC power ports on the application side with system voltages
+    not exceeding 1 000 V AC or 1 500 V DC.This document can also be used for the
+    special case of a multiple DC power port GCPC used in an application requiring
+    only one DC power port.This document considers general aspects such as terminology,
+    specifications, performance, system architecture, as well as safety requirements.This
+    document does not cover:- uninterruptible power supply (UPS) systems, which fall
+    under the scope of the IEC 62040 series,- power conversion equipment for use in
+    photovoltaic systems, which fall under the scope of the IEC 62109 series, and-
+    bi-directional power converters to charge or discharge the batteries located within
+    electric vehicles or in the charging station, which fall under the scope of the
+    IEC 61851 series.NOTE 1 The external system (e.g. energy management system, utility
+    operations system) is not defined in this document.NOTE 2 The power converter
+    sub-system case for use in electrical energy storage systems is currently covered
+    by this document but will be covered by the IEC 63285 series (under preparation).NOTE
+    3 Annex A provides examples of GCPCs. These examples contain GCPCs covered and
+    not covered by this document.This second edition includes the following significant
+    technical changes with respect to the previous edition:a) the title has been changed
+    by adding the wording "and safety";b) the scope has been changed in order to clarify
+    the bi-directional grid-connected power converters (GCPCs) covered by this document.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62909-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62909-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62909'
+    partnumber: '1'

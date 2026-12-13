@@ -1,0 +1,105 @@
+---
+id: EVSENIEC6193622023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power installations exceeding 1 kV AC and 1,5 kV DC
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: DC'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power installations exceeding 1 kV AC and 1,5 kV DC - Part 2: DC'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61936-2-2023
+docidentifier:
+- content: EVS-EN IEC 61936-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61936 provides, in a convenient form, requirements for
+    the design and the erection of DC installations in systems with nominal voltages
+    above 1,5 kV DC, so as to provide safety and proper functioning for the use intended.For
+    the purpose of interpreting this document, a DC installation is considered to
+    be one of thefollowing:a) A converter station or DC switching station;b) one (or
+    more) DC generating or storage unit(s), such as solar farms or battery storage
+    units, located on a single site, the DC installation includes DC equipment and
+    cables with allassociated power electronics, controlgear, switchgear and all electrical
+    auxiliary systems.Connections between DC generating or storage units located on
+    different sites are excluded;c) DC installation erected on offshore facilities
+    for the purpose of generation, transmission, distribution and/or storage of electricity;
+    ord) DC transition station (between overhead lines and underground cable or between
+    different sections of underground cables).This International Standard does not
+    apply to the design and erection of any of the following:– overhead and underground
+    lines between separate installations;– electric railways;– mining equipment and
+    installations;– installations on ships according to IEC 60092 series and offshore
+    units according to IEC 61892 series, which are used in the offshore petroleum
+    industry for drilling, processing and storage purposes;– electrostatic equipment
+    (e.g. electrostatic precipitators, spray-painting units);– test sites;– medical
+    equipment, e.g. medical X-ray equipment;– valve hall or converter hall.This document
+    does not apply to the requirements for carrying out live working on electricalinstallations.This
+    document does not apply to the design of factory-built, type-tested thyristor
+    valves, VSC valves and switchgear for which separate IEC standards exist.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61936-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61936-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.080.01
+    text: Electrical insulation in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61936'
+    partnumber: '2'

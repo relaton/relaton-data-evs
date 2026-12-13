@@ -1,0 +1,96 @@
+---
+id: EVSEN622162011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital terrestrial television receivers for the DVB-T system
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital terrestrial television receivers for the DVB-T system
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62216-2011
+docidentifier:
+- content: EVS-EN 62216:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies both Standard Definition and High
+    Definition receivers for the DVB-T system. It concerns: - broadcasters, and -
+    receiver manufacturers. The objective is to define: - how to provide broadcasts
+    that are understood by all receivers and enable receivers to provide good facilities
+    to their users; - the behaviour required from receivers to work well with these
+    broadcasts and to be attractive to consumers. To avoid doubt, the words “shall”,
+    “should”, etc. are used in the traditional way to distinguish issues that are
+    mandatory versus those that are optional A baseline receiver will support the
+    mandatory features but not all the optional features in this standard. Inclusion
+    of optional features is part of the marketing strategy of the manufacturer. Subtitling
+    and teletext are considered to be components of TV services. Standalone teletext
+    services (without associated video content) are not part of this standard. This
+    standard primarily addresses terrestrial delivery of digital transmissions. This
+    standard primarily addresses deployment in countries that use European Latin script
+    based languages. Two types of systems are considered: - standard systems where
+    services are all SD and use well-established codecs. Standard receivers which
+    can decode standard services are suitable for these systems; - advanced systems
+    where some services may use advanced codecs, for example to provide HD video.
+    Advanced receivers which can decode advanced services are suitable for these systems.
+    Where the term “receiver” or “broadcast” is used without a qualifier, the statement
+    is applicable equally to both types of systems.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62216:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62216:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.25
+    text: Television receivers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62216'

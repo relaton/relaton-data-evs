@@ -1,0 +1,93 @@
+---
+id: EVSENISO191422011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Web Feature Service (ISO 19142:2010)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Web Feature Service (ISO 19142:2010)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19142-2011
+docidentifier:
+- content: EVS-EN ISO 19142:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the behaviour of a web feature service
+    that provides transactions on and access to geographic features in a manner independent
+    of the underlying data store. It specifies discovery operations, query operations,
+    locking operations,  transaction operations and operations to manage stored parameterized
+    query expressions. Discovery operations allow  the service to be interrogated
+    to determine its capabilities and to retrieve the application schema that defines
+    the feature types that the service offers. Query operations allow features or
+    values of feature properties to be retrieved from the underlying data store based
+    upon constraints, defined by the client, on feature properties. Locking operations
+    allow exclusive access to features for the purpose of modifying or deleting features.
+    Transaction operations allow features to be created, changed, replaced and deleted
+    from the underlying data store. Stored query operations allow clients to create,
+    drop, list and describe parameterized query expressions that are stored by the
+    server and can be repeatedly invoked using different parameter values.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19142:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19142:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19142'

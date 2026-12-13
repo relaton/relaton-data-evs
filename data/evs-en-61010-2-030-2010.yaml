@@ -1,0 +1,88 @@
+---
+id: EVSEN6101020302010
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control and
+    laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-030: Particular requirements for testing and measuring circuits'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control
+    and laboratory use - Part 2-030: Particular requirements for testing and measuring
+    circuits'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61010-2-030-2010
+docidentifier:
+- content: EVS-EN 61010-2-030:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61010 specifies safety requirements for testing and measuring
+    circuits which are connected for test or measurement purposes to devices or circuits
+    outside the measurement equipment itself. These include measurement circuits which
+    are part of electrical test and measurement equipment, laboratory equipment, or
+    process control equipment. The existence of these circuits in equipment requires
+    additional protective means between the circuit and an OPERATOR.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-2-030:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-2-030:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61010'
+    partnumber: 2-030

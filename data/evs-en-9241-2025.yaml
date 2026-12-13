@@ -1,0 +1,114 @@
+---
+id: EVSEN92412025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Programme management
+  type: title-main
+- language: en
+  script: Latn
+  content: Execution logic
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Programme management - Execution logic
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9241-2025
+docidentifier:
+- content: EVS-EN 9241:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of the present document is to provide the elements needed for
+    elaborating the programme execution logic and drafting the execution plan for
+    the realization of a product.NOTE 1  In this document, the term “logic” alone
+    is sometimes used for “execution logic”.NOTE 2  In this document, the term “product”
+    is used to designate the object of the program concerned, and the term “system”
+    is used to designate the product for anything related to system engineering.NOTE
+    3  The product is also considered a “system-of-interest” and its enabling systems
+    are also taken into account.The execution logic and plan enable customers/suppliers
+    to reach an agreement on how their respective processes and activities can be
+    organized.The aim is to enable each actor in the programme to manage their activities
+    with sufficient visibility of the sequencing of the other stakeholdersʼ activities.This
+    document belongs to the documents supporting EN 9200 relating to the programme
+    management specification.The present document describes the principles of programme
+    execution logic and defines the corresponding management requirements. This description
+    is supplemented:—  on the one hand, in terms of execution logic principles, by:—  the
+    challenges of a basic logic common to all actors (synchronization);—  the applicable
+    criteria to set up this basic logic;—  the translation of this logic into the
+    programme processes;—  on the other hand, in terms of implementing the execution
+    logic, by:—  the procedures for practical implementation of the management requirements
+    defined in EN 9200;—  adaptations of the logic according to the various constraints
+    and specificities of the programme, and justification of these adaptations;—  the
+    consistency between the basic logic at system level and the logics at subsystem
+    and constituent levels.The breakdown of clauses as used in this document gives
+    a gradual understanding of the approach to be adopted to construct an execution
+    logic. For instance:—  Clause 5 presents the end-purpose of a programme execution
+    logic as well as the associated basic concepts and the constituents of this logic;—  Clause
+    6 describes and characterizes the process for building the logic;—  Clause 7 concerns
+    change control to the execution logic;—  Clause 8 concentrates on the importance
+    of capitalization and lessons learned.This document applies to aeronautical, space
+    and defence programmes. The principles can be extended to other areas of activity.It
+    applies to realization of a single product, of several samples or of a series.
+    It applies to any customer/supplier level, while ensuring consistency between
+    successive levels.The principles described concern all programme actors, from
+    initial expression of need through to closure of the programme.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9241:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9241'

@@ -1,0 +1,95 @@
+---
+id: EVSEN60728142014
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 14: Optical transmission systems using RFoG technology'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 14: Optical transmission systems using RFoG technology'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-14-2014
+docidentifier:
+- content: EVS-EN 60728-14:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60728-14:2014 describes the system and equipment specification of FTTH/FTTB
+    (fibre to the home/fibre to the building) networks where information is transmitted
+    in both, forward and return path directions using RF subcarrier multiplexing technology,
+    and where the return path transmission uses additionally time division multiple
+    access technique imposed by the transmission of the return path signals using
+    a TDMA (e.g. TDMA mode of DOCSIS) protocol. Such systems are called RF over Glass
+    (RFoG) and consist of an RFoG optical network unit (R-ONU), an optical distribution
+    network based on xPON structure, and an RFoG optical return path receiver. This
+    standard specifies the basic system parameters and methods of measurement for
+    RFoG systems in order to assess the system performance and its performance limits.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-14:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-14:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  - code: '33.160'
+    text: Audio, video and audiovisual engineering
+  - code: '33.180'
+    text: Fibre optic communications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '14'

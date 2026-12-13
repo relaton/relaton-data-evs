@@ -1,0 +1,91 @@
+---
+id: EVSEN606012572011
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-57: Particular requirements for basic safety and essential performance
+    of non-laser light source equipment intended for therapeutic, diagnostic, monitoring
+    and cosmetic/aesthetic use'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2-57: Particular requirements for
+    basic safety and essential performance of non-laser light source equipment intended
+    for therapeutic, diagnostic, monitoring and cosmetic/aesthetic use'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-2-57-2011
+docidentifier:
+- content: EVS-EN 60601-2-57:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to BASIC SAFETY and ESSENTIAL PERFORMANCE
+    of equipment incorporating one or more sources of OPTICAL RADIATION in the wavelength
+    range 200 nm to 3 000 nm, with the exception of laser radiation, and intended
+    to create non-visual photobiological effects in humans or animals for therapeutic,
+    diagnostic, monitoring, cosmetic/aesthetic or veterinary applications; hereafter
+    referred to as light source equipment (LS EQUIPMENT). This particular standard
+    does not apply to equipment for sun tanning, for ophthalmic instruments or for
+    infant phototherapy.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-2-57:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-57:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.50
+    text: Radiographic equipment
+  - code: 11.040.60
+    text: Therapy equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 2-57

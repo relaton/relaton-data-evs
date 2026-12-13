@@ -1,0 +1,90 @@
+---
+id: EVSENISOIEC275552025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines on personally identifiable information deletion (ISO/IEC 27555:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information security, cybersecurity and privacy protection - Guidelines
+    on personally identifiable information deletion (ISO/IEC 27555:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-27555-2025
+docidentifier:
+- content: EVS-EN ISO/IEC 27555:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The standard contains guidelines for developing and establishing policies
+    and procedures for deletionof PII in organizations by specifying:—  a harmonized
+    terminology for PII deletion;—  an approach for defining deletion rules in an
+    efficient way;—  a description of required documentation; and—  a broad definition
+    of roles, responsibilities and processes.This document is intended to be used
+    by organizations where PII are stored or processed. This document does not address:—  specific
+    legal provision, as given by national law or specified in contracts;—  specific
+    deletion rules for particular clusters of PII as are to be defined by PII controllers
+    for—  processing PII;—  deletion mechanisms;—  reliability, security and suitability
+    of deletion mechanisms;—  specific techniques for de-identification of data.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 27555:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 27555:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '27555'

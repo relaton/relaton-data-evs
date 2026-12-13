@@ -1,0 +1,83 @@
+---
+id: EVSEN10382001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunication applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Integrated circuit(s) card payphone
+  type: title-part
+- language: en
+  script: Latn
+  content: Identification card systems - Telecommunication applications - Integrated
+    circuit(s) card payphone
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1038-2001
+docidentifier:
+- content: EVS-EN 1038:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the application dependent, IC card characteristics
+    for a payphone application. This European Standard does not define the application
+    independent characteristics. They are defined and described in EN 726-3 and EN
+    726-4. This European Standard defines the operating procedures and the minimal
+    cardphone requirements for the card related part of the payphone application.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1038:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.120'
+    text: Components and accessories for telecommunications equipment
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1038'

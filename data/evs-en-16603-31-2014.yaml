@@ -1,0 +1,92 @@
+---
+id: EVSEN16603312014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal control general requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Thermal control general requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-31-2014
+docidentifier:
+- content: EVS-EN 16603-31:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-11-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ECSS-E-ST-31 defines requirements for the discipline of thermal engineering.This
+    Standard defines the requirements for the definition, analysis, design, manufacture,
+    verification and in-service operation of thermal control subsystems of spacecraft
+    and other space products.For this Standard, the complete temperature scale is
+    divided into three ranges:•  Cryogenic temperature range•  Conventional temperature
+    range•  High temperature range.The requirements of this Standard are applicable
+    to the complete temperature scale. However, where applicable, requirements are
+    stated to be applicable only for the cryogenic or high temperature range. References
+    to these specific requirements have been summarized in Annex G and Annex H.This
+    standard is applicable to all flight hardware of space projects, including spacecraft
+    and launchers.This standard may be tailored for the specific characteristic and
+    constrains of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-31 C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-31:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: '31'

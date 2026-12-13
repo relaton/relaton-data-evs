@@ -1,0 +1,99 @@
+---
+id: EVSENIEC60947102026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10: Semiconductor Circuit-Breakers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 10: Semiconductor Circuit-Breakers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-10-2026
+docidentifier:
+- content: EVS-EN IEC 60947-10:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60947-10:2026 applies to semiconductor circuit-breakers with a rated
+    voltage up to 1 000 V AC or 1 500 V DC, intended to be installed and operated
+    by instructed or skilled persons.This document covers the following different
+    types:- semiconductor circuit-breakers (SCCBs) having semiconductor switching
+    elements and, for isolation function, mechanical isolation contacts connected
+    in series;- semiconductor hybrid circuit-breakers (SCHCBs) having semiconductor
+    switching elements and mechanical switching elements in parallel and in addition,
+    for isolation function, mechanical isolation contacts connected in series.In this
+    document, where the term "circuit-breaker" only is used, it applies to both types.This
+    document applies regardless of the rated currents, the method of construction
+    or the proposed applications of the circuit-breakers.The object of this document
+    is to state:a) the characteristics of circuit-breakers;b) the conditions with
+    which circuit-breakers shall comply with reference to:1) operation and behaviour
+    in normal service;2) operation and behaviour under specific abnormal circuit conditions
+    (e.g. overload or short-circuit);3) dielectric properties;4) requirements on electromagnetic
+    compatibility;c) tests intended for confirming that these conditions have been
+    met and the methods to be adopted for these tests;d) information to be marked
+    on or given with the circuit-breakers.NOTE 2 For cybersecurity aspects, see IEC
+    63208.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-10:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-10:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '10'

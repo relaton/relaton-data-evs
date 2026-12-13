@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6214942023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic active components and devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance standards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: 1 300 nm fibre optic transceivers for Gigabit Ethernet application'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic active components and devices - Performance standards - Part
+    4: 1 300 nm fibre optic transceivers for Gigabit Ethernet application'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62149-4-2023
+docidentifier:
+- content: EVS-EN IEC 62149-4:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62149-4:2022 defines performance specifications for 1 300 nm fibre
+    optic transceiver modules used for the ISO/IEC/IEEE 8802-3 Gigabit Ethernet application.
+    This document contains definitions for product performance requirements as well
+    as a series of tests and measurements, for which clearly defined conditions, severities
+    and pass/fail criteria are provided. The tests are intended to be run on a "once-off"
+    basis to prove any product’s ability to satisfy the performance standard’s requirements.
+    A product that has been shown to meet all the requirements of a performance standard
+    can be declared as complying with the performance standard but will then be controlled
+    by a quality assurance/quality conformance program. This third edition cancels
+    and replaces the second edition published in 2010. This edition constitutes a
+    technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition:- the normative references are updated;-
+    the condition "for short periods" in 4.1 is removed;- the absolute limiting rating
+    for soldering temperature in Table 1 is modified;- the maximal optical output
+    power (multimode fibre) in Table 4 is increased from −3,5 dBm to −3 dBm, to align
+    value with the referenced document;- a note is added to Table 7 to clarify that
+    out-of-specification products are not allowed to pass the performance tests.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62149-4:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62149-4:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62149'
+    partnumber: '4'

@@ -1,0 +1,92 @@
+---
+id: EVSEN6243332017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: EMC IC modelling
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Models of Integrated Circuits for EMI behavioural simulation --
+    Radiated emissions modelling (ICEM-RE)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'EMC IC modelling - Part 3: Models of Integrated Circuits for EMI behavioural
+    simulation -- Radiated emissions modelling (ICEM-RE)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62433-3-2017
+docidentifier:
+- content: EVS-EN 62433-3:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62433-3:2017 provides a method for deriving a macro-model to allow
+    the simulation of the radiated emission levels of an Integrated Circuit (IC).
+    This model is commonly called Integrated Circuit Emission Model - Radiated Emission,
+    ICEM-RE. The model is intended to be used for modelling a complete IC, with or
+    without its associated package, a functional block and an Intellectual Property
+    (IP) block of both analogue and digital ICs (input/output pins, digital core and
+    supply), when measured or simulated data cannot be directly imported into simulation
+    tools.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62433-3:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62433-3:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62433'
+    partnumber: '3'

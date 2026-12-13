@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6283212020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process measurement, control and automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital factory framework
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General principles'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process measurement, control and automation - Digital factory
+    framework - Part 1: General principles'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62832-1-2020
+docidentifier:
+- content: EVS-EN IEC 62832-1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62832 defines the general principles of the Digital Factory
+    framework (DF framework), which is a set of model elements (DF reference model)
+    and rules for modelling production systems.This DF framework defines:- a model
+    of production system assets;- a model of relationships between different production
+    system assets;- the flow of information about production system assets.The DF
+    framework does not cover representation of building construction, input resources
+    (such as raw production material, assembly parts), consumables, work pieces in
+    process, nor end products.It applies to the three types of production processes
+    (continuous control, batch control and discrete control) in any industrial sector
+    (for example aeronautic industries, automotive, chemicals, wood).NOTE This document
+    does not provide an application scenario for descriptions based on ISO 15926 (all
+    parts), because ISO 15926 (all parts) uses a different methodology for describing
+    production systems.The representation of a production system according to this
+    document is managed throughout all phases of the production system life cycle
+    (for example design, construction, operation or maintenance). The requirements
+    and specification of software tools supporting the DF framework are out of scope
+    of this document.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62832-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62832-1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62832'
+    partnumber: '1'

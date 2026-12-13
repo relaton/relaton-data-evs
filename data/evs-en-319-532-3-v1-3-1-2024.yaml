@@ -1,0 +1,80 @@
+---
+id: EVSEN3195323V1312024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nRegistered Electronic Mail (REM) Services;\r\nPart 3: Formats"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Electronic Signatures and Infrastructures (ESI);\r\nRegistered Electronic Mail (REM) Services;\r\nPart 3: Formats"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-319-532-3-v1-3-1-2024
+docidentifier:
+- content: EVS-EN 319 532-3 V1.3.1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document specifies the formats for messages that are produced
+    and handled by a Registered Electronic Mail (REM) service according to the concepts
+    and semantic defined in ETSI EN 319 522 parts 1 and 2 and ETSI EN 319 532 parts
+    1 and 2. More specifically, the present document:a) Specifies how the general
+    ERDS concepts like user content and metadata are identified and mapped in the
+    standard email structure.b) Specifies how the aforementioned concepts are mapped
+    in the REM service messaging structures.c) Specifies how the ERDS evidence set
+    is plugged inside the REM service messaging structures.d) Specifies additional
+    mechanisms like digital signature and other security controls.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 319 532-3 V1.3.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 319 532
+    partnumber: '3'

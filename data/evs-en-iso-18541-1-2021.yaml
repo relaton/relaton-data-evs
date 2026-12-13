@@ -1,0 +1,99 @@
+---
+id: EVSENISO1854112021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standardized access to automotive repair and maintenance information (RMI)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General information and use case definition (ISO 18541-1:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Standardized access to automotive repair and maintenance
+    information (RMI) - Part 1: General information and use case definition (ISO 18541-1:2021)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-18541-1-2021
+docidentifier:
+- content: EVS-EN ISO 18541-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides a general overview and structure of each part of
+    the ISO 18541 series. This document also describes the use cases applicable to
+    the standardized access to automotive RMI. The use cases address real world scenarios
+    (e.g. servicing vehicles) regarding the information access necessary to perform
+    vehicle roadside assistance, inspection, diagnosis, repair and maintenance, including
+    the updating and replacement of electronic control units (ECU).Furthermore, this
+    document defines requirements for granting access to security-related RMI in Annex A
+    following the SERMI scheme.The RMI systems used by personnel to perform the services
+    consist of:—    a web-based system, which provides access to RMI needed to perform
+    the service(s);—    contact information for specific RMI;—    a security framework
+    to protect access to security-related RMI (vehicle theft protection measures).This
+    document is applicable to light passenger vehicles and light commercial vehicles.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18541-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18541-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18541'
+    partnumber: '1'

@@ -1,0 +1,98 @@
+---
+id: EVSEN5061722024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Technical parameters of train detection systems for the interoperability
+    of the trans-European railway system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Axle counters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Technical parameters of train detection systems
+    for the interoperability of the trans-European railway system - Part 2: Axle counters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50617-2-2024
+docidentifier:
+- content: EVS-EN 50617-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies parameters for the design and usage of axle counter
+    systems.For this, this document specifies the technical parameters of axle counter
+    systems associated with the magnetic field limits for RST in the context of interoperability.
+    In addition, test methods are defined for establishing the conformity and the
+    performance of an axle counter detector.This document is intended to be used to
+    assess compliance of axle counter systems and other forms of wheel sensors used
+    for train detection, in the context of the European Directive on the interoperability
+    of the trans-European railway system and the associated technical specification
+    for interoperability relating to the control-command and signalling track-side
+    subsystems.This document can also be used for axle counter systems installed on
+    lines which are not declared as interoperable (including metro and tram lines).For
+    wheel sensors and wheel detectors in other applications than axle counters but
+    using the same sensors on the rail and detection circuits, transient and continuous
+    interference can be considered as equivalent to axle counter detectors or axle
+    counter sensors.Under interoperability, the frequency bands and rolling stock
+    emission limits are currently defined in the axle counter FrM as specified in
+    the ERA/ERTMS/033281 document.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50617-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50617'
+    partnumber: '2'

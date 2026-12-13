@@ -1,0 +1,83 @@
+---
+id: EVSEN60974132011
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Arc welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Welding clamp'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Arc welding equipment - Part 13: Welding clamp'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60974-13-2011
+docidentifier:
+- content: EVS-EN 60974-13:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60974 is applicable to clamps for arc welding processes,
+    designed to make an electrical connection to the workpiece without using tools.
+    This part of IEC 60974 is not applicable to clamps for underwater welding and
+    plasma cutting. This part of IEC 60974 specifies safety and performance requirements
+    of welding clamps. This part of IEC 60974 does not specify requirements for welding
+    cables.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60974-13:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60974-13:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.160.30
+    text: Welding equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60974'
+    partnumber: '13'

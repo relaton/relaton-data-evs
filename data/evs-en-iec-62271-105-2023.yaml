@@ -1,0 +1,99 @@
+---
+id: EVSENIEC622711052023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 105: Alternating current switch-fuse combinations for rated voltages
+    above 1 kV up to and including 52 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 105: Alternating current
+    switch-fuse combinations for rated voltages above 1 kV up to and including 52
+    kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62271-105-2023
+docidentifier:
+- content: EVS-EN IEC 62271-105:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62271-105:2021 applies to three-pole units for public and industrial
+    distribution systems which are functional assemblies of switches composed of switches
+    or switch-disconnectors and current-limiting fuses designed so as to be capable
+    of- breaking, at the rated voltage, any current up to and including the rated
+    short-circuit breaking current;- making, at the rated voltage, circuits to which
+    the rated short-circuit breaking current applies.This third edition cancels and
+    replaces the second edition published in 2012. This edition constitutes a technical
+    revision.This edition includes the following significant technical changes with
+    respect to the previous edition:- the document has been updated to be in alignment
+    with the second edition of IEC 62271-1:2017;- rated TRV has been removed (TRV
+    is only a test parameter), as in the latest revision of IEC 62271-100;- differentiation
+    has been introduced between requirements expressed for fulfilling the function
+    expected from a switch-fuse combination, from requirements only relevant when
+    the function is performed by a stand-alone device. The goal is to avoid duplication
+    or conflicts of requirements with a standard dealing with assemblies, when the
+    function is implemented within such an assembly.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-105:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-105:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '105'

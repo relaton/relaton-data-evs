@@ -1,0 +1,87 @@
+---
+id: EVSENISO191182011
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Encoding (ISO 19118:2011)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Encoding (ISO 19118:2011)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19118-2011
+docidentifier:
+- content: EVS-EN ISO 19118:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-11-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the requirements for defining encoding
+    rules for use for the interchange of data that conform to the geographic information
+    in the set of International Standards known as the “ISO 19100 series”. This International
+    Standard specifies - requirements for creating encoding rules based on UML schemas,
+    - requirements for creating encoding services, and - requirements for XML-based
+    encoding rules for neutral interchange of data. This International Standard does
+    not specify any digital media, does not define any transfer services or transfer
+    protocols, nor does it specify how to encode inline large images.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19118:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19118:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19118'

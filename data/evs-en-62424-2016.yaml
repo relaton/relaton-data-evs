@@ -1,0 +1,99 @@
+---
+id: EVSEN624242016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Representation of process control engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requests in P&I diagrams and data exchange between P&ID tools and PCE-CAE
+    tools
+  type: title-main
+- language: en
+  script: Latn
+  content: Representation of process control engineering - Requests in P&I diagrams
+    and data exchange between P&ID tools and PCE-CAE tools
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62424-2016
+docidentifier:
+- content: EVS-EN 62424:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62424:2016 specifies how process control engineering requests are
+    represented in a P&ID for automatic transferring data between P&ID and PCE tool
+    and to avoid misinterpretation of graphical P&ID symbols for PCE. It also defines
+    the exchange of process control engineering request relevant data between a process
+    control engineering tool and a P&ID tool by means of a data transfer language
+    (called CAEX). These provisions apply to the export/import applications of such
+    tools. This second edition cancels and replaces the first edition published in
+    2008. This edition constitutes a technical revision. It is a compatible extension
+    of the first edition. The main changes and extensions are:- updated definitions
+    and new definitions;- identification replaced with reference designation;- updated
+    PCE categories and process functions;- CAEX version 3.0, introduction of: native
+    multiple role support;- nested interfaces;- life cycle meta information;- a separate
+    Attribute library;- updated examples;- updated electronic data model of the PCE
+    request: new normative attribute library for basic PCE request attributes;- new
+    informative extended attribute library for further PCE request attributes;- new
+    informative electronic data model for the PCE request.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62424:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62424:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62424'

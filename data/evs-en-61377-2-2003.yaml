@@ -1,0 +1,94 @@
+---
+id: EVSEN6137722003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Combined testing -- Part 2: Chopper-fed direct current traction motors
+    and their control'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Rolling stock - Combined testing -- Part 2: Chopper-fed
+    direct current traction motors and their control'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61377-2-2003
+docidentifier:
+- content: EVS-EN 61377-2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to the combinations of motor(s), chopper and their control, and
+    its object is to specify a)the performance characteristics of electric drives
+    consisting of a chopper, direct current motors, and the related control system
+    b)methods of verifying these performance characteristics by tests. In traction
+    drives, a combined system with chopper and direct current motor(s) without any
+    control between the mechanical output and the chopper is not usual. It is not,
+    therefore, considered in this standard. IEC 60349-1 applies to chopper-fed direct
+    current motors, IEC 61287-1 to power electronic convertors, and IEC 60571 to electronic
+    equipments. As a consequence, IEC 60349-1 describes the tests to demonstrate the
+    compliance of the motor to its specification, while IEC 61287-1 does the same
+    for the chopper.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61377-2:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61377-2:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '45.060'
+    text: Railway rolling stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61377'
+    partnumber: '2'

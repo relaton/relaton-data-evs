@@ -1,0 +1,93 @@
+---
+id: EVSENISO131382012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Air quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sampling conventions for airborne particle deposition in the human respiratory
+    system (ISO 13138:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Air quality - Sampling conventions for airborne particle deposition in
+    the human respiratory system (ISO 13138:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13138-2012
+docidentifier:
+- content: EVS-EN ISO 13138:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies sampling conventions to define idealized
+    samplers for estimating the deposition of non-volatile, non-hygroscopic, non-fibrous
+    aerosols in five specific loci of the respiratory tract. The five loci consist
+    of the anterior and posterior areas of the nasal passages, the ciliated and non-ciliated
+    parts of the tracheobronchial area, and the alveolar (gas exchange) region. The
+    conventions are separated into three independent sampling efficiencies defined
+    in terms of thermodynamic diameter characterizing the diffusive (Brownian) motion
+    of sub-micrometre particles and four efficiencies in terms of aerodynamic diameter
+    >0,1 μm characterizing deposition by impaction, interception or gravitational
+    settling. Each conventional curve has been developed as an average of 12 deposition
+    curves corresponding to 12 breathing conditions ranging from sitting to heavy
+    exercise, male vs female, and breathing mode (mouth vs nasal breathing).
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13138:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13138:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.040.01
+    text: Air quality in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13138'

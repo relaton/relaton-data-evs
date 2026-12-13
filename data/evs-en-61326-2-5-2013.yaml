@@ -1,0 +1,102 @@
+---
+id: EVSEN61326252013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-5: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for devices with field bus interfaces according
+    to IEC 61784-1 (IEC 61326-2-5:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 2-5: Particular requirements -- Test configurations, operational
+    conditions and performance criteria for devices with field bus interfaces according
+    to IEC 61784-1 (IEC 61326-2-5:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61326-2-5-2013
+docidentifier:
+- content: EVS-EN 61326-2-5:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: In addition to the requirements of International Standard IEC 61326-1,
+    this part of IEC 61326 treats the particular features for EMC testing of field
+    devices with field bus interfaces. This part of IEC 61326 covers only the field
+    bus interface of the equipment. NOTE The other functions of the equipment remain
+    covered by other parts of IEC 61326 series. This part refers only to field devices
+    intended for use in process control and process measuring. In this standard field
+    devices with interfaces according to IEC 61784-1, CP 3/2 and CP 1/1 as defined
+    in IEC 61784 are covered. Other field busses may be included in future editions
+    of this standard. The IEC 61784-1 specifies a set of protocol specific communication
+    profiles based on IEC 61158. The manufacturer specifies the environment for which
+    the product is intended to be used and/or selects the appropriate test level specifications
+    of IEC 61326-1.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-2-5:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61326-2-5:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '33.100'
+    text: Electromagnetic compatibility (EMC)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: 2-5

@@ -1,0 +1,100 @@
+---
+id: EVSEN1633422020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Passenger alarm system
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: System requirements for urban rail'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Passenger alarm system - Part 2: System requirements
+    for urban rail'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16334-2-2020
+docidentifier:
+- content: EVS-EN 16334-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the characteristics of the Passenger Alarm System
+    (PAS) for Urban Rail.This document covers the PAS fitted to the passenger carrying
+    Urban Rail rolling stock and specifies:- the safety related requirements;- the
+    functional requirements of PAS triggered by passengers;- the requirements for
+    the communication channel between passengers and the driver or Operations Control
+    Centre (OCC);- the requirements for the functional behaviour of the PAS;- the
+    requirements for the degraded modes management;- the requirements for the Passenger
+    Alarm Device (PAD) and PAD area.This document is applicable to the categories
+    I to III of Urban Rail rolling stock defined in CEN/CLC Guide 26:- (I) metros;-
+    (II) trams;- (III) light rail.NOTE 1  CEN/CLC Guide 26 defines Metro, Tram and
+    Light Rail as public transport systems permanently guided at least by one rail,
+    intended for the operation of local, urban and suburban passenger services with
+    self-propelled vehicles and operated either segregated or not from general road
+    and pedestrian traffic.NOTE 2  The PAS function on existing vehicles may require
+    modification to work in conjunction with vehicles that comply with this document.NOTE
+    3  This document covers urban rail rolling stock, both with or without a driver.NOTE
+    4  For rolling stock devoted to suburban passenger services, this document applies
+    when the TSIs do not apply.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16334-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 45.060.20
+    text: Trailing stock
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16334'
+    partnumber: '2'

@@ -1,0 +1,100 @@
+---
+id: EVSENISO1854222014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standardized repair and maintenance information (RMI) terminology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Standardized process implementation requirements, Registration
+    Authority (ISO 18542-2:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Standardized repair and maintenance information (RMI)
+    terminology - Part 2: Standardized process implementation requirements, Registration
+    Authority (ISO 18542-2:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-18542-2-2014
+docidentifier:
+- content: EVS-EN ISO 18542-2:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-06-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the CEN standard specifies the requirements of the process
+    to standardize RMI terminology to be implemented into the RMI system for the purpose
+    of searching RMI. The process to create new and to maintain RMI terminology describes
+    each major step (from requesting a new term until the final approval and publication)
+    to be followed by the industry. The Registration Authority facilitates the standardization
+    and publication of new RMI terminology. The CEN standard itself does not include
+    any RMI terminology. It contains the link (URL) to the Internet based Web Site
+    where requests for new, negotiations for current and downloads of approved RMI
+    terminology can be carried out.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 18542-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 18542-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.43
+    text: Road vehicle engineering (Vocabularies)
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '18542'
+    partnumber: '2'

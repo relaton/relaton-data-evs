@@ -1,0 +1,105 @@
+---
+id: EVSENISO18282012
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Categorial structure for terminological systems of surgical procedures
+    (ISO 1828:2012)
+  type: title-main
+- language: en
+  script: Latn
+  content: Health informatics - Categorial structure for terminological systems of
+    surgical procedures (ISO 1828:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-1828-2012
+docidentifier:
+- content: EVS-EN ISO 1828:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-10-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This International Standard specifies the minimal characteristics of a
+    categorial structure for terminological systems of surgical procedures and the
+    minimal domain constraints to support interoperability, comparability and the
+    exchange of meaningful information on surgical procedures, independently of the
+    language, insofar as the significant differences are specified by the system.
+    NOTE 1 Further characteristics or more detailed value sets can be used for specific
+    purposes. NOTE 2 Categorial structures support interoperability by providing common
+    frameworks within which to develop terminological systems that can be related
+    to each other, and to analyse the properties of different terminological systems
+    in order to derive relationships between them. This International Standard is
+    applicable to terminological systems of surgical procedures in all surgical disciplines.
+    It covers only the terminology part, as defined in ISO 1087-1:2000, of the terminological
+    systems of surgical procedures. It is intended to be used by: - organizations
+    involved with the development or maintenance of terminological systems for surgical
+    procedures, namely for multipurpose terminological systems on a national or international
+    level; - organizations developing and maintaining software tools that allow natural
+    clinical language expressions analysis, generation and mapping to the main existing
+    terminological systems of surgical procedures. This International Standard is
+    intended to be used as an integrated part of computer-based applications and for
+    electronic health care records. It is of limited value for manual use. This International
+    Standard is not suitable for, nor intended for use by, individual clinicians or
+    hospital administrators. It is not the purpose of this International Standard
+    to standardize the end user terminological system or to conflict with the concept
+    systems embedded in national practice and languages.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1828:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1828:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1828'

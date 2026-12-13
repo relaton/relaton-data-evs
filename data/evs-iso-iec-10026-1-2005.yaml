@@ -1,0 +1,84 @@
+---
+id: EVSISOIEC1002612005
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Information technology — Open Systems Interconnection — Distributed Transaction
+    Processing — Part 1: OSI TP Model'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Information technology — Open Systems Interconnection — Distributed Transaction
+    Processing — Part 1: OSI TP Model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-iec-10026-1-2005
+docidentifier:
+- content: EVS-ISO/IEC 10026-1:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of ISO/IEC 10026: a) provides a general introduction to the
+    concepts and mechanisms defined in ISO/IEC 10026; b) defines a model of distributed
+    transaction processing; c) defines the requirements to be met by the OSI TP Service;
+    and d) takes into consideration the need to coexist with other Application Service
+    Elements, e.g. RDA (Remote Database Access), ROSE (Remote Operations Service Element),
+    and non-ROSE based applications. This part of ISO/IEC 10026 makes sufficient provisions
+    to allow the specification of transaction-mode communications services and protocols
+    that meet the properties of: atomicity, consistency, isolation, and durability
+    (the ACID properties), as defined in ISO/IEC 9804. This part of ISO/IEC 10026
+    does not specify individual implementations or products, nor does it constrain
+    the implementation of entities or interfaces within a computer system.'
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 10026-1:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10026'
+    partnumber: '1'

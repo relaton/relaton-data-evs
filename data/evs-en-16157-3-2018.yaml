@@ -1,0 +1,104 @@
+---
+id: EVSEN1615732018
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Situation Publication'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 3: Situation Publication'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16157-3-2018
+docidentifier:
+- content: EVS-EN 16157-3:2018
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies and defines component facets supporting the exchange
+    and shared use of data and information in the field of traffic and travel.The
+    component facets include the framework and context for exchanges, the modelling
+    approach, data content, data structure and relationships.This document is applicable
+    to:- traffic and travel information which is of relevance to road networks (non-urban
+    and urban),- public transport information that is of direct relevance to the use
+    of a road network (e.g. road link via train or ferry service),- traffic and travel
+    information in the case of Cooperative intelligent transport systems (C-ITS).This
+    document establishes specifications for data exchange between any two instances
+    of the following actors:- Traffic Information Centres (TICs),- Traffic Control
+    Centres (TCCs),- Service Providers (SPs),Use of this document can be applicable
+    for use by other actors.This document covers, at least, the following types of
+    informational content:- road traffic event information - planned and unplanned
+    occurrences both on the road network and in the surrounding environment,- operator-initiated
+    actions,- road traffic measurement data, status data, and travel time data,- travel
+    information relevant to road users, including weather and environmental information,-
+    road traffic management information and instructions relating to use of the road
+    network.This document specifies the informational structures, relationships, roles,
+    attributes and associated data types required for publishing situation traffic
+    and travel information within the DATEX II framework. This is specified as a DATEX
+    II Situation Publication sub-model which is part of the DATEX II platform independent
+    model, but this part excludes those elements that relate to:- location information
+    which are specified in FprEN 16157-2;-common information elements, which are specified
+    in EN 16157-7.
+copyright:
+- from: '2018'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-3:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16157'
+    partnumber: '3'

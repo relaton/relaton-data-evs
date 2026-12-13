@@ -1,0 +1,98 @@
+---
+id: EVSENISO131602015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Strontium 90 and strontium 89
+  type: title-main
+- language: en
+  script: Latn
+  content: Test methods using liquid scintillation counting or proportional counting
+    (ISO 13160:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Strontium 90 and strontium 89 - Test methods using liquid
+    scintillation counting or proportional counting (ISO 13160:2012)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13160-2015
+docidentifier:
+- content: EVS-EN ISO 13160:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the test methods and their associated
+    principles for the measurement of the activity of 90Sr in equilibrium with 90Y,
+    and 89Sr, pure beta-emitting radionuclides, in water samples. Different chemical
+    separation methods are presented to produce strontium and yttrium sources, the
+    activity of which is determined using a proportional counter (PC) or liquid scintillation
+    counter (LSC). The selection of the test method depends on the origin of the contamination,
+    the characteristics of the water to be analysed, therequired accuracy of test
+    results and the available resources of the laboratories.These test methods are
+    used for water monitoring following, past or present, accidental or routine, liquid
+    or gaseous discharges. It also covers the monitoring of contamination caused by
+    global fallout. When fallout occurs immediately following a nuclear accident,
+    the contribution of 89Sr to the total amount of strontium activity is not negligible.
+    This International Standard provides the test methods to determine the activity
+    concentration of 90Sr in presence of 89Sr.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13160:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13160:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13160'

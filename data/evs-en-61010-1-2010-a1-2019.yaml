@@ -1,0 +1,85 @@
+---
+id: EVSEN6101012010A12019
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61010-1-2010-a1-2019
+docidentifier:
+- content: EVS-EN 61010-1:2010/A1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61010 specifies general safety requirements for electrical test and measurement equipment, industrial process-control equipment and laboratory equipment. EN 61010-1:2010/A1:2019 modifies the European standard EN 61010-1:2010. The main text can be found in the standard’s history.\r\nIn this amendment you can find numerous significant changes:\r\n— symbols are the preferred marking method over warnings,\r\n— clearances and creepage distances in mains circuits of overvoltage category III and IV are subjected to dielectric testing in case of doubt,\r\n— the 500 VA power requirement of the a.c. dielectric strength test equipment is replaced by a requirement to maintain the test voltage throughout the test,\r\n— the requirements for protection against optical radiation are revised."
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-1:2010/A1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-1:2010/A1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61010'
+    partnumber: '1'

@@ -1,0 +1,113 @@
+---
+id: EVSEN6101020322012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control,
+    and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-032: Particular requirements for hand-held and hand-manipulated
+    current sensors for electrical test and measurement (IEC 61010-2-032:2012)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control,
+    and laboratory use - Part 2-032: Particular requirements for hand-held and hand-manipulated
+    current sensors for electrical test and measurement (IEC 61010-2-032:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61010-2-032-2012
+docidentifier:
+- content: EVS-EN 61010-2-032:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61010-2-032:2012 specifies safety requirements for HAND-HELD and hand-manipulated
+    current sensors described below. These current sensors are for measuring, detecting
+    or injecting current, or indicating current waveforms on circuits without physically
+    opening the current path of the circuit being measured. They may be stand-alone
+    current sensors or accessories to other equipment or parts of combined equipment
+    (see Figure 101). These include measurement circuits which are part of electrical
+    test and measurement equipment, laboratory equipment, or process control equipment.
+    The existence of these current sensors and circuits in equipment requires additional
+    protective means between the current sensor, the circuit and an OPERATOR. This
+    third edition cancels and replaces the second edition published in 2002. This
+    edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition: a) A new Type
+    D current sensor has been defined. b) The terminology for MEASUREMENT CATEGORY
+    I has changed. In this Part 2-032, it is termed ''not RATED for measurements within
+    MEASUREMENT CATEGORIES II, III, or IV''. c) Requirements for markings of measuring
+    circuit TERMINALS and JAWS have been modified. d) CLEARANCES and CREEPAGE DISTANCES
+    have been added for unmated measuring circuit TERMINALS. e) Requirements have
+    been added for specialized measuring circuit TERMINALS. f) The pull test for endcaps
+    of flexible current sensors has been revised. g) Requirements for output circuit
+    leads have been revised. h) Requirements have been added for temperature limits
+    and resistance to heat to prevent thermal HAZARDS from eddy currents and high
+    currents. i) Requirements for circuits or components used as TRANSIENT OVERVOLTAGE
+    limiting devices have been revised. j) Requirements have been added for low battery
+    indication. k) Requirements have been revised and added pertaining to REASONABLY
+    FORESEEABLE MISUSE of measuring circuits, including usage of the current sensor
+    in a manner that might cause arc flash. l) Requirements for MAINS voltage measuring
+    circuits have been added. m) Requirements to prevent HAZARDs from short-circuits
+    have been revised and located in a new Clause 102. n) ROUTINE TESTS have been
+    modified. o) Insulation requirements for measuring circuits have been primarily
+    located in Annex K. p) Annex AA has been added to describe the characteristics
+    of MEASUREMENT CATEGORIES. q) Annex BB has been added to describe HAZARDS that
+    may be encountered when using measuring circuits.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-2-032:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-2-032:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61010'
+    partnumber: 2-032

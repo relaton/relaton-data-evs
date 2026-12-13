@@ -1,0 +1,86 @@
+---
+id: EVSEN608482013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: GRAFCET specification language for sequential function charts (IEC 60848:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: GRAFCET specification language for sequential function charts (IEC 60848:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60848-2013
+docidentifier:
+- content: EVS-EN 60848:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the GRAFCET1 specification language
+    for the functional description of the behaviour of the sequential part of a control
+    system. This standard specifies the symbols and the rules for the graphical representation
+    of this language, as well as for its interpretation. This standard has been prepared
+    for automated production systems of industrial applications. However no particular
+    area of application is excluded. Methods of development of a specification that
+    makes use of GRAFCET are beyond the scope of this standard. One method is for
+    example the "SFC language" specified in IEC 61131-3, which defines a set of programming
+    languages for programmable controllers. NOTE See Annex C for further information
+    on the relations between IEC 60848 and implementation languages such as the SFC
+    of IEC 61131-3.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60848:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60848:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60848'

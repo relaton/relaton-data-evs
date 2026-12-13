@@ -1,0 +1,113 @@
+---
+id: EVSEN91252025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Quality management systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-deliverable software requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Aerospace series - Quality management systems - Non-deliverable software
+    requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9125-2025
+docidentifier:
+- content: EVS-EN 9125:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies the requirements for the effective control of
+    non-deliverable software. This document can be used during the design, development,
+    test, production, release, use, maintenance, and retirement of non-deliverable
+    software. This can include non-deliverable software procured from external suppliers
+    and utilized in the design, production, evaluation, test, acceptance, or calibration
+    of a deliverable product.This document focuses solely on the unique requirements
+    of the operational processes that pertain to non-deliverable software as identified
+    below:This document applies to non-deliverable software (including firmware) that
+    affects a deliverable product or service. Following are several applications and
+    supporting examples of non-deliverable software that is within the scope of this
+    document:—  design and development: modelling, simulation, virtual reality, virtual
+    machine, computer-aided design (CAD), three-dimensional (3D) modelling and analysis
+    tools, software compiler, and code generators;—  manufacturing: additive manufacturing,
+    computer numerical controlled (CNC) programs, robotics, factory automation, tools
+    that load deliverable software, software used in special process (e.g. heat treat,
+    shot peen, sonic wall inspection), and automated manufacturing software (i.e.
+    pick and place);—  verification, validation and maintenance: coordinate measuring
+    machine (CMM) programs, hardware or software qualification, code coverage, test
+    scripts, analysis tools, acceptance test, production acceptance, calibration (inspection,
+    test or calibration), simulator, emulator, and software used in post-delivery
+    service provisions.The following types of software are not within scope of this
+    document:—  deliverable software (refer to EN 9115);—  manufacturing and measuring
+    equipment embedded software (e.g. operating system, drivers);—  enterprise or
+    office software (e.g. MS Office, word processing or spreadsheet applications,
+    Teams, network software, email, employee management system).Operational processes
+    not covered in this document are addressed by the respective organization’s quality
+    management system (QMS), based on the EN 9100-series (i.e. EN 9100, EN 9110, EN
+    9120) and/or ISO 9001 standards.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9125:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '35.080'
+    text: Software
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9125'

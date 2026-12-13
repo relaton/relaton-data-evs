@@ -1,0 +1,73 @@
+---
+id: EVSEN2999212000
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Financial transaction cards
+  type: title-main
+- language: en
+  script: Latn
+  content: "Messages between the integrated circuit card and the card accepting device -\r\nPart 1: Concepts and structures"
+  type: title-part
+- language: en
+  script: Latn
+  content: "Financial transaction cards - Messages between the integrated circuit card and the card accepting device -\r\nPart 1: Concepts and structures"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-29992-1-2000
+docidentifier:
+- content: EVS-EN 29992-1:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: No scope available.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 29992-1:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '29992'
+    partnumber: '1'

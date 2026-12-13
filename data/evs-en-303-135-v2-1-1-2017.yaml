@@ -1,0 +1,100 @@
+---
+id: EVSEN303135V2112017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility and Radio spectrum Matters (ERM); Coastal
+    Surveillance, Vessel Traffic Services and Harbour Radars (CS/VTS/HR); Harmonised
+    Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility and Radio spectrum Matters (ERM); Coastal
+    Surveillance, Vessel Traffic Services and Harbour Radars (CS/VTS/HR); Harmonised
+    Standard covering the essential requirements of article 3.2 of the Directive 2014/53/EU
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-135-v2-1-1-2017
+docidentifier:
+- content: EVS-EN 303 135 V2.1.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Surveillance (CS) or Harbour Radar Systems with the following characteristics:•
+    Utilizing modulated or unmodulated pulses.• Transmitter Peak Envelope Power up
+    to 100 kW.• The transceiver-antenna connection is using a hollow metallic rectangular
+    waveguide.• The antenna is rotating, waveguide- based and passive.• At the transceiver
+    output an RF-circulator is used.NOTE 1: Since transceiver and antenna are hollow
+    metallic rectangular waveguide based, the frequency range formeasurements that
+    needs to be addressed covers 6,56 GHz to 26 GHz. The lower limit of this frequencyrange
+    is obtained as cut-off frequency of the combination of WR112/R84 taper section
+    and a WR90/R100Waveguide as defined by IEC 60153-2 [i.2]. The upper limit corresponds
+    to the upper limit stated inERC/Recommendation 74-01 [i.4]. Other types of waveguide
+    may be used by the same principles toobtain complete measurement coverage of the
+    frequency range of the output flange of the equipmentunder test.NOTE 2: Since
+    at the transceiver output an RF circulator is used, it is assumed that the transceiver
+    characteristicsremain independent from the antenna.NOTE 3: According to article
+    5 of the ITU Radio Regulations [i.5] there are a number of bands between 8,5 GHzand
+    10 GHz that are allocated to Radiolocation service. There are national deviations
+    to the detailed bandusages, but the basic spectrum usage regulation is the same.Table
+    1: Radiolocation service frequency bands [GHz]8 500 - 8 5508 550 - 8 6508 650
+    - 8 7508 750 - 8 8508 850 - 9 0009 000 - 9 2009 200 - 9 3009 300 - 9 5009 500
+    - 9 8009 800 - 9 9009 900 - 10 000The present document contains requirements to
+    demonstrate that "...radio equipment shall be so constructed that it both effectively
+    uses and supports the efficient use of radio spectrum in order to avoid harmful
+    interference" [i.1].In addition to the present document, other ENs that specify
+    technical requirements in respect of essential requirements under other parts
+    of article 3 of the Radio Equipment Directive [i.1] may apply to equipment within
+    the scope of the present document.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 303 135 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 135

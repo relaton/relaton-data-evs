@@ -1,0 +1,105 @@
+---
+id: EVSEN606952132010
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fire hazard testing
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-13: Glowing/hot-wire based test methods'
+  type: title-main
+- language: en
+  script: Latn
+  content: Glow-wire ignition temperature (GWIT) test method for materials
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fire hazard testing - Part 2-13: Glowing/hot-wire based test methods -
+    Glow-wire ignition temperature (GWIT) test method for materials'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60695-2-13-2010
+docidentifier:
+- content: EVS-EN 60695-2-13:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60695 specifies the details of the glow-wire test to be
+    applied to test specimens of solid electrical insulating materials or other solid
+    materials for ignitability testing to determine the glow-wire ignition temperature
+    (GWIT). The GWIT is the temperature which is 25 K (or 30 K) higher than the maximum
+    test temperature, determined during this standardized procedure, at which the
+    tested material a) does not ignite, or b) if sustained and continuous flaming
+    combustion does not occur for a time longer than 5 s for any single flame event
+    and the specimen is not totally consumed. This test is a materials test carried
+    out on a series of standard test specimens. The data obtained, along with data
+    from the glow-wire flammability index (GWFI) test method for materials, IEC 60695-2-12,
+    can then be used in a preselection process in accordance with IEC 60695-1-30 to
+    judge the ability of materials to meet the requirements of IEC 60695-2-11. NOTE
+    As an outcome of conducting a fire hazard assessment, an appropriate series of
+    preselection flammability and ignition tests may allow a reduction of end product
+    testing. This basic safety publication is intended for use by technical committees
+    in the preparation of standards in accordance with the principles laid down in
+    IEC Guide 104 and ISO/IEC Guide 51. One of the responsibilities of a technical
+    committee is, wherever applicable, to make use of basic safety publications in
+    the preparation of its publications. The requirements, test methods or test conditions
+    of this basic safety publication will not apply unless specifically referred to
+    or included in the relevant publications.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60695-2-13:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60695-2-13:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60695'
+    partnumber: 2-13

@@ -1,0 +1,120 @@
+---
+id: EVSEN3025741V2122017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Satellite Earth Stations and Systems (SES); Harmonised Standard for Mobile
+    Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space)
+    and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands covering the essential
+    requirements of article 3.2 of the Directive 2014/53/EU; Part 1: Complementary
+    Ground Component (CGC) for wideband systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Satellite Earth Stations and Systems (SES); Harmonised Standard for Mobile
+    Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space)
+    and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands covering the essential
+    requirements of article 3.2 of the Directive 2014/53/EU; Part 1: Complementary
+    Ground Component (CGC) for wideband systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-302-574-1-v2-1-2-2017
+docidentifier:
+- content: EVS-EN 302 574-1 V2.1.2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document applies to Complementary Ground Components (CGC)
+    operating as part of a satellite network.The present document covers two types
+    of CGC:• Conventional CGC:- Clauses 4 and 5 according to ETSI EN 301 908-18 [16]
+    for W_CDMA- Clauses 8 and 9 according to ETSI EN 301 908-14 [10] for E-UTRA• Aeronautical
+    CGCThese Complementary Ground Components (CGC) transmit only to the User Equipment/
+    Aeronautical Terminal ortransmit and receive to/from the User Equipment/ Aeronautical
+    Terminal in the frequency bands allocated to the MobileSatellite Service (MSS)
+    on a primary basis as defined in table 1.NOTE 1: The CGC may include various types
+    of interfaces, to terrestrial and/or satellite networks, but theirspecifications
+    are out of the scope of the present document.The present document applies to Complementary
+    Ground Component (CGC) radio equipment type deployed in MobileSatellite Services
+    systems which have the following characteristics:• These CGCs may have both transmit
+    and receive capabilities and are part of a hybrid Satellite/terrestrialnetwork.•
+    These CGCs operate with an assigned channel signal bandwidth (CBw) of 1 MHz or
+    greater.• The conventional CGCs may be local coverage, medium coverage or wide
+    coverage ground components.• The aeronautical CGCs may transmit/receive toward/from
+    terminal mounted on aircraft (AeronauticalTerminal).• These CGCs may be an element
+    in a multi-mode base station. It may consist of a number of modules withassociated
+    connections, or may be a self-contained single unit.If the CGC is an element in
+    a multi-mode base station, unless otherwise stated in the present document, its
+    requirementsapply only to the CGC element of the terminal operating in the Mobile
+    Satellite Service (MSS) frequency bands givenin table 1.The present document applies
+    to the following terminal equipment types:1) Complementary Ground Components for
+    Wideband Satellite Systems.This radio equipment type is capable of operating in
+    all or any part of the frequency bands given in table 1.Table 1: Mobile Satellite
+    Service Complementary Ground Component frequency bandsOperating band I,  Direction
+    of transmission CGC frequency bandsTransmit 2 170 MHz to 2 200 MHzReceive 1 980
+    MHz to 2 010 MHzThe present document only applies to the radio interface between
+    the conventional CGC and the User Equipment orbetween aeronautical CGC and Aeronautical
+    Terminal.The present document is intended to cover the provisions of Directive
+    2014/53/EU [13] (RE Directive) article 3.2 whichstates that "Radio equipment shall
+    be so constructed that it both effectively uses and supports the efficient use
+    of radiospectrum in order to avoid harmful interference".NOTE 2: In addition to
+    the unwanted emission limits defined in clauses 4.2.2 and 5.2.2 of the present
+    document,additional operational constraints may be required to prevent harmful
+    interference into services operatingin the neighbouring bands outside the operational
+    band defined in table 1.ETSI12 ETSI EN 302 574-1 V2.1.2 (2016-09)In addition to
+    the present document, other ENs that specify technical requirements in respect
+    of essential requirementsunder other parts of article 3 of the Directive 2014/53/EU
+    [13] may apply to equipment within the scope of the presentdocument.NOTE 3: A
+    list of such ENs is included on the web site http://www.newapproach.org.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 302 574-1 V2.1.2
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 302 574
+    partnumber: '1'

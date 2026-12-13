@@ -1,0 +1,90 @@
+---
+id: EVSENIEC622711122021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 112: Alternating current high-speed earthing switches for secondary
+    arc extinction on transmission lines'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 112: Alternating current
+    high-speed earthing switches for secondary arc extinction on transmission lines'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62271-112-2021
+docidentifier:
+- content: EVS-EN IEC 62271-112:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62271 applies to AC high-speed earthing switches(hereafter
+    termed HSES) designed for indoor and outdoor installation and for operation at
+    service frequencies of 50 Hz and 60 Hz on systems having voltages of 550 kV and
+    above.HSESs described in this document are intended to extinguish the secondary
+    arc remaining after clearing faults on transmission lines by the circuit-breakers.For
+    more detailed information on HSESs, refer to Annex A.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-112:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62271-112:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '112'

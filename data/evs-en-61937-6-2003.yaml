@@ -1,0 +1,88 @@
+---
+id: EVSEN6193762003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Audio
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interface for non-linear PCM encoded audio bitstreams applying IEC 60958
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Non-linear PCM bitstreams according to the MPEG-2 AAC format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital Audio - Interface for non-linear PCM encoded audio bitstreams
+    applying IEC 60958 - Part 6: Non-linear PCM bitstreams according to the MPEG-2
+    AAC format'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61937-6-2003
+docidentifier:
+- content: EVS-EN 61937-6:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the method for the digital audio interface specified in IEC 60958
+    to convey non-linear PCM bitstreams encoded in accordance with the MPEG-2 AAC
+    (Advanced Audio Coding) format.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61937-6:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61937-6:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61937'
+    partnumber: '6'

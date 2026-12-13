@@ -1,0 +1,92 @@
+---
+id: EVSEN1660270102015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Qualification of printed circuit boards
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Qualification of printed circuit boards
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-10-2015
+docidentifier:
+- content: EVS-EN 16602-70-10:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This Standard defines the requirements for evaluation, qualification and
+    maintenance of qualification of PCB manufacturers for different types of PCBs.
+    This Standard is applicable to the following type of PCBs: - Rigid PCBs (single-sided,
+    double-sided, multilayer, sequential-laminated multilayer, metal core) - Flexible
+    PCB (single-sided and double-sided) - Rigid-flex PCBs (multilayer and sequential-laminated
+    multilayer) - High frequency PCBs - Special PCBs. PCBs are used for the mounting
+    of components in order to produce PCB assemblies performing complex electrical
+    functions. The PCBs are subjected to thermal and mechanical shocks during their
+    assembly such as mounting of components by soldering, rework and repair under
+    normal terrestrial conditions, and in addition the complex PCB assembly are subjected
+    to the environment imposed by launch and space flights. This standard may be tailored
+    for the specific characteristics and constraints of a space project in conformance
+    with ECSS-S-ST-00.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-10C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-10:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-10

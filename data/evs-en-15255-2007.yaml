@@ -1,0 +1,84 @@
+---
+id: EVSEN152552007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Sensible room cooling load calculation
+  type: title-main
+- language: en
+  script: Latn
+  content: General criteria and validation procedures
+  type: title-part
+- language: en
+  script: Latn
+  content: Thermal performance of buildings - Sensible room cooling load calculation
+    - General criteria and validation procedures
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15255-2007
+docidentifier:
+- content: EVS-EN 15255:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard sets out the level of input and output data, and
+    prescribes the boundary conditions required for a calculation method of the sensible
+    cooling load of a single room under constant or/and floating temperature taking
+    into account the limit of the peak cooling load of the system. It includes a classification
+    scheme of the calculation method and the criteria to be met by a calculation method
+    in order to comply with this European Standard.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15255:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  - code: 91.140.99
+    text: Other installations in buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15255'

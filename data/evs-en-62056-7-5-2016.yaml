@@ -1,0 +1,93 @@
+---
+id: EVSEN62056752016
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The dlms/cosem suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7-5: Local data transmission profiles for Local Networks (LN)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The dlms/cosem suite - Part 7-5:
+    Local data transmission profiles for Local Networks (LN)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62056-7-5-2016
+docidentifier:
+- content: EVS-EN 62056-7-5:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62056-7-5:2016 specifies DLMS/COSEM communication profiles for transmitting
+    metering data modelled by COSEM interface objects through a Local Data Transmission
+    Interface (LDTI). The LDTI may be part of a meter or of a Local Network Access
+    Point (LNAP) hosting a DLMS/COSEM server.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62056-7-5:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62056-7-5:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62056'
+    partnumber: 7-5

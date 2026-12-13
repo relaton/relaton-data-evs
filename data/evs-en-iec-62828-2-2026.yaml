@@ -1,0 +1,93 @@
+---
+id: EVSENIEC6282822026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reference conditions and procedures for testing industrial and process
+    measurement transmitters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Specific procedures for pressure transmitters'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Reference conditions and procedures for testing industrial and process
+    measurement transmitters - Part 2: Specific procedures for pressure transmitters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62828-2-2026
+docidentifier:
+- content: EVS-EN IEC 62828-2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62828 establishes specific procedures for testing pressure
+    process measurement transmitters (PMT) used in measuring and control systems for
+    industrial processes and for machinery.A pressure PMT can feature a remote seal
+    to bring the process variable to the sensing element in the PMT. When the remote
+    seal cannot be separated from the PMT, the complete device is tested.For general
+    test procedures, reference is made to IEC 62828-1, which is applicable to all
+    types of process measurement transmitters.NOTE In industrial and process applications,
+    to indicate the process measurement transmitters, it is common also to use the
+    terms "industrial transmitters", or "process transmitters".
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62828-2:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62828-2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62828'
+    partnumber: '2'

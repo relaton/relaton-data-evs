@@ -1,0 +1,75 @@
+---
+id: EVS8482013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Sewer systems outside buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: Sewer systems outside buildings
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-848-2013
+docidentifier:
+- content: EVS 848:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to the design of  outside building self-flowing sewage
+    networks, this means sewer systems from building or from storm water gully  up
+    to treatment plant. Sewer piping and manifolds installed under buildings are included
+    in the network when they are not part of site sewer system.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS 848:2013/AC:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.30
+    text: Sewage water
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.140.80
+    text: Drainage systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '848'

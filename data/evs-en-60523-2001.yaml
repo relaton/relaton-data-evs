@@ -1,0 +1,82 @@
+---
+id: EVSEN605232001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Direct-current potentiometers
+  type: title-main
+- language: en
+  script: Latn
+  content: Direct-current potentiometers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60523-2001
+docidentifier:
+- content: EVS-EN 60523:2001
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to d.c. potentiometers assembled from resistors and
+    switches and operating entirely on direct current, having accuracy classes of
+    0.0005 ... 0.1 (5 ppM ... 1000 ppM parts per million). Is applies also to auxiliary
+    equipment which is a built-in part of the potentiometer.  This standard does not
+    apply to potentiometers which are set automatically or semi-automatically nor
+    to those which also employ graduations on the null detector to obtain a part of
+    the indicated value, nor to external auxiliary equipment used with the potentiometer.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60523:1975+A2:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60523:1993+A2:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60523'

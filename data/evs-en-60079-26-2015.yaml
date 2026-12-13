@@ -1,0 +1,96 @@
+---
+id: EVSEN60079262015
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 26: Equipment with equipment protection level (EPL) Ga'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 26: Equipment with equipment protection level
+    (EPL) Ga'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60079-26-2015
+docidentifier:
+- content: EVS-EN 60079-26:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60079 specifies alternative requirements for construction,
+    test and marking for electrical equipment that provides Equipment Protection Level
+    (EPL) Ga when single standardised Types of Protection (e.g. Ex “ia” , Ex “ma”,
+    Ex “da”) cannot be applied. Thisstandard also applies to equipment mounted across
+    a boundary where different Equipment Protection Levels may be required.EXAMPLE:
+    Equipment installed in the wall of a storage vessel containing Zone 0 (requiring
+    EPL Ga) inside an area defined as Zone 1 (requiring EPL Gb).This electrical equipment,
+    within the operational parameters specified by the manufacturer, ensures a very
+    high Level of Protection that includes rare malfunctions related to the equipment
+    or two malfunctions occurring independently of each other.NOTE A malfunction may
+    result from a failure of the component parts of the electrical equipment or from
+    anticipated externally applied influences. Two independent malfunctions which
+    may occur more frequently and which, separately, would not create an ignition
+    hazard but which, in combination, could create a potential ignition hazard, are
+    regarded as occurring together to form a rare malfunction.This standard supplements
+    and modifies the general requirements of IEC 60079-0. Where a requirement of this
+    standard conflicts with a requirement of IEC 60079-0, the requirement ofthis standard
+    takes precedence.'
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079-26:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60079-26:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60079'
+    partnumber: '26'

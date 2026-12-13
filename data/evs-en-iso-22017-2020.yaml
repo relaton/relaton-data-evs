@@ -1,0 +1,118 @@
+---
+id: EVSENISO220172020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidance for rapid radioactivity measurements in nuclear or radiological
+    emergency situation (ISO 22017:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Water quality - Guidance for rapid radioactivity measurements in nuclear
+    or radiological emergency situation (ISO 22017:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-22017-2020
+docidentifier:
+- content: EVS-EN ISO 22017:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides guidelines for testing laboratories wanting to use
+    rapid test methods on water samples that may be contaminated following a nuclear
+    or radiological emergency incident. In an emergency situation, consideration should
+    be given to:— taking into account the specific context for the tests to be performed,
+    e.g. a potentially high level of contamination;— using or adjusting, when possible,
+    radioactivity test methods implemented during routine situations to obtain a result
+    rapidly or, for tests not performed routinely, applying specific rapid test methods
+    previously validated by the laboratory, e.g. for 89Sr determination;— preparing
+    the test laboratory to measure a large number of potentially contaminated samples.The
+    aim of this document is to ensure decision makers have reliable results needed
+    to take actions quickly and minimize the radiation dose to the public.Measurements
+    are performed in order to minimize the risk to the public by checking the quality
+    of water supplies. For emergency situations, test results are often compared to
+    operational intervention levels.NOTE Operational intervention levels (OILs) are
+    derived from IAEA Safety Standards[8] or national authorities[9].A key element
+    of rapid analysis can be the use of routine methods but with a reduced turnaround
+    time. The goal of these rapid measurements is often to check for unusual radioactivity
+    levels in the test sample, to identify the radionuclides present and their activity
+    concentration levels and to establish compliance of the water with intervention
+    levels[10][11][12]. It should be noted that in such circumstances, validation
+    parameters evaluated for routine use (e.g. reproducibility, precision, etc.) may
+    not be applicable to the modified rapid method. However, due to the circumstances
+    arising after an emergency, the modified method may still be fit-for-purpose although
+    uncertainties associated with the test results need to be evaluated and may increase
+    from routine analyses.The first steps of the analytical approach are usually screening
+    methods based on gross alpha and gross beta test methods (adaptation of ISO 10704
+    and ISO 11704) and gamma spectrometry (adaptation of ISO 20042, ISO 10703 and
+    ISO 19581). Then, if required[13], test method standards for specific radionuclides
+    (see Clause 2) are adapted and applied (for example, 90Sr measurement according
+    to ISO 13160) as proposed in Annex A.This document refers to published ISO documents.
+    When appropriate, this document also refers to national standards or other publicly
+    available documents.Screening techniques that can be carried out directly in the
+    field are not part of this document.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22017:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22017:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '22017'

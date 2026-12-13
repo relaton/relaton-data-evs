@@ -1,0 +1,92 @@
+---
+id: EVSISO86012011
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data elements and interchange formats
+  type: title-intro
+- language: en
+  script: Latn
+  content: Information interchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Representation of dates and times (ISO 8601:2004)
+  type: title-part
+- language: en
+  script: Latn
+  content: Data elements and interchange formats - Information interchange - Representation
+    of dates and times (ISO 8601:2004)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-8601-2011
+docidentifier:
+- content: EVS-ISO 8601:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard is applicable whenever representation of dates
+    in the Gregorian calendar, times in the 24-hour timekeeping system, time intervals
+    and recurring time intervals or of the formats of these representations are included
+    in information interchange. It includes - calendar dates expressed in terms of
+    calendar year, calendar month and calendar day of the month; - ordinal dates expressed
+    in terms of calendar year and calendar day of the year; - week dates expressed
+    in terms of calendar year, calendar week number and calendar day of the week;
+    - local time based upon the 24-hour timekeeping system; - Coordinated Universal
+    Time of day; - local time and the difference from Coordinated Universal Time;
+    - combination of date and time of day; - time intervals; - recurring time intervals.
+    This International Standard does not cover dates and times where words are used
+    in the representation and dates and times where characters are not used in the
+    representation. This International Standard does not assign any particular meaning
+    or interpretation to any data element that uses representations in accordance
+    with this International Standard. Such meaning will be determined by the context
+    of the application.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8601:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.140.30
+    text: Documents in administration, commerce and industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '8601'

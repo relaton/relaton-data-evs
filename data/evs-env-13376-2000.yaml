@@ -1,0 +1,80 @@
+---
+id: EVSENV133762000
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data description
+  type: title-main
+- language: en
+  script: Latn
+  content: Rules for application schemas
+  type: title-part
+- language: en
+  script: Latn
+  content: Geographic information - Data description - Rules for application schemas
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-env-13376-2000
+docidentifier:
+- content: EVS-ENV 13376:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European prestandard gives the rules for using the Geographic Informatioon
+    European prestandards and the data description techniques for develpoping applications
+    for geographic information.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ENV 13376:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '07.040'
+    text: Astronomy. Geodesy. Geography
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13376'

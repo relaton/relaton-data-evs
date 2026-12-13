@@ -1,0 +1,76 @@
+---
+id: EVSEN15732000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bar coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multi-industry transport label
+  type: title-main
+- language: en
+  script: Latn
+  content: Bar coding - Multi-industry transport label
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1573-2000
+docidentifier:
+- content: EVS-EN 1573:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the general requirements for the design
+    of bar coded transport labels for use by a wide range of industries. It provides
+    for traceability of transported units by automatic access via a "license plate"
+    printed in bar code and supplemented where necessary by other identified data
+    presented both in bar code and human readable form.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1573:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1573'

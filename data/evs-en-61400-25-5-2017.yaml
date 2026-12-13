@@ -1,0 +1,97 @@
+---
+id: EVSEN614002552017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 25-5: Communications for monitoring and control of wind power plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: Compliance testing
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 25-5: Communications for monitoring
+    and control of wind power plants - Compliance testing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-25-5-2017
+docidentifier:
+- content: EVS-EN 61400-25-5:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2018-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61400-25-5:2017 specifies standard techniques for testing of compliance
+    of implementations, as well as specific measurement techniques to be applied when
+    declaring performance parameters. The use of these techniques will enhance the
+    ability of users to purchase systems that integrate easily, operate correctly,
+    and support the applications as intended. This part of IEC 61400-25 defines: the
+    methods and abstract test cases for compliance testing of server and client devices
+    used in wind power plants; the metrics to be measured in said devices according
+    to the communication requirements specified in IEC 61400-25 (all parts). This
+    new edition includes the following significant technical changes with respect
+    to the previous edition: - harmonization with structure and test cases in IEC
+    61850-10:2012; - reduction of overlap between standards and simplification by
+    increased referencing to the IEC 61850 standard series'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-25-5:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-25-5:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: 25-5

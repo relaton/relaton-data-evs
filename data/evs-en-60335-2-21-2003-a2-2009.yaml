@@ -1,0 +1,84 @@
+---
+id: EVSEN603352212003A22009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Safety -- Part 2-21: Particular requirements for storage water heaters'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Safety -- Part 2-21: Particular
+    requirements for storage water heaters'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-21-2003-a2-2009
+docidentifier:
+- content: EVS-EN 60335-2-21:2003/A2:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the safety of electric storage water heaters for household and
+    similar purposes and intended for heating water below boiling temperature, their
+    rated voltage being not more than 250 V for single-phase appliances and 480 V
+    for other appliances.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-21:2002/A2:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-21:2003/A2:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: 91.140.65
+    text: Water heating equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-21

@@ -1,0 +1,75 @@
+---
+id: EVSEN602282005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conductors of insulated cables
+  type: title-main
+- language: en
+  script: Latn
+  content: Conductors of insulated cables
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60228-2005
+docidentifier:
+- content: EVS-EN 60228:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Specifies standardized nominal cross-section areas from 0,5 mm2 to 2 000
+    mm2, numbers and diameters of wires and resistance values of conductors in electric
+    cables and flexible cords. Classifies conductors for: 1.Cables for fixed installations
+    -Class 1, solid conductors; -Class 2, stranded conductors. 2.Flexible copper conductors
+    -Class 5, -Class 6 (more flexible than Class 5). Includes table of temperature
+    correction factors kt for conductor resistance to correct the measured resistance
+    at t °C to 20°C. Does not apply to conductors for telecommunication purposes.
+    Applies to conductors of special design only when stated in the specification
+    for the type of cable. Conductors of special design are, for example. conductors
+    for pressure cables, conductors in extra-flexible welding cables or in special
+    types of flexible cables for having the cores twisted together with unusually
+    short lays. This publication supersedes EN 60180 (1965). Note: -In this edition,
+    the number of classes of conductors has been reduced from 6 to 4.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60228:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60228:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.060.20
+    text: Cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60228'

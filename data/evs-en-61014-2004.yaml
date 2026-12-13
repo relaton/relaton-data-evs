@@ -1,0 +1,89 @@
+---
+id: EVSEN610142004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Programmes for reliability growth
+  type: title-main
+- language: en
+  script: Latn
+  content: Programmes for reliability growth
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61014-2004
+docidentifier:
+- content: EVS-EN 61014:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies requirements and gives guidelines for the exposure and removal
+    of weaknesses in hardware and software items for the purpose of reliability growth.
+    Applies when the product specification calls for a reliability growth programme
+    of equipment (electronic, electromechanical and mechanical hardware as well as
+    software) or when it is known that the design is unlikely to meet the requirements
+    without improvement. The main changes with respect to the previous edition are
+    listed below. A subclause on planning reliability growth in the design phase has
+    been added. A subclause on management aspects covering both reliability growth
+    in design and the test phase has been added. A clause on reliability growth in
+    the field has been added
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61014:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61014:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.40
+    text: Research and development
+  - code: 03.120.01
+    text: Quality in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61014'

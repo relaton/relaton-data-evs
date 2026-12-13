@@ -1,0 +1,92 @@
+---
+id: EVSEN6090482014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Measurement of spectral responsivity of a photovoltaic (PV) device'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Photovoltaic devices - Part 8: Measurement of spectral responsivity of
+    a photovoltaic (PV) device'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60904-8-2014
+docidentifier:
+- content: EVS-EN 60904-8:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the requirements for the measurement
+    of the spectral responsivity of both linear and non-linear photovoltaic devices.
+    It is only applicable to singlejunction devices. The spectral responsivity of
+    a photovoltaic device is used in cell development and cell analysis, as it provides
+    a measure of recombination and other processes occurring inside the semiconductor
+    or cell material system. The spectral responsivity of a photovoltaic device is
+    used for the correction of the spectral mismatch if a PV device is calibrated
+    in a setup where the measurement spectrum is different from the reference spectral
+    irradiance data given in IEC 60904-3 and a reference device with a different spectral
+    responsivity to the device under test is used. This procedure is given in IEC
+    60904-7.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60904-8:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60904-8:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60904'
+    partnumber: '8'

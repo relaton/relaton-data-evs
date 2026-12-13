@@ -1,0 +1,71 @@
+---
+id: EVSTBR0132001
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Business TeleCommunications (BTC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 2048 kbit/s digital structured leased lines (D2048S)
+  type: title-main
+- language: en
+  script: Latn
+  content: Attachment requirements for terminal equipment interface
+  type: title-part
+- language: en
+  script: Latn
+  content: Business TeleCommunications (BTC) - 2048 kbit/s digital structured leased
+    lines (D2048S) - Attachment requirements for terminal equipment interface
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-tbr-013-2001
+docidentifier:
+- content: EVS-TBR 013:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This TBR specifies the attachment requirements and corresponding test principles
+    for a terminal equipment interface for connection to the Network Termination Points
+    (NTPs) of ONP 2048 kbit/s digital structured leased lines (D2048S) using 120 õ
+    interfaces with an information rate of 1984 kbit/s without restriction on binary
+    content. A terminal equipment interface that conforms to this TBR will also conform
+    with TBR 012 forconnection to an ONP 2048 kbit/s unstructured leased line.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: TBR 13
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

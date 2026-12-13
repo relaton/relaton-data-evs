@@ -1,0 +1,87 @@
+---
+id: EVSEN623862072009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital addressable lighting interface
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 207: Particular requirements for control gear"
+  type: title-main
+- language: en
+  script: Latn
+  content: LED modules (device type 6)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Digital addressable lighting interface -  Part 207: Particular requirements
+    for control gear - LED modules (device type 6)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62386-207-2009
+docidentifier:
+- content: EVS-EN 62386-207:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a protocol and test procedures for
+    the control by digital signals of electronic control gear for use on a.c. or d.c.
+    supplies, associated with LED modules.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62386-207:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62386-207:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.140.50
+    text: Lighting installation systems
+  - code: 29.140.99
+    text: Other standards related to lamps
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62386'
+    partnumber: '207'

@@ -1,0 +1,82 @@
+---
+id: EVSENIEC60079112024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11: Equipment protection by intrinsic safety "i"'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 11: Equipment protection by intrinsic safety
+    "i"'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60079-11-2024
+docidentifier:
+- content: EVS-EN IEC 60079-11:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60079-11 specifies constructing and testing intrinsically safe apparatus intended for use in an explosive atmosphere. It also includes associated apparatus which is intended for connection to intrinsically safe circuits that enter such atmospheres.\r\nThis type of protection applies to electrical equipment in which the electrical circuits themselves are incapable of causing ignition of a surrounding explosive atmosphere. This includes electrical equipment that contains circuits that are intrinsically safe only under certain conditions, for example under battery supply with mains supply removed.\r\nIEC 60079-11 is also applicable to electrical equipment or parts of electrical equipment located outside the explosive atmosphere or protected by another Type of Protection listed in IEC 60079-0, where the intrinsic safety of the electrical circuits in the explosive atmosphere may depend upon the design and construction of such electrical equipment or parts of such electrical equipment. The electrical circuits exposed to the explosive atmosphere are assessed for use in such an atmosphere by applying this standard.\r\nIEC 60079-11 applies to sensors connected to intrinsically safe circuits but does not apply to the protection of catalytic elements for Group IIC or Group IIB + H2. The requirements for intrinsically safe systems are provided in IEC 60079-25. IEC 60079-11 supplements and modifies the general requirements of IEC 60079-0, except as indicated in Table 1. \r\nUnless otherwise stated, the requirements in IEC 60079-11 apply to both intrinsically safe apparatus and associated apparatus and the generic term \"apparatus\" is used throughout the standard. As this standard applies only to electrical equipment, the term \"equipment\" used in the standard always means “electrical equipment”.\r\nIEC 60079-11 applies to apparatus for use under the atmospheric conditions of IEC 60079-0 with additional requirements for use at lower atmospheric pressures from 60 kPa (0,6 bar) to 110 kPa (1,1 bar).\r\nIEC 60079-11:2023 text has been approved in Europe as EN IEC 60079-11:2024 without any changes."
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079-11:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-11:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60079'
+    partnumber: '11'

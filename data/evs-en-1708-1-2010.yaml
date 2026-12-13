@@ -1,0 +1,92 @@
+---
+id: EVSEN170812010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Welding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic weld joint details in steel
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Pressurized components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Welding - Basic weld joint details in steel - Part 1: Pressurized components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1708-1-2010
+docidentifier:
+- content: EVS-EN 1708-1:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this standard is to exemplify commonly accepted welded connections
+    in pressure systems. It does not promote the standardization of connections that
+    may be regarded as mandatory or restrict development in any way. Stress analysis
+    rules should be considered if necessary. This standard contains examples of connections
+    welded by:  -  Manual metal-arc welding with covered electrode (111); -  Submerged
+    arc welding (12); -  Gas shielded metal arc welding (13); -  Tungsten inert gas
+    arc welding; TIG-welding (14); -  Plasma arc welding (15); processes (process
+    numbers according to EN ISO 4063) in steel pressure systems. Other processes by
+    agreement. This standard covers welded joint details in steel, but can be applied
+    to other metallic materials. In such cases the shape and dimensions of the weld
+    should be checked. The estimation of the suitability of welded connections for
+    special service conditions, for example corrosion and fatigue are not specially
+    considered.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1708-1:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.160.40
+    text: Welded joints and welds
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1708'
+    partnumber: '1'

@@ -1,0 +1,85 @@
+---
+id: EVSEN5032552010
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communications subsystem based on ISO 11898 (CAN) for controller-device
+    interfaces
+  type: title-intro
+- language: en
+  script: Latn
+  content: " Part 5: Functional safety communication based on EN 50325-4"
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial communications subsystem based on ISO 11898 (CAN) for controller-device
+    interfaces -  Part 5: Functional safety communication based on EN 50325-4'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50325-5-2010
+docidentifier:
+- content: EVS-EN 50325-5:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies a safety-related communication layer (services
+    and protocol) based on EN 50325-4. This European Standard applies to networks
+    based on EN 50325-4 providing safety-related communication capabilities between
+    devices in a safety-related system in accordance with the requirements of EN 61508
+    series for functional safety. The services and protocols defined in this standard
+    are intended to extend those defined in EN 50325-4. These services and protocols
+    may be used in various applications such as manufacturing, machinery, medical,
+    mobile machinery and process control.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50325-5:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50325'
+    partnumber: '5'

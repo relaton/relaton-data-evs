@@ -1,0 +1,88 @@
+---
+id: EVSEN505632011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: External a.c.
+  type: title-intro
+- language: en
+  script: Latn
+  content: d.c. and a.c.
+  type: title-main
+- language: en
+  script: Latn
+  content: a.c. power supplies – Determination of no-load power and average efficiency
+    of active modes
+  type: title-part
+- language: en
+  script: Latn
+  content: External a.c. - d.c. and a.c. - a.c. power supplies – Determination of
+    no-load power and average efficiency of active modes
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50563-2011
+docidentifier:
+- content: EVS-EN 50563:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-12-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies methods of measurement of electrical power
+    consumption, and the reporting of results, for external power supplies. This standard  is  applicable
+    to external power supplies with a rated input voltage within the range 100 V a.c.
+    to 250 V a.c. having a single output with a rated output power not exceeding 250
+    W and a rated output voltage not exceeding 230 V a.c. or 325 V d.c. The output
+    voltage may be either at a fixed voltage, or at a voltage which is user selectable,
+    or at a voltage that is automatically selectable by the external power supply
+    so as to be compatible with one or more product-loads.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50563:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50563'

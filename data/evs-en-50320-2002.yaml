@@ -1,0 +1,79 @@
+---
+id: EVSEN503202002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital audio broadcasting system
+  type: title-intro
+- language: en
+  script: Latn
+  content: Specification of the DAB command set for receiver (DCSR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital audio broadcasting system - Specification of the DAB command set
+    for receiver (DCSR)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50320-2002
+docidentifier:
+- content: EVS-EN 50320:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard describes a command set which should be used to control DAB
+    receivers. The coding of these commands is also described. This command set is
+    intended to be used on different physical bus systems. The coding should be mapped
+    transparently on different physical interfaces.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50320:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.20
+    text: Radio receivers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50320'

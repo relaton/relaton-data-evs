@@ -1,0 +1,89 @@
+---
+id: EVSENIEC626232022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Desktop and notebook computers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of energy consumption
+  type: title-main
+- language: en
+  script: Latn
+  content: Desktop and notebook computers - Measurement of energy consumption
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62623-2022
+docidentifier:
+- content: EVS-EN IEC 62623:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard covers personal computing products. It applies
+    to desktop and notebook computers as defined in 4.1 that are marketed as final
+    products and that are hereafter referred to as the equipment under test (EUT)
+    or product.This standard specifies:- a test procedure to enable the measurement
+    of the power and/or energy consumption in each of the EUT's power modes;- formulas
+    for calculating the typical energy consumption (TEC) for a given period (normally
+    annual);- a majority profile that should be used with this standard which enables
+    conversion of average power into energy within the TEC formulas;- a pre-defined
+    format for the presentation of results.This standard does not set any pass/fail
+    criteria for the EUTs. Users of the test results should define such criteria.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62623:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62623:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.160'
+    text: Microprocessor systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62623'

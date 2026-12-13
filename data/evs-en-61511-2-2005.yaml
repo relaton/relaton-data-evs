@@ -1,0 +1,81 @@
+---
+id: EVSEN6151122005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Functional safety – Safety instrumented systems for the process industry
+    sector Part 2: Guidelines for the application of IEC 61511-1'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Functional safety – Safety instrumented systems for the process industry
+    sector Part 2: Guidelines for the application of IEC 61511-1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61511-2-2005
+docidentifier:
+- content: EVS-EN 61511-2:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: provides guidance on the specification, design, installation, operation
+    and maintenance of Safety Instrumented Functions and related safety instrumented
+    system as defined in EN 61511-1. This standard has been organized so that each
+    clause and subclause number herein addresses the same clause number in EN 61511-1
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61511-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61511-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 25.040.01
+    text: Industrial automation systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61511'
+    partnumber: '2'

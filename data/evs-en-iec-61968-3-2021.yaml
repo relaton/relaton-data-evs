@@ -1,0 +1,111 @@
+---
+id: EVSENIEC6196832021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: System interfaces for distribution management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Interface for network operations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management - Part 3: Interface for network operations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61968-3-2021
+docidentifier:
+- content: EVS-EN IEC 61968-3:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Per the IEC 61968 Interface Reference Model, the Network Operations function
+    defined in this part of IEC 61968 provides utilities with the means to supervise
+    main substation topology (breaker and switch state), feeder topology and control
+    equipment status through SCADA, AMI and other data sources. It also provides the
+    means for handling network connectivity and loading conditions. Finally, it makes
+    it possible for utilities to locate customer telephone complaints and coordinate
+    activities of field crews with respect to planned and unplanned outages.IEC 61968-3
+    specifies the information content of a set of message payloads that can be used
+    to support many of the business functions related to network operations. Typical
+    uses of the message payloads defined in IEC 61968-3 include data acquisition by
+    external systems, fault isolation, fault restoration, trouble management and coordination
+    of the real-time state of the network.The scope diagram shown in Figure 1 illustrates
+    the possibility of implementing IEC 61968-3 functionality as either a single integrated
+    advanced distribution management system or as a set of separate functions - OMS,
+    DMS and SCADA. Utilities may choose to buy these systems from different vendors
+    and integrate them using the IEC 61968-3 messages. Alternatively, a single vendor
+    could provide two or all of these components as a single integrated system. In
+    the case of more than one system being provided by the same vendor, the vendor
+    may choose to use either extensions of the IEC 61968 messages or a proprietary
+    integration mechanism to provide enhanced functionality over and above what is
+    required/supported by the IEC 61968-3 specification. While this is a possible
+    implementation, Subclause 4.3 defines the scope in terms of business functions
+    that are implemented in common vendor offerings.Annexes in this document detail
+    integration scenarios or use cases, which are informative examples showing typical
+    ways of using the message payloads defined in this document as well as message
+    payloads to be defined in other parts of the IEC 61968 series.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61968-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61968-3:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61968'
+    partnumber: '3'

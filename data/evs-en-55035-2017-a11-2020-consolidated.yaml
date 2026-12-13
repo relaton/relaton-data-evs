@@ -1,0 +1,108 @@
+---
+id: EVSEN550352017A112020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic Compatibility of Multimedia equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Immunity Requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic Compatibility of Multimedia equipment - Immunity Requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55035-2017-a11-2020-consolidated
+docidentifier:
+- content: EVS-EN 55035:2017+A11:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to multimedia equipment (MME) as defined in 3.1.24
+    and having a rated AC or DC supply voltage not exceeding 600 V.MME within the
+    scope of CISPR 20 or CISPR 24 is within the scope of this document.For MME that
+    falls within the scope of EN 300 386 or any part(s) of EN 301 489 series, the
+    requirements within these product specific/product family standards take precedence
+    over the requirements within this document.MME with a broadcast reception function
+    is within the scope of this document, see Annex A. MME with non-broadcast wireless
+    interfaces is also within the scope of this document, however, compliance with
+    this document does not require the assessment of the performance of these interfaces.MME
+    intended primarily for professional use is within the scope of this document.MME
+    for which immunity requirements in the frequency range covered by this document
+    are explicitly formulated in other CISPR documents (except CISPR 20 and CISPR
+    24) are excluded from the scope of this document.The objectives of this document
+    are:•  to establish requirements which provide an adequate level of intrinsic
+    immunity so that the MME will operate as intended in its environment in the frequency
+    range 0 kHz to 400 GHz;•  to specify procedures to ensure the reproducibility
+    of tests and the repeatability of results.Due to technology convergence of the
+    functions of MME, the performance criteria have been determined on a function-orientated
+    basis rather than on an equipment-orientated basis.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 35:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55035:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55035:2017/AC:2019-11
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55035:2017/A11:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55035'

@@ -1,0 +1,87 @@
+---
+id: EVSENIEC61000612019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 6-1: Generic standards'
+  type: title-main
+- language: en
+  script: Latn
+  content: Immunity standard for residential, commercial and light-industrial environments
+    (IEC 61000-6-1:2016)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 6-1: Generic standards - Immunity
+    standard for residential, commercial and light-industrial environments (IEC 61000-6-1:2016)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-6-1-2019
+docidentifier:
+- content: EVS-EN IEC 61000-6-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61000-6-1 EMC immunity requirements apply to electrical and electronic equipment in residential, commercial, public and light-industrial locations. Covered are immunity requirements in the frequency range 0 Hz to 400 GHz. No tests need to be performed at frequencies where no requirements are specified. IEC 61000-6-1 is applicable if no relevant dedicated product or product family EMC immunity standard exists.\r\nThis standard applies to electrical and electronic equipment intended to be operated in\r\n• residential locations, both indoor and outdoor,\r\n• commercial, public and light industrial locations, both indoor and outdoor.\r\nIEC 61000-6-1 defines the immunity test requirements for equipment specified in the scope concerning continuous and transient, conducted and radiated disturbances, including electrostatic discharges.\r\nThe immunity requirements have been selected to ensure an adequate level of immunity for equipment operating within residential, commercial, public and light-industrial locations. The levels do not cover extreme cases, which may occur at any location, but with an extremely low probability of occurrence. Not all disturbance phenomena have been included for testing purposes in IEC 61000-6-1, but only those considered relevant for the equipment. These test requirements represent essential electromagnetic compatibility immunity requirements. They are specified for each port considered.\r\nThe international standard has been approved in Europe as EN IEC 61000-6-1:2019 without any changes and it supersedes EN IEC 61000-6-1:2019."
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-6-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-6-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '6'

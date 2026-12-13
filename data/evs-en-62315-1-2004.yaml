@@ -1,0 +1,87 @@
+---
+id: EVSEN6231512004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: DTV profiles for uncompressed digital video interfaces
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'DTV profiles for uncompressed digital video interfaces - Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62315-1-2004
+docidentifier:
+- content: EVS-EN 62315-1:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies requirements for digital television (DTV) monitors that use an
+    uncompressed, baseband, digital video interface. These requirements apply to baseband,
+    digital, video interfaces that use the VESA E-EDID? Standard for the discovery
+    of supported video formats. It also specifies the video formats to be supported
+    by a DTV monitor. The timing requirements for 14 video formats are specified along
+    with requirements for video format discovery. A mechanism allowing a video source
+    to discover the preferred format of a DTV monitor is also described.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62315-1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62315-1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62315'
+    partnumber: '1'

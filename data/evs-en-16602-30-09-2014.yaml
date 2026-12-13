@@ -1,0 +1,99 @@
+---
+id: EVSEN1660230092014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Availability analysis
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Availability analysis
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-30-09-2014
+docidentifier:
+- content: EVS-EN 16602-30-09:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard is part of a series of ECSS Standards belonging to ECSS Q
+    ST-30, Space product assurance – Dependability. The present standard defines the
+    requirements on availability activities and provides where necessary guidelines
+    to support, plan and implement the activities.It defines the requirement typology
+    that is followed, with regard to the availability of space systems or subsystems
+    in order to meet the mission performance and needs according to the dependability
+    and safety principles and objectives.This Standard also describes the process
+    that is followed and the most significant methodologies for the availability analysis
+    to cover such aspects as•  evaluation of the space element or system availability
+    figure,•  allocation of the requirement at lower level, and•  outputs to be provided.This
+    Standard applies to all elements of a space project (flight and ground segments),
+    where Availability analyses are part of the dependability programme, providing
+    inputs for the system concept definition and design development. The on­ground
+    activities and the operational phases are considered, for availability purposes,
+    in order to•  acquire additional information essential for a better system model
+    finalization and evaluation, and •  monitor the system behaviour to optimize its
+    operational performance and improve the availability model for future applications.This
+    standard may be tailored for the specific characteristic and constraints of a
+    space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-30-09C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-30-09:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 30-09

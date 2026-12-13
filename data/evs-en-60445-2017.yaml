@@ -1,0 +1,93 @@
+---
+id: EVSEN604452017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Basic and safety principles for man-machine interface, marking and identification
+  type: title-intro
+- language: en
+  script: Latn
+  content: Identification of equipment terminals, conductor terminations and conductors
+    (IEC 60445:2017 + COR1:2017)
+  type: title-main
+- language: en
+  script: Latn
+  content: Basic and safety principles for man-machine interface, marking and identification
+    - Identification of equipment terminals, conductor terminations and conductors
+    (IEC 60445:2017 + COR1:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60445-2017
+docidentifier:
+- content: EVS-EN 60445:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document applies to the identification and marking of terminals of
+    electrical equipment such as resistors, fuses, relays, contactors, transformers,
+    rotating machines and, wherever applicable, to combinations of such equipment
+    (e.g. assemblies), and also applies to the identification of terminations of certain
+    designated conductors. It also provides general rules for the use of certain colours
+    or alphanumeric notations to identify conductors with the aim of avoiding ambiguity
+    and ensuring safe operation. These conductor colours or alphanumeric notations
+    are intended to be applied in cables or cores, busbars, electrical equipment and
+    installations.This basic safety publication is primarily intended for use by technical
+    committees in the preparation of standards in accordance with the principles laid
+    down in IEC Guide 104 and ISO/IEC Guide 51.It is not intended for use by manufacturers
+    or certification bodies. One of the responsibilities of a technical committee
+    is, wherever applicable, to make use of basic safety publications in the preparation
+    of its publications. The requirements of this basic safety publication will notapply
+    unless specifically referred to or included in the relevant publications.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60445:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60445:2017/COR1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60445:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.080.20
+    text: Graphical symbols for use on specific equipment
+  - code: '13.110'
+    text: Safety of machinery
+  - code: '29.020'
+    text: Electrical engineering in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60445'

@@ -1,0 +1,98 @@
+---
+id: EVSEN624292008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability growth
+  type: title-intro
+- language: en
+  script: Latn
+  content: Stress testing for early failures in unique complex systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability growth - Stress testing for early failures in unique complex
+    systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62429-2008
+docidentifier:
+- content: EVS-EN 62429:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-06-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard gives guidance for reliability growth during
+    final testing or acceptance testing of unique complex systems. It gives guidance
+    on accelerated test conditions and criteria for stopping these tests. “Unique”
+    means that no information exists on similar systems, and the small number of produced
+    systems means that information deducted from the test has limited use for future
+    production. This standard concerns reliability growth of repairable complex systems
+    consisting of hardware with embedded software. It can be used for describing the
+    procedure for acceptance testing, "running-in", and to ensure that reliability
+    of a delivered system is not compromised by coding errors, workmanship errors
+    or manufacturing errors. It only covers the early failure period of the system
+    life cycle and neither the constant failure period, nor the wear out failure period.
+    It can also be used when a company wants to optimize the duration of internal
+    production testing during manufacturing of prototypes, single systems or small
+    series.  It is applicable mainly to large hardware/software systems, but does
+    not cover large networks, for example telecommunications and power networks, since
+    new parts of such systems cannot usually be isolated during the testing.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62429:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62429:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.99
+    text: Other standards related to quality
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62429'

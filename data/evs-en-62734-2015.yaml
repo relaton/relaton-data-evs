@@ -1,0 +1,98 @@
+---
+id: EVSEN627342015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication network and communication profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: ISA 100.11a
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial networks - Wireless communication network and communication
+    profiles - ISA 100.11a
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62734-2015
+docidentifier:
+- content: EVS-EN 62734:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62734:2014 provides specifications in accordance with the OSI Basic
+    Reference Model, ISO/IEC 7498-1, (e.g., PhL, DL, etc.). It is intended to provide
+    reliable and secure wireless operation for non-critical monitoring, alerting,
+    supervisory control, open loop control, and closed loop control applications.
+    It defines a protocol suite, including system management, gateway considerations,
+    and security specifications, for low-data-rate wireless connectivity with fixed,
+    portable, and slowly-moving devices, often operating under severe energy and power
+    constraints. The application focus is the performance needs of process automation
+    monitoring and control where end-to-end communication latencies on the order of
+    at least 100 ms can be tolerated.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62734:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62734:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '33.040'
+    text: Telecommunication systems
+  - code: '35.100'
+    text: Open systems interconnection (OSI)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62734'

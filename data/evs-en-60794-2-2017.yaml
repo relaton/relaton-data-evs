@@ -1,0 +1,95 @@
+---
+id: EVSEN6079422017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibre cables
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Indoor cables -- Sectional specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibre cables - Part 2: Indoor cables -- Sectional specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60794-2-2017
+docidentifier:
+- content: EVS-EN 60794-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60794-2:2017 is a sectional specification. It gives the requirements
+    that apply to optical fibre cables for indoor use in communications networks.
+    Other types of applications requiring similar types of cables can be considered.
+    This fourth edition cancels and replaces the third edition published in 2002.
+    This edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:- the specification
+    has been streamlined by cross-referencing with IEC 60794-1-1 and IEC TR 61931;-
+    the document structure has been aligned with IEC 60794-3, and Clause 4 on optical
+    fibres was added;- transmission requirements in Clause 4 were added;- the electrical
+    conductors and the lay-up of the cable elements were introduced into Article 5
+    on cable elements and construction;- 5.13 on identification was separated in fibre,
+    unit and sheath colour coding;- the colour coding proposals were extended to accommodate
+    latest fibre categories;- Article 6 on installation and operating condition was
+    added;- cable element tests and cable tests have been simplified by the use of
+    tables instead of text;- a bibliography has been added.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60794-2:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60794-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60794'
+    partnumber: '2'

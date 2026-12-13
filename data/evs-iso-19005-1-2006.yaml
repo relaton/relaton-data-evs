@@ -1,0 +1,100 @@
+---
+id: EVSISO1900512006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Document management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic document file format for long- term preservation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Use of PDF 1.4 (PDF/A-1)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Document management - Electronic document file format for long- term preservation
+    - Part 1: Use of PDF 1.4 (PDF/A-1)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-19005-1-2006
+docidentifier:
+- content: EVS-ISO 19005-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2007-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 19005 specifies how to use the Portable Document Format
+    (PDF) 1.4 for long-term preservation of electronic documents. It is applicable
+    to documents containing combinations of character, raster and vector data. This
+    part of ISO 19005 does not apply to:— specific processes for converting paper
+    or electronic documents to the PDF/A format;— specific technical design, user
+    interface, implementation, or operational details of rendering;— specific physical
+    methods of storing these documents such as media and storage conditions;— required
+    computer hardware and/or operating systems.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19005-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19005-1:2005/Cor 1:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19005-1:2005/Cor 2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.30
+    text: IT applications in information, documentation and publishing
+  - code: 37.100.99
+    text: Other standards related to graphic technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19005'
+    partnumber: '1'

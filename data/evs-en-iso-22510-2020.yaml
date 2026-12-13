@@ -1,0 +1,91 @@
+---
+id: EVSENISO225102020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open data communication in building automation, controls and building management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Home and building electronic systems
+  type: title-main
+- language: en
+  script: Latn
+  content: KNXnet/IP communication (ISO 22510:2019)
+  type: title-part
+- language: en
+  script: Latn
+  content: Open data communication in building automation, controls and building management
+    - Home and building electronic systems - KNXnet/IP communication (ISO 22510:2019)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-22510-2020
+docidentifier:
+- content: EVS-EN ISO 22510:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-02-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the integration of KNX protocol implementations on
+    top of Internet protocol (IP) networks, called KNXnet/IP. It describes a standard
+    protocol for KNX devices connected to an IP network, called KNXnet/IP devices.
+    The IP network acts as a fast (compared to KNX twisted pair transmission speed)
+    backbone in KNX installations.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22510:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22510:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  - code: 91.040.01
+    text: Buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '22510'

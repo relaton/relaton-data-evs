@@ -1,0 +1,101 @@
+---
+id: EVSENISO10360132021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Acceptance and reverification tests for coordinate measuring systems (CMS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Optical 3D CMS (ISO 10360-13:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Acceptance and reverification
+    tests for coordinate measuring systems (CMS) - Part 13: Optical 3D CMS (ISO 10360-13:2021)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10360-13-2021
+docidentifier:
+- content: EVS-EN ISO 10360-13:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 10360 specifies the acceptance tests for verifying the
+    performance of an optical CMS (coordinate measuring system) when measuring lengths
+    as stated by the manufacturer. It also specifies the reverification tests that
+    enable the user to periodically reverify the performance of the optical 3D CMS.
+    An optical 3D CMS that this standard intends to specify is a contactless area
+    measuring sensor delivering 3D surface data in several individual single views
+    by an optical measuring principle and transforming it into a common coordinate
+    system. Typical optical measuring principles are pattern projection, fringe projection,
+    and project-and-sweep a scanned line, or similar, delivering single views without
+    assistance of external information related to position and orientation between
+    CMS and objects to be scanned. Typical registration principle is based on a best
+    fitting of commonly captured position information across at least two different
+    single views either or both by using reference targets or surface features of
+    objects to be scanned.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10360-13:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10360-13:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.30
+    text: Measuring instruments
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10360'
+    partnumber: '13'

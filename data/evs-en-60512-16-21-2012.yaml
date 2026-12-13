@@ -1,0 +1,111 @@
+---
+id: EVSEN6051216212012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 16-21: Mechanical tests on contacts and terminations -- Test 16u:
+    Whisker test via the application of external mechanical stresses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Tests and measurements - Part 16-21:
+    Mechanical tests on contacts and terminations -- Test 16u: Whisker test via the
+    application of external mechanical stresses'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-16-21-2012
+docidentifier:
+- content: EVS-EN 60512-16-21:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60512, when required by the detail specification, is
+    used for testing connectors within the scope of IEC technical committee 48. It
+    may also be used for similar devices when specified in a detail specification.
+    The object of this standard is to define a standard test method to assess the
+    possibility of whisker growth by external mechanical stress on the tin and tin-alloy
+    plated parts of a connector in its application (after wire termination, after
+    soldering, after mounting, mated with counterpart). This standard does not cover
+    internal stress type whisker. NOTE 1 The test method dealing with internal stress
+    type whisker, which is caused by the formation of intermetallic compound by diffusion,
+    or by the formation of oxide film of the plating surface, or by the difference
+    between coefficients of thermal expansion, is specified in IEC 60068-2-82. While
+    for internal stress type whisker, it is possible to apply accelerated test conditions,
+    e.g.: by damp heat or temperature cycling, for the external mechanical stress
+    type whisker covered by this standard, due to the different whisker generation
+    mechanism, there are no accelerated conditions. The test detailed in this standard
+    shall then be conducted under normal ambient conditions. NOTE 2 Physical changes
+    during the application process may cause changes of the material qualities, so
+    that this test cannot be used as a qualification test of a connector in ‘as produced’
+    condition. NOTE 3 The conditions specified in this test may accelerate the growth
+    of tin whiskers in a test specimen, but no correlation has been demonstrated between
+    the extent of whisker growth, which may occur in this test, and the extent of
+    whisker growth which may be expected in actual use. Whisker growth in actual use
+    may therefore be less than or greater than the extent of whisker growth found
+    when using this test.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-16-21:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-16-21:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 16-21

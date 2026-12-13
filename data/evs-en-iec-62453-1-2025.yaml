@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6245312025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Overview and guidance'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 1: Overview and
+    guidance'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62453-1-2025
+docidentifier:
+- content: EVS-EN IEC 62453-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62453-1:2025 presents an overview and guidance for the IEC 62453 series.
+    It• explains the structure and content of the IEC 62453 series (see Clause 5);•
+    provides explanations of some aspects of the IEC 62453 series that are common
+    to many of the parts of the series;• describes the relationship to some other
+    standards;• provides definitions of terms used in other parts of the IEC 62453
+    series.This third edition cancels and replaces the first edition published in
+    2016. This edition constitutes a technical revision.This edition includes the
+    following significant technical changes with respect to the previous edition:a)
+    introduction of a new implementation technology (defined in IEC TS 62453-43);b)
+    introduction of an OPC UA information model for FDT (defined in IEC 62453-71).
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62453-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62453-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62453'
+    partnumber: '1'

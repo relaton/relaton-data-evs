@@ -1,0 +1,96 @@
+---
+id: EVSEN6204752011
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Micro-electromechanical devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: RF MEMS switches'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Micro-electromechanical devices - Part 5: RF MEMS
+    switches'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62047-5-2011
+docidentifier:
+- content: EVS-EN 62047-5:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62047 describes terminology, definition, symbols, test
+    methods that can be used to evaluate and determine the essential ratings and characteristic
+    parameters of RF MEMS switches. The statements made in this standardization are
+    also applicable to RF (Radio Frequency) MEMS (Micro-Electro-Mechanical Systems)
+    switches with various structures, contacts (d.c. contact and capacitive contact),
+    configurations (series and shunt), switching networks (SPST, SPDT, DPDT, etc.),
+    and actuation mechanism such as electrostatic, electro-thermal, electromagnetic,
+    piezoelectric, etc. The RF MEMS switches are promising devices in advanced mobile
+    phones with multi-band/mode operation, smart radar systems, reconfigurable RF
+    devices and systems, SDR (Software Defined Radio) phones, test equipments, tunable
+    devices and systems, satellite, etc.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62047-5:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62047-5:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.99
+    text: Other semiconductor devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62047'
+    partnumber: '5'

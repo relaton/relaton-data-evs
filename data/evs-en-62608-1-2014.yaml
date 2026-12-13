@@ -1,0 +1,88 @@
+---
+id: EVSEN6260812014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia home network configuration
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic Reference model
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: System model'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Multimedia home network configuration - Basic Reference model - Part 1:
+    System model'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62608-1-2014
+docidentifier:
+- content: EVS-EN 62608-1:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62608-1:2014 specifies the basic reference model to configure devices
+    connected to a home network with a configuration framework for network applications
+    running on such devices and describes the system model and functions that each
+    component should support. It applies to devices that are connected via cables
+    and switched on and that support the IP protocol. The reference model covers inside
+    and outside network connectivity.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62608-1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62608-1:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62608'
+    partnumber: '1'

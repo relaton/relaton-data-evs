@@ -1,0 +1,104 @@
+---
+id: EVSENIEC6113922022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Single-drop digital communication interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Functional safety extensions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial networks - Single-drop digital communication interface - Part
+    2: Functional safety extensions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61139-2-2022
+docidentifier:
+- content: EVS-EN IEC 61139-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-10-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61139-2:2022 specifies the extensions to SDCI in IEC 61131-9 for functional
+    safety. This comprises: • a standardized OSSDe interface for redundant switching
+    signals based on IEC 61131-2, • minor modifications/extensions to state machines
+    of SDCI to support the safety operations, • a lean functional safety communication
+    protocol on top of the standard SDCI communication which is a black channel according
+    to IEC 61784-3:2021, • protocol management functions for configuration, parameterization,
+    and commissioning, • IODD extensions for functional safety, • a Device tool interface
+    to support Dedicated Tools according to functional safety standards. This document
+    does not cover: • communication interfaces or systems including multi-point or
+    multi-drop linkages, • communication interfaces or systems including multi-channel
+    or encrypted linkages, • wireless communication interfaces or systems, • integration
+    of SDCI-FS into upper-level systems such as fieldbuses/FSCPs.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61139-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61139-2
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: '2022'
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61139'
+    partnumber: '2'

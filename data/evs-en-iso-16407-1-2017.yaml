@@ -1,0 +1,89 @@
+---
+id: EVSENISO1640712017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Evaluation of equipment for conformity to ISO 17575-1
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Test suite structure and test purposes (ISO 16407-1:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Evaluation of equipment for conformity to
+    ISO 17575-1 - Part 1: Test suite structure and test purposes (ISO 16407-1:2017)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16407-1-2017
+docidentifier:
+- content: EVS-EN ISO 16407-1:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The ISO 16407 series of standards specifies a suite of tests in order to
+    assess the Front End and Back End behaviour compliancy towards the requirements
+    listed in ISO 17575-1. ISO 16407-1:2017 contains the definition of such tests
+    in the form of test purposes, listing the required initial conditions, references
+    and individual steps in a structured textual manner.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16407-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16407-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16407'
+    partnumber: '1'

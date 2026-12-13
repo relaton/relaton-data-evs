@@ -1,0 +1,104 @@
+---
+id: EVSEN16798522017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ventilation for buildings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5-2: Calculation methods for energy requirements of ventilation systems
+    (Modules M5-6, M5-8, M6-5, M6-8, M7-5, M7-8) -- Method 2: Distribution and generation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - Ventilation for buildings - Part 5-2:
+    Calculation methods for energy requirements of ventilation systems (Modules M5-6,
+    M5-8, M6-5, M6-8, M7-5, M7-8) -- Method 2: Distribution and generation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16798-5-2-2017
+docidentifier:
+- content: EVS-EN 16798-5-2:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard covers energy performance calculation of mechanical
+    ventilation systems with integrated heating/cooling generation, including domestic
+    hot water production, using a monthly or seasonal calculation interval or a bin
+    method. It takes into account the generation (air handling unit) and distribution
+    (duct system) parts. It does not cover the emission part (calculation of the required
+    volume flow rates and/or supply air conditions), which is covered in the M5-5
+    standard. It does not include humidification and dehumidification. This method
+    is focussed on small, packaged ventilation systems, typically used in residential
+    buildings, although the application is not restricted on the basis of building
+    or space use type.A calculation method for mechanical ventilation and air conditioning
+    systems, including humidification and dehumidification, using an hourly calculation
+    interval or a bin method, is provided in a separate standard, EN 16798 5 1.Table
+    1 shows the relative position of this standard within the set of EPB standards
+    in the context of the modular structure as set out in EN ISO 52000 1.NOTE 1  In
+    CEN ISO/TR 52000 2, the same table can be found, with, for each module, the numbers
+    of the relevant EPB standards and accompanying technical reports that are published
+    or in preparation.NOTE 2  The modules represent EPB standards, although one EPB
+    standard might cover more than one module and one module might be covered by more
+    than one EPB standard, for instance a simplified and a detailed method respectively.
+    See also Clause 2 and Tables A.1 and B.1.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16798-5-2:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  - code: 91.140.30
+    text: Ventilation and air-conditioning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16798'
+    partnumber: 5-2

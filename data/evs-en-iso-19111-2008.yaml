@@ -1,0 +1,83 @@
+---
+id: EVSENISO191112008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Spatial referencing by coordinates
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Spatial referencing by coordinates
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19111-2008
+docidentifier:
+- content: EVS-EN ISO 19111:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the conceptual schema for the description
+    of spatial referencing by coordinates, optionally extended to spatio-temporal
+    referencing. It describes the minimum data required to define one-, two- and three-dimensional
+    spatial coordinate reference systems with an extension to merged spatial-temporal
+    reference systems. It allows additional descriptive information to be provided.
+    It also describes the information required to change coordinates from one coordinate
+    reference system to another.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19111:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19111:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19111'

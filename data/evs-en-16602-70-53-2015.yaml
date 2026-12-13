@@ -1,0 +1,111 @@
+---
+id: EVSEN1660270532015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Materials and hardware compatibility tests for sterilization processes
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Materials and hardware compatibility tests for
+    sterilization processes
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-70-53-2015
+docidentifier:
+- content: EVS-EN 16602-70-53:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This Standard describes a test protocol to determine the compatibility
+    of materials, components, parts, and assemblies with sterilization processes.
+    It is dedicated to test on non-flight hardware only. Any additional requirements
+    that can be imposed by the potential use oftest samples as flight hardware are
+    not covered in this document (e.g. handling requirements). This Standard covers
+    the following:•  Identification of critical test parameters to establish functional
+    integrity of the hardware.•  Typical test protocols.•  Acceptance criteria.Statements
+    about compatibility of materials and components with sterilization processes in
+    this document are made in general terms only. Other factors for determination
+    of whether a material or component is suitable for a particular mission system
+    application include:•  The potential number of sterilization cycles to which the
+    material/component will be subjected in their live cycle.•  The additional stresses
+    on materials/components introduced when they have become part of a larger unit/equipment/system
+    undergoing sterilization.•  Compatibility of sterilization processes at e.g. materials
+    level. This compatibility does not automatically guarantee that it will perform
+    toits requirements in an assembly. The final application and possible interactions
+    at higher assembly level are important considerations for qualification.•  Qualification
+    of hardware achieved by specific sterilization parameters. They cannot be necessarily
+    extrapolated to other sterilization parameters, not even within the same sterilization
+    process. •  The drift in performance that can be induced by sterilization processes
+    . This drift can cause equipments to fail to meet their specified performance
+    requirements, even though each individual element/component remains within spec.  An
+    example of this is where ‘Select-on-test’ components are used to operate a component
+    over a critically narrow range its full performance.To assess ultimately the suitability/compatibility
+    of a material or component for an application requires a full consideration of
+    the impact of sterilization processes to which it is subjected during its whole
+    life. This includes sterilization processes it undergoes from the time it is a
+    standalone component/material right through to when it experiences final sterilization
+    as part of the complete system.This standard may be tailored for the specific
+    characteristic and constrains of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-70-53C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-70-53:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 70-53

@@ -1,0 +1,89 @@
+---
+id: EVSEN619704052007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) -- Part
+    405: Generic Eventing and Subscription (GES)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) -- Part
+    405: Generic Eventing and Subscription (GES)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-405-2007
+docidentifier:
+- content: EVS-EN 61970-405:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The IEC 61970-405 Generic Eventing and Subscription (GES) specification
+    specifies a generalized interface for efficient exchange of messages. The specification
+    takes into account the latencies caused by a Local Area Network (LAN) providing
+    efficient data exchange also over Local Area Networks. The Generic Eventing and
+    Subscription (GES) API is expected to provide one of the primary means for accomplishing
+    application integration. Beyond the scope of the GES API, other APIs address the
+    high performance, real-time interactive needs of an application within a running
+    system as well as request/reply oriented generic data access. IEC 61970-405 is
+    derived from the Object Management Group (OMG) Data Acquisition from Industrial
+    Systems section Alarms and Events (DAIS A&E) specification. OMG DAIS A&E relies
+    on the OMG Data Access Facility (DAF) and OPC Alarms and Events (A&E) specifications.
+    OMG DAIS A&E is a Platform Specific Model (PSM) with CORBA as the platform and
+    OPC A&E is a PSM with Microsoft COM as the platform. Implementers wanting an introduction
+    to OMG DAIS A&E and OPC A&E shall read these documents.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-405:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-405:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '405'

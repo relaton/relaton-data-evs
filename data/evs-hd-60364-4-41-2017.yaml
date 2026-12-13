@@ -1,0 +1,98 @@
+---
+id: EVSHD603644412017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Low-voltage electrical installations -\r\nPart 4-41: Protection for safety"
+  type: title-intro
+- language: en
+  script: Latn
+  content: "Protection against electric shock\r\n(IEC 60364-4-41:2005, modified + A1:2017, modified)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Low-voltage electrical installations -\r\nPart 4-41: Protection for safety - Protection against electric shock\r\n(IEC 60364-4-41:2005, modified + A1:2017, modified)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-4-41-2017
+docidentifier:
+- content: EVS-HD 60364-4-41:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Part 4-41 of HD 60364 specifies essential requirements regarding protection
+    against electric shock, including basic protection (protection against direct
+    contact) and fault protection (protection against indirect contact) of persons
+    and livestock. It deals also with the application and co-ordination of these requirements
+    in relation to external influences.Requirements are also given for the application
+    of additional protection in certain cases.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-41:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-41:2005/A1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-41:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-41:2017/A11:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 4-41

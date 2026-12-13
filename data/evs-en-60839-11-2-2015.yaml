@@ -1,0 +1,102 @@
+---
+id: EVSEN608391122015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm and electronic security systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-2: Electronic access control systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Application guidelines (IEC 60839-11-2:2014)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm and electronic security systems - Part 11-2: Electronic access control
+    systems - Application guidelines (IEC 60839-11-2:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60839-11-2-2015
+docidentifier:
+- content: EVS-EN 60839-11-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-05-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60839 defines the minimum requirements and guidance for
+    the installationand operation of electronic access control systems (EACS) and/or
+    accessory equipment tomeet different levels of protection.This standard includes
+    requirements for planning, installation, commissioning, maintenanceand documentation
+    for the application of EACS installed in and around buildings and areas.The equipment
+    functions are defined in the IEC 60839-11-1.When the EACS includes functions relating
+    to hold-up or the detection of intruders, therequirements in standards relating
+    to intrusion and hold-up are also applicable.This standard provides application
+    guidelines intended to assist those responsible forestablishing an EACS to ascertain
+    the appropriate design and planning of the EACS, both interms of levels of protection
+    and levels of performance necessary to provide the degree ofaccess control and
+    protection considered appropriate for each installation. This is achieved byscaling
+    or classifying the features of electronic access control systems related to the
+    securityfunctionality (e.g. recognition, access point actuation, access point
+    monitoring, duresssignaling and system self-protection) in line with the known
+    or perceived threat conditions.This standard does not cover the methods and procedures
+    for conducting a risk assessment.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60839-11-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60839-11-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60839'
+    partnumber: 11-2

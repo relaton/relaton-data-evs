@@ -1,0 +1,96 @@
+---
+id: EVSEN16603702015
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ground systems and operations
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Ground systems and operations
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-70-2015
+docidentifier:
+- content: EVS-EN 16603-70:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-03-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the framework of the overall engineering standards for space missions,
+    this Standard contains the basic rules, principles and requirements applied to
+    the engineering of the ground segment and mission operations, which form an integral
+    part of the overall system implementing a space project.This Standard also addresses
+    the relationships between a customer and the ground segment supplier (GSS) and
+    a customer and the operations supplier (OS).The following topics are not considered:Ground
+    systems (e.g. EGSE) and operations to support space segment verification which
+    are covered within ECSS-E-ST-10-02.The launch segment and its operations.This
+    Standard has the following structure:• definition of the ground segment and operations
+    domain;• requirements on ground segment engineering, i.e. the tasks required to
+    design, implement and maintain a ground segment;• requirements on operations engineering,
+    i.e. the tasks required to prepare and carry out operations of a space project;•
+    identification of the relationships between the ground segment engineering and
+    operations engineering processes and the space project lifecycle as defined in
+    ECSS-M-ST-10.This Standard may be tailored for the specific characteristics and
+    constraints of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-70 C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-70:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: '70'

@@ -1,0 +1,89 @@
+---
+id: EVSEN622882014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Presentation of navigation-related information on shipborne navigational
+    displays
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements, methods of testing and required test results
+  type: title-part
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems - Presentation
+    of navigation-related information on shipborne navigational displays - General
+    requirements, methods of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62288-2014
+docidentifier:
+- content: EVS-EN 62288:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the general requirements, methods
+    of testing, and required test results, for the presentation of navigation-related
+    information on shipborne navigational displays in support of IMO resolutions MSC.191(79)
+    and MSC.302(87). (MSC191/1) IMO resolution MSC.191(79) harmonizes the requirements
+    for the presentation of navigation-related information on the bridge of a ship
+    to ensure that all navigational displays adopt a consistent human machine interface
+    philosophy and implementation. (MSC191/1) IMO resolution MSC.191(79) supplements
+    and, in the case of a conflict, takes priority over, the presentation requirements
+    of the individual performance standards adopted by the IMO for relevant navigational
+    systems and equipment and covers the presentation of navigation-related information
+    by equipment for which Performance Standards have not been adopted by the IMO.
+    (MSC302/3.6) In case of conflict with alert requirements of existing performance
+    standards, the present Performance standards (MSC.302(87)) will take precedence.
+    NOTE In case of conflict for alert presentation related issues the priority of
+    IMO performance standards is from the highest MSC.302(87), MSC.252(83), MSC.191(79),
+    , after which all performance standard are equal.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62288:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62288:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62288'

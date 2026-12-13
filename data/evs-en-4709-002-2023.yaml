@@ -1,0 +1,101 @@
+---
+id: EVSEN47090022023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Unmanned Aircraft Systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 002: Direct Remote identification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Unmanned Aircraft Systems - Part 002: Direct Remote
+    identification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-4709-002-2023
+docidentifier:
+- content: EVS-EN 4709-002:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides means of compliance with the “Direct Remote Identification”
+    requirements set in Regulation (EU) 2019/945 on Unmanned Aircraft Systems.“Direct
+    remote identification” means a system that ensures the local broadcast of information
+    about a UA in operation.More specifically, this document addresses drone’s capability
+    to be identified during the whole duration of the flight, in real time and with
+    no specific connectivity or ground infrastructure link, by existing mobile devices
+    when within the broadcasting range. Such functionality, based on an open and documented
+    transmission protocol (described in this document) contributes to address security
+    threats and to support drones’ operators’ obligations with respect to citizens’
+    fundamental rights to privacy and protection of personal data. It can be used
+    by law enforcement people, critical infrastructure managers, and public to get
+    an instantaneous information on the drone flying around, providing various information
+    such as UA serial number, UA navigation data and operational status, UAS Operator
+    registration number and position as defined in the Delegated Regulation (EU) 2019/945.Since
+    Regulation (EU) 2019/945 requires DRI information to be broadcasted using an “open
+    and documented protocol”, this document does not define technological measures
+    to protect the confidentiality and integrity of the data broadcasted.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 4709-002:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.50
+    text: Air transport
+  - code: 35.240.60
+    text: IT applications in transport
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '4709'
+    partnumber: '002'

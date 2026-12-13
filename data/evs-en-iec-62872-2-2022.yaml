@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6287222022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process measurement, control and automation
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Internet of Things (IoT) -- Application framework for industrial
+    facility demand response energy management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process measurement, control and automation - Part 2: Internet
+    of Things (IoT) -- Application framework for industrial facility demand response
+    energy management'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62872-2-2022
+docidentifier:
+- content: EVS-EN IEC 62872-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62872-2:2022 presents an IoT application framework for industrial facility
+    demand response energy management (FDREM) for the smart grid, enabling efficient
+    information exchange between industrial facilities using IoT related communication
+    technologies. This document specifies:- an overview of the price-based demand
+    response program that serves as basic knowledge backbone of the IoT application
+    framework;- a IoT-based energy management framework which describes involved functional
+    components, as well as their relationships;- detailed information exchange flows
+    that are indispensable between functional components;- existing IoT protocols
+    that need to be identified for each protocol layer to support this kind of information
+    exchange;- communication requirements that guarantee reliable data exchange services
+    for the application framework.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62872-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62872-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62872'
+    partnumber: '2'

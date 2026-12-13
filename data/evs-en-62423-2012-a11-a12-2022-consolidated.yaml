@@ -1,0 +1,120 @@
+---
+id: EVSEN624232012A11A122022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Type F and type B residual current operated circuit-breakers with and without
+    integral overcurrent protection for household and similar uses (IEC 62423:2009,
+    modified + corrigendum Dec. 2011)
+  type: title-main
+- language: en
+  script: Latn
+  content: Type F and type B residual current operated circuit-breakers with and without
+    integral overcurrent protection for household and similar uses (IEC 62423:2009,
+    modified + corrigendum Dec. 2011)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62423-2012-a11-a12-2022-consolidated
+docidentifier:
+- content: EVS-EN 62423:2012+A11+A12:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The scope of EN 61008-1 and EN 61008-2-1 or EN 61009-1 and EN 61009-2-1
+    applies with the following additions.This standard specifies requirements and
+    tests for Type F and Type B RCDs (Residual current devices). Requirements and
+    tests given in this standard are in addition to the requirements of Type A residual
+    current devices according to EN 61008-2-1 or EN 61009-2-1. This standard can only
+    be used together with EN 61008-1 and EN 61009-1.Type F RCCBs (Residual Current
+    Circuit Breaker) and Type F RCBOs (Residual current Circuit Breaker with Overcurrent
+    protection) deleted text are intended for installations when frequency inverters
+    are supplied between phase and neutral or phase and earthed middle conductor and
+    are able to provide protection in case of alternating residual sinusoidal at the
+    rated frequency, pulsating direct residual currents and composite residual currents
+    that may occur. Type B RCCBs and Type B RCBOs are able to provide protection in
+    case of alternating residual sinusoidal currents up to 1 000 Hz, pulsating direct
+    residual currents and smooth direct residual currents.Type F and type B RCDs have
+    high resistance against unwanted tripping even if the surge voltage causes a flashover
+    and a follow-on current occurs and in case of inrush residual currents with a
+    maximum duration of 10 ms which can occur in case of switching ON electronic equipment
+    or EMC-filters.RCDs according to this standard are not intended to be used in
+    d.c. supply systems.Further requirements and tests for products to be used in
+    situations where the residual current was not intended to be covered in EN 61008-1
+    or EN 61009-1 are under consideration.The complete test sequence for type test
+    of Type F RCCBs and Type F RCBOs is given in Tables A.1 and B.1 respectively.
+    The complete test sequence for type test of Type B RCCBs and Type B RCBOs is given
+    in Tables C.1 or D.1 respectively. NOTE 1 Throughout the document, the term RCD
+    refers to RCCBs and RCBOs.NOTE 2  deletedNOTE 3 Type F and type B RCDs have high
+    resistance against unwanted tripping, even if the surge voltage causes a flashover
+    and a follow-on current occurs, and in case of inrush residual currents with a
+    maximum duration of 10 ms which can occur in case of switching ON electronic equipment
+    or EMC-filters.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62423:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62423:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62423:2012/A11:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62423:2012/A12:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.120'
+    text: Electrical accessories
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62423'

@@ -1,0 +1,104 @@
+---
+id: EVSENIEC609642019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Control rooms
+  type: title-main
+- language: en
+  script: Latn
+  content: Design
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Control rooms - Design
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60964-2019
+docidentifier:
+- content: EVS-EN IEC 60964:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60964:2018 establishes requirements for the human-machine interface
+    in the main control rooms of nuclear power plants. The document also establishes
+    requirements for the selection of functions, design consideration and organization
+    of the human-machine interface and procedures which are used systematically to
+    verify and validate the functional design. These requirements reflect the application
+    of human factors engineering principles as they apply to the human-machine interface
+    during plant operational states and accident conditions (including design basis
+    and design extension conditions), as defined in IAEA SSR-2/1 and IAEA NP-T-3.16.
+    This third edition cancels and replaces the second edition published in 2009.
+    This edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:a) to review
+    the usage of the term “task” ensuring consistency between IEC 60964 and IEC 61839;b)
+    to clarify the role, functional capability, robustness and integrity of supporting
+    services for the MCR to promote its continued use at the time of a severe accident
+    or extreme external hazard;c) to review the relevance of the standard to the IAEA
+    safety guides and IEC SC 45A standards that have been published since IEC 60964:2009
+    was developed;d) to clarify the role and meaning of “task analysis”,e) to further
+    delineate the relationships with derivative standards (i.e. IEC 61227, IEC 61771,
+    IEC 61772, IEC 61839, IEC 62241 and others of relevance to the control room design);f)
+    to consider its alignment with the Human Factors Engineering principles, specifically
+    with the ones of IAEA safety guide on Human Factors (DS-492) to be issued.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60964:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60964:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60964'

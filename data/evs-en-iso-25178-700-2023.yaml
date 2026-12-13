@@ -1,0 +1,100 @@
+---
+id: EVSENISO251787002023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Surface texture: Areal'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 700: Calibration, adjustment and verification of areal topography
+    measuring instruments (ISO 25178-700:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Surface texture: Areal - Part
+    700: Calibration, adjustment and verification of areal topography measuring instruments
+    (ISO 25178-700:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-25178-700-2023
+docidentifier:
+- content: EVS-EN ISO 25178-700:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies generic procedures for the calibration, adjustment
+    and verification of metrological characteristics that areal topography measuring
+    instruments have in common, as stated in ISO 25178-600.Because surface profiles
+    can be extracted from surface topography images, most of the methods described
+    in this document can be adapted to profiling instruments.Instrument-specific issues
+    are not covered by this document. For example, for instruments based on mechanical
+    probing where the probe follows an additional arcuate motion, additional measures
+    are specified in ISO 25178-701.This document does not include procedures for area-integrating
+    methods, although those are also stated in ISO 25178-6. For example, light scattering
+    belongs to a class of techniques known as area-integrating methods for measuring
+    surface topography.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 25178-700:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 25178-700:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '25178'
+    partnumber: '700'

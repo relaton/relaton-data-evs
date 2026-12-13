@@ -1,0 +1,86 @@
+---
+id: EVSENISO1511822016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vehicle-to-grid communication Interface
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Network and application protocol requirements (ISO 15118-2:2014)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Road vehicles - Vehicle-to-grid communication Interface - Part 2: Network
+    and application protocol requirements (ISO 15118-2:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-15118-2-2016
+docidentifier:
+- content: EVS-EN ISO 15118-2:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 15118-2 specifies the communication between battery electric vehicles or plug-in hybrid electric vehicles and the electric vehicle supply equipment.\r\nThe pending energy crisis and the necessity to reduce greenhouse gas emissions have led vehicle manufacturers to a very significant effort to reduce the energy consumption of their vehicles. They are presently developing vehicles partly or completely propelled by electric energy. Those vehicles will reduce the dependency on oil, improve global energy efficiency and reduce the total CO2 emissions for road transportation if the electricity is produced from renewable sources.\r\nMuch of the standardization work on dimensional and electrical specifications of the charging infrastructure and the vehicle interface is already treated in the relevant ISO or IEC groups. However, the question of information transfer between the EV and the EVSE has not been treated sufficiently. Such communication is necessary for the optimization of energy resources and energy production systems so that vehicles can recharge in the most economical or energy-efficient way.\r\nThe purpose of ISO 15118-2 is to detail the communication between an EV (BEV or a PHEV) and an EVSE. Aspects are specified to detect a vehicle in a communication network and enable an Internet Protocol (IP) based communication between EVCC and SECC. ISO 15118-2 defines messages, data model, XML/EXI-based data representation format, and usage of V2GTP, TLS, TCP and IPv6. In addition, it describes how data link layer services can be accessed from a layer 3 perspective.\r\nThe text of ISO 15118-2:2014 has been approved in Europe as EN ISO 15118-2:2016 without any changes."
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 15118-2:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 15118-2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15118'
+    partnumber: '2'

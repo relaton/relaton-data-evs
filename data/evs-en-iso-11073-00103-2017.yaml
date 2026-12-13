@@ -1,0 +1,97 @@
+---
+id: EVSENISO11073001032017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Personal health device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 00103: Overview (ISO/IEEE 11073-00103:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Personal health device communication - Part 00103:
+    Overview (ISO/IEEE 11073-00103:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11073-00103-2017
+docidentifier:
+- content: EVS-EN ISO 11073-00103:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Within the context of the ISO/IEEE 11073 family of standards for device
+    communication, this guide describes the landscape of transport-independent applications
+    and information profiles for personal telehealth devices. These profiles define
+    data exchange, data representation, and terminology for communication between
+    personal health devices and compute engines (e.g., health appliances, set top
+    boxes, cell phones, and personal computers). The guide provides a definition of
+    personal telehealth devices as devices used for life activity, wellness monitoring,
+    and/or health monitoring in domestic home, communal home, and/or mobile applications
+    as well as professional medical usage. Use cases relevant to these scenarios and
+    environments are also presented.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-00103:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-00103:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.55
+    text: Diagnostic equipment
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '00103'

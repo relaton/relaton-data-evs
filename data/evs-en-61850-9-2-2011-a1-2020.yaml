@@ -1,0 +1,87 @@
+---
+id: EVSEN61850922011A12020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems for power utility automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-2: Specific communication service mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampled values over ISO/IEC 8802-3
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems for power utility automation - Part
+    9-2: Specific communication service mapping (SCSM) - Sampled values over ISO/IEC
+    8802-3'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-9-2-2011-a1-2020
+docidentifier:
+- content: EVS-EN 61850-9-2:2011/A1:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment for EN 61850-9-2:2011
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-9-2:2011/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2:2011/A1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: 9-2

@@ -1,0 +1,79 @@
+---
+id: EVSEN502092002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test of insulation of bars and coils of high-voltage machines
+  type: title-main
+- language: en
+  script: Latn
+  content: Test of insulation of bars and coils of high-voltage machines
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50209-2002
+docidentifier:
+- content: EVS-EN 50209:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification applies to rotating electrical machines with rated voltages
+    from 5 kV to 24 kV inclusive and with rated output from 5 MVA upwards for generators
+    and from 5 MW upwards for motors. Requirements for machines with rated voltage
+    above 24 kV should remain the subject of individual agreement. This specification
+    is also applicable to machines with rated outputs between 1 MVA (1 MW) and 5 MVA
+    (5 MW) and with rated voltages of 5 kV and above, provided its use has been agreed
+    beforehand.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50209:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.080'
+    text: Insulation
+  - code: 29.160.10
+    text: Components for rotating machines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50209'

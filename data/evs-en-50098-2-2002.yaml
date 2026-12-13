@@ -1,0 +1,81 @@
+---
+id: EVSEN5009822002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Customer premises cabling for Information Technology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: 2048 kbit/s ISDN primary access and leased line network interface'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Customer premises cabling for Information Technology - Part 2: 2048 kbit/s
+    ISDN primary access and leased line network interface'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50098-2-2002
+docidentifier:
+- content: EVS-EN 50098-2:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standard specifies the design and configuration of customer
+    premises cabling for the connection of primary access ISDN equipment. It includes-
+    design requirements for ISDN primary access point-to-point configuration;- cabling
+    requirements for the installation of new cabling;- criteria for the use of existing
+    cabling;- implementation of ISDN primary access on structured cabling systems.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50098-2:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.080'
+    text: Integrated Services Digital Network (ISDN)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50098'
+    partnumber: '2'

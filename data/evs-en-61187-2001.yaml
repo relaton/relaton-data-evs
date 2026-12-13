@@ -1,0 +1,81 @@
+---
+id: EVSEN611872001
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical and electronic measuring equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Documentation
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical and electronic measuring equipment - Documentation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61187-2001
+docidentifier:
+- content: EVS-EN 61187:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to the technical documentation to be supplied with
+    electrical and electronic measuring equipment for use in laboratories. The object
+    of this standard is:- to achieve an acceptable level of uniformity,- to prevent
+    the use of incorrect expressions, - to determine in general terms the basic contents
+    and structure,of the documentation supplied with the equipment.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 1187:1993
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61187:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61187'

@@ -1,0 +1,92 @@
+---
+id: EVSEN60603132002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for frequencies below 3 MHz for use with printed boards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 13: Detail specification for two-part connectors of assessed quality,
+    for printed boards for basic grid of 2,54 mm (0,1 in), with free connectors for
+    non-accessible insulation displacement terminations (ID)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for frequencies below 3 MHz for use with printed boards - Part
+    13: Detail specification for two-part connectors of assessed quality, for printed
+    boards for basic grid of 2,54 mm (0,1 in), with free connectors for non-accessible
+    insulation displacement terminations (ID)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60603-13-2002
+docidentifier:
+- content: EVS-EN 60603-13:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 603 covers a range of two-part connectors with contact
+    arrangements having spacings of 2,54 mm (0,1 in) in both directions. The two-part
+    connector range comprises a fixed (board-mounted) connector containing male contacts
+    and a free connector containing female contacts. They are primarily intended to
+    provide interconnection between printed boards using a basic grid of 2,54 mm (0,1
+    in) as laid down in IEC 97 and round conductor ribbon cable on 1,27 mm (0,05 in)
+    centreline spacing.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60603-13:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60603-13:1998
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60603'
+    partnumber: '13'

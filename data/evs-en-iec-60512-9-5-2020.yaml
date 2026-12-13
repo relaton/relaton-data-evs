@@ -1,0 +1,96 @@
+---
+id: EVSENIEC60512952020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9-5: Endurance tests -- Test 9e: Current loading, cyclic'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment - Tests and measurements
+    - Part 9-5: Endurance tests -- Test 9e: Current loading, cyclic'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60512-9-5-2020
+docidentifier:
+- content: EVS-EN IEC 60512-9-5:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60512-9-5:2020 when required by the detail product specification, is
+    used for testing connectors or solderless connections within the scope of technical
+    committee 48. It may also be used for similar devices when specified in a detail
+    product specification. The object of this document is to detail a standard method
+    for subjecting solderless connections to thermal stress conditioning by cyclic
+    current loading. This second edition cancels and replaces the first edition published
+    in 2010. This edition constitutes a technical revision. This edition includes
+    the following significant technical changes with respect to the previous edition:-
+    added method B and renamed the former test method as method A, to provide an alternative
+    with more adjustable time “ON” and “OFF” for products with larger thermal mass.-
+    added introduction to provide background of this revision.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-9-5:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60512-9-5:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.01
+    text: Electromechanical components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: '9'

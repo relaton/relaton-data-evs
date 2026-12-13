@@ -1,0 +1,88 @@
+---
+id: EVSEN6003418212001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 18: Functional evaluation of insulation systems -- Section 21: Test
+    procedures for wire-wound windings -- Thermal evaluation and classification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 18: Functional evaluation of insulation
+    systems -- Section 21: Test procedures for wire-wound windings -- Thermal evaluation
+    and classification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-18-21-2001
+docidentifier:
+- content: EVS-EN 60034-18-21:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section of IEC 34-18 gives test procedures for the thermal evaluation
+    and classification of insulation systems used or proposed for use in wire-wound
+    alternating current (a.c.) or direct current (d.c.) rotating electrical machines.
+    The test procedures are comparative in that the performance of a candidate insulation
+    system is compared to that of a reference insulation system with proven service
+    experience.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 34-18-21:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-18-21:1994+A1,A2:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.080.30
+    text: Insulation systems
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: 18-21

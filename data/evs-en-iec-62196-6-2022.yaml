@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6219662022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Plugs, socket-outlets, vehicle connectors and vehicle inlets
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conductive charging of electric vehicles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Dimensional compatibility requirements for DC pin and contact-tube
+    vehicle couplers intended to be used for DC EV supply equipment where protection
+    relies on electrical separation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Plugs, socket-outlets, vehicle connectors and vehicle inlets - Conductive
+    charging of electric vehicles - Part 6: Dimensional compatibility requirements
+    for DC pin and contact-tube vehicle couplers intended to be used for DC EV supply
+    equipment where protection relies on electrical separation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62196-6-2022
+docidentifier:
+- content: EVS-EN IEC 62196-6:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62196-6:2022 is applicable to vehicle connectors, vehicle inlets and
+    cable assemblies for electric vehicle (EV), intended for use in conductive charging
+    systems which incorporate control means, with a rated operating voltage up to
+    120 V DC and rated current up to 100 A.These accessories are intended to be used
+    for a DC interface of the conductive charging system according to IEC 61851-25:2020.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62196-6:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62196-6:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62196'
+    partnumber: '6'

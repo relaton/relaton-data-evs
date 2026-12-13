@@ -1,0 +1,88 @@
+---
+id: EVSEN161042012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Food data
+  type: title-intro
+- language: en
+  script: Latn
+  content: Structure and interchange format
+  type: title-main
+- language: en
+  script: Latn
+  content: Food data - Structure and interchange format
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16104-2012
+docidentifier:
+- content: EVS-EN 16104:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies requirements on the structure and semantics
+    of food datasets and of interchange of food data for various applications. Food
+    data refers to information on various food properties and includes various steps
+    in the generation and publication of such data, e.g. sampling, analysis, food
+    description, food property and value description. The standard regards food data
+    as datasets covering: identification, description and classification of foods
+    including food ingredients, qualitative and quantitative food properties that
+    can be measured, calculated or estimated, data quality values and other metadata,
+    specifications of methods used for obtaining these values, references to sources
+    for the information reported. This standard includes requirements on: semantics
+    and data structure for food data, content of referenced controlled vocabularies,
+    XML encoding for interchange of food data. This standard does not include: food
+    description methods, quality assessment methods, content of controlled vocabularies,
+    for example controlled vocabularies for nutrients, database implementation.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16104:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16104'

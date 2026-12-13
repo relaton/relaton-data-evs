@@ -1,0 +1,96 @@
+---
+id: EVSENISOIEC1978832013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Learning, education and training
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Metadata for learning resources -- Part 3: Basic application profile (ISO/IEC
+    19788-3:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Learning, education and training - Metadata for
+    learning resources -- Part 3: Basic application profile (ISO/IEC 19788-3:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-19788-3-2013
+docidentifier:
+- content: EVS-EN ISO/IEC 19788-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The primary purpose of ISO/IEC 19788 is to specify metadata elements and
+    their attributes for the description of learning resources. This includes the
+    rules governing the identification of data elements and the specification of their
+    attributes.ISO/IEC 19788 provides data elements for the description of learning
+    resources and resources directly related to learning resources.ISO/IEC 19788-3:2011
+    is designed to help implementers with a starting point for adopting ISO/IEC 19788,
+    defining an application profile that specifies, through adding constraints to
+    the use of some data elements, how the ISO/IEC 19788-2 element set can be used.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 19788-3:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 19788-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.30
+    text: Management of human resources
+  - code: 35.240.90
+    text: IT applications in education
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19788'
+    partnumber: '3'

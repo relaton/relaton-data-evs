@@ -1,0 +1,91 @@
+---
+id: EVSEN61966712003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Multimedia systems and equipment -Colour measurement and management
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-1: Colour printers -Reflective prints'
+  type: title-main
+- language: en
+  script: Latn
+  content: RGB inputs
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Multimedia systems and equipment -Colour measurement and management -
+    Part 7-1: Colour printers -Reflective prints - RGB inputs'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61966-7-1-2003
+docidentifier:
+- content: EVS-EN 61966-7-1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies a set of data in colour digital image files for measurements,
+    sampling of successive prints, measurement conditions and forms of reporting the
+    results so as to make possible the characterization of the colour printer and
+    comparison of the results of measurements. Are applicable to reflective colour
+    prints for consumer use
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61966-7-1:2001
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61966-7-1:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.60
+    text: Multimedia systems and teleconferencing equipment
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  - code: 37.100.10
+    text: Reproduction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61966'
+    partnumber: 7-1

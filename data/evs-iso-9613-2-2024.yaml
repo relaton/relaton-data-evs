@@ -1,0 +1,118 @@
+---
+id: EVSISO961322024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Acoustics — Attenuation of sound during propagation outdoors — Part 2:
+    Engineering method for the prediction of sound pressure levels outdoors (ISO 9613-2:2024,
+    identical)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Acoustics — Attenuation of sound during propagation outdoors — Part 2:
+    Engineering method for the prediction of sound pressure levels outdoors (ISO 9613-2:2024,
+    identical)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-9613-2-2024
+docidentifier:
+- content: EVS-ISO 9613-2:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies an engineering method for calculating the attenuation
+    of sound during propagationoutdoors in order to predict the levels of environmental
+    noise at a distance from a variety of sources. Themethod predicts the equivalent
+    continuous A-weighted sound pressure level (as described in ISO1996-series)under
+    meteorological conditions favourable to propagation from sources of known sound
+    emission.These conditions are for downwind propagation or, equivalently, propagation
+    under a well-developedmoderate ground‑based temperature inversion, such as commonly
+    occurs in clear, calm nights. Inversionconditions over extended water surfaces
+    are not covered and may result in higher sound pressure levelsthan predicted from
+    this document (see e.g. References [11] and [12]).The method also predicts a long-term
+    average A‑weighted sound pressure level as specified in ISO 1996-1and ISO 1996-2.
+    The long-term average A‑weighted sound pressure level encompasses levels for a
+    widevariety of meteorological conditions.Guidance has been provided to derive
+    a meteorological correction based on the angular wind distributionrelevant for
+    the reference or long-term time interval as specified in ISO 1996-1:2016, 3.2.1
+    and 3.2.2.Examples for reference time intervals are day, night, or the hour of
+    the night with the largest value of thesound pressure level. Long-term time intervals
+    over which the sound of a series of reference time intervals isaveraged or assessed
+    representing a significant fraction of a year (e.g. 3 months, 6 months or 1 year).The
+    method specified in this document consists specifically of octave band algorithms
+    (with nominal midband frequencies from 63 Hz to 8 kHz) for calculating the attenuation
+    of sound which originates from a pointsound source, or an assembly of point sources.
+    The source (or sources) may be moving or stationary. Specificterms are provided
+    in the algorithms for the following physical effects:— geometrical divergence;—
+    atmospheric absorption;— ground effect;— reflection from surfaces;— screening
+    by obstacles.Additional information concerning propagation through foliage, industrial
+    sites and housing is given inAnnex A. The directivity of chimney-stacks to support
+    the sound predictions for industrial sites has beenincluded with Annex B. An example
+    how the far-distance meteorological correction C0 can be determinedfrom the local
+    wind-climatology is given in Annex C. Experiences of the last decades how to predict
+    thesound pressure levels caused by wind turbines is summarized in Annex D.The
+    method is applicable in practice to a great variety of noise sources and environments.
+    It is applicable,directly, or indirectly, to most situations concerning road or
+    rail traffic, industrial noise sources, construction activities, and many other
+    ground-based noise sources. It does not apply to sound from aircraft in flight,
+    orto blast waves from mining, military, or similar operations.To apply the method
+    of this document, several parameters need to be known with respect to the geometry
+    ofthe source and of the environment, the ground surface characteristics, and the
+    source strength in terms ofoctave band sound power levels for directions relevant
+    to the propagation.If only A‑weighted sound power levels of the sources are known,
+    the attenuation terms for 500 Hz may beused to estimate the resulting attenuation.The
+    accuracy of the method and the limitations to its use in practice are described
+    in Clause 9.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9613-2:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9613'
+    partnumber: '2'

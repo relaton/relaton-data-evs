@@ -1,0 +1,104 @@
+---
+id: EVSEN16603402014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 40: Software'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Space engineering - Part 40: Software'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-40-2014
+docidentifier:
+- content: EVS-EN 16603-40:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This software engineering Standard concerns the “product software”, i.e.
+    software that is part of a space system product tree and developed as part of
+    a space project.This Standard is applicable, to the extent defined by the tailoring
+    process, to all the elements of a space system, including the space segment, the
+    launch service segment and the ground segment.This Standard covers all aspects
+    of space software engineering including requirements definition, design, production,
+    verification and validation, transfer, operations and maintenance.It defines the
+    scope of the space software engineering processes and its interfaces with management
+    and product assurance, which are addressed in the Management (–M) and Product
+    assurance (–Q) branches of the ECSS System, and explains how they apply in the
+    software engineering processes.This Standard reflects the specific methods used
+    in space system developments, and the requirements for the software engineering
+    processes in this context. Together with the requirements found in the other branches
+    of the ECSS Standards, this Standard provides a coherent and complete framework
+    for software engineering in a space project.This Standard is intended to help
+    the customers to formulate their requirements and suppliers to prepare their responses
+    and to implement the work.This Standard is not intended to replace textbook material
+    on computer science or technology, and such material is avoided in this Standard.
+    The readers and users of this Standard are assumed to possess general knowledge
+    of computer science.The scope of this Standard is the software developed as part
+    of a space project, i.e. “Space system product software”. This Standard also applies
+    to the development of non–deliverable software that affects the quality of the
+    deliverable product. This Standard may be tailored for the specific characteristics
+    and constraints of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-40 C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-40:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: '40'

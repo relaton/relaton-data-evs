@@ -1,0 +1,87 @@
+---
+id: EVSEN1375772025
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Transport and security services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Part 7: Transport and security services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-13757-7-2025
+docidentifier:
+- content: EVS-EN 13757-7:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies transport and security services for communication
+    systems for meters, sensors, and actuators, used to provide metering services.This
+    document specifies secure communication capabilities by design and supports the
+    building of a secure system architecture.This document is applicable to the protection
+    of consumer data to ensure privacy.This document is intended to be used with the
+    lower layer specifications determined in the relevant parts of the EN 13757 series.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 13757-7:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.10
+    text: Physical layer
+  - code: 35.100.20
+    text: Data link layer
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13757'
+    partnumber: '7'

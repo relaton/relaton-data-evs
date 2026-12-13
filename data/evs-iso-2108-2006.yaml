@@ -1,0 +1,74 @@
+---
+id: EVSISO21082006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation. International Standard Book Number (ISBN)
+  type: title-main
+- language: en
+  script: Latn
+  content: Information and documentation. International Standard Book Number (ISBN)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-2108-2006
+docidentifier:
+- content: EVS-ISO 2108:2006
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this International Standard is to establish the specifications
+    for the International Standard Book Number (ISBN) as a unique international identification
+    system for each product form or edition of a monographic publication published
+    or produced by a specific publisher. It specifies the construction of an ISBN,
+    the rules for its assignment and use, the metadata to be associated with the ISBN
+    allocation, and the administration of the ISBN system. Estonian national version
+    of standard includes short introduction and contact data of Estonian ISBN Agency
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2108:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2108'

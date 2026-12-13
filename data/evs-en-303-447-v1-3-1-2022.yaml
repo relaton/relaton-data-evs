@@ -1,0 +1,90 @@
+---
+id: EVSEN303447V1312022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Short Range Devices (SRD);\r\nHarmonised Standard for access to radio spectrum;\r\nInductive loop systems for robotic mowers operating within the frequency range 100 Hz to 148,5 kHz"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Short Range Devices (SRD);\r\nHarmonised Standard for access to radio spectrum;\r\nInductive loop systems for robotic mowers operating within the frequency range 100 Hz to 148,5 kHz"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-447-v1-3-1-2022
+docidentifier:
+- content: EVS-EN 303 447 V1.3.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for Robotic Mowers with Inductive loop systems (RMI) operating within
+    the frequency range 100 Hz to 148,5 kHz.The present document covers the following
+    RMI systems:• RMI1 systems: RMI systems without receive only mode• RMI2 systems:
+    RMI systems with receive only modeNOTE 1: In RMI1 systems the robotic mower is
+    not able to restart automatically if the boundary signal comes back after the
+    loss of the boundary signal (safe mode, see clause 4.2.2.3), while in RMI2 systems
+    the robotic mower is able to restart automatically after the boundary signal is
+    back. This differentiation has been introduced to cover receiver spurious emissions
+    for RMI2 systems.These radio equipment types are capable of operating in all or
+    part of the frequency bands given in table 1.Table 1: Permitted range of operationTransmit
+    100 Hz to 148,5 kHzReceive 100 Hz to 148,5 kHzNOTE: It should be noted that the
+    frequency range between 9 kHz and 148,5 kHz is EU wide harmonised for inductive
+    Short Range Devices according to EC Decision 2017/1483/EU. NOTE 2: The relationship
+    between the present document and essential requirements of article 3.2 of Directive
+    2014/53/EU is given in Annex A.The present document only covers RMI systems with
+    antenna sizes smaller than 1,67 km, see CEPT/ERC/REC 70-03, Annex 9.NOTE 3: The
+    antenna size is described by the distance between those two points on the antenna
+    that have the largest distance between them (e.g. for a rectangle shaped antenna
+    the largest diagonal; for a circular shaped antenna the diameter).'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 447 V1.3.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 447

@@ -1,0 +1,98 @@
+---
+id: EVSENIEC628922019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Extended thermal cycling of PV modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: Extended thermal cycling of PV modules - Test procedure
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62892-2019
+docidentifier:
+- content: EVS-EN IEC 62892:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a test sequence that extends the thermal cycling
+    test of IEC 61215-2. It is intended to differentiate PV modules with improved
+    durability to thermal cycling and evaluate modules for deployment in locations
+    most susceptible to thermal cycling type stress1. This document is based on the
+    ability for 95 % of the modules represented by the samples submitted for this
+    test to pass an equivalency of 500 thermal cycles, as defined in IEC 61215-2:2016,
+    4.11.3, with a maximum power degradation of less than 5 %. Provisions are also
+    provided to reduce overall test time by increasing the maximum cycle temperature
+    and/or the number of modules submitted for test.The test procedure in this document
+    was developed based on analysis of the stress on tin-lead solder bonds on crystalline
+    silicon solar cells in a glass superstrate type package. Changes to lead-free
+    solder have an effect on the acceleration factors but not enough to change the
+    overall results of this test. Monolithic type modules with integral cell interconnection
+    do not suffer from this specific type of stress but there are still electrical
+    connections within the module, for example between the integrated cell circuit
+    and the module bus bars, that may be subject to wear out from thermal cycling.
+    Flexible modules (without glass) are not stressed in the same way as those with
+    glass superstrates or substrates, therefore use of the equivalency factor employed
+    in this document may not be applicable to these modules.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62892:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62892:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62892'

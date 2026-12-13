@@ -1,0 +1,91 @@
+---
+id: EVSEN6107631032004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-103:  Rectangular connectors'
+  type: title-main
+- language: en
+  script: Latn
+  content: Detail specification for single row connectors with non-removable ribbon
+    cable contacts on 1,25 mm pitch used for high speed serial data (HSSDC)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Part 3-103:  Rectangular connectors
+    - Detail specification for single row connectors with non-removable ribbon cable
+    contacts on 1,25 mm pitch used for high speed serial data (HSSDC)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61076-3-103-2004
+docidentifier:
+- content: EVS-EN 61076-3-103:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-08-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applies to a family of connectors having the following characteristics:
+    shielded, rectangular-shaped mating interface, 1,25 mm pitch spacing of contacts
+    on a single row, 8 positions, for wire-to-board applications. Establishes uniform
+    specifications, testing requirements. Is to be used in conjunction with IEC 61076-3.'
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61076-3-103:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61076-3-103:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61076'
+    partnumber: 3-103

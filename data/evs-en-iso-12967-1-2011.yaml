@@ -1,0 +1,100 @@
+---
+id: EVSENISO1296712011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Service architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Enterprise viewpoint (ISO 12967-1:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Service architecture - Part 1: Enterprise viewpoint
+    (ISO 12967-1:2009)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-12967-1-2011
+docidentifier:
+- content: EVS-EN ISO 12967-1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 12967 provides guidance for the description, planning
+    and development of new systems, as well as for the integration of existing information
+    systems, both within one enterprise and across different healthcare organizations,
+    through an architecture integrating the common data and business logic into a
+    specific architectural layer (i.e. the middleware), distinct from individual applications
+    and accessible throughout the whole information system through services, as shown
+    in Figure 2. This part of ISO 12967 is also independent from, and does not imply
+    either explicitly or implicitly, any specific technological solution or product
+    for its deployment. Accordingly, the formalization of the architecture according
+    to two lower levels of the ODP reference model, the engineering and technology
+    viewpoints, is outside the scope of this part. The language and notations used
+    here for specifying the architecture are based on UML (Unified Modelling Language)
+    complemented by case studies and other paradigms widely utilized by other standards
+    in health informatics. The level of the specification is complete and non-ambiguous
+    enough to allow its implementation into the specific physical and technological
+    scenarios adopted by the various healthcare organizations and vendors. For this
+    exercise, it is recommended to follow the methodology formalized by the Engineering
+    and Technology viewpoints of the RM ODP Reference model1).
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 12967-1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 12967-1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12967'
+    partnumber: '1'

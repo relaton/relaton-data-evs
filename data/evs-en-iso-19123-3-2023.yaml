@@ -1,0 +1,95 @@
+---
+id: EVSENISO1912332023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Schema for coverage geometry and functions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Processing fundamentals (ISO 19123-3:2023, Corrected version 2023-11)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Schema for coverage geometry and functions -
+    Part 3: Processing fundamentals (ISO 19123-3:2023, Corrected version 2023-11)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19123-3-2023
+docidentifier:
+- content: EVS-EN ISO 19123-3:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a coverage processing language for server-side extraction,
+    filtering, processing, analytics, and fusion of multi-dimensional geospatial coverages
+    representing, for example, spatio-temporal sensor, image, simulation, or statistics
+    datacubes. Services implementing this language provide access to original or derived
+    sets of coverage information, in forms that are useful for client-side consumption.
+    This document relies on the ISO 19123-1 abstract coverage model. In this edition,
+    regular and irregular multi-dimensional grids are supported for axes that can
+    carry spatial, temporal or any other semantics. Future editions will additionally
+    support further axis types as well as further coverage types from ISO 19123-1,
+    specifically, point clouds and meshes.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19123-3:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19123-3:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19123'
+    partnumber: '3'

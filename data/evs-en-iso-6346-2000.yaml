@@ -1,0 +1,82 @@
+---
+id: EVSENISO63462000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Freight containers
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coding, identification and marking
+  type: title-main
+- language: en
+  script: Latn
+  content: Freight containers - Coding, identification and marking
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-6346-2000
+docidentifier:
+- content: EVS-EN ISO 6346:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides a system for general application for the identification and presentation
+    of information about freight containers. Specifies a identification system with
+    mandatory marks for visual interpretation and optional features for automatic
+    identification and electronic data interchange and a coding system for data on
+    container size and type. Replaces the second edition, which has been technically
+    revised.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 6346:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 6346:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 55.180.10
+    text: General purpose containers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '6346'

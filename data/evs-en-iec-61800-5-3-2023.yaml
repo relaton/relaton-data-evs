@@ -1,0 +1,105 @@
+---
+id: EVSENIEC61800532023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Adjustable speed electrical power drive systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-3: Safety requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Functional, electrical and environmental requirements for encoders
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Adjustable speed electrical power drive systems - Part 5-3: Safety requirements
+    - Functional, electrical and environmental requirements for encoders'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61800-5-3-2023
+docidentifier:
+- content: EVS-EN IEC 61800-5-3:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61800-5-3:2021, which is a product standard, specifies requirements
+    and makes recommendations for the design and development, integration and validation
+    of safety-related encoder (Encoder(SR)) in terms of their functional safety considerations,
+    electrical safety and environmental conditions. It applies to Encoder(SR), being
+    sensors as part of a PDS(SR). This document can also be referred to and used for
+    Encoder(SR) in any other safety-related application, for example safety-related
+    position monitoring.This document is applicable where functional safety of an
+    encoder is claimed and the Encoder(SR) is operating mainly in the high demand
+    or continuous mode. The requirements of IEC 61800-5-2:2016 for PDS(SR) apply to
+    Encoder(SR) as applicable.This document includes additional or different requirements
+    for Encoder(SR). It sets out safety-related considerations of Encoder(SR) in terms
+    of the framework of IEC 61508 (all parts), and introduces requirements for Encoder(SR)
+    as subsystems of a safety-related system. It is intended to facilitate the realisation
+    of the electrical/electronic/programmable electronic (E/E/PE) and mechanical parts
+    of an Encoder(SR) in relation to the safety performance of safety sub-function(s)
+    of an Encoder(SR).
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61800-5-3:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61800-5-3:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  - code: 29.130.99
+    text: Other switchgear and controlgear
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61800'
+    partnumber: '5'

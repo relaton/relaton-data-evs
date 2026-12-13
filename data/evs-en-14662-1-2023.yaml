@@ -1,0 +1,103 @@
+---
+id: EVSEN1466212023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Ambient air quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard method for measurement of benzene concentrations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Pumped sampling followed by thermal desorption and gas chromatography'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Ambient air quality - Standard method for measurement of benzene concentrations
+    - Part 1: Pumped sampling followed by thermal desorption and gas chromatography'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14662-1-2023
+docidentifier:
+- content: EVS-EN 14662-1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document gives general guidance for the sampling and analysis of benzene
+    in air by pumpedsampling, thermal desorption and capillary gas chromatography.This
+    document is in accordance with the generic methodology selected as the basis of
+    the European Unionreference method for the determination of benzene in ambient
+    air [1] for the purpose of comparison ofmeasurement results with limit values
+    with a one-year reference period.This document is valid for the measurement of
+    benzene in a concentration range of approximately0,5 μg/m3 to 50 μg/m3. Air samples
+    are typically collected over periods ranging from a few hoursto 7 days.The upper
+    limit of the useful range is set by the sorptive capacity (the safe sampling volume)of
+    the sorbent and by the linear dynamic range of the gas chromatograph column and
+    detector or bythe sample splitting capacity of the analytical instrumentation
+    used. The lower limit of the useful rangedepends on the noise level of the detector
+    and on blank levels of benzene and/or interfering artefactson the sorbent. Artefacts
+    are typically sub ng for graphitised carbon sorbents, but higher levels ofaromatic
+    hydrocarbons have been noted in other sorbents – e.g. porous polymers. The detection
+    limit willbe approximately 1/10 of the lower concentration range.This document
+    provides general guidance for the sampling of benzene using either a single samplingdevice,
+    which is changed manually after every exposure period, or sequential sampling
+    device capableof storing and exposing multiple samples without user intervention.
+    The analysis methods are diverse,but a suitable approach for analysing samples
+    and blanks and calculating benzene levels is describedin Annex B.NOTE The method
+    described in this document can be used for the determination of other compounds
+    besidesbenzene, under the condition of documented validation tests.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14662-1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.040.20
+    text: Ambient atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14662'
+    partnumber: '1'

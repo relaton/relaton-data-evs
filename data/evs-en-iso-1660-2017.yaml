@@ -1,0 +1,89 @@
+---
+id: EVSENISO16602017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Profile tolerancing (ISO 1660:2017)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Geometrical tolerancing - Profile
+    tolerancing (ISO 1660:2017)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-1660-2017
+docidentifier:
+- content: EVS-EN ISO 1660:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 1660:2017 gives the rules for geometrical specifications of integral
+    and derived features, using the line profile and surface profile characteristic
+    symbols as defined in ISO 1101.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 1660:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 1660:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.01
+    text: Technical drawings in general
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1660'

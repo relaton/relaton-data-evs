@@ -1,0 +1,97 @@
+---
+id: EVSENIEC6230522025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Protection against lightning
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Risk management'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Protection against lightning - Part 2: Risk management'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62305-2-2025
+docidentifier:
+- content: EVS-EN IEC 62305-2:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62305 is applicable to the risk management of a structure
+    due to lightningflashes to earth.Its purpose is to provide a procedure for the
+    evaluation of such a risk. Once an upper tolerablelimit for the risk has been
+    selected, this procedure provides a means for the selection ofappropriate protection
+    measures to be adopted to reduce the risk to or below the tolerable limit.Risk
+    management also includes the evaluation of frequency of damage of internal systemscaused
+    by surges due to lightning flashes to earth. Once an upper tolerable limit for
+    thefrequency of damage has been selected, this procedure provides a means for
+    the selection ofappropriate protection measures to be adopted to reduce the frequency
+    of damage to or belowthe tolerable limit.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62305-2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62305-2:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-EN IEC 62305-2:2025/AC:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.120.40
+    text: Lightning protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62305'
+    partnumber: '2'

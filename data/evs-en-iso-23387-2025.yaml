@@ -1,0 +1,90 @@
+---
+id: EVSENISO233872025
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Building information modelling (BIM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data templates for objects used in the life cycle of assets (ISO 23387:2025)
+  type: title-main
+- language: en
+  script: Latn
+  content: Building information modelling (BIM) - Data templates for objects used
+    in the life cycle of assets (ISO 23387:2025)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-23387-2025
+docidentifier:
+- content: EVS-EN ISO 23387:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document provides the concept of data templates developed to enable
+    machine interpretability based on a standardized data structure, carrying the
+    alphanumerical information for any object used in the life cycle of assets.This
+    document provides a description of how data templates are implemented following
+    ISO 12006-3.This document provides a methodology to create and maintain data templates
+    in data dictionary.This document provides guidance for linking between data templates
+    and classification systems within data dictionaries based on ISO 12006-3.This
+    document provides an XML Schema Definition (XSD) representing an implementation
+    of the ISO 23387 and ISO 12006-3 data models.It is not within the scope of this
+    document to provide the content of any data templates.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 23387:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 23387:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.67
+    text: IT applications in building and construction industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '23387'

@@ -1,0 +1,68 @@
+---
+id: EVSEN605212001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Class 0,5, 1 and 2 alternating-current watthour meters
+  type: title-main
+- language: en
+  script: Latn
+  content: Class 0,5, 1 and 2 alternating-current watthour meters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60521-2001
+docidentifier:
+- content: EVS-EN 60521:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies only to newly manufactured induction type watthour
+    meters of accuracy Classes 0.5, 1 and 2, for the measurement of alternating current
+    electrical active energy of a frequency in the range 45 Hz to 65 Hz and it applies
+    to their type tests only. It applies to the assembly of meters and accessories,
+    including current transformers, when enclosed in the meter case. It does not apply
+    to maximum demand indicators (see IEC Publication 211).
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 521:1988
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60521:1995 + Corr.:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60521'

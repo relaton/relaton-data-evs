@@ -1,0 +1,112 @@
+---
+id: EVSEN1289622016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Public transport
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference data model
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Public transport network'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Public transport - Reference data model - Part 2: Public transport network'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12896-2-2016
+docidentifier:
+- content: EVS-EN 12896-2:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: '1.1 General scope of the StandardThe main objective of the present Standard
+    is to present the public transport reference data model based on:-  the public
+    transport reference data model published 2006 as EN 12896 and known as Transmodel
+    V5.1;-  the model for the Identification of Fixed Objects for Public transport,
+    published 2009 as EN 28701and known as IFOPT;incorporating the requirements of
+    -  EN 15531-1 to 3 and CEN/TS 15531-4 and CEN/TS 15531-5, Service interface for
+    real-time information relating to public transport operations (SIRI);-  CEN/TS
+    16614-1 and CEN/TS 16614-2, Network and Timetable Exchange (NeTEx);in particular
+    the specific needs for long distance train operation.Particular attention is drawn
+    to the data model structure and methodology: -  the data model is described in
+    a modular form in order to facilitate understanding and use of the model;-  the
+    data model is entirely described in UML.In particular, a reference data model
+    kernel is described, referring to the data domain:-  network description: routes,
+    lines, journey patterns, timing patterns, service patterns, scheduled stop points
+    and stop places.-  This part corresponds to the network description as in Transmodel
+    V5.1 extended by the relevant parts of IFOPT.-  Furthermore, the following functional
+    domains are considered:-  timing information and vehicle scheduling (runtimes,
+    vehicle journeys, day type-related vehicle schedules);-  passenger information
+    (planned and real-time);-  operations monitoring and control: operating day-related
+    data, vehicle follow-up, control actions;-  fare management (fare structure and
+    access rights definition, sales, validation, control);-  management information
+    and statistics (including data dedicated to service performance indicators);-  driver
+    management:-  driver scheduling (day-type related driver schedules);-  rostering
+    (ordering of driver duties into sequences according to some chosen methods);-  driving
+    personnel disposition (assignment of logical drivers to physical drivers and recording
+    of driver performance).The data modules dedicated to cover most functions of the
+    above domains will be specified. Several concepts are shared by the different
+    functional domains. This data domain is called “common concepts”.1.2  Functional
+    domain descriptionThe different functional domains taken into account in the present
+    Standard and of which the data have been represented as the reference data model
+    are described in “Public transport reference data model - Part 1: Common concepts”.They
+    are:-  public transport network and stop description;-  timing information and
+    vehicle scheduling;-  passenger information;-  fare management;-  operations monitoring
+    and control;-  management information;-  personnel management: driver scheduling,
+    rostering, personnel disposition.The aspects of multi-modal operation and multiple
+    operators’ environment are also taken into account.'
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12896-2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12896'
+    partnumber: '2'

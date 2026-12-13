@@ -1,0 +1,92 @@
+---
+id: EVSENIEC61169642019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 64: Sectional specification -- RF coaxial connectors with 0,8 mm
+    inner diameter of outer conductor -- Characteristic impedance 50 Ω (type 0,8)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio frequency connectors - Part 64: Sectional specification -- RF coaxial
+    connectors with 0,8 mm inner diameter of outer conductor -- Characteristic impedance
+    50 Ω (type 0,8)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61169-64-2019
+docidentifier:
+- content: EVS-EN IEC 61169-64:2019
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61169, which is a sectional specification (SS), provides
+    information and rules for the preparation of detail specifications (DS) for IEC
+    61169 (all parts) coaxial connectors with 0,8 mm coupling.The connectors are used
+    with cables with characteristic impedance 50 Ω in an operating frequency range
+    up to 145 GHz. The connectors are widely used in communications and measurements.It
+    describes the interface dimensions for general purpose connectors with gauging
+    information and the mandatory tests selected from IEC 61169-1, applicable to all
+    detail specifications relative to type 0,8 connectors.This specification indicates
+    the recommended performance characteristics to be considered when writing a DS
+    and covers all tests schedules and inspection requirements.NOTE Dimension are
+    in mm, however original dimensions were in inches.All un-dimensioned pictorial
+    configurations are for reference purpose only.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-64:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61169-64:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '64'

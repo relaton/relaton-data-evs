@@ -1,0 +1,92 @@
+---
+id: EVSENISO191192016
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Services (ISO 19119:2016)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Services (ISO 19119:2016)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19119-2016
+docidentifier:
+- content: EVS-EN ISO 19119:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-04-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines requirements for how platform neutral
+    and platform specific specification of services shall be created, in order to
+    allow for one service to be specified independently of one or more underlying
+    distributed computing platforms.This International Standard defines requirements
+    for a further mapping from platform neutral to platform specific service specifications,
+    in order to enable conformant and interoperable service implementations.This International
+    Standard addresses the Meta:Service foundation of the ISO geographic information
+    reference model described in ISO 19101-1:2014, Clause 6 and Clause 8, respectively.This
+    International Standard defines how geographic services shall be categorised according
+    to a service taxonomy based on architectural areas and allows also for services
+    to be categorised according to a usage life cycle perspective, as well as according
+    to domain specific and user defined service taxonomies, providing support for
+    easier publication and discovery of services.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19119:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19119:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19119'

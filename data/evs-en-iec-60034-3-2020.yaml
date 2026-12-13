@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6003432020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Specific requirements for synchronous generators driven by steam
+    turbines or combustion gas turbines and for synchronous compensators'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 3: Specific requirements for synchronous
+    generators driven by steam turbines or combustion gas turbines and for synchronous
+    compensators'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60034-3-2020
+docidentifier:
+- content: EVS-EN IEC 60034-3:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-08-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60034-3:2020 applies to large three-phase synchronous generators, having
+    rated outputs of 10 MVA and above driven by steam turbines or combustion gas turbines.
+    Also included are synchronous Mvar compensators of the same output range connected
+    to a grid for the purpose of exchanging reactive power. This document supplements
+    basic requirements for rotating machines given in IEC 60034-1.This seventh edition
+    cancels and replaces the sixth edition published in 2007. This edition includes
+    the following significant technical changes with respect to the previous edition:-
+    title modified;- scope extended to synchronous compensators;- rotor overcurrent
+    requirements added;- impact of stator harmonics on rotor unbalanced load capability
+    introduced;- synchronisation requirements added;- adjustments of temperatures
+    or temperature rise revised for gas turbine applications;- requirements for auxiliaries
+    updated.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-3:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60034-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '3'

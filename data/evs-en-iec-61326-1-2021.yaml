@@ -1,0 +1,90 @@
+---
+id: EVSENIEC6132612021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical equipment for measurement, control and laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: EMC requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical equipment for measurement, control and laboratory use - EMC
+    requirements - Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61326-1-2021
+docidentifier:
+- content: EVS-EN IEC 61326-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61326-1 specifies requirements for immunity and emissions regarding electromagnetic compatibility (EMC) for electrical equipment, operating from a supply or battery of less than 1 000 V AC or 1 500 V DC or from the circuit being measured. Equipment intended for professional, industrial-process, industrial-manufacturing and educational use is covered by this standard. It includes equipment and computing devices for:\r\n— measurement and test,— control,—laboratory use,— accessories intended for use with the above (such as sample handling equipment), intended to be used in industrial and non-industrial locations.\r\nComputing devices and assemblies and similar equipment within the scope of information technology equipment (ITE) and complying with applicable ITE EMC standards can be used in systems within the scope of IEC 61326-1 without additional testing, if they are suitable for the intended electromagnetic environment.\r\nThe following equipment is covered by IEC 61326-1:\r\na) Electrical measurement and test equipment\r\nThis is equipment which, by electrical means, measures, indicates or records one or more electrical or non-electrical quantities, also non-measuring equipment such as signal generators, measurement standards, power supplies and transducers.\r\nb) Electrical control equipment\r\nThis is equipment which controls one or more output quantities to specific values, with each value determined by manual settings, by local or remote programming, or by one or more input variables. This includes industrial process measurement and control (IPMC) equipment, which consists of devices such as:\r\n– process controllers and regulators; – programmable controllers; – power supply units for equipment and systems (centralized or dedicated); – analogue/digital indicators and recorders; – process instrumentation; – transducers, positioners, intelligent actuators, etc.\r\nc) Electrical laboratory equipment, including In Vitro Diagnostic (IVD) medical equipment\r\nThis is equipment used to prepare or analyse materials, or measure, indicate or monitor physical quantities. This equipment might also be used in areas other than laboratories.\r\nd) Equipment a), b) or c) as above when being equipped with components having radio functionality, for example for wireless communication.\r\nIEC 61326-1 considers three types of electromagnetic environments:\r\n• BASIC ELECTROMAGNETIC ENVIRONMENT,\r\n• INDUSTRIAL ELECTROMAGNETIC ENVIRONMENT,\r\n• CONTROLLED ELECTROMAGNETIC ENVIRONMENT.\r\nIEC 61326-1:2020 text has been approved in Europe as EN IEC 61326-1:2021 without any changes."
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61326-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61326-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61326'
+    partnumber: '1'

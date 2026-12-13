@@ -1,0 +1,72 @@
+---
+id: EVSIEC603644422003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-42: Protection for safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against thermal effects
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations of buildings - Part 4-42: Protection for safety
+    - Protection against thermal effects'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60364-4-42-2003
+docidentifier:
+- content: EVS-IEC 60364-4-42:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Persons, fixed equipment, and fixed materials adjacent to electrical equipment
+    shall be protected against harmful effects of heat developed by electrical equipment,
+    or thermal radiation, particularly the following effects: • combustion or degradation
+    of materials; • risk of burns; • impairment of the safe function of installed
+    equipment.'
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-42:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS

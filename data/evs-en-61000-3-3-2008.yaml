@@ -1,0 +1,94 @@
+---
+id: EVSEN61000332008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 3-3: Limits'
+  type: title-main
+- language: en
+  script: Latn
+  content: Limitation of voltage changes, voltage fluctuations and flicker in public
+    low-voltage supply systems, for equipment with rated current <= 16 A per phase
+    and not subject to conditional connection
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 3-3: Limits - Limitation of
+    voltage changes, voltage fluctuations and flicker in public low-voltage supply
+    systems, for equipment with rated current <= 16 A per phase and not subject to
+    conditional connection'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-3-3-2008
+docidentifier:
+- content: EVS-EN 61000-3-3:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 is concerned with the limitation of voltage fluctuations
+    and flicker impressed on the public low-voltage system. It specifies limits of
+    voltage changes which may be produced by an equipment tested under specified conditions
+    and gives guidance on methods of assessment. This part of IEC 61000 is applicable
+    to electrical and electronic equipment having an input current equal to or less
+    than 16 A per phase, intended to be connected to public low-voltage distribution
+    systems of between 220 V and 250 V line to neutral at 50 Hz, and not subject to
+    conditional connection.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-3-3:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-3-3:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 3-3

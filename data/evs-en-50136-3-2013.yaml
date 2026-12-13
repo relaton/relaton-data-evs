@@ -1,0 +1,94 @@
+---
+id: EVSEN5013632013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Alarm transmission systems and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Requirements for Receiving Centre Transceiver (RCT)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Alarm transmission systems and equipment - Part 3: Requirements
+    for Receiving Centre Transceiver (RCT)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50136-3-2013
+docidentifier:
+- content: EVS-EN 50136-3:2013
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-10-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the minimum equipment requirements for
+    the performance, reliability, resilience, security and safety characteristics
+    of the receiving centre transceiver (RCT) installed in ARC and used in alarm transmission
+    systems.The alarm transmission system requirements and classifications are defined
+    within EN 50136 1. Different types of alarm systems may in addition to alarm messages
+    also send other types of messages, e.g. fault messages and status messages. These
+    messages are also considered to be alarm messages. The term alarm message is used
+    in this broad sense throughout the document. Where application specific standards
+    exist, the RCT should comply with relevant standards called up by that application.The
+    RCT can be either an integrated element of any receiving/annunciation equipment,
+    or a stand-alone device. In either case, the requirements of this European Standard
+    should apply.The function of the RCT is to monitor the ATPs, receive alarm messages,
+    forward alarm messages to one or more AEs and send acknowledgements to the SPTs.Management
+    of the transmission network is not in the scope of this European Standard.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50136-3:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50136'
+    partnumber: '3'

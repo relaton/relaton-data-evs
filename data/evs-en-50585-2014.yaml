@@ -1,0 +1,85 @@
+---
+id: EVSEN505852014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communications protocol to transport satellite delivered signals over IP
+    networks
+  type: title-main
+- language: en
+  script: Latn
+  content: Communications protocol to transport satellite delivered signals over IP
+    networks
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50585-2014
+docidentifier:
+- content: EVS-EN 50585:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard describes the SAT>IP communication protocol. It
+    enables a SAT>IP server to forward satellite delivered signals to SAT>IP clients
+    over IP networks. The typical use case would be the transport of television programs
+    that were received from the satellite by the SAT>IP server to the SAT>IP client
+    via the IP network. SAT>IP specifies a control protocol as well as the media transport
+    (Figure 1).SAT>IP is not a device specification. The SAT>IP protocol distinguishes
+    between SAT>IP clients and SAT>IP servers. SAT>IP ClientsSAT>IP clients may reside
+    in set-top boxes equipped with an IP interface or may be implemented as software
+    applications running on programmable hardware such as Tablets, PCs, Smartphones,
+    Connected Televisions.SAT>IP ServersSAT>IP servers may take various forms ranging
+    from large MDU headends servicing whole buildings or communities to in-home IP
+    multiswitches to simple IP adapters for a set-top box to, ultimately, IP LNBs.Actual
+    devices may be clients or servers or both depending on their feature set.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50585:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50585'

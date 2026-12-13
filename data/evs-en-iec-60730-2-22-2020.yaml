@@ -1,0 +1,101 @@
+---
+id: EVSENIEC607302222020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Automatic electrical controls
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-22: Particular requirements for thermal motor protectors'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Automatic electrical controls - Part 2-22: Particular requirements for
+    thermal motor protectors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60730-2-22-2020
+docidentifier:
+- content: EVS-EN IEC 60730-2-22:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60730-2-22:2014 applies to the partial evaluation of thermal motor
+    protectors as defined in IEC 60730-1 for household and similar use, including
+    heating, air conditioning and similar applications as well as for sealed (hermetic
+    and semi-hermetic type) motor-compressors. A thermal motor protector is considered
+    an integrated control since its protective functionality is dependent on the correct
+    mounting and fixing in or on a motor and which can only be fully tested in combination
+    with the relevant motor. This dependency is illustrated by:- the ability of the
+    thermal motor protector to accurately and reliably sense the heat of the motor
+    windings;- thus, addressing the over-temperature protection due to motor overload
+    conditions;- the ability of the thermal motor protector to accurately and reliably
+    sense the current due to motor locked-rotor conditions;- thus, reducing the response
+    time and not being adversely affected by  heat-sink at the assembly spot in the
+    application and the influence of the motor's electromagnetic field on the switch
+    behaviour of the thermal motor protector;- particularly, affecting the arc direction
+    between the contacts resulting in uneven wear of the contact material and eventually
+    leading to failure of operation. Requirements concerning the testing of the combination
+    of sealed (hermetic and semi-hermetic type) motor-compressors and thermal motor
+    protectors are given in IEC 60335-2-34. This standard applies to thermal motor
+    protectors using NTC or PTC thermistors, additional requirements for which are
+    contained in Annex J.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60730-2-22:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60730-2-22:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.120'
+    text: Automatic controls for household use
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60730'
+    partnumber: '2'

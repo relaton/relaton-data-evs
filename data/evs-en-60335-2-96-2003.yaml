@@ -1,0 +1,87 @@
+---
+id: EVSEN603352962003
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-96: Particular requirements for flexible sheet heating elements
+    for room heating'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety of household and similar electrical appliances - Part 2-96: Particular
+    requirements for flexible sheet heating elements for room heating'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60335-2-96-2003
+docidentifier:
+- content: EVS-EN 60335-2-96:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Deals with the safety of flexible sheet heating elements. These are incorporated
+    into a building to heat rooms. The rated voltage is less than 250 V for single-phase
+    installations and 480 V for other installations. For heated blankets and pads,
+    see IEC 60335-2-17. For heated mats and foot warmers, see IEC 60335-2-81. This
+    standard does not cover under-carpet heaters, nor flexible heating elements incorporated
+    in other appliances.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60335-2-96:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60335-2-96:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.120'
+    text: Domestic safety
+  - code: 97.100.10
+    text: Electric heaters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60335'
+    partnumber: 2-96

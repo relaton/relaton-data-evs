@@ -1,0 +1,86 @@
+---
+id: EVSENISO1384922012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety of machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety-related parts of control systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Validation (ISO 13849-2:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Safety of machinery - Safety-related parts of control systems - Part 2:
+    Validation (ISO 13849-2:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13849-2-2012
+docidentifier:
+- content: EVS-EN ISO 13849-2:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-11-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 13849-2 specifies the validation process for the safety functions, categories and performance levels for the safety-related parts of control systems. It recognizes that the validation of safety-related parts of control systems can be achieved by a combination of analysis and testing and specifies the particular circumstances in which testing ought to be carried out.\r\nMost of the procedures and conditions in ISO 13849-2 assume that the simplified procedure for estimating the performance level is used. It does not guide situations when other procedures are used to estimate performance levels.  \r\nGuidance on the general principles for the design of safety-related parts of control systems, regardless of the type of technology used (electrical, hydraulic, pneumatic, mechanical, etc.), is provided in ISO 13849-1. This includes descriptions of some typical safety functions, determination of their required performance levels, and general requirements of categories and performance levels.\r\nWithin ISO 13849-2, some of the validation requirements are general, whereas others are specific to the type of technology used. The text of ISO 13849-2:2012 has been approved in Europe as EN ISO 13849-2:2012 without any modification and it supersedes EN ISO 13849-2:2008."
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13849-2:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13849-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.110'
+    text: Safety of machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13849'
+    partnumber: '2'

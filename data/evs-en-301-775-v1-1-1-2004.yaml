@@ -1,0 +1,83 @@
+---
+id: EVSEN301775V1112004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Digital Video Broadcasting (DVB); Specification for the carriage of Vertical
+    Blanking Information (VBI) data in DVB bitstreams
+  type: title-main
+- language: en
+  script: Latn
+  content: Digital Video Broadcasting (DVB); Specification for the carriage of Vertical
+    Blanking Information (VBI) data in DVB bitstreams
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-301-775-v1-1-1-2004
+docidentifier:
+- content: EVS-EN 301 775 V1.1.1:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document specifies a new VBI standard to be added to MPEG-2
+    and DVB to handle the transmission of data intended to be transcoded into the
+    VBI of MPEG-2 decoded video. The definitions given by the present document are
+    an extension of the format specified by ETSI EN 300 472 [2]. The extensions include
+    inverted teletext, VPS (ETSI ETS 300 231 [4]) and WSS (ETSI EN 300 294 [5]) data
+    to be used for 625-line systems and Closed-Captioning (EIA-608 Revision A [6])
+    data to be used for 525-line systems. Also, a generic format for transmitting
+    luminance-only VBI data is defined to have a means of coping with other standard
+    or non-standard VBI systems. The present document allows for conveying VBI data
+    units and EBU teletext data units using the same elementary stream. Backwards
+    compliance with the ETSI EN 300 472 [2] is guaranteed, as the EBU teletext as
+    specified in ETSI EN300 472 [2] and VBI data as specified in the present document
+    can co-exist in the same service on separate PIDs. To cater for this, some extensions
+    to the SI, ETSI EN 300 468 [9] have been defined.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 301 775 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 301 775

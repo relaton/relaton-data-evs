@@ -1,0 +1,85 @@
+---
+id: EVSIEC6060542006
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Equipment reliability testing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Statistical procedures for exponential distribution -- Point estimates,
+    confidence intervals, prediction intervals and tolerance intervals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Equipment reliability testing - Part 4: Statistical procedures for exponential
+    distribution -- Point estimates, confidence intervals, prediction intervals and
+    tolerance intervals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60605-4-2006
+docidentifier:
+- content: EVS-IEC 60605-4:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-07-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides statistical methods for evaluating point estimates, confidence
+    intervals, prediction intervals and tolerance intervals for the failure rate of
+    items whose time to failure follows an exponential distribution.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60605-4+A1:2001
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.30
+    text: Application of statistical methods
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '21.020'
+    text: Characteristics and design of machines, apparatus, equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60605'
+    partnumber: '4'

@@ -1,0 +1,85 @@
+---
+id: EVSEN6072852008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    -- Part 5: Headend equipment'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    -- Part 5: Headend equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-5-2008
+docidentifier:
+- content: EVS-EN 60728-5:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60728 defines the characteristics of equipment used in
+    the headends of terrestrial broadcast and satellite receiving systems (without
+    satellite outdoor units and without those broadband amplifiers in the headend
+    as described in IEC 60728-3). The satellite outdoor units for FSS are described
+    in ETSI ETS 300 158, for BSS in ETSI ETS 300 249. Test methods for both types
+    (FSS and BSS) of satellite outdoor units are laid down in ETSI ETS 300 457. This
+    standard •  covers the frequency range 5 MHz to 3 000 MHz, •  identifies performance
+    requirements for certain parameters, •  lays down data publication requirements
+    for certain parameters, •  stipulates methods of measurements; •  introduces minimum
+    requirements defining quality grades (Q-grades).
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-5:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-5:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '5'

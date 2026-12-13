@@ -1,0 +1,97 @@
+---
+id: EVSENIEC632542022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Management and interfaces for WPT
+  type: title-intro
+- language: en
+  script: Latn
+  content: Device-to-device wireless charging (D2DWC) for mobile devices with wireless
+    power TX/RX module
+  type: title-main
+- language: en
+  script: Latn
+  content: Management and interfaces for WPT - Device-to-device wireless charging
+    (D2DWC) for mobile devices with wireless power TX/RX module
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63254-2022
+docidentifier:
+- content: EVS-EN IEC 63254:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard defines specification and control protocol of D2DWC module
+    for using wireless power TX and RX functions by only one single device. And the
+    related antenna physical design examples are presented in Annex A for sharing
+    information. This standard propose D2DWC module circuit requirement which are
+    consisted with the D2DWC main AP, D2DWC IC, EMT/WPT Antenna Unit and PMIC unit.
+    In the Chapter 5, ‘Specifications and control protocol of D2DWC’, the register
+    information and message protocols for WPT control are defined in order to implement
+    the WPT TX function. In this standard, the interface and protocol in the wireless
+    power process of the mobile device can be used in accordance with the corresponding
+    wireless power transfer standard. Any wireless power transfer standard working
+    inside 100 - 350 kHz frequency range can be included from the scope of this standard.
+    This standard can be used to mobile wireless power transfer in mobile phones and
+    other mobile devices, IoT, and micro-sensor industries and related application
+    fields.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63254:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63254:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 33.160.01
+    text: Audio, video and audiovisual systems in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63254'

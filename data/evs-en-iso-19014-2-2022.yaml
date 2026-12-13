@@ -1,0 +1,104 @@
+---
+id: EVSENISO1901422022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Earth-moving machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Design and evaluation of hardware and architecture requirements
+    for safety-related parts of the control system (ISO 19014-2:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Earth-moving machinery - Functional safety - Part 2: Design and evaluation
+    of hardware and architecture requirements for safety-related parts of the control
+    system (ISO 19014-2:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19014-2-2022
+docidentifier:
+- content: EVS-EN ISO 19014-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies general principles for the development and evaluation
+    of the machine performance level achieved (MPLa) of safety-control systems (SCS)
+    using components powered by all energy sources (e.g. electronic, electrical, hydraulic,
+    mechanical) used in earth-moving machinery and its equipment, as defined in ISO
+    6165. The principles of this document apply to machine control systems (MCS) that
+    control machine motion or mitigate a hazard; such systems are assessed for machine
+    performance level required (MPLr) per ISO 19014-1 or ISO/TS 19014-5. Excluded
+    from the scope of this document are the following systems:—    awareness systems
+    that do not impact machine motion (e.g. cameras and radar detectors); —    fire
+    suppression systems, unless the activation of the system interferes with, or activates,
+    another SCS. Other systems or components whereby the operator would be aware of
+    failure (e.g. windscreen wipers, head lights, etc.), or are primarily used to
+    protect property, are excluded from this document. Audible warnings are excluded
+    from the requirements of diagnostic coverage. In addition, this document addresses
+    the significant hazards as defined in ISO 12100 mitigated by the hardware components
+    within the SCS. This document is not applicable to EMM manufactured before the
+    date of its publication.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19014-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19014-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19014'
+    partnumber: '2'

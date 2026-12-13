@@ -1,0 +1,103 @@
+---
+id: EVSENIEC6261062020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical structures for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal management for cabinets in accordance with IEC 60297 and IEC 60917
+    Series
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Air recirculation and bypass of indoor cabinets'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Mechanical structures for electrical and electronic equipment - Thermal
+    management for cabinets in accordance with IEC 60297 and IEC 60917 Series - Part
+    6: Air recirculation and bypass of indoor cabinets'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62610-6-2020
+docidentifier:
+- content: EVS-EN IEC 62610-6:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-06-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62610-6:2020 deals with thermal management for cabinets in accordance
+    with IEC 60297 and IEC 60917 series, provides compatible measurement methods of
+    recirculation ratio and bypass ratio which are indicators for defining quality
+    of airflow in the forced air cooling that can be commonly applied to indoor cabinets
+    for mounting subrack and/or chassis-based equipment.This document contains the
+    following:a) the definition of recirculation and bypass flow rates in the cooling
+    of the cabinet,b) the levels of the recirculation ratio RC,c) the definition of
+    the formula for the recirculation ratio RCs of forced air cooling subrack and/or
+    chassis-based equipment installed in the cabinet,d) the definition formula of
+    recirculation ratio RCr and bypass rate BPr of the entire cabinet,e) the requirements
+    of the measuring method of each temperature necessary for calculating the recirculation
+    ratio RCs, RCr and bypass ratio BPr.The purpose of this document is to provide:•
+    for the equipment integrator and development designer of the cabinet the criteria
+    for efficiently and correctly determining the specification, and• for the supplier
+    of the cabinet the measuring and classifying method for the airflow recirculation
+    rate of the subrack and/or chassis-based equipment installed in the cabinet.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62610-6:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62610-6:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62610'
+    partnumber: '6'

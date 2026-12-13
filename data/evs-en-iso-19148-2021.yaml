@@ -1,0 +1,86 @@
+---
+id: EVSENISO191482021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Linear referencing (ISO 19148:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Linear referencing (ISO 19148:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19148-2021
+docidentifier:
+- content: EVS-EN ISO 19148:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-05-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a conceptual schema for locations relative to a
+    one-dimensional object as measurement along (and optionally offset from) that
+    object. It defines a description of the data and operations required to use and
+    support linear referencing.This document is applicable to transportation, utilities,
+    environmental protection, location-based services and other applications which
+    define locations relative to linear objects. For ease of reading, most examples
+    discussed in this document come from the transportation domain.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19148:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19148:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19148'

@@ -1,0 +1,96 @@
+---
+id: EVSENISO1915062023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Ontology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Service ontology register (ISO 19150-6:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Ontology - Part 6: Service ontology register
+    (ISO 19150-6:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19150-6-2023
+docidentifier:
+- content: EVS-EN ISO 19150-6:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes a standard registration and maintenance mechanism
+    for the registration of ISO 19150-4-conformant geographic information service
+    ontologies.This document makes use of ISO 19135-1 whenever appropriate.This document
+    does not define semantics operators or rules for ontologies, and does not develop
+    any application ontology.In relation to ISO 19101-1:2014, 6.2, this document defines
+    and formalizes the following purposes of the ISO geographic information reference
+    model:—     geographic information service components and their behaviour for
+    data processing purposes over the Web; and—     OWL ontologies to cast ISO/TC
+    211 International Standards to benefit from and support the Semantic Web.In relation
+    to ISO 19101-1:2014, 8.3, this document addresses the Application:Procedural foundation
+    of the ISO geographic information reference model.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19150-6:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19150-6:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19150'
+    partnumber: '6'

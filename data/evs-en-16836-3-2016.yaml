@@ -1,0 +1,94 @@
+---
+id: EVSEN1683632016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication systems for meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless mesh networking for meter data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Energy profile specification dedicated application layer'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication systems for meters - Wireless mesh networking for meter
+    data exchange - Part 3: Energy profile specification dedicated application layer'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16836-3-2016
+docidentifier:
+- content: EVS-EN 16836-3:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the application layer of a communication
+    protocol for the exchange of data from metering devices to other devices within
+    a mesh network. This European Standard makes reference to a number of documents
+    whereby core requirements are specified. This referencing is in compliance with
+    the Bridge Consortium and additionally the Memorandum of Understanding between
+    the ZigBee Alliance and CEN/CENELEC.The EN 16836 series represents a feature subset
+    of a larger standard and as such not all of the features specified in the referenced
+    documents are specified in this standard, due to some features being outside the
+    scope of CEN/TC 294. Where this is the case the out of scope feature has either
+    been omitted or specified as excluded.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ZigBee Specification - 05-3474 Rev 20
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16836-3:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16836'
+    partnumber: '3'

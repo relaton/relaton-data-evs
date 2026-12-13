@@ -1,0 +1,94 @@
+---
+id: EVSENISO16610212025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Filtration
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Linear profile filters: Gaussian filters (ISO 16610-21:2025)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Filtration - Part 21: Linear
+    profile filters: Gaussian filters (ISO 16610-21:2025)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16610-21-2025
+docidentifier:
+- content: EVS-EN ISO 16610-21:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies linear Gaussian filters for the filtration of surface
+    profiles. It defines, in particular, how to separate large- and small-scale lateral
+    components of surface profiles.The concept presented for closed profiles are applicable
+    to the case of roundness filtration. Where appropriate, these concept can be extended
+    to generalized closed profiles, especially for surface profiles with re-entrant
+    features.Implementation details are given in Annex A for open profiles and Annex B
+    for closed profiles.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16610-21:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16610-21:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.20
+    text: Properties of surfaces
+  - code: 17.040.40
+    text: Geometrical Product Specification (GPS)
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16610'
+    partnumber: '21'

@@ -1,0 +1,90 @@
+---
+id: EVSENISO882611999
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Technical drawings
+  type: title-intro
+- language: en
+  script: Latn
+  content: Rolling bearings
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General simplified representation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Technical drawings - Rolling bearings - Part 1: General simplified representation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-8826-1-1999
+docidentifier:
+- content: EVS-EN ISO 8826-1:1999
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The principle of the drawing method in this part is that only essential
+    features are shown, preferably in outline. The degree of simplification depends
+    on the kind of object represented, the scale of the drawing and the purpose of
+    the documentation. Part 2 deals with the detailed simplified representation.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 8826-1:1989
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 8826-1:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  - code: 21.100.20
+    text: Rolling bearings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '8826'
+    partnumber: '1'

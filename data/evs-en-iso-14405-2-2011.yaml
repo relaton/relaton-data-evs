@@ -1,0 +1,90 @@
+---
+id: EVSENISO1440522011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Dimensional tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Dimensions other than linear sizes (ISO 14405-2:2011)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geometrical product specifications (GPS) - Dimensional tolerancing - Part
+    2: Dimensions other than linear sizes (ISO 14405-2:2011)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14405-2-2011
+docidentifier:
+- content: EVS-EN ISO 14405-2:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 14405 illustrates the use of geometrical tolerancing for
+    dimensions that are not linear sizes to avoid the ambiguity that the use of ±
+    tolerances on these dimensions causes. Both linear and angular dimensions, except
+    size of features of size are covered. Dimensional tolerancing can be indicated
+    by ± tolerancing or geometrical tolerancing. The ambiguity caused by using ± tolerances
+    for dimensions other than linear sizes (for individual tolerances and general
+    tolerances according to, e.g. ISO 2768-1 and ISO 8062-3) is explained in Annex
+    A.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14405-2:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14405-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.040.10
+    text: Limits and fits
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14405'
+    partnumber: '2'

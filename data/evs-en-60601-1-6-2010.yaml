@@ -1,0 +1,83 @@
+---
+id: EVSEN60601162010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment -- Part 1-6: General requirements for basic
+    safety and essential performance'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Collateral Standard: Usability'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment -- Part 1-6: General requirements for basic
+    safety and essential performance - Collateral Standard: Usability'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-1-6-2010
+docidentifier:
+- content: EVS-EN 60601-1-6:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-06-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60601-1-6 specifies a process for a manufacturer to analyse, specify, design, verify and validate usability, as it relates to basic safety and essential performance of medical electrical equipment. Medical practice increasingly uses medical electrical equipment to observe and treat patients. Use errors caused by inadequate medical electrical equipment usability have become an increasing cause for concern. This usability engineering process assesses and mitigates risks caused by usability problems associated with correct use and use errors.\r\nIEC 60601-1-6 can be used to identify but does not assess or mitigate risks associated with abnormal use. Much of ME equipment developed without applying a usability engineering process is non-intuitive and difficult to learn and use. As healthcare evolves, less skilled operators including patients are now using medical electrical equipment while the equipment itself is becoming more complicated.\r\nThe usability engineering process is intended to achieve reasonable usability, which in turn is intended to minimise use errors and use-associated risks. IEC 60601-1-6:2010/A1:2013 is intended to clarify the elements of the usability engineering process that are required for compliance with the IEC 60601 series.\r\nThe text of IEC 60601-1-6:2010 has been approved in Europe as EN 60601-1-6:2010 without any changes."
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-1-6:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-1-6:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '11.040'
+    text: Medical equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 1-6

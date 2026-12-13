@@ -1,0 +1,119 @@
+---
+id: EVSHD603644422011A1A112021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-42: Protection for safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: Protection against thermal effects (IEC 60364-4-42:2010, modified + IEC
+    60364-4-42:2010/A1:2014)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low voltage electrical installations - Part 4-42: Protection for safety
+    - Protection against thermal effects (IEC 60364-4-42:2010, modified + IEC 60364-4-42:2010/A1:2014)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-4-42-2011-a1-a11-2021-consolidated
+docidentifier:
+- content: EVS-HD 60364-4-42:2011+A1+A11:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60364 applies to electrical installations with regard
+    to measures for the protection of persons, livestock and property against–  thermal
+    effects, combustion or degradation of materials, and risk of burns caused by electrical
+    equipment,–  flames in case of a fire hazard being propagated from electrical
+    installations to other fire compartments segregated by barriers which are in the
+    vicinity, and–  the impairment of the safe functioning of electrical equipment
+    including safety services. NOTE 1 For protection against thermal effects, national
+    statutory requirements may be applicable. NOTE 2 Protection against overcurrent
+    is dealt with in IEC 60364-4-43.In respect of cables and their reaction to fire,
+    these protective measures can be expressed by reference to the Construction Products
+    Regulation (CPR), and the relevant classes according to EN 13501 6.NOTE 3 Whilst
+    the CPR requires the manufacturer to declare the reaction to fire performance
+    of the cable in accordance with procedures and classifications that are common
+    across the EU, it is the responsibility of the Member State to determine which
+    classification is required for any particular application or installation. National
+    statutory requirements could therefore override the levels quoted here.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-42:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-42:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-42:2010/A1:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-42:2011/A1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-42:2011/A11:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 4-42

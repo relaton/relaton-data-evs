@@ -1,0 +1,90 @@
+---
+id: EVSEN629482017
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Wireless communication network and communication profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: WIA-FA
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial networks - Wireless communication network and communication
+    profiles - WIA-FA
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62948-2017
+docidentifier:
+- content: EVS-EN 62948:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-12-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the system architecture and communication
+    protocol of WIA-FA (Wireless Networks for Industrial Automation − Factory Automation)
+    based on IEEE STD 802.11-2012 physical layer (PHY).This document applies to wireless
+    network systems for factory automation measuring, monitoring and control.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62948:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62948:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62948'

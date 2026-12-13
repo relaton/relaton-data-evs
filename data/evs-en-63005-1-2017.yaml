@@ -1,0 +1,89 @@
+---
+id: EVSEN6300512017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Event video data recorder for road vehicle accidents
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Basic requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Event video data recorder for road vehicle accidents - Part 1: Basic requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-63005-1-2017
+docidentifier:
+- content: EVS-EN 63005-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-12-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63005-1:2017(E) describes basic requirements for event video data recorders
+    (EVDRs) for road vehicle accidents, used for identifying and analysing causes
+    of accidents based on video from a front-mounted camera and other information
+    obtained before and after such events. In addition to video from a front-mounted
+    camera and vehicle behaviour, these products can record side and/or rear video
+    data for enhanced functionalities in determining causes of accidents and analysing
+    collision events.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63005-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 63005-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  - code: 43.040.15
+    text: Car informatics. On board computer systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63005'
+    partnumber: '1'

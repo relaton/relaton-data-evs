@@ -1,0 +1,81 @@
+---
+id: EVSEN501482001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic taximeters
+  type: title-main
+- language: en
+  script: Latn
+  content: Electronic taximeters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50148-2001
+docidentifier:
+- content: EVS-EN 50148:2001
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to electronic taximeters, hereinafter refered to
+    by the general term taximeters, to be installed on public hire vehicles (taxis
+    or cabs) which, with the aid of electronic devices, calculate and indicate the
+    amount to be paid by the passenger of the taxi. This std. does not apply to taximeters
+    being remotely controlled by external intelligence as far as it concerns the functions
+    described in this standard. This standard does not deal with performance requirements
+    of the taximeter after installation or with the installation itself.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50148:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 39.040.20
+    text: Clocks
+  - code: 43.040.30
+    text: Indicating and control devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50148'

@@ -1,0 +1,82 @@
+---
+id: EVSEN612422001A22016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical accessories
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cable reels for household and similar purposes
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical accessories - Cable reels for household and similar purposes
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61242-2001-a2-2016
+docidentifier:
+- content: EVS-EN 61242:2001/A2:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment for EN 61242:1997
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61242:1995/A2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61242:1997/A2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.060'
+    text: Electrical wires and cables
+  - code: 29.120.99
+    text: Other electrical accessories
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61242'

@@ -1,0 +1,75 @@
+---
+id: EVSEN7422000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intersector ID-1 card location of contacts for cards and devices used in
+    Europe
+  type: title-main
+- language: en
+  script: Latn
+  content: Identification card systems - Intersector ID-1 card location of contacts
+    for cards and devices used in Europe
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-742-2000
+docidentifier:
+- content: EVS-EN 742:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European standard specifies the relationship between the area used
+    for contacts location and the areas used for magnetic stripe tracks and/or embossing.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 742:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '742'

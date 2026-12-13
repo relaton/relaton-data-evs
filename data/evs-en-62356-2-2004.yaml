@@ -1,0 +1,88 @@
+---
+id: EVSEN6235622004
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video recording
+  type: title-intro
+- language: en
+  script: Latn
+  content: 12,65 mm type D-11 format
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Picture compression and data stream'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Video recording - 12,65 mm type D-11 format - Part 2: Picture compression
+    and data stream'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62356-2-2004
+docidentifier:
+- content: EVS-EN 62356-2:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies the compression of a high-definition source format to a dual-channel
+    packetized data stream format which is suitable for recording on disc and tape
+    storage devices including the Type D-11 tape recorder
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62356-2:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62356-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62356'
+    partnumber: '2'

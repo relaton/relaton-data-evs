@@ -1,0 +1,84 @@
+---
+id: EVSEN61643312019AC2022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage surge protective devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 31: Requirements and test methods for SPDs for photovoltaic installations'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage surge protective devices - Part 31: Requirements and test
+    methods for SPDs for photovoltaic installations'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61643-31-2019-ac-2022
+docidentifier:
+- content: EVS-EN 61643-31:2019/AC:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum to EN 61643-31:2019
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61643-31:2018/COR1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61643-31:2019/AC:2022-07
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.01
+    text: Power transmission and distribution networks in general
+  - code: 29.240.10
+    text: Substations. Surge arresters
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61643'
+    partnumber: '31'

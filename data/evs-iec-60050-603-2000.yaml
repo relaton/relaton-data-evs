@@ -1,0 +1,88 @@
+---
+id: EVSIEC600506032000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: International Electrotechnical Vocabulary
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Chapter 603: Generation, transmission and distribution of electricity'
+  type: title-main
+- language: en
+  script: Latn
+  content: " Power systems planning and management"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'International Electrotechnical Vocabulary - Chapter 603: Generation, transmission
+    and distribution of electricity -  Power systems planning and management'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iec-60050-603-2000
+docidentifier:
+- content: EVS-IEC 60050(603):2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2001-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'It is the third chapter of a series of five chapters covering the generation,
+    transmission and distribution of electricity. The division into chapters is in
+    accordance with the following plan: Chapter 603: Power system planning and management.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-603/Amd 1:1998
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60050-603:1986
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: '29.240'
+    text: Power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS

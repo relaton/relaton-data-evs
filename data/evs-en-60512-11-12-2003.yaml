@@ -1,0 +1,85 @@
+---
+id: EVSEN6051211122003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment -Tests and measurements
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 11-12: Climatic tests -Test 11m: Damp heat, cyclic'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment -Tests and measurements - Part 11-12:
+    Climatic tests -Test 11m: Damp heat, cyclic'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-11-12-2003
+docidentifier:
+- content: EVS-EN 60512-11-12:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines a standard test method to assess the ability of components (essentially
+    connectors) to be stored and/or to function under conditions of high relative
+    humidity and to observe the effects of such high humidity when combined with important
+    temperature changes.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-11-12:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-11-12:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 11-12

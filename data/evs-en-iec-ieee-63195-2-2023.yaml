@@ -1,0 +1,108 @@
+---
+id: EVSENIECIEEE6319522023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessment of power density of human exposure to radio frequency fields
+    from wireless devices in close proximity to the head and body (frequency range
+    of 6 GHz to 300 GHz)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Computational procedure'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Assessment of power density of human exposure to radio frequency fields
+    from wireless devices in close proximity to the head and body (frequency range
+    of 6 GHz to 300 GHz) - Part 2: Computational procedure'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-ieee-63195-2-2023
+docidentifier:
+- content: EVS-EN IEC/IEEE 63195-2:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-01-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies computational procedures for conservative and reproducible
+    computations of power density (PD) incident to a human head or body due to radio-frequency
+    (RF) electromagnetic field (EMF) transmitting devices. The computational procedures
+    described are finite-difference time-domain (FDTD) and finite element methods
+    (FEM), which are computational techniques that can be used to determine electromagnetic
+    quantities by solving Maxwell’s equations within a specified computational uncertainty.
+    The procedures specified here apply to exposure evaluations for a significant
+    majority of the population during the use of hand-held and body-worn RF transmitting
+    devices. The methods apply to devices that can feature single or multiple transmitters
+    or antennas, and that can be operated with their radiating part or parts at distances
+    up to 200 mm from a human head or body. This document can be employed to determine
+    conformity with any applicable maximum PD requirements of different types of RF
+    transmitting devices used in close proximity to the head and body, including those
+    combined with other RF transmitting or non-transmitting devices or accessories
+    (e.g. belt-clip), or embedded in garments. The overall applicable frequency range
+    of these protocols and procedures is from 6 GHz to 300 GHz. The RF transmitting
+    device categories covered in this document include but are not limited to mobile
+    telephones, radio transmitters in personal computers, desktop and laptop devices,
+    and multi-band and multi-antenna devices. The procedures of this document do not
+    apply to PD evaluation of electromagnetic fields emitted or altered by devices
+    or objects intended to be implanted in the body. NOTE For the evaluation of the
+    combined exposure from simultaneous transmitters operating on frequencies below
+    6 GHz, the relevant standards for SAR computation are IEC/IEEE 62704-1:2017 and
+    IEC/IEEE 62704-4:2020.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC/IEEE 63195-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC/IEEE 63195-2:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63195'
+    partnumber: '2'

@@ -1,0 +1,93 @@
+---
+id: EVSEN619602011
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non-acid electrolytes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Secondary lithium cells and batteries for portable applications
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non-acid electrolytes
+    - Secondary lithium cells and batteries for portable applications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61960-2011
+docidentifier:
+- content: EVS-EN 61960:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies performance tests, designations,
+    markings, dimensions and other requirements for secondary lithium single cells
+    and batteries for portable applications.  The objective of this standard is to
+    provide the purchasers and users of secondary lithium cells and batteries with
+    a set of criteria with which they can judge the performance of secondary lithium
+    cells and batteries offered by various manufacturers. This standard defines a
+    minimum required level of performance and a standardized methodology by which
+    testing is performed and the results of this testing reported to the user. Hence,
+    users will be able to establish the viability of commercially available cells
+    and batteries via the declared specification and thus be able to select the cell
+    or battery best suited for their intended application. This standard covers secondary
+    lithium cells and batteries with a range of chemistries. Each electrochemical
+    couple has a characteristic voltage range over which it releases its electrical
+    capacity, a characteristic nominal voltage and a characteristic end-of-discharge
+    voltage during discharge. Users of secondary lithium cells and batteries are requested
+    to consult the manufacturer for advice.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61960:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61960:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61960'

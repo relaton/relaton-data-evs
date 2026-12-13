@@ -1,0 +1,93 @@
+---
+id: EVSENISO11073101032014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Point-of-care medical device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 10103: Nomenclature -- Implantable device, cardiac (ISO/IEEE 11073-10103:2014,
+    Corrected version 2014-05-01)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Point-of-care medical device communication - Part
+    10103: Nomenclature -- Implantable device, cardiac (ISO/IEEE 11073-10103:2014,
+    Corrected version 2014-05-01)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11073-10103-2014
+docidentifier:
+- content: EVS-EN ISO 11073-10103:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard extends the base nomenclature provided in ISO/IEEE 11073-10101:20041
+    to supportterminology for implantable cardiac devices. Devices within the scope
+    of this nomenclature are implantabledevices such as pacemakers, defibrillators,
+    devices for cardiac resynchronization therapy, and implantablecardiac monitors.
+    This nomenclature defines the discrete terms necessary to convey a clinically
+    relevantsummary of the information obtained during a device interrogation. The
+    nomenclature extensions may beused in conjunction with other IEEE 11073 standard
+    components (e.g., ISO/IEEE 11073-10201 [B2]2) orwith other standards, such as
+    Health Level Seven International (HL7).
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-10103:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEEE 11073-10103:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '10103'

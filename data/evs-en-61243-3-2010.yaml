@@ -1,0 +1,90 @@
+---
+id: EVSEN6124332010
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Voltage detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Two-pole low-voltage type'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Live working - Voltage detectors - Part 3: Two-pole low-voltage type'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61243-3-2010
+docidentifier:
+- content: EVS-EN 61243-3:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 61243 is applicable to hand-held two-pole voltage detectors
+    with its accessories (crocodile clips and detachable leads) to be used in contact
+    with parts of electrical systems: -  for a.c. voltages not exceeding 1 000 V at
+    nominal frequencies between  3 2   16  Hz and up to 500 Hz, and/or -  for d.c.
+    voltages not exceeding 1 500 V.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61243-3:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61243-3:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 29.240.20
+    text: Power transmission and distribution lines
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61243'
+    partnumber: '3'

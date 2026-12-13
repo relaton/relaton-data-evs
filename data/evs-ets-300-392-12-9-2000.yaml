@@ -1,0 +1,76 @@
+---
+id: EVSETS3003921292000
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio system (TETRA); Voice plus Data (V+D): Part
+    12: Supplementary Services (SS) stage 3; Sub-part 9: Access Priority (AP)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio system (TETRA); Voice plus Data (V+D): Part
+    12: Supplementary Services (SS) stage 3; Sub-part 9: Access Priority (AP)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-392-12-9-2000
+docidentifier:
+- content: EVS-ETS 300 392-12-9:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This ETS defines the stage 3 specifications of the Supplementary Service
+    Access Priority (SS-AP) for the Terrestrial Trunked Radio (TETRA). The SS-AP enables
+    to define specific priorities in an Mobile Station (MS) for uplink random access
+    messages (at the air interface) for circuit mode or packet mode communications.Man-Machine
+    Interface (MMI) and charging principles are outside the scope of this ETS.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300 392-12-9
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

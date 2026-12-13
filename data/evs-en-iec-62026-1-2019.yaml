@@ -1,0 +1,99 @@
+---
+id: EVSENIEC6202612019
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: Controller-device interfaces (CDIs)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General rules'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Controller-device interfaces
+    (CDIs) - Part 1: General rules'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62026-1-2019
+docidentifier:
+- content: EVS-EN IEC 62026-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62026 applies to interfaces between low-voltage switchgear,
+    controlgear, and controllers (e.g. programmable controllers, personal computers,
+    etc.).This document does not apply to higher level industrial communication networks
+    that have become known as fieldbuses and are considered by IEC subcommittee 65C.The
+    purpose of this document is to harmonize and define rules, components and requirements  of
+    a general nature applicable to industrial CDIs. Those features of the various
+    CDI standards which can be considered as general have therefore been brought together
+    in this document.For each CDI, two main documents are necessary to determine all
+    requirements and tests:a) this document, referred to as “IEC 62026-1” in the relevant
+    CDI parts covering the various types of CDIs;b) the specific CDI part of the IEC
+    62026 series.A specific CDI part may omit a general requirement if it is not applicable,
+    or it may add to it if it is inadequate in the particular case.NOTE Product-specific
+    requirements for products incorporating a CDI are given in the relevant product
+    standards. These requirements apply in addition to those given in this document.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62026-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62026-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62026'
+    partnumber: '1'

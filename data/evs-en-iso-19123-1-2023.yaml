@@ -1,0 +1,100 @@
+---
+id: EVSENISO1912312023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Schema for coverage geometry and functions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fundamentals (ISO 19123-1:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Schema for coverage geometry and functions -
+    Part 1: Fundamentals (ISO 19123-1:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19123-1-2023
+docidentifier:
+- content: EVS-EN ISO 19123-1:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a conceptual schema for coverages. A coverage is
+    a mapping from a spatial, temporal or spatiotemporal domain to attribute values
+    sharing the same attribute type. A coverage domain consists of a collection of
+    direct positions in a coordinate space that can be defined in terms of spatial
+    and/or temporal dimensions, as well as non-spatiotemporal (in ISO 19111:2019,
+    “parametric”) dimensions. Examples of coverages include point clouds, grids, meshes,
+    triangulated irregular networks, and polygon sets. Coverages are the prevailing
+    data structures in a number of application areas, such as remote sensing, meteorology
+    and mapping of depth, elevation, soil and vegetation. This document defines the
+    coverage concept including the relationship between the domain of a coverage and
+    its associated attribute range. This document defines the characteristics of the
+    domain. The characteristics of the attribute range are not defined in this document,
+    but are defined in implementation standards. Consequently, the standardization
+    target of this document consists of implementation standards, not concrete implementations
+    themselves.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19123-1:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19123-1:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19123'
+    partnumber: '1'

@@ -1,0 +1,83 @@
+---
+id: EVSEN505572011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Requirements for automatic reclosing devices (ARDs) for circuit breakers-RCBOs-RCCBs
+    for household and similar uses
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for automatic reclosing devices (ARDs) for circuit breakers-RCBOs-RCCBs
+    for household and similar uses
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50557-2011
+docidentifier:
+- content: EVS-EN 50557:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to Automatic Reclosing Devices (hereinafter
+    referred to as “ARD”) for household and similar uses, for rated voltage not exceeding
+    440 V a.c. intended to be used in combination with circuit-breakers and/or RCCBs
+    and/or RCBOs, and designed either for factory assembly or for assembly on site.
+    These devices are intended to reclose main protective devices (hereinafter referred
+    to as “MPD”) such as circuit-breakers complying to EN 60898-1 and/or EN 60898-2,
+    RCCBs complying to EN 61008-1 and RCBOs complying to EN 61009-1 after tripping
+    of those devices in order to re-establish continuity of service. In detail, this
+    European Standard applies to the following types of ARD:  - ARD with assessment
+    means, reclosing only if both the prospective line current and the prospective
+    earth-fault current do not exceed given values; - ARD with assessment means, reclosing
+    only if the prospective line current does not exceed a given value; - ARD with
+    assessment means, reclosing only if the prospective earth-fault current does not
+    exceed a given value; - ARD that reclose without any assessment.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50557:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50557'

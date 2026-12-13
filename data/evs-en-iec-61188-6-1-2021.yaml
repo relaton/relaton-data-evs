@@ -1,0 +1,93 @@
+---
+id: EVSENIEC61188612021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Circuit boards and circuit board assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design and use
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6-1: Land pattern design -- Generic requirements for land pattern
+    on circuit boards'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Circuit boards and circuit board assemblies - Design and use - Part 6-1:
+    Land pattern design -- Generic requirements for land pattern on circuit boards'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61188-6-1-2021
+docidentifier:
+- content: EVS-EN IEC 61188-6-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61188-6-1:2021 specifies the requirements for soldering surfaces on
+    circuit boards. This includes lands and land pattern for surface mounted components
+    and also solderable hole configurations for through-hole mounted components. These
+    requirements are based on the solder joint requirements of the IEC 61191-1, IEC
+    61191-2, IEC 61191-3 and IEC 61191-4.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61188-6-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61188-6-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  - code: '31.190'
+    text: Electronic component assemblies
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61188'
+    partnumber: '6'

@@ -1,0 +1,94 @@
+---
+id: EVSENIEC614001512025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 15-1: Site suitability input conditions for wind power plants'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 15-1: Site suitability input conditions
+    for wind power plants'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-15-1-2025
+docidentifier:
+- content: EVS-EN IEC 61400-15-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61400-15-1:2025 defines a framework for assessment and reporting of
+    the wind turbine suitability conditions for both onshore and offshore wind power
+    plants. This includes: a) definition, measurement, and prediction of the long-term
+    meteorological and wind flow characteristics at the site; b) integration of the
+    long-term meteorological and wind flow characteristics with wind turbine and balance-of-plant
+    characteristics; c) characterizing environmental extremes and other relevant plant
+    design drivers; d) addressing documentation and reporting requirements to help
+    ensure the traceability of the assessment processes. This document is framed to
+    complement and support the scope of related IEC 61400 series by defining environmental
+    input conditions. It is not intended to supersede the design and suitability requirements
+    presented in those documents. Specific analytical and modelling procedures as
+    described in IEC 61400-1, IEC 61400-2, IEC 61400-3-1 and IEC TS 61400-3-2 are
+    excluded from the scope of this document.'
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-15-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-15-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '15'

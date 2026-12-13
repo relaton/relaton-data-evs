@@ -1,0 +1,95 @@
+---
+id: EVSEN550322015A112020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility of multimedia equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Emission requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility of multimedia equipment - Emission requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55032-2015-a11-2020-consolidated
+docidentifier:
+- content: EVS-EN 55032:2015+A11:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 55032 applies to multimedia equipment (MME) having a rated r.m.s. AC or DC supply voltage not exceeding 600 V. EN 55032 covers two classes of MME: class A and class B. EN 55032 establishes requirements which provide adequate protection of the radio spectrum. It allows radio services to operate as intended in the 9 kHz to 400 GHz frequency range.\r\nThe standard also specifies procedures to ensure the reproducibility of measurement and the repeatability of results. The radiated emission requirements in this standard are not intended to apply to the intentional transmissions from a radio transmitter as defined by the ITU, nor to any spurious emissions related to these intentional transmissions.\r\nEquipment, for which emission requirements in the frequency range covered EN 55032 covered in other CISPR publications (except CISPR 13 and CISPR 22), are excluded from the scope of this publication. This consolidated version consists of the main text and the amendment. The main text and amendment can be found separately. In the amendment, you can find the relationship between EN 55032 and the essential requirements of Directive 2014/30/EU."
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015/A11:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55032:2015/AC:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 32:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 32:2015/COR1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55032'

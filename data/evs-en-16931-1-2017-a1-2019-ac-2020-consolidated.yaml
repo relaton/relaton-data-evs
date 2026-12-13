@@ -1,0 +1,94 @@
+---
+id: EVSEN1693112017A12019AC2020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic invoicing
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Semantic data model of the core elements of an electronic invoice'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic invoicing - Part 1: Semantic data model of the core elements
+    of an electronic invoice'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16931-1-2017-a1-2019-ac-2020-consolidated
+docidentifier:
+- content: EVS-EN 16931-1:2017+A1:2019/AC:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard establishes a semantic data model of the core elements
+    of an electronic invoice. The semantic model includes only the essential information
+    elements that an electronic invoice needs to ensure legal (including fiscal) compliance
+    and to enable interoperability for cross-border, cross sector and for domestic
+    trade. The semantic model may be used by organizations in the private and the
+    public sector for public procurement invoicing. It may also be used for invoicing
+    between private sector enterprises. It has not been specifically designed for
+    invoicing consumers.This European Standard complies at least with the following
+    criteria:-  it is technologically neutral;-  it is compatible with relevant international
+    standards on electronic invoicing;-  the application of this standard should comply
+    with the requirements for the protection of personal data of Directive 95/46/EC,
+    having due regard to the principles of privacy and data protection by-design,
+    data minimization, purpose limitation, necessity and proportionality;-  it is
+    consistent with the relevant provisions of Directive 2006/112/EC [2];-  it allows
+    for the establishment of practical, user-friendly, flexible and cost-efficient
+    electronic invoicing systems;-  it takes into account the special needs of small
+    and medium-sized enterprises as well as of sub-central contracting authorities
+    and contracting entities;-  it is suitable for use in commercial transactions
+    between enterprises.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16931-1:2017+A1:2019/AC:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.20
+    text: IT applications in office work
+  - code: 35.240.63
+    text: IT applications in trade
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16931'
+    partnumber: '1'

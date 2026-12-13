@@ -1,0 +1,92 @@
+---
+id: EVSENIEC6143912021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear assemblies
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General rules (IEC 61439-1:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear assemblies - Part 1: General rules
+    (IEC 61439-1:2020)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61439-1-2021
+docidentifier:
+- content: EVS-EN IEC 61439-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 61439-1 lays down the general definitions and service conditions, construction requirements, technical characteristics and verification requirements for low-voltage switchgear and control gear assemblies.\r\nIEC 61439-1 applies to assemblies only when required by the relevant standard:\r\n– assemblies for which the rated voltage does not exceed 1 000 V AC or 1 500 V DC,– assemblies designed for a nominal frequency of the incoming supply or supplies not exceeding 1 000 Hz,– assemblies intended for indoor and outdoor applications,– stationary or movable assemblies with or without an enclosure,– assemblies intended for use in connection with the generation, transmission, distribution and conversion of electric energy, and for the control of electrical energy-consuming equipment.\r\nIEC 61439-1 does not apply to individual devices and self-contained components. These can be motor starters, fuse switches, power electronic converter systems and equipment, switch mode power supplies, uninterruptable power supplies, basic drive modules, complete drive modules, adjustable speed power drive systems and other electronic equipment.\r\nIEC 61439-1 describes the integration of devices and self-contained components into an assembly or an empty enclosure forming an assembly. For some applications involving, for example, explosive atmospheres, and functional safety, there can be a need to comply with the requirements of other standards or legislation in addition.\r\nThe international standard has been approved in Europe as EN IEC 61439-1:2021 without any changes and it supersedes EN 61439-1:2011."
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61439-1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61439-1:2021/AC:2022-01
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61439-1:2020/COR1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61439'
+    partnumber: '1'

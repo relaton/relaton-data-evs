@@ -1,0 +1,92 @@
+---
+id: EVSEN6011842007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electroacoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Hearing aids -- Part 4: Induction loop systems for hearing aid purposes'
+  type: title-main
+- language: en
+  script: Latn
+  content: Magnetic field strength
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electroacoustics - Hearing aids -- Part 4: Induction loop systems for
+    hearing aid purposes - Magnetic field strength'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60118-4-2007
+docidentifier:
+- content: EVS-EN 60118-4:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This international standard is applicable to audio-frequency induction
+    loop systems producing an alternating magnetic field at audio frequencies and
+    intended to provide an input signal for hearing aids operating with an induction
+    pick-up coil. The standard specifies requirements for the field strength in audio-frequency
+    induction loops for hearing aid purposes, which will give adequate signal-to-noise
+    ratio without overloading the hearing aid. The standard also specifies the minimum
+    frequency response requirements for acceptable intelligibility. Methods for measuring
+    the magnetic field strength are specified, and information is given on appropriate
+    measuring equipment (see Annex B), information that should be provided to the
+    operator and users of the system (see Annex C), and other important considerations.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60118-4:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60118-4:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.50
+    text: Electroacoustics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60118'
+    partnumber: '4'

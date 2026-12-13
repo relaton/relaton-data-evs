@@ -1,0 +1,85 @@
+---
+id: EVSENIEC550112025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial, scientific and medical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radio-frequency disturbance characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of measurement
+  type: title-part
+- language: en
+  script: Latn
+  content: Industrial, scientific and medical equipment - Radio-frequency disturbance
+    characteristics - Limits and methods of measurement
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-55011-2025
+docidentifier:
+- content: EVS-EN IEC 55011:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-07-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 55011 applies to industrial, scientific and medical electrical equipment operating in the frequency range 0 Hz to 400 GHz and to domestic and similar appliances designed to generate or use locally radio-frequency energy. It covers emission requirements related to radio-frequency (RF) disturbances in the frequency range of 9 kHz to 400 GHz.\r\nFor ISM RF applications in the meaning of the definition found in the ITU Radio Regulations, this document covers emission requirements related to radio-frequency disturbances in the frequency range of 9 kHz to 18 GHz.\r\nISM equipment, which incorporates radio transmit/receive functions (host equipment with radio functionality), is included in the scope of this document. However, the emission requirements in IEC 55011 are not intended to apply to the intentional transmissions from a radio transmitter as defined by the ITU including their spurious emissions. Requirements for ISM RF lighting equipment and UV irradiators operating at frequencies within the ISM frequency bands defined by the ITU Radio Regulations are contained in IEC 55011.\r\nRobots used for industrial, scientific and medical applications are in the scope of this document.\r\nEXAMPLES: Welding robots, spraying robots, handling robots, processing robots, assembly robots, medical robots, education and experimental robots. A comprehensive list of robots in the scope of this document is given on the IEC EMC zone.\r\nEquipment covered by other CISPR product and product family emission standards are excluded from the scope of this document.\r\nCISPR 11:2024 text has been approved in Europe as EN IEC 55011:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 11:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 55011:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.10
+    text: Emission
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55011'

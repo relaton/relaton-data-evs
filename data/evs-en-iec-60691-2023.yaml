@@ -1,0 +1,93 @@
+---
+id: EVSENIEC606912023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Thermal-links
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and application guide
+  type: title-main
+- language: en
+  script: Latn
+  content: Thermal-links - Requirements and application guide
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60691-2023
+docidentifier:
+- content: EVS-EN IEC 60691:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60691:2023 is applicable to thermal-links intended for incorporation
+    in electrical appliances, electronic equipment and component parts thereof, normally
+    intended for use indoors, in order to protect them against excessive temperatures
+    under abnormal conditions.NOTE 1 The equipment is not designed to generate heat.NOTE
+    2 The effectiveness of the protection against excessive temperatures logically
+    depends upon the position and method of mounting of the thermal-link, as well
+    as upon the current which it is carrying.This document may be applicable to thermal-links
+    for use under conditions other than indoors, provided that the climatic and other
+    circumstances in the immediate surroundings of such thermal-links are comparable
+    with those in this standard.This document may be applicable to thermal-links in
+    their simplest forms (e.g. melting strips or wires), provided that molten materials
+    expelled during function cannot adversely interfere with the safe use of the equipment,
+    especially in the case of hand-held or portable equipment, irrespective of its
+    position.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60691:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60691:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60691'

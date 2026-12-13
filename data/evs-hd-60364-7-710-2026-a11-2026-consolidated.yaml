@@ -1,0 +1,93 @@
+---
+id: EVSHD6036477102026A112026
+schema_version: v1.5.6
+fetched: '2026-12-07'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage electrical installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 7-710: Requirements for special installations or locations'
+  type: title-main
+- language: en
+  script: Latn
+  content: Medical locations (IEC 60364-7-710:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage electrical installations - Part 7-710: Requirements for special
+    installations or locations - Medical locations (IEC 60364-7-710:2021)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-7-710-2026-a11-2026-consolidated
+docidentifier:
+- content: EVS-HD 60364-7-710:2026+A11:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "The particular requirements of IEC 60364-7-710 apply to electrical installations in medical locations so as to provide safety of patients and medical staff. These requirements refer to:\r\n— hospitals and clinics or equivalent institutions (including equivalent transportable and mobile locations),\r\nwhich, subject to assessment (710.30), can also include:\r\n— sanatoriums and health clinics, — dedicated locations in homes for senior citizens and aged care homes, where patients receive medical care, — medical centres, outpatients' clinics and departments, casualty wards, — other outpatients' institutions (industrial, sports and others), — medical and dental practices, — dedicated medical rooms in the workplace, — other locations where medical electrical equipment is used, — veterinary clinics, — rooms in existing installations where a change of utilisation for medical applications occur.\r\nThis list is not exhaustive. The requirements of IEC 60364 -7-710 do not apply to ME equipment or ME systems. Medical ME equipment and ME systems are covered by IEC 60601 (all parts).\r\nIn the USA, the requirements of NFPA 70®, National Electrical Code® in general and specifically article 517 (Healthcare Facilities) apply. IEC 60364-7-710:2021 text has been approved in Europe as HD 60364-7-710:2025 without any changes.\r\n "
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-7-710:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-710:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-7-710:2025/A11:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 7-710

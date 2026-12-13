@@ -1,0 +1,80 @@
+---
+id: EVSEN607562002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Non-broadcast video tape recorders; time base stability
+  type: title-main
+- language: en
+  script: Latn
+  content: Non-broadcast video tape recorders; time base stability
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60756-2002
+docidentifier:
+- content: EVS-EN 60756:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the time base errors of the monochrome as well as of the colour
+    composite video signal reproduced from two head helical-scan domestic video recorders,
+    recording one field on each track. This standard gives characteristics and maximum
+    figures of the time base errors to make it possible to design the horizontal flywheel
+    of television receivers so as to ensure stability on the screen.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60756:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60756:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60756'

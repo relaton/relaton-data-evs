@@ -1,0 +1,85 @@
+---
+id: EVSEN292951999
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of high-frequency noise emitted by computer and business equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics - Measurement of high-frequency noise emitted by computer and
+    business equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-29295-1999
+docidentifier:
+- content: EVS-EN 29295:1999
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies four methods for the determination of sound power levels in the
+    frequency range between 11,2 kHz and 22,4 kHz with the centre frequency of 16
+    kHz. The first three methods are based on the reverberation room technique, the
+    fourth on a free field over a reflecting plane.
+copyright:
+- from: '1999'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9295:1988
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 29295:1991
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: '35.180'
+    text: IT terminal and other peripheral equipment
+  - code: '35.260'
+    text: Office machines
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '29295'

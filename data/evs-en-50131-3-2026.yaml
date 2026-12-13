@@ -1,0 +1,107 @@
+---
+id: EVSEN5013132026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Intrusion and hold-up systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Control and indicating equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Intrusion and hold-up systems - Part 3: Control and indicating
+    equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50131-3-2026
+docidentifier:
+- content: EVS-EN 50131-3:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the requirements, performance criteria and testing
+    procedures for control and indicating equipment (CIE) intended for use in intrusion
+    and hold-up alarm systems (I&HAS) installed in buildings. This document also applies
+    to CIE to be used in IAS or HAS.The CIE can incorporate processing functions of
+    other I&HAS components or its processing requirements can be distributed among
+    such components.This document specifies the requirements for CIE installed in
+    buildings using specific or non-specific wired interconnections or wire-free interconnections.
+    These requirements also apply to basic DCC which can be installed outside of the
+    supervised premises and mounted in indoor or outdoor environments.Where CIE shares
+    means of detection, interconnection, control, communication, processing and/or
+    power supplies with other applications, these requirements apply to I&HAS functions
+    only.This document specifies performance requirements for CIE at each of the four
+    security grades identified in EN 50131-1. Requirements are also specified for
+    four environmental classes covering applications for indoor and outdoor locations.This
+    document includes mandatory functions for all CIE for the appropriate security
+    grade, as well as optional functions that can additionally be provided.This document
+    does not cover requirements for compliance with EU regulatory Directives, such
+    as the EMC Directive, Low Voltage Directive, etc. except in that it specifies
+    the equipment operating conditions for EMC susceptibility testing as required
+    by EN 50130-4.NOTE 1 In this document reference to the term "I&HAS" is used throughout,
+    except where there is specific need to differentiate between the IAS and HAS portions
+    of a system. The term is intended to include IAS and HAS when such systems are
+    installed separately.NOTE 2 For products which integrate functions from, and which
+    the manufacturer is claiming compliance to, several EN 50131 standards, the requirements
+    of this document apply as well as any additional requirements from other relevant
+    EN 50131 standards (e.g. a CIE with integral Warning Device is expected to meet
+    the requirements of EN 50131-3 and EN 50131-4).
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50131-3:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50131'
+    partnumber: '3'

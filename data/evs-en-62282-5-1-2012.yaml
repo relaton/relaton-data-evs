@@ -1,0 +1,140 @@
+---
+id: EVSEN62282512012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fuel cell technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-1: Portable fuel cell power systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Safety (IEC 62282-5-1:2012)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fuel cell technologies - Part 5-1: Portable fuel cell power systems -
+    Safety (IEC 62282-5-1:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62282-5-1-2012
+docidentifier:
+- content: EVS-EN 62282-5-1:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62282 covers construction, marking and test requirements
+    for portable fuel cell power systems. These fuel cell systems are movable and
+    not fastened or otherwise secured to a specific location. The purpose of the portable
+    fuel cell power system is to produce electrical power. This standard applies to
+    a.c. and d.c. type portable fuel cell power systems, with a rated output voltage
+    not exceeding 600 V a.c., or 850 V d.c. for indoor and outdoor use. These portable
+    fuel cell power systems are not to be used in hazardous locations as defined by
+    IEV 426-03-01 unless additional protective measures are added in accordance with
+    IEC 60079-0. This standard does not apply to portable fuel cell power systems
+    that are a) permanently connected (hard wired) to the electrical distribution
+    system, b) permanently connected to a utility fuel distribution system, c) exporting
+    power to the grid, d) for propulsion of road vehicles, e) intended to be used
+    on board passenger aircraft. Fuel cells that provide battery charging for hybrid
+    vehicles where the battery provides power and energy for propulsion of the vehicle
+    are not included in the scope of this standard The following fuels and fuel feedstocks
+    are considered within the scope of this standard: natural gas; liquefied petroleum
+    gas, such as propane and butane; liquid alcohols, for example methanol, ethanol;
+    gasoline; diesel; kerosene; hydrogen; metals (e.g. Mg, Al or Zn) or metal alloys
+    immersed in electrolyte (e.g. aqueous solutions of salts or alkali) in air or
+    oxygen; chemical hydrides. This standard does not preclude the use of similar
+    fuels or oxidants from sources other than air provided the unique hazards are
+    addressed through additional requirements. The overall design of a portable fuel
+    cell power system anticipated by this standard shall form an assembly of some
+    or all of the following systems (see Figure 1), integrated as necessary, to perform
+    designated functions, as follows: Fuel processing system – chemical processing
+    equipment including any associated heat exchangers and controls required to convert
+    input fuel to a composition suitable for the fuel cell stack. Oxidant processing
+    system – subsystem that meters, conditions, processes and may pressurize the incoming
+    oxidant supply for use within the fuel cell power system. Thermal management system
+    – subsystem intended to provide cooling and heat rejection in order to maintain
+    thermal equilibrium within the fuel cell power system, and, if necessary, to provide
+    for the recovery and utilization of excess heat and to assist in heating the fuel
+    cell power systems during start-up. Power conditioning system – equipment which
+    is used to change the magnitude or waveform of the voltage, or otherwise alter
+    or regulate the output of a power source. Automatic control system – assembly
+    of sensors, actuators, valves, switches and logic components (including process
+    controllers) that maintains the fuel cell power system parameters within the manufacturer’s
+    specified limits without manual intervention. Fuel cell module – assembly, including
+    a fuel cell stack(s), which electrochemically converts chemical energy to electric
+    energy and thermal energy intended to be integrated into a power generation system.
+    Fuel supply system – either integral to the portable fuel cell power system or
+    supplied through a removable and refillable container assembly. Onboard energy
+    storage system – an internal energy source intended to aid or complement the fuel
+    cell module in providing power to internal or external loads. Ventilation systems
+    – subsystem of the fuel cell power system that provides, by mechanical means,
+    air to its cabinet. Water treatment systems – provides for treatment and purification
+    of recovered or added water for use within the portable fuel cell power system.
+    These requirements are not intended to prevent the design and construction of
+    a portable fuel cell power system not specifically described in this standard,
+    provided that such alternatives have been considered and equivalent testing yields
+    equivalent safety performance to that prescribed by this standard. In considering
+    alternative designs or construction, this standard may be used to evaluate the
+    alternative materials or methods to be used as to their ability to yield equivalent
+    performance to that prescribed by this standard. This standard does not cover
+    requirements of pressurized or non-pressurized fuel supply containers upstream
+    of the appliance gaseous or liquid fuel supply connector that are not integral
+    to the portable fuel cell power system. All pressures in this standard are considered
+    to be gauge pressures, unless otherwise specified.'
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62282-5-1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62282-5-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.070'
+    text: Fuel cells
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62282'
+    partnumber: 5-1

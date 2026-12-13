@@ -1,0 +1,93 @@
+---
+id: EVSEN60947552001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-5: Control circuit devices and switching elements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Electrical emergency stop device with mechanical latching function
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 5-5: Control circuit devices
+    and switching elements - Electrical emergency stop device with mechanical latching
+    function'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60947-5-5-2001
+docidentifier:
+- content: EVS-EN 60947-5-5:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section of IEC 60947-5 provides detailed specifications relating to
+    the electrical and mechanical construction of emergency stop devices with mechanical
+    latching function and to their testing.This standard is applicable to electrical
+    control circuit devices and switching elements which are used to provide an emergency
+    stop signal. Such devices may be either provided with their own enclosure, or
+    installed according to the manufacturer's instructions.This standard does not
+    apply to:- emergency stop devices for non-electrical control circuit, for example
+    hydraulic, pneumatic;- emergency stop devices without mechanical latching function.An
+    emergency stop device may also be used to provide an emergency switching off function
+    (see annex A).
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-5-5:1997
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60947-5-5:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: 5-5

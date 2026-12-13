@@ -1,0 +1,76 @@
+---
+id: EVSEN501632002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Supply voltages of traction systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway applications - Supply voltages of traction systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50163-2002
+docidentifier:
+- content: EVS-EN 50163:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard applies to line voltages of traction systems under normal
+    operating conditions. NOTE: Specifications in other international documents referring
+    to "the maximum voltage value specified in IEC 850" shall be interpreted as referring
+    to Umax1 until such time as these documents have determined the appropriate definition
+    of maximum voltage following the publication of EN 50163.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50163:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50163'

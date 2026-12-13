@@ -1,0 +1,86 @@
+---
+id: EVSEN6110812002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Global navigation satellite systems (GNSS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Global positioning system (GPS) -- Receiver equipment -- Performance
+    standards, methods of testing and required test results'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Global navigation satellite systems (GNSS) - Part 1: Global positioning
+    system (GPS) -- Receiver equipment -- Performance standards, methods of testing
+    and required test results'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61108-1-2002
+docidentifier:
+- content: EVS-EN 61108-1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies the minimum performance standards,
+    methods of testing and required test results for GPS shipborne receiver equipment,
+    based upon IMO Resolution A.819(19), which uses the signals from the USA, Department
+    of Defense (US DOD), Global Positioning System (GPS) in order to determine position.
+    It is assumed that Selective Availability (SA), as defined in the GPS Standard
+    Positioning Service (SPS) signal specification, is activated.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61108-1:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61108-1:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61108'
+    partnumber: '1'

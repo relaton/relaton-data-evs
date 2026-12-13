@@ -1,0 +1,95 @@
+---
+id: EVSENIEC615262026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of personal dose equivalents for X, gamma, neutron and beta
+    radiations
+  type: title-main
+- language: en
+  script: Latn
+  content: Active personal dosemeters
+  type: title-part
+- language: en
+  script: Latn
+  content: Radiation protection instrumentation - Measurement of personal dose equivalents
+    for X, gamma, neutron and beta radiations - Active personal dosemeters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61526-2026
+docidentifier:
+- content: EVS-EN IEC 61526:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-04-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document applies to personal dosemeters with the following characteristics:
+    a) They are worn on the trunk, close to the eye, or on the extremities. b) They
+    measure the personal dose equivalents Hp(10), Hp(3), and Hp(0,07), from external
+    X and gamma, neutron (not for Hp(3)), and beta radiations, and may measure the
+    respective personal dose equivalent rates for the same radiations (for alarming
+    purposes). c) They have a digital indication. This indication may or may not be
+    attached. d) They have alarm functions for the personal dose equivalents or personal
+    dose equivalent rates except for hybrid dosemeters. For hybrid dosemeters an alarm
+    function for the personal dose equivalents shall be implemented in the associated
+    readout system.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61526:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61526:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.280'
+    text: Radiation protection
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61526'

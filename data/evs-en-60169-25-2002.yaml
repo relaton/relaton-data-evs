@@ -1,0 +1,84 @@
+---
+id: EVSEN60169252002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors; part 25: two-pole screw (3/4-20  UNEF) coupled
+    connectors for use with shielded balanced  cables having twin inner conductors
+    with inner diameter of outer  conductor 13, 56 mm (0, 534 in) (type TWHN)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors; part 25: two-pole screw (3/4-20  UNEF) coupled
+    connectors for use with shielded balanced  cables having twin inner conductors
+    with inner diameter of outer  conductor 13, 56 mm (0, 534 in) (type TWHN)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60169-25-2002
+docidentifier:
+- content: EVS-EN 60169-25:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Shielded balanced cables having twin inner conductors are being used extensively
+    in data processing systems. These cables are used to interconnect parts of computer
+    systems which feature 2-pole screw (3/4-20 UNEF) coupled connectors having an
+    inner diameter of outer conductor (IDOC) of 13,56 mm (0,534 in).
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60169-25:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60169-25:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60169'
+    partnumber: '25'

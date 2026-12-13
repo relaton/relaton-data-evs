@@ -1,0 +1,97 @@
+---
+id: EVSEN61169352011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 35: Sectional specification for 2,92 series RF connectors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 35: Sectional specification for 2,92
+    series RF connectors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61169-35-2011
+docidentifier:
+- content: EVS-EN 61169-35:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-10-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This sectional specification provides information and rules for preparation
+    of detail specification of 2,92 series RF coaxial connectors together with the
+    pro-forma blank detail specification. It also prescribes mating face dimensions
+    for high performance connectors - grade 1, dimensional detail of standard test
+    connectors - Grade 0, gauging information and tests selected from IEC 61169-1
+    applicable to all detail specifications relating to 2,92 series RF coaxial connectors.
+    This specification indicates recommended performance characteristics to be considered
+    when writing a detail specification and it covers test schedules and inspection
+    requirements for assessment levels M and H. The 2,92 series coaxial connectors
+    with characteristic impedance 50 Ω , 2,92 mm inner diameter of outer conductor
+    and screw coupling, are used for millimeter wave applications, connecting with
+    RF cables or microstrips. The operating frequency limit is up to 40 GHz. Mating
+    interface standards of the 2,92 series connectors are similar to IEEE std 287-2007
+    (2,92 mm) and MIL-std-348A (SMK). The 2,92 connectors can be inter-mated with
+    SMA, and 3,5 mm connectors as per following standards. SMA: IEC 61169-35, MIL-PRF-39012D
+    and MIL-STD-348A. 3,5 mm: IEC 60169-23, IEEE std 287-2007.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61169-35:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61169-35:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61169'
+    partnumber: '35'

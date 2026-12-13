@@ -1,0 +1,101 @@
+---
+id: EVSEN91152013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quality Management Systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements for Aviation, Space and Defence Organizations
+  type: title-main
+- language: en
+  script: Latn
+  content: Deliverable Software (Supplement to EN 9100)
+  type: title-part
+- language: en
+  script: Latn
+  content: Quality Management Systems - Requirements for Aviation, Space and Defence
+    Organizations - Deliverable Software (Supplement to EN 9100)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-9115-2013
+docidentifier:
+- content: EVS-EN 9115:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The requirements of EN 9100 apply with the following clarification for
+    software. This document supplements the EN 9100 standard requirements for deliverable
+    software and contains quality management system requirements for organizations
+    that design, develop, and/or produce deliverable software for the aviation, space,
+    and defence industry. This includes, as required, support software that is used
+    in the development and maintenance of deliverable software. The deliverable software
+    may be stand-alone, embedded, or loadable into a target computer. Where the use
+    of Hardware Description Language (HDL) or high order language is utilized as the
+    design source of electronic hardware [e.g., Application Specific Integrated Circuit
+    (ASIC), Programmable Logic Device (PLD)], the organization and customer shall
+    agree on the extent of applicability of this supplement. NOTE 1 For airborne electronic
+    hardware guidance, see RTCA/DO-254 or EUROCAE ED-80; and for product realization
+    requirements, see EN 9100. Where Commercial-off-the-Shelf (COTS) or non-developmental
+    software is integrated into a deliverable product, the organization and customer
+    shall agree on the extent of applicability of this supplement. For the purposes
+    of this document, the terms “product” and “software product” are considered synonymous.
+    NOTE 2 This document is independent of the life cycle models (e.g., waterfall,
+    spiral, evolutionary, incremental) or methodology (e.g., objected oriented design,
+    unified modeling language, agile).
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 9115:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: 03.120.10
+    text: Quality management and quality assurance
+  - code: '35.080'
+    text: Software
+  - code: '49.020'
+    text: Aircraft and space vehicles in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '9115'

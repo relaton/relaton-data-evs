@@ -1,0 +1,103 @@
+---
+id: EVSENIEC607492012026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Mechanical and climatic test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 20-1: Handling, packing, labelling and shipping of surface-mount
+    devices sensitive to the combined effect of moisture and soldering heat'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods - Part 20-1:
+    Handling, packing, labelling and shipping of surface-mount devices sensitive to
+    the combined effect of moisture and soldering heat'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60749-20-1-2026
+docidentifier:
+- content: EVS-EN IEC 60749-20-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60749-20-1:2019 applies to all devices subjected to bulk solder reflow
+    processes during PCB assembly, including plastic encapsulated packages, process
+    sensitive devices, and other moisture-sensitive devices made with moisture-permeable
+    materials (epoxies, silicones, etc.) that are exposed to the ambient air. The
+    purpose of this document is to provide SMD manufacturers and users with standardized
+    methods for handling, packing, shipping, and use of moisture/reflow sensitive
+    SMDs that have been classified to the levels defined in IEC 60749-20. These methods
+    are provided to avoid damage from moisture absorption and exposure to solder reflow
+    temperatures that can result in yield and reliability degradation. By using these
+    procedures, safe and damage-free reflow can be achieved, with the dry packing
+    process, providing a minimum shelf life capability in sealed dry-bags from the
+    seal date. This edition includes the following significant technical changes with
+    respect to the previous edition: - updates to subclauses to better align the test
+    method with IPC/JEDEC J-STD-033C, including new sections on aqueous cleaning and
+    dry pack precautions; - addition of two annexes on colorimetric testing of HIC
+    (humidity indicator card) and derivation of bake tables.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-20-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60749-20-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '20'

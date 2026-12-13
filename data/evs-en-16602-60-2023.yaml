@@ -1,0 +1,90 @@
+---
+id: EVSEN16602602023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical, electronic and electromechanical (EEE) components
+  type: title-main
+- language: en
+  script: Latn
+  content: Space product assurance - Electrical, electronic and electromechanical
+    (EEE) components
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-60-2023
+docidentifier:
+- content: EVS-EN 16602-60:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard defines the requirements for selection, control, procurement
+    and usage of EEE components for space projects.This standard differentiates between
+    three classes of components through three different sets of standardization requirements
+    (clauses) to be met.The three classes provide for three levels of trade-off between
+    assurance and risk. The highest assurance and lowest risk is provided by class
+    1 and the lowest assurance and highest risk by class 3. Procurement costs are
+    typically highest for class 1 and lowest for class 3. Mitigation and other engineering
+    measures may decrease the total cost of ownership differences between the three
+    classes. The project objectives, definition and constraints determine which class
+    or classes of components are appropriate to be utilised within the system and
+    subsystems.a.  Class 1 components are described in Clause 4.b.  Class 2 components
+    are described in Clause 5c.  Class 3 components are described in Clause 6.The
+    requirements of this document apply to all parties involved at all levels in the
+    integration of EEE components into space segment hardware and launchers.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: '60'

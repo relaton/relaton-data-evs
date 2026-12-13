@@ -1,0 +1,89 @@
+---
+id: EVSEN619705522016
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy Management System Application Program Interface (EMS-API)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 552: CIMXML Model Exchange Format'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy Management System Application Program Interface (EMS-API) - Part
+    552: CIMXML Model Exchange Format'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-552-2016
+docidentifier:
+- content: EVS-EN 61970-552:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-01-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61970-552:2013 specifies a Component Interface Specification (CIS)
+    for Energy Management Systems Application Program Interfaces. This part specifies
+    the format and rules for exchanging modelling information based upon the CIM.
+    It uses the CIM RDF Schema presented in IEC 61970-501 as the meta-model framework
+    for constructing XML documents of power system modelling information. The style
+    of these documents is called CIMXML format. This standard supports a mechanism
+    for software from independent suppliers to produce and consume CIM described modelling
+    information based on a common format.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-552:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-552:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '552'

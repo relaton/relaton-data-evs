@@ -1,0 +1,90 @@
+---
+id: EVSEN1660310042015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Space environment
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Space environment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-10-04-2015
+docidentifier:
+- content: EVS-EN 16603-10-04:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to all product types which exist or operate in space
+    and defines the natural environment for all space regimes. It also defines general
+    models and rules for determining the local induced environment.Project-specific
+    or project-class-specific acceptance criteria, analysis methods or procedures
+    are not defined.The natural space environment of a given item is that set of environmental
+    conditions defined by the external physical world for the given mission (e.g.
+    atmosphere, meteoroids and energetic particle radiation). The induced space environment
+    is that set of environmental conditions created or modified by the presence or
+    operation of the item and its mission (e.g. contamination, secondary radiations
+    and spacecraft charging). The space environment also contains elements which are
+    induced by the execution of other space activities (e.g. debris and contamination).This
+    standard may be tailored for the specific characteristic and constrains of a space
+    project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-10-04C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-10-04:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 10-04

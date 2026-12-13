@@ -1,0 +1,87 @@
+---
+id: EVSENISO7482007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydrometry
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of liquid flow in open channels using current-meters or floats
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydrometry - Measurement of liquid flow in open channels using current-meters
+    or floats
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-748-2007
+docidentifier:
+- content: EVS-EN ISO 748:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies methods for determining the velocity
+    and cross-sectional area of water flowing in open channels without ice cover,
+    and for computing the discharge therefrom. It covers methods of employing current-meters
+    or floats to measure the velocities. It should be noted that although, in some
+    cases, these measurements are intended to determine the stage-discharge relation
+    of a gauging station, this International Standard deals only with single measurements
+    of the discharge; the continuous recording of discharges over a period of time
+    is covered in ISO 1100-1 and ISO 1100-2.NOTE The methods for determining the velocity
+    and cross-sectional area of water flowing in open channels with ice cover are
+    specified in ISO 9196.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 748:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 748:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.120.20
+    text: Flow in open channels
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '748'

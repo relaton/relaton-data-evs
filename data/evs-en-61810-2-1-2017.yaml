@@ -1,0 +1,95 @@
+---
+id: EVSEN61810212017
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromechanical elementary relays
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-1: Reliability'
+  type: title-main
+- language: en
+  script: Latn
+  content: Procedure for the verification of B10 values
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromechanical elementary relays - Part 2-1: Reliability - Procedure
+    for the verification of B10 values'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61810-2-1-2017
+docidentifier:
+- content: EVS-EN 61810-2-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61810-2-1:2017 specifies reliability test procedures for electromechanical
+    elementary relays when enhanced requirements for the verification of reliability
+    apply.Particular provisions are given for relays incorporated in safety-related
+    control systems of machinery in accordance with IEC 62061 and ISO 13849-1. For
+    such relays, B10 values for dangerous failures (B10D values) are derived from
+    the tests specified in this document.This edition includes the following significant
+    technical changes with respect to the previous edition:- limitation of tests to
+    10 M cycles in Clause 5;- reduction of required number of test samples to 5 in
+    specified cases;- introduction of WeiBayes analysis for routine test under Clause
+    4.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61810-2-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61810-2-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61810'
+    partnumber: 2-1

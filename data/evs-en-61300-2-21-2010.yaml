@@ -1,0 +1,98 @@
+---
+id: EVSEN613002212010
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test andmeasurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-21: Tests -- Composite temperature/humiditycyclic test'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    andmeasurement procedures - Part 2-21: Tests -- Composite temperature/humiditycyclic
+    test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-2-21-2010
+docidentifier:
+- content: EVS-EN 61300-2-21:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-04-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The purpose of this part of IEC 61300 is to determine the resistance of
+    a fibre optic device to the deteriorative effects of high temperature, humidity
+    and cold conditions. It is intended to reveal defects in a device under  test  (DUT)
+    caused by breathing as opposed to absorption of moisture. The test covers the
+    effect of the freezing of trapped water in cracks and fissures as well as condensation.
+    However, the degree of condensation will vary depending on the size and thermal
+    mass of the DUT. This test differs from other cyclic damp heat tests in that it
+    derives its increased severity from: a)  a greater number of temperature variations
+    leading to pumping actions in a given time; b)  a greater cyclic temperature range;
+    c)  a higher rate of change of temperature; d)  the inclusion of a number of excursions
+    to sub-zero temperature. This type of test is particularly important for fibre
+    optic devices made of a variety of different materials.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-2-21:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-2-21:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 2-21

@@ -1,0 +1,82 @@
+---
+id: EVSEN8000062008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Quantities and units
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 6: Electromagnetism'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Quantities and units - Part 6: Electromagnetism'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-80000-6-2008
+docidentifier:
+- content: EVS-EN 80000-6:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: In IEC 80000-6 names, symbols, and definitions for quantities and units
+    of electromagnetism are given. Where appropriate, conversion factors are also
+    given.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 80000-6:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 80000-6:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.29
+    text: Electrical engineering (Vocabularies)
+  - code: 17.220.01
+    text: Electricity. Magnetism. General aspects
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '80000'
+    partnumber: '6'

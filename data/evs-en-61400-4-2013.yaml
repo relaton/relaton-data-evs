@@ -1,0 +1,93 @@
+---
+id: EVSEN6140042013
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind turbines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Design requirements for wind turbine gearboxes (IEC 61400-4:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind turbines - Part 4: Design requirements for wind turbine gearboxes
+    (IEC 61400-4:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61400-4-2013
+docidentifier:
+- content: EVS-EN 61400-4:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 61400 series is applicable to enclosed speed increasing
+    gearboxes for horizontal axis wind turbine drivetrains with a power rating in
+    excess of 500 kW. This standard applies to wind turbines installed onshore or
+    offshore. This International Standard provides guidance on the analysis of the
+    wind turbine loads in relation to the design of the gear and gearbox elements.
+    The gearing elements covered by this standard include such gears as spur, helical
+    or double helical and their combinations in parallel and epicyclic arrangements
+    in the main power path. This standard does not apply to power take off gears (PTO).
+    The standard is based on gearbox designs using rolling element bearings. Use of
+    plain bearings is permissible under this standard, but the use and rating of them
+    is not covered. Also included is guidance on the engineering of shafts, shaft
+    hub interfaces, bearings and the gear case structure in the development of a fully
+    integrated design that meets the rigours of the operating conditions. Lubrication
+    of the transmission is covered along with prototype and production testing. Finally,
+    guidance is provided on the operation and maintenance of the gearbox.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-4:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61400-4:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '4'

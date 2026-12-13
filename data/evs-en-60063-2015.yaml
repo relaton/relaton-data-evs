@@ -1,0 +1,87 @@
+---
+id: EVSEN600632015
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Preferred number series for resistors and capacitors
+  type: title-main
+- language: en
+  script: Latn
+  content: Preferred number series for resistors and capacitors
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60063-2015
+docidentifier:
+- content: EVS-EN 60063:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-06-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60063:2015 provides series of preferred values for the resistance of
+    resistors and for the capacitance of capacitors. The definition of such series
+    with a defined numeric resolution is a basic prerequisite for the marking and
+    coding of capacitors and resistors with their respective capacitance or resistance
+    values as described in IEC 60062. This edition includes the following significant
+    technical changes with respect to the previous edition:- revision of the information
+    on a relationship between an E Series and the tolerance of a resistance or capacitance
+    value of a respective component;- introduction of advice on a possible deduction
+    from the marking of a component to an associated E Series and also to an associated
+    tolerance;- complete editorial revision.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60063:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60063:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.040'
+    text: Resistors
+  - code: '31.060'
+    text: Capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60063'

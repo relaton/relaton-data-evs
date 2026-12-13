@@ -1,0 +1,115 @@
+---
+id: EVSEN30190814V13112019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "IMT cellular networks;\r\nHarmonised Standard for access to radio spectrum;\r\nPart 14: Evolved Universal Terrestrial Radio Access (E-UTRA) Base Stations (BS)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "IMT cellular networks;\r\nHarmonised Standard for access to radio spectrum;\r\nPart 14: Evolved Universal Terrestrial Radio Access (E-UTRA) Base Stations (BS)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-301-908-14-v13-1-1-2019
+docidentifier:
+- content: EVS-EN 301 908-14 V13.1.1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-01-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for the types of equipment:1) Base Station for Evolved Universal
+    Terrestrial Radio Access (E-UTRA).2) Base Station for Evolved Universal Terrestrial
+    Radio Access (E-UTRA) with NB-IoT.3) Base Station for NB-IoT standalone.This radio
+    equipment type is capable of operating in all or any part of the operating bands
+    given in table 1-1. Unless stated otherwise, requirements specified for the TDD
+    duplex mode apply for downlink and uplink operations in Frame Structure Type 2.
+    NB-IoT is designed to operate in the E-UTRA operating bands 1, 3, 8, 20, 28 which
+    are defined in table 1-1.Table 1-1: E-UTRA Base Station operating bandsE-UTRA
+    bandDirection of transmission; E-UTRA Base Station operating bands1Transmit; 2
+    110 MHz to 2 170 MHzReceive; 1 920 MHz to 1 980 MHz3Transmit; 1 805 MHz to 1 880
+    MHzReceive; 1 710 MHz to 1 785 MHz7Transmit; 2 620 MHz to 2 690 MHzReceive; 2
+    500 MHz to 2 570 MHz8Transmit; 925 MHz to 960 MHzReceive; 880 MHz to 915 MHz20Transmit;
+    791 MHz to 821 MHzReceive; 832 MHz to 862 MHz22Transmit; 3 510 MHz to 3 590 MHzReceive;
+    3 410 MHz to 3 490 MHz28 (note 5)Transmit; 758 MHz to 803 MHzReceive; 703 MHz
+    to 748 MHz31Transmit; 462,5 MHz to 467,5 MHzReceive; 452,5 MHz to 457,5 MHz32
+    (notes 1 and 2)Transmit; 1 452 MHz to 1 496 MHzReceive; N/A33Transmit and Receive;
+    1 900 MHz to 1 920 MHz34Transmit and Receive; 2 010 MHz to 2 025 MHz38Transmit
+    and Receive; 2 570 MHz to 2 620 MHz40Transmit and Receive; 2 300 MHz to 2 400
+    MHz42Transmit and Receive; 3 400 MHz to 3 600 MHz43Transmit and Receive; 3 600
+    MHz to 3 800 MHz46 (notes 3 and 4)Transmit and Receive; 5 150 MHz to 5 925 MHz65Transmit;
+    2 110 MHz to 2 200 MHzReceive; 1 920 MHz to 2 010 MHz67Transmit; 738 MHz to 758
+    MHzReceive; N/A68Transmit; 753 MHz to 783 MHzReceive; 698 MHz to 728 MHz69 (note
+    1)Transmit; 2 570 MHz to 2 620 MHzReceive; N/ANOTE 1: Restricted to E-UTRA operation
+    when carrier aggregation is configured. The downlink operating band is paired
+    with the uplink operating band (external) of the carrier aggregation configuration
+    that is supporting the configured Pcell.NOTE 2: Radio equipment in band 32 is
+    only allowed to operate between 1 452 MHz and 1 492 MHz.NOTE 3: This band is an
+    unlicensed band restricted to licensed-assisted operation using Frame StructureType
+    3. Radio equipment in band 46 is only allowed to operate between 5 150 MHz and
+    5 725 MHz.NOTE 4: In this version of the present document, restricted to E-UTRA
+    DL operation when carrier aggregation is configured. Band 46 is divided into three
+    sub-bands as in table 1-2.NOTE 5: Radio equipment in band 28 is only allowed to
+    operate between 758 MHz to 791 MHz for the transmitter and between 703 MHz to
+    736 MHz for the receiver.Table 1-2: Sub-bands for band 46E-UTRA Operating Band;
+    Uplink (UL) operating band BS receive UE transmit FUL_low - FUL_high; Downlink
+    (DL) operating band BS transmit UE receive FDL_low - FDL_high46a; 5 150 MHz to
+    5 250 MHz; 5 150 MHz to 5 250 MHz46b; 5 250 MHz to 5 350 MHz; 5 250 MHz to 5 350
+    MHz46c; 5 470 MHz to 5 725 MHz; 5 470 MHz to 5 725 MHzThe present document covers
+    conducted requirements for E-UTRA Base Stations for 3GPP Release 8, 9, 10, 11,
+    12 and 13. Additionally, it includes the requirements for E-UTRA Base Station
+    operating bands and E-UTRA CA operating bands from 3GPP Release 14.NOTE: The relationship
+    between the present document and essential requirements of article 3.2 of Directive
+    2014/53/EU is given in annex A.'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 301 908-14 V13.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 301 908
+    partnumber: '14'

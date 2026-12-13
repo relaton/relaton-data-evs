@@ -1,0 +1,101 @@
+---
+id: EVSEN61182222012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Printed board assembly products
+  type: title-intro
+- language: en
+  script: Latn
+  content: Manufacturing description data and transfer methodology
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-2: Sectional requirements for implementation of printed board fabrication
+    data description'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Printed board assembly products - Manufacturing description data and transfer
+    methodology - Part 2-2: Sectional requirements for implementation of printed board
+    fabrication data description'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61182-2-2-2012
+docidentifier:
+- content: EVS-EN 61182-2-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61182 provides the information on the manufacturing requirements
+    used for fabricating printed boards. This standard determines the XML schema details,
+    defined in the generic standard IEC 61182-2 and some of the sectional standards
+    that are required to accomplish the focused tasks. When other standards are invoked,
+    their requirements become a mandatory part of the fabrication details as defined
+    in the IEC 61182-2. The IEC 61182-2 contains all the requirements necessary to
+    build an electronic product. The cardinality indicated in the IEC 61182-2 may
+    be superseded by a restriction of an attribute (enumerated string ID) or indication
+    of a requirement that is noted as being optional in the generic standard. However,
+    this standard renders the requirement mandatory based on the supply chain communication
+    need. In order to assist the users of this standard, all the applicable XML schema
+    elements that apply to the board fabrication function are listed in Annex A. The
+    list is grouped by topics and shows the absolute path for the elements that pertain
+    to the focus of this standard. If the parent element is not present no children
+    are considered in the implementation either. However, all attributes identified
+    for a particular element follow the cardinality of the IEC 61182-2, unless a restriction
+    is stated in this standard.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61182-2-2:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61182-2-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61182'
+    partnumber: 2-2

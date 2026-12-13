@@ -1,0 +1,82 @@
+---
+id: EVSENIEC60079172024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Explosive atmospheres
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 17: Electrical installations inspection and maintenance (IEC 60079-17:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Explosive atmospheres - Part 17: Electrical installations inspection and
+    maintenance (IEC 60079-17:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60079-17-2024
+docidentifier:
+- content: EVS-EN IEC 60079-17:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "IEC 60079-17 applies to users and covers only those factors directly related to the inspection and maintenance of electrical installations specifically designed for hazardous areas, where the hazard is caused by explosive atmospheres.\r\nIt does not include:\r\n— other fundamental installation and inspection requirements for electrical installations; — the verification of electrical equipment; — protection or ventilation of rooms; — gas detection systems; — the repair, overhaul and reclamation of explosion protected equipment (see IEC 60079-19).\r\nWhile IEC 60079-17 does not include inspection of safety devices such as used in ventilated rooms (see IEC 60079-13), it does include the requirements for inspection and maintenance of individual items of equipment that will be part of such systems, for example motors or sensors. This standard supplements the requirements for inspection and testing in non-hazardous areas in IEC 60364-6. It is intended to be applied where there is a risk due to the potential presence of explosive gas or dust mixtures with air or combustible dust layers under normal atmospheric conditions.\r\nIEC 60079-17:2023 text has been approved in Europe as EN IEC 60079-17:2024 without any changes."
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60079-17:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60079-17:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.260.20
+    text: Electrical apparatus for explosive atmospheres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60079'
+    partnumber: '17'

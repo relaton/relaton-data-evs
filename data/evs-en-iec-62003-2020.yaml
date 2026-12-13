@@ -1,0 +1,99 @@
+---
+id: EVSENIEC620032020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation, control and electrical power systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for electromagnetic compatibility testing
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation, control and electrical power systems
+    - Requirements for electromagnetic compatibility testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62003-2020
+docidentifier:
+- content: EVS-EN IEC 62003:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62003:2020 establishes requirements for electromagnetic compatibility
+    testing of instrumentation, control, and electrical equipment supplied for use
+    in systems important to safety at nuclear power plants and other nuclear facilities.
+    The document lists the applicable IEC standards (principally the IEC 61000 series)
+    which define the general test methods, and provides the necessary application-specific
+    parameters and criteria to ensure that nuclear safety requirements are met.This
+    second edition cancels and replaces the first edition published in 2009. This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) title modified.b) expand the scope to encompass Electromagnetic
+    Magnetic Compatibility (EMC) considerations for electrical equipment.c) provide
+    guidance for addressing the use of wireless technology.d) enhance the description
+    of the electromagnetic environment to provide clarification when selecting custom
+    test levels or for test exemptions.e) include example information to be contained
+    within an EMC test plan.f) provide guidance for characterization of the electromagnetic
+    environment at the point of installation within a nuclear facility.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62003:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62003:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62003'

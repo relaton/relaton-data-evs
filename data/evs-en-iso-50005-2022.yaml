@@ -1,0 +1,93 @@
+---
+id: EVSENISO500052022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy management systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guidelines for a phased implementation (ISO 50005:2021)
+  type: title-main
+- language: en
+  script: Latn
+  content: Energy management systems - Guidelines for a phased implementation (ISO
+    50005:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-50005-2022
+docidentifier:
+- content: EVS-EN ISO 50005:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document gives guidance for organizations on establishing a phased
+    approach to implement an energy management system (EnMS). This phased approach
+    is intended to support and simplify the implementation of an EnMS for all types
+    of organizations, in particular for small and medium-sized organizations (SMOs).This
+    document gives guidance on the use of twelve core elements with four levels of
+    maturity for each element to establish, implement, maintain and improve an EnMS
+    that results in energy performance improvement.It enables the user of this document
+    to implement a phased approach to achieve a level of energy management appropriate
+    to its objectives and to build a strong foundation which can subsequently be extended
+    towards meeting the requirements of ISO 50001:2018. This document is consistent
+    with ISO 50001:2018 but does not cover all of its requirements.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 50005:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 50005:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.100.70
+    text: Management systems
+  - code: '27.015'
+    text: Energy efficiency. Energy conservation in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50005'

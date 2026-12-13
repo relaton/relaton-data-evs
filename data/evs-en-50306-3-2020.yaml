@@ -1,0 +1,104 @@
+---
+id: EVSEN5030632020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Railway rolling stock cables having special fire performance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thin wall -- Part 3: Single core and multicore cables screened and thin
+    wall sheathed'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Railway rolling stock cables having special fire
+    performance - Thin wall -- Part 3: Single core and multicore cables screened and
+    thin wall sheathed'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50306-3-2020
+docidentifier:
+- content: EVS-EN 50306-3:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-04-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements for, and constructions and dimensions
+    of, multicore cables, rated voltage U0/ U = 300/500 V, of the following type:Screened
+    (0,5 mm2 to 2,5 mm2, number of cores from 1 to 8).All cables have stranded tinned
+    copper conductors, and thin wall thickness, halogen-free, insulation and sheath.
+    They are for use in railway rolling stock as fixed wiring or wiring where limited
+    flexing in operation is encountered.These cables are rated for occasional thermal
+    stresses causing ageing equivalent to continuous operational life at a temperature
+    of 90 °C. For standard cables, this is determined by the acceptance test defined
+    in EN 50305, using accelerated long-term (5 000 h) thermal ageing indicating a
+    110 °C/20 000 h temperature index. If the customer were to require lifetime predictions
+    this would be demonstrated based on the temperature index of the product as supplied
+    by the manufacturer. The maximum temperature for short circuit conditions is 160
+    °C based on duration of 5 s.Under fire conditions, the cables exhibit special
+    performance characteristics in respect of maximum permissible flame propagation
+    (flame spread) and maximum permissible emission of smoke and toxic gases. These
+    requirements are specified to permit the cables to satisfy Hazard Level 3 of EN
+    45545-1 and EN 45545-2.EN 50306 3:2020 is expected to be used in conjunction with
+    EN 50306-1:2020, General Requirements, and EN 50306-2:2020, Single core cables.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50306-3:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 29.060.20
+    text: Cables
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50306'
+    partnumber: '3'

@@ -1,0 +1,99 @@
+---
+id: EVSENIEC6248812025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power line communication systems for power utility applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Planning of analogue and digital power line carrier systems operating
+    over HV electricity grids'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power line communication systems for power utility applications - Part
+    1: Planning of analogue and digital power line carrier systems operating over
+    HV electricity grids'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62488-1-2025
+docidentifier:
+- content: EVS-EN IEC 62488-1:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-10-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62488-1:2025 applies to the planning of analogue (APLC), digital (DPLC)
+    and hybrid analogue-digital (ADPLC) power line carrier communication systems operating
+    over HV electric power networks. The object of this document is to establish the
+    planning of the services and performance parameters for the operational requirements
+    to transmit and receive data efficiently and reliably.Such analogue and digital
+    power line carrier systems are used by the different electricity supply industries
+    and integrated into their communication infrastructure using common communication
+    technologies such as radio links, fibre optic and satellite networksThis second
+    edition cancels and replaces the first edition published in 2012. This edition
+    constitutes a technical revision.This edition includes the following significant
+    technical changes with respect to the previous edition:a) Complete revision of
+    this edition with respect to the previous edition with the main focus on planning
+    of analogue and digital power line carrier systems operating over HV power networks;b)
+    A general structure of a bidirectional point-to-multipoint APLC, DPLC or ADPLC
+    link has been introduced;c) Introduction of a new approach for global frequency
+    planning.
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62488-1:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62488-1:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62488'
+    partnumber: '1'

@@ -1,0 +1,101 @@
+---
+id: EVSEN606012222013
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Medical electrical equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-22: Particular requirements for basic safety and essential performance
+    of surgical, cosmetic, therapeutic and diagnostic laser equipment (IEC 60601-2-22:2007
+    + A1:2012)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 2-22: Particular requirements for
+    basic safety and essential performance of surgical, cosmetic, therapeutic and
+    diagnostic laser equipment (IEC 60601-2-22:2007 + A1:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60601-2-22-2013
+docidentifier:
+- content: EVS-EN 60601-2-22:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard applies to the BASIC SAFETY and ESSENTIAL PERFORMANCE
+    of laser equipment for either surgical, therapeutic, medical diagnostic, cosmetic,
+    or veterinary applications, intended for its use on humans or animals, classified
+    as a CLASS 3B or CLASS 4 LASER PRODUCT as defined by 3.22 and 3.23 in IEC 60825-1,
+    hereafter referred to as LASER EQUIPMENT. Throughout this International Standard,
+    light emitting diodes (LED) are included whenever the word “laser” is used. NOTE
+    1 Refer to Definition 3.49 in IEC 60825-1. NOTE 2 Laser products for these applications
+    classified as a CLASS 1, 1M, 2, 2M or CLASS 3R LASER PRODUCT, are covered by IEC
+    60825-1 and IEC 60601-1. If a clause or subclause is specifically intended to
+    be applicable to ME EQUIPMENT only, or to ME SYSTEMS only, the title and content
+    of that clause or subclause will say so. If that is not the case, the clause or
+    subclause applies both to ME EQUIPMENT and to ME SYSTEMS, as relevant. HAZARDS
+    inherent in the intended physiological function of ME EQUIPMENT or ME SYSTEMS
+    within the scope of this standard are not covered by specific requirements in
+    this standard except in 7.2.13 and 8.4.1 of the General Standard. NOTE See also
+    4.2 of the General Standard. This standard can also be applied to surgical, cosmetic,
+    therapeutic and diagnostic laser equipment used for compensation or alleviation
+    of disease, injury or disability.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60601-2-22:2007 + A1:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60601-2-22:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 11.040.01
+    text: Medical equipment in general
+  - code: '31.260'
+    text: Optoelectronics. Laser equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60601'
+    partnumber: 2-22

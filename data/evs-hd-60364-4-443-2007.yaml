@@ -1,0 +1,91 @@
+---
+id: EVSHD6036444432007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical installations of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-44: Protection for safety'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Protection against voltage disturbances and electromagnetic disturbances
+    -- Clause 443: Protection against overvoltages of atmospheric origin or due to
+    switching'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electrical installations of buildings - Part 4-44: Protection for safety
+    - Protection against voltage disturbances and electromagnetic disturbances --
+    Clause 443: Protection against overvoltages of atmospheric origin or due to switching'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-60364-4-443-2007
+docidentifier:
+- content: EVS-HD 60364-4-443:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: HD 60364-4-443 deals with protection of electrical installations against
+    transient overvoltages of atmospheric origin transmitted by the supply distribution
+    system and against switching overvoltages. In general, switching overvoltages
+    are lower than overvoltages of atmospheric origin and therefore the requirements
+    regarding protection against overvoltages of atmospheric origin normally cover
+    protection against switching overvoltages.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60364-4-44:2001/A1:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 60364-4-443:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60364'
+    partnumber: 4-443

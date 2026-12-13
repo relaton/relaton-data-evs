@@ -1,0 +1,94 @@
+---
+id: EVSEN6196892014
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application integration at electric utilities
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'System interfaces for distribution management -- Part 9: Interfaces for
+    meter reading and control'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Application integration at electric utilities - System interfaces for
+    distribution management -- Part 9: Interfaces for meter reading and control'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61968-9-2014
+docidentifier:
+- content: EVS-EN 61968-9:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61968-9:2013 specifies the information content of a set of message
+    types that can be used to support many of the business functions related to meter
+    reading and control. Typical uses of the message types include meter reading,
+    controls, events, customer data synchronization and customer switching. The purpose
+    of IEC 61968-9 is to define a standard for the integration of metering systems
+    (MS), which includes traditional manual systems, and (one or two-way) automated
+    meter reading (AMR) systems, and meter data management (MDM) systems with other
+    enterprise systems and business functions within the scope of IEC 61968. The scope
+    of IEC 61968-9 is the exchange of information between metering systems, MDM systems
+    and other systems within the utility enterprise. This new edition includes the
+    following significant technical changes with respect to the previous edition:
+    - changes to and addition of new profiles to support PAN and UsagePoints; - extensions
+    to support PAN devices generically as EndDevices; - extensions to the MeterReading
+    model and profiles to support richer descriptions of metered quantities and to
+    accommodate coincident readings.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61968-9:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61968-9:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61968'
+    partnumber: '9'

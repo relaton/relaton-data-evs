@@ -1,0 +1,83 @@
+---
+id: EVSEN6113192013
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Programmable controllers -- Part 9: Single-drop digital communication
+    interface for small sensors and actuators (SDCI)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Programmable controllers -- Part 9: Single-drop digital communication
+    interface for small sensors and actuators (SDCI)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61131-9-2013
+docidentifier:
+- content: EVS-EN 61131-9:2013
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61131-9:2013 specifies a single-drop digital communication interface
+    technology for small sensors and actuators SDCI (commonly known as IO-Link), which
+    extends the traditional digital input and digital output interfaces as defined
+    in IEC 61131-2 towards a point-to-point communication link. This technology enables
+    the transfer of parameters to Devices and the delivery of diagnostic information
+    from the Devices to the automation system.
+copyright:
+- from: '2013'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61131-9:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61131-9:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61131'
+    partnumber: '9'

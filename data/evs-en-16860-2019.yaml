@@ -1,0 +1,85 @@
+---
+id: EVSEN168602019
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway Applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and general principles for securing payload in rail freight
+    transport
+  type: title-main
+- language: en
+  script: Latn
+  content: Railway Applications - Requirements and general principles for securing
+    payload in rail freight transport
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16860-2019
+docidentifier:
+- content: EVS-EN 16860:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the minimum requirements for securing payload to
+    ensure safe operation of freight wagons, utilizing a train speed of up to 120
+    km/h. It is serving as a basis for the design and implementation of payload securing
+    methods.Additional requirements in the case of wagons designed for the transport
+    of special payload and/or with integrated load security (e.g. tank wagons, hopper
+    wagons, car carriers, coil carriers and wagons for intermodal transport) are not
+    part of this document.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16860:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.20
+    text: Trailing stock
+  - code: 55.180.99
+    text: Other standards related to freight distribution of goods
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16860'

@@ -1,0 +1,103 @@
+---
+id: EVSENIEC62443332019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Network and system security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-3: System security requirements and security levels'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Network and system security - Part
+    3-3: System security requirements and security levels'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62443-3-3-2019
+docidentifier:
+- content: EVS-EN IEC 62443-3-3:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of the IEC 62443 series provides detailed technical control system
+    requirements (SRs) associated with the seven foundational requirements (FRs) described
+    in IEC 62443-1-1 including defining the requirements for control system capability
+    security levels, SL-C(control system). These requirements would be used by various
+    members of the industrial automation and control system (IACS) community along
+    with the defined zones and conduits for the system under consideration (SuC) while
+    developing the appropriate control system target SL, SL-T(control system), for
+    a specific asset.As defined in IEC 62443-1-1 there are a total of seven FRs:a)
+    Identification and authentication control (IAC),b) Use control (UC),c) System
+    integrity (SI),d) Data confidentiality (DC),e) Restricted data flow (RDF),f) Timely
+    response to events (TRE), andg) Resource availability (RA).These seven requirements
+    are the foundation for control system capability SLs, SL-C (control system). Defining
+    security capability at the control system level is the goal and objective of this
+    standard as opposed to target SLs, SL-T, or achieved SLs, SL-A, which are out
+    of scope.See IEC 62443-2-1 for an equivalent set of non-technical, program-related,
+    capability SRs necessary for fully achieving a control system target SL.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62443-3-3:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62443-3-3:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62443'
+    partnumber: '3'

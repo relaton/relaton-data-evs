@@ -1,0 +1,93 @@
+---
+id: EVSENISO26922021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Geometrical tolerancing
+  type: title-main
+- language: en
+  script: Latn
+  content: Maximum material requirement (MMR), least material requirement (LMR) and
+    reciprocity requirement (RPR) (ISO 2692:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geometrical product specifications (GPS) - Geometrical tolerancing - Maximum
+    material requirement (MMR), least material requirement (LMR) and reciprocity requirement
+    (RPR) (ISO 2692:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-2692-2021
+docidentifier:
+- content: EVS-EN ISO 2692:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines the maximum material requirement (MMR), the least
+    material requirement (LMR) and the reciprocity requirement (RPR). These requirements
+    can only be applied to linear features of size of cylindrical type or two parallel
+    opposite planes type.These requirements are often used to control specific functions
+    of workpieces where size and geometry are interdependent, for example to fulfil
+    the functions “assembly of parts” (for MMR) or “minimum wall thickness” (for LMR).
+    However, the MMR and LMR can also be used to fulfil other functional design requirements.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 2692:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 2692:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.100.20
+    text: Mechanical engineering drawings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2692'

@@ -1,0 +1,87 @@
+---
+id: EVSEN61850922004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Communication networks and systems in substations
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-2: Specific Communication Service Mapping (SCSM)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Sampled values over ISO/IEC 8802-3
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Communication networks and systems in substations - Part 9-2: Specific
+    Communication Service Mapping (SCSM) - Sampled values over ISO/IEC 8802-3'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61850-9-2-2004
+docidentifier:
+- content: EVS-EN 61850-9-2:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines the Specific Communication Service Mapping for the transmission
+    of sampled values according to the abstract specification in IEC 61850-7-2. The
+    mapping is that of the abstract model on a mixed stack using direct access to
+    an ISO/IEC 8802-3 link for the transmission of the samples in combination with
+    IEC 61850-8-1.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61850-9-2:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61850-9-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61850'
+    partnumber: 9-2

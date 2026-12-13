@@ -1,0 +1,86 @@
+---
+id: EVSEN608353132002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Methods of measurement for equipment used in digital microwave radio transmission
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Measurements on satellite earth stations -- Section 13: VSAT systems'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Methods of measurement for equipment used in digital microwave radio transmission
+    systems - Part 3: Measurements on satellite earth stations -- Section 13: VSAT
+    systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60835-3-13-2002
+docidentifier:
+- content: EVS-EN 60835-3-13:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This section of IEC 835-3 deals with measurement methods applicable to
+    very small aperture terminals (VSATs) of data transmit/receive type both in the
+    star network (many VSATs controlled by the hub earth station) and in the point
+    to point network. Some clauses may also be applicable to the receive-only type
+    VSATs. This section does not handle the measurements of the hub earth stations'
+    equipment.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60835-3-13:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60835-3-13:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.30
+    text: Radio relay and fixed satellite communications systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60835'
+    partnumber: 3-13

@@ -1,0 +1,101 @@
+---
+id: EVSENISO100522021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Field measurements of airborne and impact sound insulation and of service
+    equipment sound
+  type: title-main
+- language: en
+  script: Latn
+  content: Survey method (ISO 10052:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Field measurements of airborne and impact sound insulation
+    and of service equipment sound - Survey method (ISO 10052:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-10052-2021
+docidentifier:
+- content: EVS-EN ISO 10052:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies field survey methods for measuringa) airborne sound
+    insulation between rooms,b) impact sound insulation of floors,c) airborne sound
+    insulation of façades, andd) sound pressure levels in rooms caused by service
+    equipment.The methods described in this document are applicable for measurements
+    in rooms of dwellings or in rooms of comparable size with a maximum of 150 m3.For
+    airborne sound insulation, impact sound insulation and façade sound insulation
+    the method gives values which are (octave band) frequency dependent. They can
+    be converted into a single number characterising the acoustical performances by
+    application of ISO 717-1 and ISO 717-2. For heavy/soft impact sound insulation,
+    the results also are given as A-weighted maximum impact sound pressure level.
+    For service equipment sound the results are given directly in A - or C -weighted
+    sound pressure levels.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 10052:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 10052:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  - code: 91.120.20
+    text: Acoustics in building. Sound insulation
+  - code: 91.140.01
+    text: Installations in buildings in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '10052'

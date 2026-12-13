@@ -1,0 +1,84 @@
+---
+id: EVSEN5013312002A12003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Access control systems for use in security applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: System requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - Access control systems for use in security applications
+    - Part 1: System requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50133-1-2002-a1-2003
+docidentifier:
+- content: EVS-EN 50133-1:2002/A1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard specifies requirements for automated access control systems
+    and components in and around buildings. It includes: - system architecture and
+    general requirements of an access control system for security applications; -
+    requirements for functions; - definition of the environmental and electromagnetic
+    compatibility conditions; - requirements for communication of an access control
+    with others, such as access point actuators and sensors, alarm system, etc. The
+    standard does not apply to access point actuators and sensors.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50133-1:1996/A1:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50133'
+    partnumber: '1'

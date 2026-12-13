@@ -1,0 +1,87 @@
+---
+id: EVSEN604612011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Time and control code
+  type: title-main
+- language: en
+  script: Latn
+  content: Time and control code
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60461-2011
+docidentifier:
+- content: EVS-EN 60461:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a digital time and control code for
+    use in television, film, and accompanying audio systems operating at nominal rate
+    of 60, 59,94, 50, 30, 29,97, 25, 24 and 23,98 frames per second. This International
+    Standard specifies a time address, binary groups, and flag bit structure. In addition,
+    the standard specifies a binary group flag assignment, a linear time code transport,
+    and a vertical interval time code transport. This International Standard defines
+    primary data transport structures for linear time code (LTC) and vertical interval
+    time code (VITC). This standard specifies the LTC modulation and timing for all
+    video formats. This standard also defines the VITC modulation and location for
+    525/59,94 and 625/50 analogue composite and component systems only.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60461:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60461:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  - code: '33.170'
+    text: Television and radio broadcasting
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60461'

@@ -1,0 +1,100 @@
+---
+id: EVSISO789032017
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Determination of nitrate
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Spectrometric method using sulfosalicylic acid (ISO 7890-3:1988)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Determination of nitrate - Part 3: Spectrometric method
+    using sulfosalicylic acid (ISO 7890-3:1988)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-7890-3-2017
+docidentifier:
+- content: EVS-ISO 7890-3:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-10-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1 Substance determined This part of ISO 7890 specifies a method for the
+    determination of nitrate ion in water.1.2 Type of sampleThe method is suitable
+    for application to raw and potable water samples.1.3 RangeUp to a nitrate concentration
+    ϱN = 0,2 mg/l using the maximum test portion volume of 25 ml. The range can be
+    extended upwards by taking smaller test portions.1.4 Limit of detectionUsing cells
+    of optical path length 40 mm and a 25 ml test portion volume the limit of detection
+    lies within the range ϱN = 0,003 mg/l to 0,013 mg/l.1.5 SensitivityA nitrate nitrogen
+    concentration ϱN = 0,2 mg/l gives an absorbance of about 0,68 unit, using a 25
+    ml test portion and cells of optical path length 40 mm.1.6 InterferencesA range
+    of substances often encountered in water samples has been tested for possible
+    interference with this method. Full details are given in annex A. The main potential
+    interferents are chloride, orthophosphate, magnesium and manganese(II), as shown
+    in annex A.Other tests have shown that this method will tolerate a sample colour
+    of up to 150 mg/l Pt providing the test portion absorption correction procedure
+    is followed. (See 6.5.)
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7890-3:1988
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-ISO 7890-3:2017/AC:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.50
+    text: Examination of water for chemical substances
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '7890'
+    partnumber: '3'

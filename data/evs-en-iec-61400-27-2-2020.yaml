@@ -1,0 +1,98 @@
+---
+id: EVSENIEC614002722020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 27-2: Electrical simulation models'
+  type: title-main
+- language: en
+  script: Latn
+  content: Model validation
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 27-2: Electrical simulation models
+    - Model validation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-27-2-2020
+docidentifier:
+- content: EVS-EN IEC 61400-27-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-27-2 specifies procedures for validation of electrical simulation
+    models for wind turbines and wind power plants, intended to be used in power system
+    and grid stability analyses. The validation procedures are based on the tests
+    specified in IEC 61400-21. The validation procedures are applicable to the generic
+    models specified in IEC 61400-27-1 and other fundamental frequency wind power
+    plant models and wind turbine models.The validation procedures for wind turbine
+    models focus on tests for response to voltage dips, voltage swells and reference
+    point changes. Those validation procedures refer to the wind turbine terminals.The
+    validation procedures for wind power plant models focus on tests for response
+    to reference point changes as well as voltage dips and voltage swells. Those validation
+    procedures refer to the point of connection of the wind power plant.The validation
+    procedures specified in IEC 61400-27-2 are based on comparisons between test results
+    and simulations, but they are independent of choice of software simulation tool.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-27-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-27-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '27'

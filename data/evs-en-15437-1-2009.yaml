@@ -1,0 +1,106 @@
+---
+id: EVSEN1543712009
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Axlebox condition monitoring
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Interface and design requirements -- Part 1: Track side equipment and
+    rolling stock axlebox'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Axlebox condition monitoring - Interface and design
+    requirements -- Part 1: Track side equipment and rolling stock axlebox'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-15437-1-2009
+docidentifier:
+- content: EVS-EN 15437-1:2009
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of EN15437 defines the minimum characteristics for the interface
+    between a trackside Hot Axlebox Detector (HABD) and Rolling Stock (RST) that comply
+    with the European Directives for Interoperability to ensure that the minimum functional
+    requirement of the interface is achieved.The minimum requirements of the interface
+    apply to:a) Rolling stock conforming to standard European railway gauge, that
+    is 1435mm;b) Rolling stock axles fitted with outboard bearings;NOTE The design
+    of rolling stock axles fitted with inboard bearings should respect the requirements
+    set out in Note 2 of 5.2.c) Rolling stock with a maximum operational speed of
+    up to and including 250 km/h;NOTE 1 That is conventional rail and class 2 high
+    speed rail rolling stock as defined in the rolling stock TSIs.NOTE 2 Interoperable
+    rolling stock designed for speeds above 250km/h (class 1 high speed rolling stock)
+    aremandated to have on-board equipment for axlebox condition monitoring. The requirements
+    for on-board equipment aredescribed in part 2 of this standard which is currently
+    under development.NOTE 3 Interoperable rolling stock designed for speeds above
+    250km/h (class 1 high speed rolling stock) are outside the scope of this Part
+    of the standard. However, if class 1 high speed trains are required to be monitored
+    by HABDs their target area should comply with the requirements specified in this
+    standard, except where stated otherwise.d) Trackside HABDs that are required to
+    monitor conventional rail and class 2 high speed rail rolling stock.The rolling
+    stock requirements of the interface are described in Clause 5 and for the HABD
+    requirements ofthe interface are described in Clause 6.The scope of this part
+    (part 1) of the standard does not include: Hot Wheel (Hot Disc) Detectors (HWDs).
+    However, HWD are often installed in combination with tracksideHABD to provide
+    a dual monitoring system. This standard does not prevent the use of such a combination;
+    how a HABD measures the temperature and identifies axle box position. This is
+    part of an individualequipment design and not part of the functional requirements
+    of this standard; operational requirements for acting on the information reported
+    by the HABD system; maintenance requirements for HABD systems.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 15437-1:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '15437'
+    partnumber: '1'

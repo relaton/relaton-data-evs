@@ -1,0 +1,126 @@
+---
+id: EVSENIEC60947422023A12024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-2: Contactors and motor-starters'
+  type: title-main
+- language: en
+  script: Latn
+  content: "Semiconductor motor controllers, starters and soft-starters\r\n(IEC 60947-4-2:2020 + IEC 60947-4-2:2020/AMD1:2024)"
+  type: title-part
+- language: en
+  script: Latn
+  content: "Low-voltage switchgear and controlgear - Part 4-2: Contactors and motor-starters - Semiconductor motor controllers, starters and soft-starters\r\n(IEC 60947-4-2:2020 + IEC 60947-4-2:2020/AMD1:2024)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-4-2-2023-a1-2024-consolidated
+docidentifier:
+- content: EVS-EN IEC 60947-4-2:2023+A1:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-01-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60947 applies to semiconductor motor controllers, starters
+    and soft-starters which can include a series mechanical switching device, intended
+    to be connected to circuits the rated voltage of which does not exceed 1 000 V
+    AC.This document characterizes semiconductor motor controllers and starters with
+    and without bypass means.This document does not apply to:–  semiconductor motor
+    controllers and starters used for continuous operation of AC motors at motor speeds
+    other than the normal speed;–  electromechanical contactors and external overload
+    relays (see IEC 60947-4-1);–  short-circuit protective device associated with
+    semiconductor motor controllers and starters (see IEC 60947-4-1 (MPSD), IEC 60947-2
+    and IEC 60947-3);–  semiconductor equipment, including semiconductor contactors
+    (3.4.13 of IEC 60947-1:2020) controlling non-motor loads (see IEC 60947-4-3);–
+      semiconductor motor controllers and starters used for rotor circuits;–  adjustable
+    speed electrical power drive systems (see IEC 61800 series);–  use of the product
+    within explosive atmospheres (see IEC 60079 series);–  software and firmware requirements;NOTE
+    1 Guidance on embedded software is given in IEC TR 63201.–  cyber security aspects
+    (see IEC TS 63208).Contactors, overload relays and control circuit devices used
+    in semiconductor motor controllers and starters are considered compliant with
+    the requirements of their relevant product standard. Where mechanical switching
+    devices are used, they are considered meeting the requirements of their own IEC
+    product standard, and the additional requirements of this document.The object
+    of this document is to state as follows:–  the characteristics of semiconductor
+    motor controllers, starters and soft-starters and associated equipment;–  the
+    conditions with which semiconductor motor controllers, starters and soft-starters
+    comply with reference toa)  their operation and behaviour in normal and abnormal
+    operating conditions including overcurrent operating conditions;b)  their dielectric
+    properties;c)  the degrees of protection provided by their enclosures where applicable;d)  their
+    construction including safety measures against electric shock, fire hazard and
+    mechanical hazard;–  the tests intended for confirming that these conditions have
+    been met, and the methods to be adopted for these tests;–  the information to
+    be given with the equipment, or in the manufacturer's literature.NOTE 2 For the
+    purpose of this document, the term "controller" is used instead of "semiconductor
+    motor controller".
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-4-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-2:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-4-2:2020/AMD1:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-4-2:2023/A1:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '4'

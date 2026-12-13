@@ -1,0 +1,118 @@
+---
+id: EVSEN300330V2112017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Short Range Devices (SRD);\r\nRadio equipment in the frequency range 9 kHz to 25 MHz and inductive loop systems in the frequency range 9 kHz to 30 MHz;\r\nHarmonised Standard covering the essential requirements of article 3.2 of Directive 2014/53/EU"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Short Range Devices (SRD);\r\nRadio equipment in the frequency range 9 kHz to 25 MHz and inductive loop systems in the frequency range 9 kHz to 30 MHz;\r\nHarmonised Standard covering the essential requirements of article 3.2 of Directive 2014/53/EU"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-330-v2-1-1-2017
+docidentifier:
+- content: EVS-EN 300 330 V2.1.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-06-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for the following Short Range Device major equipment types:1) Generic
+    Short range Devices including transmitters and receivers operating in the range
+    from 9 kHz to25 MHz; and2) inductive loop transmitters and receivers operating
+    from 9 kHz to 30 MHz including Radio FrequencyIdentification (RFID), Near Field
+    Communication (NFC) and Electronic Article Surveillance (EAS) operatingin LF and
+    HF ranges.Also the present document covers fixed, mobile and portable stations.NOTE:
+    If a system includes transponders, these are measured together with the transmitter.These
+    radio equipment types are capable of operating in the permitted frequency bands
+    within the 9 kHz to 30 MHz range as specified in table 1.Table 1: Short Range
+    Devices within the 9 kHz to 30 MHz permitted frequency bandsFrequency Bands/frequencies
+    ApplicationsTransmit and Receive 9 kHz to 90 kHz Inductive devices, Generic useTransmit
+    and Receive 90 kHz to 119 kHz Inductive devices, Generic useTransmit and Receive
+    119 kHz to 140 kHz Inductive devices, Generic useTransmit and Receive 140 kHz
+    to 148,5 kHz Inductive devices, Generic useTransmit and Receive 148,5 kHz to 5
+    MHz Inductive devices, Generic useTransmit and Receive 400 kHz to 600 kHz RFID
+    onlyTransmit and Receive 5 MHz to 30 MHz Inductive devices, Generic useTransmit
+    and Receive 3 155 kHz to 3 400 kHz Inductive devices, Generic useTransmit and
+    Receive 984 kHz to 7 484 kHz(Note 3, Centre frequency is 4 234 kHz)Inductive devices,
+    Railway applicationsTransmit and Receive 4 516 kHz Inductive devices, Railway
+    applicationsTransmit and Receive 6 765 kHz to 6 795 kHz Inductive devices, Generic
+    useTransmit and Receive 7 400 kHz to 8 800 kHz Inductive devices, Generic useTransmit
+    and Receive 10 200 kHz to 11,000 MHz Inductive devices, Generic useTransmit and
+    Receive 11,810 MHz to 15,310 MHz(Centre frequency is 13,56 MHz)RFID onlyTransmit
+    and Receive 12,5 MHz to 20 MHz Inductive devices, Wireless healthcareTransmit
+    and Receive 13,553 MHz to 13,567 MHz Inductive devices, Generic useTransmit and
+    Receive 26,957 MHz to 27,283 MHz Inductive devices, Generic useTransmit and Receive
+    27,090 MHz to 27,100 MHz Inductive devices, Railway applicationsNOTE 1: In addition,
+    it should be noted that other frequency bands may be available in a country within
+    the frequencyrange 9 kHz to 30 MHz.NOTE 2: On non-harmonised parameters, national
+    administrations may impose certain conditions such as the type ofmodulation, frequency,
+    channel/frequency separations, maximum transmitter radiated power, duty cycle,
+    andthe inclusion of an automatic transmitter shut-off facility, as a condition
+    for the issue of an Individual Rights foruse of spectrum or General Authorization,
+    or as a condition for use under "licence exemption" as it is in mostcases for
+    Short Range Devices.NOTE 3: Transmitting only on receipt of a Balise/Eurobalise
+    tele-powering signal from a train.The frequency ranges and limits of the present
+    document are based on the European Commission Decision forSRDs [i.10], CEPT/ERC/REC
+    70-03 [i.1].When selecting parameters for new SRDs, which may have inherent safety
+    of human life implications, manufacturersand users should pay particular attention
+    to the potential for interference from other systems operating in the same oradjacent
+    bands.The radio equipment, covered by the present document is divided into several
+    classes which are dependent on theantenna used (see annex B). Three types of measuring
+    methods are defined in the present document due to the variednature of the antenna
+    types for equipment used in this band. One method measures the RF carrier current,
+    another measures the radiated H-field and the third conducted power.The present
+    document covers the essential requirements of article 3.2 of Directive 2014/53/EU
+    [i.4] under theconditions identified in annex A.'
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 330 V2.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 330

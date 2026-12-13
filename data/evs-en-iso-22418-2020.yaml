@@ -1,0 +1,93 @@
+---
+id: EVSENISO224182020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fast service announcement protocol (FSAP) for general purposes in ITS (ISO
+    22418:2020)
+  type: title-main
+- language: en
+  script: Latn
+  content: Intelligent transport systems - Fast service announcement protocol (FSAP)
+    for general purposes in ITS (ISO 22418:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-22418-2020
+docidentifier:
+- content: EVS-EN ISO 22418:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the fast service announcement protocol (FSAP) for
+    general purposes in ITS. It references and supports all features of ISO/TS 16460,
+    especially supporting the service response message (SRM) and related features
+    in addition to the service announcement message (SAM), which enables only very
+    basic features.FSAP supports locally advertised ITS services uniquely identified
+    by an ITS application identifier (ITS-AID).This document specifies message formats
+    and related basic protocol procedures by reference to ISO/TS 16460, and further
+    related protocol requirements for operation of FSAP in the context of an ITS station
+    specified in ISO 21217.This document illustrates its relations to service announcement
+    protocols specified by ETSI TC ITS and IEEE.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 22418:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 22418:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.01
+    text: Transport in general
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '22418'

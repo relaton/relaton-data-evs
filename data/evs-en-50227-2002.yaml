@@ -1,0 +1,73 @@
+---
+id: EVSEN502272002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Control circuit devices and switching elements proximity  sensors, d.c.
+    interface for proximity sensors and switching  amplifiers (NAMUR)
+  type: title-main
+- language: en
+  script: Latn
+  content: Control circuit devices and switching elements proximity  sensors, d.c.
+    interface for proximity sensors and switching  amplifiers (NAMUR)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50227-2002
+docidentifier:
+- content: EVS-EN 50227:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to proximity sensors connected for operation by a
+    two-wire connecting conductor to the control input of a switching amplifier. The
+    switching amplifier contains a d.c. source to supply the control circuit and is
+    controlled by the variable internal resistance of the proximity sensor.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50227:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50227'

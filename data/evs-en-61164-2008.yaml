@@ -1,0 +1,85 @@
+---
+id: EVSEN611642008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Reliability growth
+  type: title-intro
+- language: en
+  script: Latn
+  content: Statistical test and estimation methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Reliability growth - Statistical test and estimation methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61164-2008
+docidentifier:
+- content: EVS-EN 61164:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard gives models and numerical methods for reliability
+    growth assess-ments based on failure data, which were generated in a reliability
+    improvement programme. These procedures deal with growth, estimation, confidence
+    intervals for product reliability and goodness-of-fit tests.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61164:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61164:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.120.01
+    text: Quality in general
+  - code: 03.120.30
+    text: Application of statistical methods
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61164'

@@ -1,0 +1,94 @@
+---
+id: EVSENISO1911532023
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Metadata
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: XML schema implementation for fundamental concepts (ISO 19115-3:2023)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Metadata - Part 3: XML schema implementation
+    for fundamental concepts (ISO 19115-3:2023)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19115-3-2023
+docidentifier:
+- content: EVS-EN ISO 19115-3:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines an integrated XML implementation of ISO 19115-1 and
+    ISO 19115-2 by defining the following artefacts:—     a set of XML schema required
+    to validate metadata instance documents conforming to conceptual model elements
+    defined in ISO 19115-1 and ISO 19115-2; and—     a set of ISO/IEC 19757-3 (Schematron)
+    rules that implement validation constraints in the ISO 19115-1 and ISO 19115-2
+    UML models that are not validated by the XML schema.This document describes the
+    procedure used to generate XML schemas from ISO geographic information conceptual
+    models related to metadata. The XML schemas are generated directly from the conceptual
+    UML model (8.5).
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19115-3:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19115-3:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19115'
+    partnumber: '3'

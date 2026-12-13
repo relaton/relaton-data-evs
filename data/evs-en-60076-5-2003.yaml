@@ -1,0 +1,83 @@
+---
+id: EVSEN6007652003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Ability to with-stand short circuit'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power transformers - Part 5: Ability to with-stand short circuit'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60076-5-2003
+docidentifier:
+- content: EVS-EN 60076-5:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60076 identifies the requirements for power transformers
+    to sustain without damage the effects of overcurrents originated by external short
+    circuits. It describes the calculation procedures used to demonstrate the thermal
+    ability of a power transformer to withstand such overcurrents and the special
+    test used to demonstrate its ability to withstand the relevant dynamic effects.
+    The requirements apply to transformers as defined in the scope of IEC 60076-1.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60076-5:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60076-5:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60076'
+    partnumber: '5'

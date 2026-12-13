@@ -1,0 +1,79 @@
+---
+id: EVSEN41921222014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Application Interface for smart cards used as Secure Signature Creation
+    Devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Additional Services'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Application Interface for smart cards used as Secure Signature Creation
+    Devices - Part 2: Additional Services'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-419212-2-2014
+docidentifier:
+- content: EVS-EN 419212-2:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard contains Identification, Authentication and Digital
+    Signature (IAS) services in addition to the SSCD mechanisms already described
+    in EN 419212-1 to enable interoperability and usage for IAS services on a national
+    or European level. It also specifies additional mechanisms like key decipherment,
+    Client Server authentication, identity management  and privacy related services.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 419212-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '419212'
+    partnumber: '2'

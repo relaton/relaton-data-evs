@@ -1,0 +1,83 @@
+---
+id: EVSEN6232545112014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications -- Part 451-1: Acknowledgement
+    business process and contextual model for CIM European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications -- Part 451-1: Acknowledgement
+    business process and contextual model for CIM European market'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62325-451-1-2014
+docidentifier:
+- content: EVS-EN 62325-451-1:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62351-451-1:2013 specifies a UML package for the acknowledgment business
+    process and its associated document contextual model, assembly model and XML schema
+    for use within the European style electricity markets, on the basis of the European
+    style market contextual model (IEC 62325-351). The relevant aggregate core components
+    (ACCs) defined in IEC 62325-351 have been contextualised into aggregated business
+    information entities (ABIEs) to satisfy the requirements of the European style
+    market acknowledgment business process. The contextualised ABIEs have been assembled
+    into the acknowledgment document contextual model.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62325-451-1:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-1:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62325'
+    partnumber: 451-1

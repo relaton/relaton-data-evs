@@ -1,0 +1,101 @@
+---
+id: EVSEN166612015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Road vehicles and Tyre Pressure Gauges (TPG)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Interoperability between Tyre Information Systems (TIS) and TPG
+  type: title-main
+- language: en
+  script: Latn
+  content: Interfaces and Requirements
+  type: title-part
+- language: en
+  script: Latn
+  content: Road vehicles and Tyre Pressure Gauges (TPG) - Interoperability between
+    Tyre Information Systems (TIS) and TPG - Interfaces and Requirements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16661-2015
+docidentifier:
+- content: EVS-EN 16661:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-07-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to the tyre pressure gauges (TPG) which
+    operate using pressure equipment (devices used in fixed or mobile installations)
+    to inflate the tyres of road using vehicles (M1 and M2 categories) and which may
+    be capable of interacting with vehicles equipped with tyre pressure monitoring
+    systems (TPMS) whereby the TPG may be steered by the TPMS/vehicle.To set the correct
+    tyre inflation, this European Standard defines requirements and processes for
+    the interoperability of TPG with TPMS/vehicle, through standardized interfaces
+    and data exchange formats allowing advanced information, management and control
+    systems between TPG and TPMS/vehicle. The architecture is open and scalable to
+    support the different levels of interoperability (from full interoperability to
+    fully manual).This European Standard does not define communication protocols (works
+    specifically made under M/453 European mandate).This European Standard may be
+    applied to all TPG categories referenced in the revision of EN 12645.The driver/operator
+    is considered as being responsible for the validation of the parameters and tyre
+    pressure.This European Standard will be applicable upon development of Infrastructure
+    solution (V2I-I2V communication solutions).
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16661:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.100'
+    text: Measurement of force, weight and pressure
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '43.180'
+    text: Diagnostic, maintenance and test equipment
+  - code: 83.160.10
+    text: Road vehicle tyres
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16661'

@@ -1,0 +1,98 @@
+---
+id: EVSENIEC60076252023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power transformers
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 25: Neutral grounding resistors'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power transformers - Part 25: Neutral grounding resistors'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60076-25-2023
+docidentifier:
+- content: EVS-EN IEC 60076-25:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60076-25:2023 applies to dry type natural air-cooled resistors, for
+    neutral grounding of transformers and generators, in order to limit the earth
+    fault current in power systems by means of metallic resistive elements.For the
+    purposes of this document, the resistor can be:- used alone or in combination
+    with other electrotechnical products not covered by this document, such as (but
+    not limited to): a step-down single-phase transformer, an open triangle or zig-zag
+    transformer (where the neutral point is not available) and a Petersen coil reactor
+    (in order to increase active power contribution to the fault or reduce time constant
+    for proper protection operation or both);- designed, manufactured and verified
+    on a one-off basis or fully standardized and manufactured in quantity.Both terms
+    "neutral grounding resistor" (NGR) and "neutral earthing resistor" (NER) can be
+    used. However, for the purposes of this document and in order to avoid any confusion
+    with "neutral earthing reactor" (NER), the term "neutral grounding resistor" (NGR)
+    is used.This document specifies:- the characteristics of the NGR;- the service
+    conditions requirements for NGRs;- the tests and test methods for confirming that
+    these conditions have been met;- the requirements relating to marking for NGRs.Annex
+    A provides guidance on how to consider the effect of resistance variation with
+    temperature.'
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60076-25:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60076-25:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.180'
+    text: Transformers. Reactors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60076'
+    partnumber: '25'

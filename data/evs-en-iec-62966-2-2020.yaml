@@ -1,0 +1,99 @@
+---
+id: EVSENIEC6296622020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Mechanical structures for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Aisle containment for IT cabinets
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Details of air flow, air separation and air cooling requirements'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Mechanical structures for electrical and electronic equipment - Aisle
+    containment for IT cabinets - Part 2: Details of air flow, air separation and
+    air cooling requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62966-2-2020
+docidentifier:
+- content: EVS-EN IEC 62966-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62966-2:2020 is dedicated to aisle containment techniques for information
+    technology (IT) equipment typically used in data centres, describes the quantification
+    of its air tightness, in particular the air loss ratio that describes the content
+    of the volumetric flow not used for cooling the IT equipment. This ratio provides
+    an index of efficiency, being inversely proportional to efficiency (the lower
+    this ratio, the higher the efficiency). This document provides methods to measure
+    an aisle containment air leakage rate and defines a classification system for
+    aisle containment leakage. This document defines:- the measurement of the air
+    leakage of the individual components of an aisle containment;- a method for calculating
+    the air leakage of an aisle containment based on its individual components;- a
+    method for calculating the air leakage rate of an aisle containment in relation
+    to the utilised IT equipment; - a classification system for aisle containment
+    leakage.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62966-2:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62966-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.240'
+    text: Mechanical structures for electronic equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62966'
+    partnumber: '2'

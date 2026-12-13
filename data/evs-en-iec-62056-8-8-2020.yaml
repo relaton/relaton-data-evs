@@ -1,0 +1,95 @@
+---
+id: EVSENIEC62056882020
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering data exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: The DLMS/COSEM suite
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8-8: Communication profile for ISO/IEC 14908 series networks'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering data exchange - The DLMS/COSEM suite - Part 8-8:
+    Communication profile for ISO/IEC 14908 series networks'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62056-8-8-2020
+docidentifier:
+- content: EVS-EN IEC 62056-8-8:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62056-8-8:2020 describes how the DLMS/COSEM Application layer and the
+    COSEM object model, as specified in IEC 62056-5-3:2017, IEC 62056-6-1:2017 and
+    IEC 62056-6-2:2017, can be used over the lower layers specified in the IEC 14908
+    series, forming a DLMS/COSEM ISO/IEC 14908 communication profile. This document
+    is part of the IEC 62056 series. Its structure follows IEC 62056-1-0 and IEC TS
+    62056-1-1.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62056-8-8:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62056-8-8:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '17.220'
+    text: Electricity. Magnetism. Electrical and magnetic measurements
+  - code: '35.110'
+    text: Networking
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62056'
+    partnumber: '8'

@@ -1,0 +1,109 @@
+---
+id: EVSENISO1360652019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electronic health record communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Interface specification (ISO 13606-5:2019)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Electronic health record communication - Part 5:
+    Interface specification (ISO 13606-5:2019)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13606-5-2019
+docidentifier:
+- content: EVS-EN ISO 13606-5:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the information architecture required for interoperable
+    communications between systems and services that need or provide EHR data. This
+    document is not intended to specify the internal architecture or database design
+    of such systems.The subject of the record or record extract to be communicated
+    is an individual person, and the scope of the communication is predominantly with
+    respect to that person's care.Uses of healthcare records for other purposes such
+    as administration, management, research and epidemiology, which require aggregations
+    of individual people's records, are not the focus of this document but such secondary
+    uses could also find the document useful.This document defines a set of interfaces
+    to request and provide:— an EHR_EXTRACT for a given subject of care as defined
+    in ISO 13606-1;— one or more ARCHETYPE(s) as defined in ISO 13606-2;— an EHR_AUDIT_LOG_EXTRACT
+    for a given subject of care as defined in ISO 13606-4.This document defines the
+    set of interactions to request each of these artefacts, and to provide the data
+    to the requesting party or to decline the request. An interface to query an EHR
+    or populations of EHRs, for example for clinical audit or research, are beyond
+    its scope, although provision is made for certain selection criteria to be specified
+    when requesting an EHR_EXTRACT which might also serve for population queries.This
+    document defines the Computational Viewpoint for each interface, without specifying
+    or restricting particular engineering approaches to implementing these as messages
+    or as service interfaces.This document effectively defines the payload to be communicated
+    at each interface. It does not specify the particular information that different
+    transport protocols will additionally require, nor the security or authentication
+    procedures that might be agreed between the communicating parties or required
+    by different jurisdictions.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13606-5:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13606-5:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13606'
+    partnumber: '5'

@@ -1,0 +1,91 @@
+---
+id: EVSENIEC61375282021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic railway equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Train communication network (TCN)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-8: TCN conformance test'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic railway equipment - Train communication network (TCN) - Part
+    2-8: TCN conformance test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61375-2-8-2021
+docidentifier:
+- content: EVS-EN IEC 61375-2-8:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61375-2-8:2021 applies to all equipment and devices implemented according
+    to IEC 61375-2-3:2015, IEC 61375-2-5:2014 and IEC 61375-3-4:2014, i.e. it covers
+    the procedures to be applied to such equipment and devices when the conformance
+    should be proven. The applicability of this document to a TCN implementation allows
+    for individual conformance checking of the implementation itself, and is a pre-requisite
+    for further interoperability checking between different TCN implementations.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61375-2-8:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61375-2-8:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61375'
+    partnumber: '2'

@@ -1,0 +1,88 @@
+---
+id: EVSEN201872000
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paper, board and pulps
+  type: title-intro
+- language: en
+  script: Latn
+  content: Standard atmosphere for conditioning and testing and procedure for monitoring
+    the atmosphere and conditioning of samples
+  type: title-main
+- language: en
+  script: Latn
+  content: Paper, board and pulps - Standard atmosphere for conditioning and testing
+    and procedure for monitoring the atmosphere and conditioning of samples
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-20187-2000
+docidentifier:
+- content: EVS-EN 20187:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the standard atmosphere for conditioning and testing pulp, paper,
+    and board, and also the procedures for measuring the temperature and relative
+    humidity. For the conditioning of laboratory prepared handsheets in accordance
+    with ISO 5269-1, the standard atmosphere is that defined in this standard, but
+    the procedure is different. Annex A covers the measurement of temperature and
+    relative humidity. Annex B (informative) describes the interdependence of temperature
+    and relative humidity. This second edition cancels and replaces the first edition
+    (1977) which has been technically revised.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 187:1990
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 20187:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '85.040'
+    text: Pulps
+  - code: '85.060'
+    text: Paper and board
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '20187'

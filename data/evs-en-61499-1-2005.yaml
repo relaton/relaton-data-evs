@@ -1,0 +1,79 @@
+---
+id: EVSEN6149912005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Function blocks Part 1: Architecture'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Function blocks Part 1: Architecture'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61499-1-2005
+docidentifier:
+- content: EVS-EN 61499-1:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: defines a generic architecture and presents guidelines for the use of function
+    blocks in distributed Industrial-Process Measurement and Control Systems (IPMCSs).
+    This architecture is presented in terms of implementable reference models, textual
+    syntax and graphical representations.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61499-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61499-1:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61499'
+    partnumber: '1'

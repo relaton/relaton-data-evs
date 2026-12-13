@@ -1,0 +1,87 @@
+---
+id: EVSEN3033643V1112019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Primary Surveillance Radar (PSR);\r\nHarmonised Standard for access to radio spectrum;\r\nPart 3: Air Traffic Control (ATC) PSR sensors operating in 8 500 MHz to 10 000 MHz frequency band (X band)"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Primary Surveillance Radar (PSR);\r\nHarmonised Standard for access to radio spectrum;\r\nPart 3: Air Traffic Control (ATC) PSR sensors operating in 8 500 MHz to 10 000 MHz frequency band (X band)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-303-364-3-v1-1-1-2019
+docidentifier:
+- content: EVS-EN 303 364-3 V1.1.1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies technical characteristics and methods of
+    measurements for monostatic X-band radar sensors intended for the surveillance
+    of airspace traffic with the following characteristics:• Operating in the frequency
+    range 8 500 MHz to 10 000 MHz utilizing modulated pulses.• The transceiver-antenna
+    connection is using a hollow metallic rectangular waveguide.• The antenna is rotating,
+    waveguide-based and passive.• At the transceiver output an RF-circulator is used.NOTE
+    1: Since transceiver and antenna are hollow metallic rectangular waveguide based
+    the frequency range for measurements that needs to be addressed covers 6,56 GHz
+    to 26 GHz. The lower limit of this frequency range is obtained as cut-off frequency
+    of the combination of WR112/R84 taper section and a WR90/R100 Waveguide IEC 60153-2.
+    The upper limit corresponds to the upper limit stated in Table 1 of ERC Recommendation
+    74-01.NOTE 2: Since at the transceiver output an RF circulator is used, it is
+    assumed that the transceiver characteristics remain independent from the antenna.NOTE
+    3: Multi-static radars are not covered by the present document.NOTE 4: The relationship
+    between the present document and essential requirements of article 3.2 of Directive
+    2014/53/EU is given in annex A.'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 303 364-3 V1.1.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 303 364
+    partnumber: '3'

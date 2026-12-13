@@ -1,0 +1,78 @@
+---
+id: EVSHD432S12003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Definitions of CAMAC terms used in IEC  publications
+  type: title-main
+- language: en
+  script: Latn
+  content: Definitions of CAMAC terms used in IEC  publications
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-432-s1-2003
+docidentifier:
+- content: EVS-HD 432 S1:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defines the terms specific to the CAMAC modular instrumentation and digital
+    interface system which forms the subject of several IEC standards. It includes
+    also other terms whose use is well established and those of corresponding characteristics
+    of the NIM system of instrumentation.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60678:1980
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 432 S1:1983
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.99
+    text: Other standards related to nuclear energy
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '432'

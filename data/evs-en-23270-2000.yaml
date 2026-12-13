@@ -1,0 +1,86 @@
+---
+id: EVSEN232702000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Paints and varnishes and their raw materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Temperatures and humidities for conditioning and testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Paints and varnishes and their raw materials - Temperatures and humidities
+    for conditioning and testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-23270-2000
+docidentifier:
+- content: EVS-EN 23270:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies conditions of temperature and relative humidity for general use.
+    The test is applicable to coating materials in liquid or powder form, to wet or
+    dry films, and their raw materials. The conditioning atmosphere and the test atmosphere
+    are defined. This third edition cancels and replaces the second edition ISO 3270-1980.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 3270:1984
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 23270:1991
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '87.040'
+    text: Paints and varnishes
+  - code: 87.060.01
+    text: Paint ingredients in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '23270'

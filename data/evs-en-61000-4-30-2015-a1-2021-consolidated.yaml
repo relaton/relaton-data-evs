@@ -1,0 +1,119 @@
+---
+id: EVSEN610004302015A12021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-30: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: "Power quality measurement methods (IEC 61000-4-30:2015 + \r\nIEC 61000-4-30:2015/A1:2021)"
+  type: title-part
+- language: en
+  script: Latn
+  content: "Electromagnetic compatibility (EMC) - Part 4-30: Testing and measurement techniques - Power quality measurement methods (IEC 61000-4-30:2015 + \r\nIEC 61000-4-30:2015/A1:2021)"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-30-2015-a1-2021-consolidated
+docidentifier:
+- content: EVS-EN 61000-4-30:2015+A1:2021
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000-4 defines the methods for measurement and interpretation
+    of resultsfor power quality parameters in a.c. power supply systems with a declared
+    fundamentalfrequency of 50 Hz or 60 Hz.Measurement methods are described for each
+    relevant parameter in terms that give reliableand repeatable results, regardless
+    of the method’s implementation. This standard addressesmeasurement methods for
+    in-situ measurements.Measurement of parameters covered by this standard is limited
+    to conducted phenomena inpower systems. The power quality parameters considered
+    in this standard are powerfrequency, magnitude of the supply voltage, flicker,
+    supply voltage dips and swells, voltageinterruptions, transient voltages, supply
+    voltage unbalance, voltage harmonics andinterharmonics, mains signalling on the
+    supply voltage, rapid voltage changes, and currentmeasurements. Emissions in the
+    2 kHz to 150 kHz range are considered in Annex C(informative), and over- and underdeviations
+    are considered in Annex D (informative).Depending on the purpose of the measurement,
+    all or a subset of the phenomena on this listmay be measured.NOTE 1 Test methods
+    for verifying compliance with this standard can be found in IEC 62586-2.NOTE 2
+    The effects of transducers inserted between the power system and the instrument
+    are acknowledged butnot addressed in detail in this standard. Guidance about effects
+    of transducers can be found IEC TR 61869-103.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-30:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-30:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-30:2015/COR1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-30:2015/AC:2017-01
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-30:2015/A1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-30:2015/A1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.99
+    text: Other aspects related to EMC
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-30

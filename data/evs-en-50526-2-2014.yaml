@@ -1,0 +1,90 @@
+---
+id: EVSEN5052622014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'D.C. surge arresters and voltage limiting devices -- Part 2: Voltage limiting
+    devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - D.C. surge arresters and
+    voltage limiting devices -- Part 2: Voltage limiting devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50526-2-2014
+docidentifier:
+- content: EVS-EN 50526-2:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to Voltage Limiting Devices (VLDs) to be
+    applied in d.c. traction systems in order to comply with protective provisions
+    against electric shock from d.c., and mixed a.c. – d.c. voltages, in accordance
+    with the EN 50122 series, taking into account stray current provisions.VLDs operate
+    in such a way as to connect the track return circuit of d.c. railway systems to
+    the earthing system or to conductive parts within the overhead contact line zone
+    or current collector zone.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50526-2:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50526'
+    partnumber: '2'

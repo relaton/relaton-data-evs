@@ -1,0 +1,86 @@
+---
+id: EVSEN6100312004
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process control systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instruments with analogue inputs and two- or multi-state outputs
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Methods of evaluating performance'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial-process control systems - Instruments with analogue inputs
+    and two- or multi-state outputs - Part 1: Methods of evaluating performance'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61003-1-2004
+docidentifier:
+- content: EVS-EN 61003-1:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: is applicable to pneumatic and electric industrial-process instruments
+    using measured values that are continuous signals in accordance with IEC 60382,
+    or IEC 60381-1. The other input value (i.e. the set point value) may be either
+    a mechanical (position, force, etc.) or a standard signal.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61003-1:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61003-1:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61003'
+    partnumber: '1'

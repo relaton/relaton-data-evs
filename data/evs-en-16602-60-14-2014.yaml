@@ -1,0 +1,90 @@
+---
+id: EVSEN1660260142014
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space product assurance
+  type: title-intro
+- language: en
+  script: Latn
+  content: Relifing procedure
+  type: title-main
+- language: en
+  script: Latn
+  content: EEE components
+  type: title-part
+- language: en
+  script: Latn
+  content: Space product assurance - Relifing procedure - EEE components
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16602-60-14-2014
+docidentifier:
+- content: EVS-EN 16602-60-14:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies the requirements, also known as “relifing requirements”,
+    for the planned, intentional storage, control, and removal from storage of electronic,
+    electrical and electromechanical parts which are intended to be used for space
+    applications.The relifing process is a lot quality control activity.  The inspections
+    and tests defined do not constitute an up-screening or up-grading of components
+    to a higher level of quality than procured to.This standard is applicable to all
+    EEE parts covered by ECSS-Q-ST-60 and used in space programmes.This standard is
+    not applicable to naked dice.This standard does not cover the relifing of commercial
+    parts.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-Q-ST-60-14C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16602-60-14:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16602'
+    partnumber: 60-14

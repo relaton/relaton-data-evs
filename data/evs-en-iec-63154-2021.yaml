@@ -1,0 +1,99 @@
+---
+id: EVSENIEC631542021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Cybersecurity
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements, methods of testing and required test results
+  type: title-part
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems - Cybersecurity
+    - General requirements, methods of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63154-2021
+docidentifier:
+- content: EVS-EN IEC 63154:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 63154:2021 specifies requirements, methods of testing and required
+    test results where standards are needed to provide a basic level of protection
+    against cyber incidents (i.e. malicious attempts, which actually or potentially
+    result in adverse consequences to equipment, their networks or the information
+    that they process, store or transmit) for:a) shipborne radio equipment forming
+    part of the global maritime distress and safety system (GMDSS) mentioned in the
+    International Convention for Safety of Life at Sea (SOLAS) as amended, and by
+    the Torremolinos International Convention for the Safety of Fishing Vessels as
+    amended, and to other shipborne radio equipment, where appropriate;b) shipborne
+    navigational equipment mentioned in the International Convention for Safety of
+    Life at Sea (SOLAS) as amended, and by the Torremolinos International Convention
+    for the Safety of Fishing Vessels as amended,c) other shipborne navigational aids,
+    and Aids to Navigation (AtoN), where appropriate.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63154:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63154:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '35.030'
+    text: IT Security
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63154'

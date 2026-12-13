@@ -1,0 +1,86 @@
+---
+id: EVSEN50132212001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Alarm systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: CCTV surveillance systems for use in security applications
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2-1: Black and white cameras'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Alarm systems - CCTV surveillance systems for use in security applications
+    - Part 2-1: Black and white cameras'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50132-2-1-2001
+docidentifier:
+- content: EVS-EN 50132-2-1:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard lays down the minimum requirements for the specification
+    and testing of black and white CCTV cameras used in CCTV surveillance systems
+    for security and safety applications. Cameras may be installedwith additional
+    features in order to enhance their function to provide the operator with reliable
+    and easily detectable information. These features are not included in this standard,
+    however, it is the responsibility of the specifier to determine the suitability
+    of these features for the application.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50132-2-1:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.320'
+    text: Alarm and warning systems
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50132'
+    partnumber: 2-1

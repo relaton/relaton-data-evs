@@ -1,0 +1,93 @@
+---
+id: EVSEN1660331042019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Exchange of thermal analysis data
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Exchange of thermal analysis data
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-31-04-2019
+docidentifier:
+- content: EVS-EN 16603-31-04:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this NWIP is to produce an ECSS standard for the Exchange
+    of Thermal Model Data for Space Applications. The standard will be based on a
+    draft standard resulting from an activity performed by ESA only in 2013/2014 called
+    "Standard for Exchange of Thermal Model Data for Space Applications".The content
+    of the standard is already defined in draft form under the name "STEP-TAS" ("STEP-based
+    draft application protocol for Thermal Analysis for Space"). This protocol has
+    been implemented in a number of thermal analysis tools and is successfully used
+    in both ESA and non-ESA space projects. The maturity of the protocol is therefore
+    well-established. The global objective of this document is to define and describe
+    the standard protocol for Exchange of Thermal Model Data for Space Applications,
+    previously known as STEP-TAS protocol.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-31-04C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-31-04:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.99
+    text: IT applications in other fields
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 31-04

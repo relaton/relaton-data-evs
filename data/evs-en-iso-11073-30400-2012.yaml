@@ -1,0 +1,90 @@
+---
+id: EVSENISO11073304002012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health informatics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Point-of-care medical device communication
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 30400: Interface profile -- Cabled Ethernet (ISO 11073-30400:2012)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health informatics - Point-of-care medical device communication - Part
+    30400: Interface profile -- Cabled Ethernet (ISO 11073-30400:2012)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11073-30400-2012
+docidentifier:
+- content: EVS-EN ISO 11073-30400:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2013-01-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document focuses on the application of the Ethernet family (IEEE Std
+    802.3TM-20081) of protocols for use in medical device communication. The scope
+    is limited to referencing the appropriate Ethernet family specifications and to
+    calling out any specific special needs or requirements of the ISO/IEEE 11073 environment,
+    with a particular focus on easing interoperability and controlling costs.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11073-30400:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11073-30400:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11073'
+    partnumber: '30400'

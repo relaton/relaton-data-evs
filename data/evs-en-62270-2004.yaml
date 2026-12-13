@@ -1,0 +1,81 @@
+---
+id: EVSEN622702004
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hydroelectric power plant automation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Guide for computer-based control
+  type: title-main
+- language: en
+  script: Latn
+  content: Hydroelectric power plant automation - Guide for computer-based control
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62270-2004
+docidentifier:
+- content: EVS-EN 62270:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides guidelines for the application, design concepts, and implementation
+    of computer-based control systems for hydroelectric plant automation. This standard
+    addresses functional capabilities, performance requirements, interface requirements,
+    hardware considerations, and operator training. Recommendations for system testing
+    and acceptance are also included.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62270:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62270:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.140'
+    text: Hydraulic energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62270'

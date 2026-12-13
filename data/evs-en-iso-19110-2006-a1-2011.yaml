@@ -1,0 +1,97 @@
+---
+id: EVSENISO191102006A12011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Methodology for feature cataloguing
+  type: title-main
+- language: en
+  script: Latn
+  content: Amendment 1 (ISO 19110:2005/AMD 1:2011)
+  type: title-part
+- language: en
+  script: Latn
+  content: Geographic information - Methodology for feature cataloguing - Amendment
+    1 (ISO 19110:2005/AMD 1:2011)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19110-2006-a1-2011
+docidentifier:
+- content: EVS-EN ISO 19110:2006/A1:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines the methodology for cataloguing feature
+    types. This International Standard specifies how feature types can be organized
+    into a feature catalogue and presented to the users of a set of geographic data.
+    This International Standard is applicable to creating catalogues of feature types
+    in previously uncatalogued domains and to revising existing feature catalogues
+    to comply with standard practice. This International Standard applies to the cataloguing
+    of feature types that are represented in digital form. Its principles can be extended
+    to the cataloguing of other forms of geographic data. Feature catalogues are independent
+    of feature concept dictionaries defined in ISO 19126 and can be specified without
+    having to use or create a feature concept dictionary. This International Standard
+    is applicable to the definition of geographic features at the type level. This
+    International Standard is not applicable to the representation of individual instances
+    of each type. This International Standard excludes portrayal schemas as specified
+    in ISO 19117. This International Standard can be used as a basis for defining
+    the universe of discourse being modelled in a particular application, or to standardize
+    general aspects of real world features being modelled in more than one application.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19110:2005/AMD 1:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19110:2006/A1:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19110'

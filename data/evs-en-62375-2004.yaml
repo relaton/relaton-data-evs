@@ -1,0 +1,89 @@
+---
+id: EVSEN623752004
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Video systems (625/50 progressive)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Video and accompanied data using the vertical blanking interval
+  type: title-main
+- language: en
+  script: Latn
+  content: Analogue interface
+  type: title-part
+- language: en
+  script: Latn
+  content: Video systems (625/50 progressive) - Video and accompanied data using the
+    vertical blanking interval - Analogue interface
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62375-2004
+docidentifier:
+- content: EVS-EN 62375:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-12-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: specifies the method of transfer of aspect ratio information code, copy
+    control information code and other codes in the vertical blanking interval of
+    the luminance signal. is applicable to the transfer of video related information
+    with the video signal through the baseband analogue signal of 625-line/50-frame
+    progressive scan video system between digital and analogue video equipments.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62375:2004
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62375:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.160.40
+    text: Video systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62375'

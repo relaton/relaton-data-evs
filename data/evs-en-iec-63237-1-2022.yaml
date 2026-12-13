@@ -1,0 +1,102 @@
+---
+id: EVSENIEC6323712022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Household and similar electrical appliances
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product information properties
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Fundamentals'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Household and similar electrical appliances - Product information properties
+    - Part 1: Fundamentals'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63237-1-2022
+docidentifier:
+- content: EVS-EN IEC 63237-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63237 provides a method of standardizing the descriptions
+    of household electrical appliances.The aims of this standard are- to define a
+    common language for customers and suppliers through the publication of classes,
+    represented by properties and their attributes;- enable electronic data exchange
+    by machines (including information technology systems, see M2M communication);-
+    to optimize workflows between customers and suppliers as well as in processes
+    such as engineering, development and purchasing within their own organizations;-
+    to offer also a dictionary to legislators and- to reduce transaction costs.The
+    standard describes household electrical appliances using properties and makes
+    the associated properties available in the IEC Common Data Dictionary (IEC CDD).Furthermore,
+    this document provides rules, methods and the generic data structure for product
+    specific classification standards and on how to produce a reference dictionary
+    based on IEC 61360 Series. This in turn creates a descriptive basis of company
+    internal and external descriptions of household electrical appliances based on
+    structured classes and lists of properties.NOTE The terms "class", "properties"
+    and "attributes" are defined in Clause 3 following the established definitions
+    in IEC and ISO documents.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63237-1:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63237-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '97.030'
+    text: Domestic electrical appliances in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63237'
+    partnumber: '1'

@@ -1,0 +1,108 @@
+---
+id: EVSENIEC605121112019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electrical and electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 11-1: Climatic tests -- Test 11a -- Climatic sequence'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electrical and electronic equipment - Tests and measurements
+    - Part 11-1: Climatic tests -- Test 11a -- Climatic sequence'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60512-11-1-2019
+docidentifier:
+- content: EVS-EN IEC 60512-11-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-07-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60512, when required by the detail (product) specification,
+    is used for testing connectors within the scope of IEC technical committee 48.
+    This test may also be used for similar devices (i.e. when the degradation mechanisms
+    are the same) when specified in a detail (product) specification.The object of
+    this test is to define a standard test method to assess the ability of connectors
+    to function in a specified manner, in a specified environment which might be encountered
+    during normal use, including storage.This document provides a standard composite
+    test method for determining the suitability of connectors when subjected to environmental
+    conditions consisting of a sequence of temperature, humidity and, where required,
+    low air pressure environmental stresses.The order of application of the stresses
+    and the conditions for the change from one step to the next have been chosen to
+    accelerate, amplify and allow potential interactions of degradation mechanisms
+    of the same type as those observed under natural climatic conditions.In this composite
+    test, connector specimens are exposed to environmental tests in a standard order
+    and categorized according to their climatic category as assigned by the detail
+    (product) specification, except that the third group of digits is used as an indication
+    of the number of cycles in step 5 of the damp heat cyclic test according to IEC
+    60512-11-12.Where any modification is necessary, the relevant connector detail
+    (product) specification provides the necessary information for each step in the
+    method.This test is frequently specified to follow other tests involving mechanical
+    stress, for example tests for robustness of terminations, solderability, shock
+    and vibration, as a means of determining whether the sealing of the specimen has
+    been damaged.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-11-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60512-11-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.01
+    text: Electromechanical components in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: '11'

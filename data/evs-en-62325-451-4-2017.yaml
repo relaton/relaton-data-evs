@@ -1,0 +1,99 @@
+---
+id: EVSEN6232545142017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Framework for energy market communications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 451-4: Settlement and reconciliation business process, contextual
+    and assembly models for European market'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Framework for energy market communications - Part 451-4: Settlement and
+    reconciliation business process, contextual and assembly models for European market'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62325-451-4-2017
+docidentifier:
+- content: EVS-EN 62325-451-4:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-07-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Based on the European style market profile (ESMP) (IEC 62325-351), this
+    part of EN 62325-451 specifies a package for the settlement and reconciliation
+    business process and the associated document contextual model, assembly model
+    and XML schema for use within European style markets.The relevant aggregate core
+    components (ACCs) defined in IEC 62325-351 have been contextualised into aggregated
+    business information entities (ABIEs) to satisfy the requirements of this business
+    process. The contextualised ABIEs have been assembled into the relevant document
+    contextual models. Related assembly models and XML schema for the exchange of
+    information between market participants are automatically generated from the assembled
+    document contextual models.This part of EN 62325 provides a uniform layout for
+    the transmission of aggregated data in order to settle the electricity market.
+    It is however not the purpose of this document to define the formula to be taken
+    into account to settle or reconcile a market. The purpose of this document is
+    only to enable the information exchange necessary to carry out the computation
+    of settlement and reconciliation.The settlement process or reconciliation process
+    is the way to compute the final position of each market participant as well as
+    its imbalance amounts.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62325-451-4:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62325-451-4:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62325'
+    partnumber: 451-4

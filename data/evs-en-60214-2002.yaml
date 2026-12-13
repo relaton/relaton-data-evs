@@ -1,0 +1,66 @@
+---
+id: EVSEN602142002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: On-load tap-changers
+  type: title-main
+- language: en
+  script: Latn
+  content: On-load tap-changers
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60214-2002
+docidentifier:
+- content: EVS-EN 60214:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to on-load tap-changers for power transformers and
+    their motor-drive mechanisms. It relates mainly to tap-changers immersed in transformer
+    oil according to IEC Publication 296, but may also be used for gas-insulated tap-changers
+    in so far as conditions are applicable.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60214:1989
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60214:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60214'

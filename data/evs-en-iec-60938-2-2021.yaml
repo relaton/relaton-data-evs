@@ -1,0 +1,98 @@
+---
+id: EVSENIEC6093822021
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fixed inductors for electromagnetic interference suppression
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Sectional specification on Power Line Chokes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fixed inductors for electromagnetic interference suppression - Part 2:
+    Sectional specification on Power Line Chokes'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60938-2-2021
+docidentifier:
+- content: EVS-EN IEC 60938-2:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-09-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to fixed inductors designed for electromagnetic interference
+    suppression, which will be connected to an AC mains or other supply with a nominal
+    voltage not exceeding 1000 V AC r.m.s or 1500 V DC with a nominal frequency not
+    exceeding 400 Hz.This International Standard is restricted to fixed inductors
+    for which safety tests are appropriate. This implies that inductors specified
+    according to this specification will either be connected to mains supplies, when
+    compliance with the mandatory tests of Annex A is necessary, or used in other
+    circuit positions where the equipment specification prescribes that some or all
+    of these safety tests are required.The object of this standard is to prescribe
+    standard requirements for safety tests, preferred ratings and characteristics,
+    to select from IEC 60938-1 the appropriate methods of test and to give general
+    performance requirements for suppression inductors. Test severities and performance
+    requirements prescribed in detail specifications referring to this sectional specification
+    shall be of equal or higher performance level. In addition, the minimum requirements
+    for safety tests specified herein always apply.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60938-2:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60938-2:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.160'
+    text: Electric filters
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60938'
+    partnumber: '2'

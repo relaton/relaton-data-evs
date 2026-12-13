@@ -1,0 +1,83 @@
+---
+id: EVSEN6197012006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) Part
+    1: Guidelines and general requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) Part
+    1: Guidelines and general requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-1-2006
+docidentifier:
+- content: EVS-EN 61970-1:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-09-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Provides a set of guidelines and general infrastructure capabilities required
+    for the application of the EMS-API interface standards. Describes typical integration
+    scenarios where these standards are to be applied and the types of applications
+    to be integrated. Defines a reference model and provides a framework for the application
+    of the other parts of these EMS-API standards.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-1:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-1:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '1'

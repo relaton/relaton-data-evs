@@ -1,0 +1,86 @@
+---
+id: EVSEN23493092006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Aerospace series
+  type: title-intro
+- language: en
+  script: Latn
+  content: Requirements and test procedures for relays and contactors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 309: Exported spikes'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Aerospace series - Requirements and test procedures for relays and contactors
+    - Part 309: Exported spikes'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-2349-309-2006
+docidentifier:
+- content: EVS-EN 2349-309:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-12-08'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies a method for testing the outgoing interference
+    voltage (exported spikes) of internally suppressed relays and contactors only.
+    The relay or contactor shall be subjected to tests to determine that outgoing
+    interference voltages, which are produced by de-energizing the coil of the switching
+    device, do not exceed the values specified in the product standard. It shall be
+    used together with EN 2349-100.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 2349-309:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.060'
+    text: Aerospace electric equipment and systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2349'
+    partnumber: '309'

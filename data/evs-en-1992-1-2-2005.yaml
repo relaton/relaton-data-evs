@@ -1,0 +1,88 @@
+---
+id: EVSEN1992122005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Eurocode 2: Design of concrete structures'
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-2: General rules'
+  type: title-main
+- language: en
+  script: Latn
+  content: Structural fire design
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Eurocode 2: Design of concrete structures - Part 1-2: General rules -
+    Structural fire design'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1992-1-2-2005
+docidentifier:
+- content: EVS-EN 1992-1-2:2005
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2005-02-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Eurocode 2 applies to the design of buildings and civil engineering works
+    in concrete. It complies with the principles and requirements for the safety and
+    serviceability of structures, the basis of their design and verification that
+    are given in EN 1990 Basis of structural design.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1992-1-2:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.50
+    text: Fire-resistance of building materials and elements
+  - code: 91.010.30
+    text: Technical aspects
+  - code: 91.080.40
+    text: Concrete structures
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1992'
+    partnumber: 1-2

@@ -1,0 +1,91 @@
+---
+id: EVSENIEC630472021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear instrumentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data format for list mode digital data acquisition used in radiation detection
+    and measurement
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear instrumentation - Data format for list mode digital data acquisition
+    used in radiation detection and measurement
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63047-2021
+docidentifier:
+- content: EVS-EN IEC 63047:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the format of binary list-mode data at the output
+    of digital data acquisition devices used for the detection and measurement of
+    radiation. Such data acquisition devices may employ digital signal processors
+    (DSP) and field-programmable gate arrays (FPGA) in combination with memory and
+    a communication interface with a computer.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63047:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63047:2018/COR1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63047:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.01
+    text: Nuclear energy in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63047'

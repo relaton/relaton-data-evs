@@ -1,0 +1,88 @@
+---
+id: EVSENISO191352026
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Registration and register governance (ISO 19135:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Registration and register governance (ISO 19135:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19135-2026
+docidentifier:
+- content: EVS-EN ISO 19135:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document defines a framework for the extensible registration of information — an
+    approach used to manage an information register.This framework specifies the following
+    requirements of an information register:capability requirements that an information
+    register uses to manage register content;governance requirements that define a
+    set of processes and rules used in the establishment, management, operation, content
+    publication and use of an information register.The following considerations are
+    out of scope of this document:implementation details for the realization of an
+    information register;content and related definitions that are managed within an
+    information register.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19135:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19135:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19135'

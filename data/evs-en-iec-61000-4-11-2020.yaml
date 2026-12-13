@@ -1,0 +1,115 @@
+---
+id: EVSENIEC610004112020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-11: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage dips, short interruptions and voltage variations immunity tests
+    for equipment with input current up to 16 A per phase
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-11: Testing and measurement
+    techniques - Voltage dips, short interruptions and voltage variations immunity
+    tests for equipment with input current up to 16 A per phase'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61000-4-11-2020
+docidentifier:
+- content: EVS-EN IEC 61000-4-11:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-05-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 defines the immunity test methods and range of preferred
+    test levelsfor electrical and electronic equipment connected to low-voltage power
+    supply networks forvoltage dips, short interruptions, and voltage variations.This
+    document applies to electrical and electronic equipment having a rated input current
+    notexceeding 16 A per phase, for connection to 50 Hz or 60 Hz AC networks.It does
+    not apply to electrical and electronic equipment for connection to 400 Hz AC networks.Tests
+    for these networks will be covered by future IEC documents.The object of this
+    document is to establish a common reference for evaluating the immunity ofelectrical
+    and electronic equipment when subjected to voltage dips, short interruptions andvoltage
+    variations.NOTE 1 Voltage fluctuation immunity tests are covered by IEC 61000-4-14.The
+    test method documented in this document describes a consistent method to assess
+    theimmunity of equipment or a system against a defined phenomenon.NOTE 2 As described
+    in IEC Guide 107, this is a basic EMC publication for use by product committees
+    of theIEC. As also stated in Guide 107, the IEC product committees are responsible
+    for determining whether thisimmunity test standard should be applied or not, and,
+    if applied, they are responsible for defining the appropriatetest levels. Technical
+    committee 77 and its sub-committees are prepared to co-operate with product committees
+    inthe evaluation of the value of particular immunity tests for their products.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-11:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61000-4-11:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-EN IEC 61000-4-11:2020/AC:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-EN IEC 61000-4-11:2020/AC:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: '4'

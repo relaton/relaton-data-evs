@@ -1,0 +1,87 @@
+---
+id: EVSENISO191572014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data quality (ISO 19157:2013)
+  type: title-main
+- language: en
+  script: Latn
+  content: Geographic information - Data quality (ISO 19157:2013)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19157-2014
+docidentifier:
+- content: EVS-EN ISO 19157:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes:- the concept of quality for geographic
+    data;- components for describing data quality;- components and content structure
+    of a register for data quality measures;- general procedures for evaluating the
+    quality of geographic data;- principles for reporting data quality.This International
+    Standard also provides guidance on how to describe, evaluate and report data quality.This
+    International Standard is applicable to data producers providing quality information
+    to describe and assess how well a dataset conforms to its product specification
+    and to data users attempting to determine whether or not specific geographic data
+    is of sufficient quality for their particular application.This International Standard
+    does not attempt to define a minimum acceptable level of quality for geographic
+    data.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19157:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19157:2013
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19157'

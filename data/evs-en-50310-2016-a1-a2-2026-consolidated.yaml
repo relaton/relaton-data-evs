@@ -1,0 +1,101 @@
+---
+id: EVSEN503102016A1A22026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Telecommunications bonding networks for buildings and other structures
+  type: title-main
+- language: en
+  script: Latn
+  content: Telecommunications bonding networks for buildings and other structures
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50310-2016-a1-a2-2026-consolidated
+docidentifier:
+- content: EVS-EN 50310:2016+A1+A2:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-08-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies requirements and provides recommendations for the
+    design and installation of connections (bonds) between various electrically conductive
+    elements in buildings and other structures, during their construction or refurbishment,
+    in which information or telecommunications technology equipment is intended to
+    be installed in order to:a)  minimise the d.c. and a.c. potential differences
+    in order to reduce the risk of malfunction of that equipment and interconnecting
+    cabling due to electromagnetic disturbance;b)  provide the telecommunications
+    installation with a reliable signal reference – which may improve immunity from
+    electromagnetic interference (EMI).The requirements of this European Standard
+    are applicable to the buildings and other structures within premises addressed
+    by EN 50174 2 (e.g. residential, office, industrial and data centres) but information
+    given in this European Standard may be of assistance for other types of buildings
+    and structures.NOTE  Telecommunications centres (operator buildings) are addressed
+    by ETSI/EN 300 253.This European Standard does not apply to power supply distribution
+    of voltages over AC 1 000 V.Electromagnetic compatibility (EMC) requirements and
+    safety requirements for power supply installation are outside the scope of this
+    European Standard and are covered by other standards and regulations. However,
+    information given in this European Standard may be of assistance in meeting the
+    requirements of these standards and regulations.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50310:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50310:2016/A1:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50310:2016/A2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50310'

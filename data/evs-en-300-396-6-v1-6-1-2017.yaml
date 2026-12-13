@@ -1,0 +1,84 @@
+---
+id: EVSEN3003966V1612017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Direct Mode Operation (DMO); Part 6:
+    Security'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Direct Mode Operation (DMO); Part 6:
+    Security'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-396-6-v1-6-1-2017
+docidentifier:
+- content: EVS-EN 300 396-6 V1.6.1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-04-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The present document defines the Terrestrial Trunked Radio system (TETRA)
+    Direct Mode of operation. It specifies thebasic Air Interface (AI), the interworking
+    between Direct Mode Groups via Repeaters and interworking with theTETRA Trunked
+    system via Gateways. It also specifies the security aspects in TETRA Direct Mode
+    and the intrinsicservices that are supported in addition to the basic bearer and
+    teleservices.The present document describes the security mechanisms in TETRA Direct
+    Mode. It provides mechanisms forconfidentiality of control signalling and user
+    speech and data at the AI. It also provided some implicit authentication asa member
+    of a group by knowledge of a shared secret encryption key.The use of AI encryption
+    gives both confidentiality protection against eavesdropping, and some implicit
+    authentication.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 300 396-6 V1.6.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 396
+    partnumber: '6'

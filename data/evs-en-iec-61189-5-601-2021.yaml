@@ -1,0 +1,100 @@
+---
+id: EVSENIEC6118956012021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test methods for electrical materials, printed boards and other interconnection
+    structures and assemblies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 5-601: General test methods for materials and assemblies'
+  type: title-main
+- language: en
+  script: Latn
+  content: Reflow soldering ability test for solder joint, and reflow heat resistance
+    test for printed boards
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Test methods for electrical materials, printed boards and other interconnection
+    structures and assemblies - Part 5-601: General test methods for materials and
+    assemblies - Reflow soldering ability test for solder joint, and reflow heat resistance
+    test for printed boards'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61189-5-601-2021
+docidentifier:
+- content: EVS-EN IEC 61189-5-601:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61189-5-601:2021 specifies the reflow soldering ability test method
+    for components mounted on organic rigid printed boards, the reflow heat resistance
+    test method for organic rigid printed boards, and the reflow soldering ability
+    test method for the lands of organic rigid printed boards in applications using
+    solder alloys, which are eutectic or near-eutectic tin-lead (Pb), or lead-free
+    alloys.The printed boards materials for this organic rigid printed boards are
+    epoxide woven E-glass laminated sheets that are specified in IEC 61249-2 (all
+    parts).The objective of this document is to ensure the soldering ability of the
+    solder joint and of the lands of the printed boards. In addition, test methods
+    are provided to ensure that the printed boards can resist the heat load to which
+    they are exposed during soldering.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61189-5-601:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61189-5-601:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.180'
+    text: Printed circuits and boards
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61189'
+    partnumber: '5'

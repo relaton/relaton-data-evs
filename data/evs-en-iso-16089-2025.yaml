@@ -1,0 +1,84 @@
+---
+id: EVSENISO160892025
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Machine tools
+  type: title-intro
+- language: en
+  script: Latn
+  content: Safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Stationary grinding machines (ISO 16089:2025)
+  type: title-part
+- language: en
+  script: Latn
+  content: Machine tools - Safety - Stationary grinding machines (ISO 16089:2025)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16089-2025
+docidentifier:
+- content: EVS-EN ISO 16089:2025
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2025-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "ISO 16089 specifies the requirements and measures to eliminate the hazards or reduce the risks in the following groups of stationary grinding machines (designed primarily to shape metal by grinding):\r\n— Group 1: manually controlled grinding machines without power-operated axes and numerical control,\r\n— Group 2: manually controlled grinding machines with power-operated axes and limited numerically controlled capability, if applicable,\r\n— Group 3: numerically controlled grinding machines.\r\nISO 16089 covers the significant hazards listed in Clause 4 and applies to ancillary devices (e.g. for workpieces, tools, workpiece holding devices and handling devices), which are integral to the machine.  It also applies to machines which are integrated into an automatic production line or grinding cell in as much as the hazards and risks arising are comparable to those of machines working separately. It also includes in Clause 7 a minimum list of safety-relevant information which the manufacturer has to provide to the user.\r\nThe user's responsibility to identify specific hazards (e.g. fire and explosion) and reduce the associated risks can be critical (e.g. whether the central extraction system is working correctly). Where additional metalworking processes (e.g. milling, turning, laser processing) are involved, ISO 16089 can be taken as a basis for safety requirements. Specific information on hazards arising from other metalworking processes are covered by other International Standards.\r\nISO 16089:2025 text has been approved in Europe as EN ISO 16089:2025 without any changes."
+copyright:
+- from: '2025'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16089:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16089:2025
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16089'

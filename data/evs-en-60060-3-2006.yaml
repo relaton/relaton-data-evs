@@ -1,0 +1,87 @@
+---
+id: EVSEN6006032006
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High voltage test techniques
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Definitions and requirements for on-site tests (IEC 60060-3:2006)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High voltage test techniques - Part 3: Definitions and requirements for
+    on-site tests (IEC 60060-3:2006)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60060-3-2006
+docidentifier:
+- content: EVS-EN 60060-3:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-05-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Applicable to the following on-site test voltages and in service stresses,
+    which are in relation to IEC 60060-1: direct voltage;alternating voltage; lightning
+    impulse voltage of aperiodic or oscillating shape: switching impulse voltage of
+    aperiodic or oscillating shape.'
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60060-3:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60060-3:2006 + AC:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: '19.080'
+    text: Electrical and electronic testing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60060'
+    partnumber: '3'

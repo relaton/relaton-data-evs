@@ -1,0 +1,123 @@
+---
+id: EVSENIEC611586272023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Fieldbus Specifications Part 6-27: Application layer protocol specification'
+  type: title-main
+- language: en
+  script: Latn
+  content: Type 27 elements
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Fieldbus Specifications Part 6-27:
+    Application layer protocol specification - Type 27 elements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61158-6-27-2023
+docidentifier:
+- content: EVS-EN IEC 61158-6-27:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1 GeneralThe fieldbus application layer (FAL) provides user programs
+    with a means to access the fieldbus communication environment. In this respect,
+    the FAL can be viewed as a "window between corresponding application programs."This
+    part of IEC 61158 provides common elements for basic time-critical and non-time-critical
+    messaging communications between application programs in an automation environment
+    and material specific to Type 27 fieldbus. The term "time-critical" is used to
+    represent the presence of a time-window, within which one or more specified actions
+    are required to be completed with some defined level of certainty. Failure to
+    complete specified actions within the time window risks failure of the applications
+    requesting the actions, with attendant risk to equipment, plant and possibly human
+    life.This International Standard defines in an abstract way the externally visible
+    service provided by the different Types of fieldbus Application Layer in terms
+    ofa) an abstract model for defining application resources (objects) capable of
+    being manipulated by users via the use of the FAL service,b) the primitive actions
+    and events of the service,c) the parameters associated with each primitive action
+    and event, and the form which they take, and d) the interrelationship between
+    these actions and events, and their valid sequences.The purpose of this International
+    Standard is to define the services provided toa) the FAL user at the boundary
+    between the user and the Application Layer of the Fieldbus Reference Model, andb)
+    Systems Management at the boundary between the Application Layer and Systems Management
+    of the Fieldbus Reference Model.This International Standard specifies the structure
+    and services of the IEC fieldbus Application Layer, in conformance with the OSI
+    Basic Reference Model (ISO/IEC 7498-1) and the OSI Application Layer Structure
+    (ISO/IEC 9545).FAL services and protocols are provided by FAL application-entities
+    (AE) contained within the application processes. The FAL AE is composed of a set
+    of object-oriented Application Service Elements (ASEs) and a Layer Management
+    Entity (LME) that manages the AE. The ASEs provide communication services that
+    operate on a set of related application process object (APO) classes. One of the
+    FAL ASEs is a management ASE that provides a common set of services for the management
+    of the instances of FAL classes.Although these services specify, from the perspective
+    of applications, how request and responses are issued and delivered, they do not
+    include a specification of what the requesting and responding applications are
+    to do with them. That is, the behavioral aspects of the applications are not specified;
+    only a definition of what requests and responses they can send/receive is specified.
+    This permits greater flexibility to the 289 FAL users in standardizing such object
+    behavior. In addition to these services, some supporting services are also defined
+    in this International Standard to provide access to the FAL to control certain
+    aspects of its operation.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61158-6-27:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61158-6-27:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61158'
+    partnumber: '6'

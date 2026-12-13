@@ -1,0 +1,103 @@
+---
+id: EVSEN5047012007A12019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (a.c.)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements, tests and test conditions -- Metering equipment
+    (class indexes A, B and C)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (a.c.) - Part 1: General requirements,
+    tests and test conditions -- Metering equipment (class indexes A, B and C)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50470-1-2007-a1-2019-consolidated
+docidentifier:
+- content: EVS-EN 50470-1:2007+A1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-02-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard applies to newly manufactured watt-hour meters,
+    measuring active electrical energy, intended for residential, commercial and light
+    industrial use, for use on 50 Hz electrical networks. It specifies general requirements
+    and type tests methods.It applies to electromechanical or static watt-hour meters
+    for indoor and outdoor application, consisting of a measuring element and register(s)
+    enclosed in a meter case. It also applies to operation indicator(s) and test output(s).If
+    the meter has (a) measuring element(s) for more than one type of energy (multi-energy
+    meters), or when other functional elements, like maximum demand indicators, electronic
+    tariff registers, time switches, ripple control receivers, data communication
+    interfaces, etc. are enclosed in the meter case (multi-function meters) then this
+    standard applies only for the active energy metering part.This standard distinguishes
+    between:— electromechanical and static meters;— meters of class indexes A, B and
+    C;— direct connected and transformer operated meters;— protective class I and
+    protective class II meters;— meters intended to be used indoors and outdoors.It
+    does not apply to:— watt-hour meters where the voltage across the connection terminals
+    exceeds 600 V (line-to-line voltage for meters for polyphase systems);— portable
+    meters;— reference meters.For rack-mounted meters, the mechanical properties are
+    not covered in this standard.The test levels are regarded as minimum values to
+    guarantee the proper functioning of the meter under normal working conditions.
+    For special applications, other test levels might be necessary and should be agreed
+    on between the user and the manufacturer.The safety aspect is covered by EN 62052-31:2016.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50470-1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50470-1:2006/A1:2018
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50470'
+    partnumber: '1'

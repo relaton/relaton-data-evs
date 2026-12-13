@@ -1,0 +1,92 @@
+---
+id: EVSENISO1914412012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Geographic information
+  type: title-intro
+- language: en
+  script: Latn
+  content: Classification systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Classification system structure (ISO 19144-1:2009)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Geographic information - Classification systems - Part 1: Classification
+    system structure (ISO 19144-1:2009)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19144-1-2012
+docidentifier:
+- content: EVS-EN ISO 19144-1:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 19144 establishes the structure of a geographic information
+    classification system, together with the mechanism for defining and registering
+    the classifiers for such a system. It specifies the use of discrete coverages
+    to represent the result of applying the classification system to a particular
+    area and defines the technical structure of a register of classifiers in accordance
+    with ISO 19135. The structure can be used to develop specific classification systems
+    that address particular application areas, specified in other parts of ISO 19144.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19144-1:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19144-1:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.70
+    text: IT applications in science
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19144'
+    partnumber: '1'

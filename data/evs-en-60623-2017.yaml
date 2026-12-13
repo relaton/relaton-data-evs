@@ -1,0 +1,89 @@
+---
+id: EVSEN606232017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non-acid electrolytes
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vented nickel-cadmium prismatic rechargeable single cells
+  type: title-main
+- language: en
+  script: Latn
+  content: Secondary cells and batteries containing alkaline or other non-acid electrolytes
+    - Vented nickel-cadmium prismatic rechargeable single cells
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60623-2017
+docidentifier:
+- content: EVS-EN 60623:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60623:2017 specifies marking, designation, dimensions, tests and requirements
+    for vented nickel-cadmium prismatic secondary single cells. When there exists
+    an IEC standard specifying test conditions and requirements for cells used in
+    special applications and which is in conflict with this document, the former takes
+    precedence.This edition includes the following significant technical changes with
+    respect to the previous edition:- optional characterization of cells designed
+    for performances at very low and/or very high temperature;- optional characterization
+    of cells tested with CCCV charge;- optional characterization of cells designed
+    for rapid charge;- optional characterization of cells designed for high cycling.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60623:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60623:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.220.99
+    text: Other cells and batteries
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60623'

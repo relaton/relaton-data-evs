@@ -1,0 +1,85 @@
+---
+id: EVSEN72672001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Identification card systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Telecommunications integrated circuit(s) cards and terminals
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Security module'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Identification card systems - Telecommunications integrated circuit(s)
+    cards and terminals - Part 7: Security module'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-726-7-2001
+docidentifier:
+- content: EVS-EN 726-7:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of EN 726 specifies: - The minimum security requirements for
+    a Security Module (SM); - The general card related functions embedded in the SM-terminal
+    prodocols including minimum data exchange ; The data  elements and cryptographic
+    processing described in annex A for the case where the SM is an ICC should be
+    supported if the SM is not an ICC or the configuration of the system, e.g. where
+    the SM handles more than one terminal/user card. - The necessary security services
+    and mechanisms to provide application and cryptographic security information for
+    the processing of telecommunication transactions.'
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 726-7:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.15
+    text: Identification cards. Chip cards. Biometrics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '726'
+    partnumber: '7'

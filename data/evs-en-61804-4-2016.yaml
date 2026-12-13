@@ -1,0 +1,86 @@
+---
+id: EVSEN6180442016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Function blocks (FB) for process control and Electronic Device Description
+    Language (EDDL)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: EDD interpretation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Function blocks (FB) for process control and Electronic Device Description
+    Language (EDDL) - Part 4: EDD interpretation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61804-4-2016
+docidentifier:
+- content: EVS-EN 61804-4:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: is a guideline to support EDD interoperability.This Technical Report is
+    intended to ensure that field device developers use the EDDL constructs consistently
+    and that the EDD applications have the same interpretations of the EDD. It supplements
+    the EDDL specification to promote EDDL application interoperability and improve
+    EDD portability between EDDL applications.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61804-4:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61804-4:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61804'
+    partnumber: '4'

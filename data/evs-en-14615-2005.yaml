@@ -1,0 +1,81 @@
+---
+id: EVSEN146152005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Postal services
+  type: title-intro
+- language: en
+  script: Latn
+  content: Digital postage marks
+  type: title-main
+- language: en
+  script: Latn
+  content: Applications, security and design
+  type: title-part
+- language: en
+  script: Latn
+  content: Postal services - Digital postage marks - Applications, security and design
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-14615-2005
+docidentifier:
+- content: EVS-EN 14615:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The transition from letterpress to digital printing provides the opportunity
+    for a more effective way to communicate information on postal items. Current Postmarks
+    include information such as postage value, date of posting and equipment identification,
+    but this information is not readily machine readable. The emergence of digital
+    printing and image processing technologies offers the opportunity to encode critical
+    data in a form which is more suitable for computer data capture
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 14615:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '03.240'
+    text: Postal services
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14615'

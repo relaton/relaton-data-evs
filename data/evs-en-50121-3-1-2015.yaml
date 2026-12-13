@@ -1,0 +1,94 @@
+---
+id: EVSEN50121312015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility -- Part 3-1: Rolling stock'
+  type: title-main
+- language: en
+  script: Latn
+  content: Train and complete vehicle
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Electromagnetic compatibility -- Part 3-1: Rolling
+    stock - Train and complete vehicle'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50121-3-1-2015
+docidentifier:
+- content: EVS-EN 50121-3-1:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies the emission and immunity requirements
+    for all types of rolling stock. It covers traction stock, hauled stock and trainsets
+    including urban vehicles for use in citystreets. The frequency range considered
+    is from 0 Hz (d.c.) to 400 GHz. No measurements need to be performed at frequencies
+    where no requirement is specified.The scope of this part of the standard ends
+    at the interface of the rolling stock with its respective energy inputs and outputs.
+    In the case of locomotives, trainsets, trams etc., this is the current collector
+    (pantograph, shoe gear). In the case of hauled stock, this is the a.c. or d.c.
+    auxiliary power connector.However, since the current collector is part of the
+    traction stock, it is not entirely possible to exclude the effects of this interface
+    with the power supply line. The slow moving test has been designed tominimize
+    these effects.This European standard specifies the emission limits of the rolling
+    stock to the outside world.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50121-3-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: '29.080'
+    text: Insulation
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50121'
+    partnumber: 3-1

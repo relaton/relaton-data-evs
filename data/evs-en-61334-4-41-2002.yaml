@@ -1,0 +1,90 @@
+---
+id: EVSEN613344412002
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Distribution automation using distribution line carrier systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Data communication protocols -- Section 41: Application protocols
+    -- Distribution line message specification'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Distribution automation using distribution line carrier systems - Part
+    4: Data communication protocols -- Section 41: Application protocols -- Distribution
+    line message specification'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61334-4-41-2002
+docidentifier:
+- content: EVS-EN 61334-4-41:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The scope of application of the specifications of the sections of part
+    4 is the communication through the so-called distribution line carrier technology
+    (DLC) on both low and medium voltagedistribution network. The application range
+    based on telecommunication processes is wide and cannot be described exhaustively
+    in this section; application examples are: control and monitoring of the distribution
+    network, broadcasting of orders, control of user interfaces, public lighting,
+    traffic lights supervision, automatic meter reading, etc.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61334-4-41:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-41:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.70
+    text: Application layer
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61334'
+    partnumber: 4-41

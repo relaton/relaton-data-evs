@@ -1,0 +1,82 @@
+---
+id: EVSEN19222000
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Character repertoire and coding for interworking with Telex services
+  type: title-main
+- language: en
+  script: Latn
+  content: Information technology - Character repertoire and coding for interworking
+    with Telex services
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1922-2000
+docidentifier:
+- content: EVS-EN 1922:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-08-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This European Standard specifies the graphic character repertoire and
+    control functions relevant for information interchange via Telex services. It
+    is intended to be used with and identified within other European functional standards
+    that specify strings of coded characters for interchange of coded information
+    between Information Processing Systems via Telex services. This standard specifies
+    two alternative options of graphic character repertoires: Option A for Latin characters
+    and Option B for Latin and Greek characters.'
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1922:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.99
+    text: Other standards related to information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1922'

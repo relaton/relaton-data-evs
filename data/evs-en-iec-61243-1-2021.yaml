@@ -1,0 +1,125 @@
+---
+id: EVSENIEC6124312021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Live working
+  type: title-intro
+- language: en
+  script: Latn
+  content: Voltage detectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Capacitive type to be used for voltages exceeding 1 kV AC'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Live working - Voltage detectors - Part 1: Capacitive type to be used
+    for voltages exceeding 1 kV AC'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61243-1-2021
+docidentifier:
+- content: EVS-EN IEC 61243-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61243-1:2021 is applicable to portable voltage detectors, with or without
+    built-in power sources, to be used on electrical systems for voltages of 1 kV
+    to 800 kV AC, and frequencies of 50 Hz and/or 60 Hz.This document applies only
+    to voltage detectors of capacitive type used in contact with the bare part to
+    be tested, as a complete device including its insulating element or as a separate
+    device, adaptable to an insulating stick which, as a separate tool, is not covered
+    by this document (see 4.4.2.1 for general design).Other types of voltage detectors
+    are not covered by this document.Self ranging voltage detectors (formally "multi
+    range voltage detectors") are not covered by this document.Some restrictions or
+    formal interdictions on their use are applicable in case of switchgear of IEC
+    62271 series design, due to insulation coordination, on overhead line systems
+    of electrified railways (see Annex B) and systems without neutral reference. For
+    systems without neutral reference, the insulating level is adapted to the maximum
+    possible voltage to the earth (ground).Products designed and manufactured according
+    to this document contribute to the safety of users provided they are used by persons
+    trained for the work, in accordance with the hot stick working method and the
+    instructions for use.Except where otherwise specified, all the voltages defined
+    in this document refer to values of phase-to-phase voltages of three-phase systems.
+    In other systems, the applicable phase-to-phase or phase-to-earth (ground) voltages
+    are used to determine the operating voltage.This third edition cancels and replaces
+    the second edition published in 2003 and Amend-ment 1:2009. This edition constitutes
+    a technical revision.This edition includes the following significant technical
+    changes with respect to the previous edition:a) The scope is more precise, stating
+    that only bare contact to the part to be tested is reliable for these contact
+    voltage detectors. The rationale is that tests on painted or coated conductors
+    have led to wrong indications, as this non-conductive paint or coat acts as a
+    capacitor with different capacity according to the thickness. This capacity has
+    an effect on the threshold voltage.b) A contact probe is introduced as a new type
+    of non-conductive contact electrode.c) A new type "exclusively outdoor type" has
+    been defined and implemented into the requirements and test procedure.d) A selector
+    for voltage and frequency is allowed if foreseeable misuse is excluded.e) The
+    marking for voltage detectors with low interference voltage has been made more
+    precise.f) The indication groups have been made more precise and requirements
+    and tests for the "ready to operate state" and "stand-by state" added.g) Requirements
+    and tests for electromagnetic compatability have been implemented.h) An example
+    for good electrical connection for the tests is introduced.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61243-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61243-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '13.260'
+    text: Protection against electric shock.  Live working
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 29.260.99
+    text: Other electrical equipment for working in special conditions
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61243'
+    partnumber: '1'

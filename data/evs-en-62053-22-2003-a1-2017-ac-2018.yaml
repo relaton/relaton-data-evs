@@ -1,0 +1,83 @@
+---
+id: EVSEN62053222003A12017AC2018
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (a.c.)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Particular requirements
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 22: Static meters for active energy (classes 0,2 S and 0,5 S)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (a.c.) - Particular requirements - Part
+    22: Static meters for active energy (classes 0,2 S and 0,5 S)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62053-22-2003-a1-2017-ac-2018
+docidentifier:
+- content: EVS-EN 62053-22:2003/A1:2017/AC:2018
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Corrigendum for EN 62053-22:2003/A1:2017
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62053-22:2003/A1:2016/COR1:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-22:2003/A1:2017/AC:2018-05
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62053'
+    partnumber: '22'

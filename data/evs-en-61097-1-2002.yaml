@@ -1,0 +1,86 @@
+---
+id: EVSEN6109712002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Global maritime distress and safety system (GMDSS)
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Radar transponder -- Marine search and rescue (SART) -- Operational
+    and performance requirements, methods of testing and required test results'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Global maritime distress and safety system (GMDSS) - Part 1: Radar transponder
+    -- Marine search and rescue (SART) -- Operational and performance requirements,
+    methods of testing and required test results'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61097-1-2002
+docidentifier:
+- content: EVS-EN 61097-1:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the performance standards and type testing of marine radar transponders
+    used in search and rescue operations at sea (SART), as required by the relevant
+    regulations of the international SOLAS convention. Is associated with IEC 936
+    and IEC 945.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61097-1:1992
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61097-1:1993
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.20
+    text: Receiving and transmitting equipment
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61097'
+    partnumber: '1'

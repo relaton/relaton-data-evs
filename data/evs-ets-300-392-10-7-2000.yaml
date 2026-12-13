@@ -1,0 +1,79 @@
+---
+id: EVSETS3003921072000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Voice plus Data (V+D); Part 10: Supplementary
+    services stage 1; Sub-part 7: Short number addressing'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Terrestrial Trunked Radio (TETRA); Voice plus Data (V+D); Part 10: Supplementary
+    services stage 1; Sub-part 7: Short number addressing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-ets-300-392-10-7-2000
+docidentifier:
+- content: EVS-ETS 300 392-10-7:2000
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2000-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Telecommunication Standard (ETS) defines the stage 1 description
+    of the Short Number Addressing supplementary service (SS-SNA) for the Trans-European
+    Trunked Radio (TETRA) as provided by European operators. The stage 1 description
+    is an overall service description from the users point of view but does not deal
+    with the details of the human interface itself (see ITU-T Recommendation I.130
+    [1]). SS-SNA enables a user to send an abbreviated number instead of a full identity
+    to the infrastructure and additionally to invoke other supplementary services
+    and/or override the invocation of still other ones.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETS 300 392-10-7
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  structuredidentifier:
+  - agency:
+    - EVS

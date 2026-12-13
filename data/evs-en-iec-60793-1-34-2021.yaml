@@ -1,0 +1,107 @@
+---
+id: EVSENIEC607931342021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Optical fibres
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-34: Measurement methods and test procedures'
+  type: title-main
+- language: en
+  script: Latn
+  content: Fibre curl
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Optical fibres - Part 1-34: Measurement methods and test procedures -
+    Fibre curl'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60793-1-34-2021
+docidentifier:
+- content: EVS-EN IEC 60793-1-34:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60793-1-34:2021 establishes uniform requirements for the mechanical
+    characteristic: fibre curl or latent curvature in uncoated optical fibres, i.e.
+    a specified length of the fibre has been stripped from coating. Fibre curl has
+    been identified as an important parameter for minimizing the splice loss of optical
+    fibres when using passive alignment fusion splicers or active alignment mass fusion
+    splicers.Two methods are recognized for the measurement of fibre curl, in uncoated
+    optical fibres:- method A: side view microscopy;- method B: laser beam scattering.Both
+    methods measure the radius of curvature of an uncoated fibre by determining the
+    amount of deflection that occurs as an unsupported fibre end is rotated about
+    the fibre''s axis. Method A uses visual or digital video methods to determine
+    the deflection of the fibre while method B uses a line sensor to measure the maximum
+    deflection of one laser beam relative to a reference laser beam. By measuring
+    the deflection behaviour of the fibre as it is rotated about its axis and understanding
+    the geometry of the measuring device, the fibre''s radius of curvature can be
+    calculated from simple circular models, the derivation of which are given in Annex
+    C. Both methods are applicable to type B optical fibres as described in IEC 60793
+    (all parts). Method A is the reference test method, used to resolve disputes.
+    This third edition cancels and replaces the second edition published in 2006.
+    This edition constitutes a technical revision. This edition includes the following
+    significant technical changes with respect to the previous edition:- modification
+    of several derivation equations for laser scattering;- change of angular increment
+    from 10° to 30° to 10° to 45°;- change of Annex B from informative to normative.'
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60793-1-34:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60793-1-34:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60793'
+    partnumber: '1'

@@ -1,0 +1,80 @@
+---
+id: EVSEN603982002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial electroheating installations
+  type: title-intro
+- language: en
+  script: Latn
+  content: General test methods
+  type: title-main
+- language: en
+  script: Latn
+  content: Industrial electroheating installations - General test methods
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60398-2002
+docidentifier:
+- content: EVS-EN 60398:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This standard is applicable to industrial electroheat installations such
+    as: Direct arc furnaces, submerged arc furnaces, induction furnaces, medium and
+    high-frequency induction heating, r.f. heating and dielectric heating appliances,
+    appliances for direct and indirect resistance heating.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60398:1999
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60398:1999
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.180.10
+    text: Electric furnaces
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60398'

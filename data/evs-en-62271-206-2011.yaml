@@ -1,0 +1,88 @@
+---
+id: EVSEN622712062011
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: High-voltage switchgear and controlgear
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 206: Voltage presence indicating systems for rated voltages above
+    1 kV and up to and including 52 kV'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'High-voltage switchgear and controlgear - Part 206: Voltage presence indicating
+    systems for rated voltages above 1 kV and up to and including 52 kV'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62271-206-2011
+docidentifier:
+- content: EVS-EN 62271-206:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 62271 is applicable to voltage presence indicating systems
+    (VPIS) incorporated in a.c. switchgear and controlgear covered by IEC 62271-200
+    or IEC 62271-201. Voltage presence indicating systems are devices used to provide
+    information to operators about the voltage condition of the main circuit of the
+    switchgear in which they are installed. The indication of VPIS alone is not sufficient
+    to prove that the system is dead: if operating procedures make it mandatory, relevant
+    voltage detectors according to IEC 61243-1, IEC 61243-2 and IEC 61243-5 should
+    be used. This standard is also applicable to phase comparators specifically designed
+    for use with VPIS.'
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62271-206:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62271-206:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.10
+    text: High voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62271'
+    partnumber: '206'

@@ -1,0 +1,88 @@
+---
+id: EVSISO71962002
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Frequency-weighting characteristics for infrasound measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: Acoustics - Frequency-weighting characteristics for infrasound measurements
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-7196-2002
+docidentifier:
+- content: EVS-ISO 7196:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard specifies a frequency-weighting characteristic, designated
+    G, for the determination of weighted sound pressure levels of sound or noise whose
+    spectrum lies partly or wholly within the frequency band from 1 Hz to 20 Hz.NOTES1  In
+    the case of wide-band noises whose spectrum embraces both the infrasonic and audio-frequency
+    ranges, use of this International Standard to determine the infrasonic weighted
+    Sound pressure level is supplementary to the description of the same noise by
+    methods already standardized which cover the audio-frequency range only, for example
+    the description in terms of A-weighted sound pressure level. The numerical value
+    of the results will, in general, differ from the G-weighted result. No significance
+    should be attached to this difference since the respective results relate to different
+    parts of the noise spectrum with little overlap.2  The G-weighting can also be
+    used in connection with the determination of sound power levels and sound intensity
+    levels. When measured with the G-curve, these are symbolized respectively as LWG
+    and LIG.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 7196:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.01
+    text: Acoustic measurements and noise abatement in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '7196'

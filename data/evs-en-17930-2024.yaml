@@ -1,0 +1,84 @@
+---
+id: EVSEN179302024
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hyperloop Systems Aspects
+  type: title-intro
+- language: en
+  script: Latn
+  content: Reference Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: Hyperloop Systems Aspects - Reference Architecture
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-17930-2024
+docidentifier:
+- content: EVS-EN 17930:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-12-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the reference architecture for a hyperloop system.
+    It specifies the functions of each (sub)system classifying them in different functional
+    blocks, their different possible implementations, and highlights the interactions
+    between them.The interfaces of the transportation system based on interactions
+    are listed, whether it be internal interfaces or exterior interfaces. The characterization
+    considers the technical as well as operational features of the transport service.
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 17930:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.99
+    text: Other forms of transport
+  - code: '45.020'
+    text: Railway engineering in general
+  - code: '55.020'
+    text: Packaging and distribution of goods in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17930'

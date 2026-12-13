@@ -1,0 +1,80 @@
+---
+id: EVSENISO145322005
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Natural gas
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: Natural gas - Vocabulary
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14532-2005
+docidentifier:
+- content: EVS-EN ISO 14532:2005
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes the terms, definitions, symbols
+    and abbreviations used in the field of natural gas.
+copyright:
+- from: '2005'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14532:2001+AC:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14532:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.75
+    text: Petroleum and related technologies (Vocabularies)
+  - code: '75.060'
+    text: Natural gas
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14532'

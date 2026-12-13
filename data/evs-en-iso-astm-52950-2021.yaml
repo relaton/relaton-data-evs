@@ -1,0 +1,98 @@
+---
+id: EVSENISOASTM529502021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Additive manufacturing
+  type: title-intro
+- language: en
+  script: Latn
+  content: General principles
+  type: title-main
+- language: en
+  script: Latn
+  content: Overview of data processing (ISO/ASTM 52950:2021)
+  type: title-part
+- language: en
+  script: Latn
+  content: Additive manufacturing - General principles - Overview of data processing
+    (ISO/ASTM 52950:2021)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-astm-52950-2021
+docidentifier:
+- content: EVS-EN ISO/ASTM 52950:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document covers the principal considerations which apply to data exchange
+    for additive manufacturing. It specifies terms and definitions which enable information
+    to be exchanged describing geometries or parts such that they can be additively
+    manufactured. The data exchange method outlines file type, data enclosed formatting
+    of such data and what this can be used for.This document- enables a suitable format
+    for data exchange to be specified,- describes the existing developments for additive
+    manufacturing of 3D geometries,- outlines existing file formats used as part of
+    the existing developments, and- enables understanding of necessary features for
+    data exchange, for adopters of this document.This document is aimed at users and
+    producers of additive manufacturing processes and associated software systems.
+    It applies wherever additive processes are used, and to the following fields in
+    particular:- producers of additive manufacturing systems and equipment including
+    software;- software engineers involved in CAD/CAE systems;- reverse engineering
+    systems developers;- test bodies wishing to compare requested and actual geometries.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/ASTM 52950:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/ASTM 52950:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.030'
+    text: Additive manufacturing
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '52950'

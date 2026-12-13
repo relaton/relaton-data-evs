@@ -1,0 +1,92 @@
+---
+id: EVSEN60749382008
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semiconductor devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Mechanical and climatic test methods -- Part 38: Soft error test method
+    for semiconductor devices with memory'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Semiconductor devices - Mechanical and climatic test methods -- Part 38:
+    Soft error test method for semiconductor devices with memory'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60749-38-2008
+docidentifier:
+- content: EVS-EN 60749-38:2008
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2008-08-07'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60749 establishes a procedure for measuring the soft error
+    susceptibility of semiconductor devices with memory when subjected to energetic
+    particles such as alpha radiation. Two tests are described; an accelerated test
+    using an alpha radiation source and an (unaccelerated) real-time system test where
+    any errors are generated under conditions of naturally occurring radiation which
+    can be alpha or other radiation such as neutron. To completely characterize the
+    soft error capability of an integrated circuit with memory, the device must be
+    tested for broad high energy spectrum and thermal neutrons using additional test
+    methods. This test method may be applied to any type of integrated circuit with
+    memory device.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60749-38:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60749-38:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.080.01
+    text: Semiconductor devices in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60749'
+    partnumber: '38'

@@ -1,0 +1,91 @@
+---
+id: EVSENIEC6140082024
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wind energy generation systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 8: Design of wind turbine structural components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wind energy generation systems - Part 8: Design of wind turbine structural
+    components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61400-8-2024
+docidentifier:
+- content: EVS-EN IEC 61400-8:2024
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2024-09-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61400-8:2024 outlines the minimum requirements for the design of wind
+    turbine nacelle-based structures and is not intended for use as a complete design
+    specification or instruction manual. This document focuses on the structural integrity
+    of the structural components constituted within and in the vicinity of the nacelle,
+    including the hub, mainframe, main shaft, associated structures of direct-drives,
+    gearbox structures, yaw structural connection, nacelle enclosure. It also addresses
+    connections of the structural components to control and protection mechanisms,
+    as well as structural connections of electrical units and other mechanical systems.
+    This document focuses primarily on ferrous material-based nacelle structures but
+    can apply to other materials also as appropriate
+copyright:
+- from: '2024'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61400-8:2024
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61400-8:2024
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.180'
+    text: Wind turbine energy systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61400'
+    partnumber: '8'

@@ -1,0 +1,93 @@
+---
+id: EVSEN629402017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: Integrated communication system (ICS)
+  type: title-main
+- language: en
+  script: Latn
+  content: Operational and performance requirements, methods of testing and required
+    test results
+  type: title-part
+- language: en
+  script: Latn
+  content: Maritime navigation and radiocommunication equipment and systems - Integrated
+    communication system (ICS) - Operational and performance requirements, methods
+    of testing and required test results
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62940-2017
+docidentifier:
+- content: EVS-EN 62940:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-02-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62940:2016(E) specifies the minimum operational and performance requirements,
+    technical characteristics and methods of testing, and required test results, for
+    shipborne integrated communication systems (ICS) designed to perform ship external
+    communication and distress and safety communications (GMDSS) and the functions
+    of onboard routeing of this communication. It takes account of IMO Resolution
+    A.694(17) and is associated with IEC 60945. When a requirement in this document
+    is different from IEC 60945, the requirement in this document takes precedence.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62940:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62940:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 47.020.70
+    text: Navigation and control equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62940'

@@ -1,0 +1,107 @@
+---
+id: EVSEN5038812022
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway Applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations and rolling stock
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Technical criteria for the coordination between electric traction power
+    supply systems and rolling stock to achieve interoperability -- Part 1: General'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway Applications - Fixed installations and rolling stock - Technical
+    criteria for the coordination between electric traction power supply systems and
+    rolling stock to achieve interoperability -- Part 1: General'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50388-1-2022
+docidentifier:
+- content: EVS-EN 50388-1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-08-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes requirements for the electrical aspects to achieve
+    technical compatibility between rolling stock and electric traction systems, limited
+    to:-  co-ordination of protection principles between power supply and traction
+    units, i.e. separation sections, train set current or power limitation, short
+    circuit current discrimination, breaker coordination and use of regenerative braking.-  co-ordination
+    of installed power on the line and the power demand of trains, i.e. traction unit
+    power factor, train set current or power limitation, electric system performance,
+    type and characterization.-  compatibility assessment relating to harmonics and
+    dynamic effects.Informative values are given for some parts of the existing European
+    railway networks, in annexes.NOTE  For those railways within the scope of EU Interoperability
+    Directive, definitive values are set out in the register of infrastructure published
+    in accordance with Article 49 of Directive (EU) 2016/797, and the list of items
+    included in the register is described in the commission decision (EU) 2019/777.The
+    following electric traction systems are within the scope of this document:-  railways;-  guided
+    mass transport systems that are integrated with railways;-  material transport
+    systems that are integrated with railways.Information is given on electrification
+    parameters to enable train operating companies to confirm, after consultation
+    with the rolling stock manufacturers, that risks of non-compatibility are minimized
+    and that there will be no consequential disturbance on the electrification system.The
+    interaction between pantograph and overhead contact line is dealt with in EN 50367:2020.The
+    interaction with the control-command and signalling subsystem is not dealt with
+    in this document.Basic considerations have been included concerning the use of
+    accumulator trains.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50388-1:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.280'
+    text: Electric traction equipment
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50388'
+    partnumber: '1'

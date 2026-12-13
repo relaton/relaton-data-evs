@@ -1,0 +1,97 @@
+---
+id: EVSENISO234182022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Microbiology of the food chain
+  type: title-intro
+- language: en
+  script: Latn
+  content: Whole genome sequencing for typing and genomic characterization of bacteria
+  type: title-main
+- language: en
+  script: Latn
+  content: General requirements and guidance (ISO 23418:2022)
+  type: title-part
+- language: en
+  script: Latn
+  content: Microbiology of the food chain - Whole genome sequencing for typing and
+    genomic characterization of bacteria - General requirements and guidance (ISO
+    23418:2022)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-23418-2022
+docidentifier:
+- content: EVS-EN ISO 23418:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-07-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the minimum requirements for generating and analysing
+    whole genome sequencing (WGS) data of bacteria obtained from the food chain. This
+    process can include the following stages:a) handling of bacterial cultures;b)
+    axenic genomic DNA isolation;c) library preparation, sequencing, and assessment
+    of raw DNA sequence read quality and storage;d) bioinformatics analysis for determining
+    genetic relatedness, genetic content and predicting phenotype, and bioinformatics
+    pipeline validation;e) metadata capture and sequence repository deposition;f)
+    validation of the end-to-end WGS workflow (fit for purpose for intended application).This
+    document is applicable to bacteria isolated from:—    products intended for human
+    consumption;—    products intended for animal feed;—    environmental samples
+    from food and feed handling and production areas;—    samples from the primary
+    production stage.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 23418:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 23418:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 07.100.30
+    text: Food microbiology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '23418'

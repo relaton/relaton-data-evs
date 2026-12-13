@@ -1,0 +1,95 @@
+---
+id: EVSEN6072852016
+schema_version: v1.5.6
+fetched: '2026-12-13'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cable networks for television signals, sound signals and interactive services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: Headend equipment'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Cable networks for television signals, sound signals and interactive services
+    - Part 5: Headend equipment'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60728-5-2016
+docidentifier:
+- content: EVS-EN 60728-5:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 60728-5:2015 specifies the characteristics of equipment used in the
+    headends of terrestrial broadcast and satellite receiving systems (without satellite
+    outdoor units and without those broadband amplifiers in the headend as described
+    in IEC 60728-3). It:- covers the frequency range 5 MHz to 3 000 MHz;- identifies
+    performance requirements for certain parameters;- lays down data publication requirements
+    for certain parameters;- stipulates methods of measurements;- introduces minimum
+    requirements defining quality grades (Q-grades). This third edition cancels and
+    replaces the second edition published in 2007. This edition constitutes a technical
+    revision. This edition includes the following significant technical changes with
+    respect to the previous edition:- new text for the introduction, following the
+    scope of IEC TC 100/TA 5;- introduction of IPTV to the scope;- headend specification
+    for digital terrestrial TV signals according to the DVB-T2 standard;- headend
+    specification for digital TV signals in cable networks according to the DVB-S2
+    standard.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60728-5:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60728-5:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.060.40
+    text: Cabled distribution systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60728'
+    partnumber: '5'

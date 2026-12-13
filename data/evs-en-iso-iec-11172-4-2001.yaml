@@ -1,0 +1,86 @@
+---
+id: EVSENISOIEC1117242001
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Coding of moving pictures and associated audio for digital storage media
+    at up to about 1,5 Mbit/s
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Compliance testing'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Coding of moving pictures and associated audio
+    for digital storage media at up to about 1,5 Mbit/s - Part 4: Compliance testing'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-11172-4-2001
+docidentifier:
+- content: EVS-EN ISO/IEC 11172-4:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO/IEC 11172 specifies how tests can be designed to verify
+    whether bitstreams and decoders meet requirements specified in part 1, 2, and
+    3 of ISO/IEC 11172, encoders are not adressed specifically.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 11172-4:1995
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 11172-4:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.40
+    text: Coding of audio, video, multimedia and hypermedia information
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11172'
+    partnumber: '4'

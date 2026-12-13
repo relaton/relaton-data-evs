@@ -1,0 +1,92 @@
+---
+id: EVSEN61334412002
+schema_version: v1.5.6
+fetched: '2026-12-12'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Distribution automation using distribution line carrier systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Data communication protocols -- Section 1: Reference model of
+    the communication system'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Distribution automation using distribution line carrier systems - Part
+    4: Data communication protocols -- Section 1: Reference model of the communication
+    system'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61334-4-1-2002
+docidentifier:
+- content: EVS-EN 61334-4-1:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2002-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The scope of application of the specifications of the sections of part
+    4 is the communication through the so-called distribution line carrier technology
+    (DLC) on both low and medium voltage distribution network. The application range
+    based on telecommunicationprocesses is wide and cannot be described exhaustively
+    in this section; application examples are: control and monitoring of the distribution
+    network, order broadcast, control of user interfaces, public lighting, traffic
+    lights supervision, automatic meter reading etc.'
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61334-4-1:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61334-4-1:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.020'
+    text: Telecommunications in general
+  - code: 33.040.40
+    text: Data communication networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61334'
+    partnumber: 4-1

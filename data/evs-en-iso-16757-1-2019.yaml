@@ -1,0 +1,90 @@
+---
+id: EVSENISO1675712019
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data structures for electronic product catalogues for building services
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Concepts, architecture and model (ISO 16757-1:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Data structures for electronic product catalogues for building services
+    - Part 1: Concepts, architecture and model (ISO 16757-1:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16757-1-2019
+docidentifier:
+- content: EVS-EN ISO 16757-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-06-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The primary purpose of ISO 16757 is the provision of data structures for
+    electronic product catalogues to transmit building services product data automatically
+    into models of building services software applications. This includes a meta model
+    for the specification of product classes and their properties and a meta model
+    for the product data which is exchanged in product catalogues. Product data has
+    to follow the specifications for their product groups.ISO 16757-1:2015 specifiesthe
+    underlying concepts, a generic model specifying the available modelling elements
+    and their relationships, and a framework for the specification of the Content
+    Parts by describing the elements which are to be provided by these Parts.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16757-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16757-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.010.01
+    text: Construction industry in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16757'
+    partnumber: '1'

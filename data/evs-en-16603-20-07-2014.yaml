@@ -1,0 +1,92 @@
+---
+id: EVSEN1660320072014
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Electromagnetic compatibility
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-20-07-2014
+docidentifier:
+- content: EVS-EN 16603-20-07:2014
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'EMC policy and general system requirements are specified in ECSS-E-ST-20.This
+    ECSS-E-ST-20-07 Standard addresses detailed system requirements (Clause 4), general
+    test conditions, verification requirements at system level, and test methods at
+    subsystem and equipment level (Clause 5) as well as informative limits (Annex
+    A).Associated to this standard is ECSS-E-ST-20-06 “Spacecraft charging”, which
+    addresses charging control and risks arising from environmental and vehicle-induced
+    spacecraft charging when ECSS-E-ST-20-07 addresses electromagnetic effects of
+    electrostatic discharges.Annexes A to C of ECSS-E-ST-20 document EMC activities
+    related to ECSS E ST 20 07: the EMC Control Plan (Annex A) defines the approach,
+    methods, procedures, resources, and organization, the Electromagnetic Effects
+    Verification Plan (Annex B) defines and specifies the verification processes,
+    analyses and tests, and the Electromagnetic Effects Verification Report (Annex
+    C) document verification results. The EMEVP and the EMEVR are the vehicles for
+    tailoring this standard.This standard may be tailored for the specific characteristic
+    and constrains of a space project in conformance with ECSS-S-ST-00.'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-20-07C Rev.1
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-20-07:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 20-07

@@ -1,0 +1,86 @@
+---
+id: EVSENISO140432000
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Environmental management
+  type: title-intro
+- language: en
+  script: Latn
+  content: Life cycle assessment
+  type: title-main
+- language: en
+  script: Latn
+  content: Life cycle interpretation
+  type: title-part
+- language: en
+  script: Latn
+  content: Environmental management - Life cycle assessment - Life cycle interpretation
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-14043-2000
+docidentifier:
+- content: EVS-EN ISO 14043:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The draft provides the key features, requirements and general framework
+    for the interpretation phase where recommendations are drawn from the findings
+    of the inventory analysis and if undertaken, the impact asssessment. The framework
+    for the interpretation is defined by the goal and scope of the study.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 14043:2000
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 14043:2000
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.020.10
+    text: Environmental management
+  - code: 13.020.60
+    text: Product life-cycles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '14043'

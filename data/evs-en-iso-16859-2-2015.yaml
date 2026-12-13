@@ -1,0 +1,98 @@
+---
+id: EVSENISO1685922015
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Metallic materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: Leeb hardness test
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Verification and calibration of the testing devices (ISO 16859-2:2015)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Metallic materials - Leeb hardness test - Part 2: Verification and calibration
+    of the testing devices (ISO 16859-2:2015)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-16859-2-2015
+docidentifier:
+- content: EVS-EN ISO 16859-2:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-11-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of ISO 16859 specifies methods for direct and indirect verification
+    of test instruments used for determining Leeb hardness in accordance with ISO
+    16859-1, and also describes when these two types of verification shall be performed.The
+    direct verification involves checking that individual instrument performance parameters
+    fall within specified limits, whereas the indirect verification utilizes hardness
+    measurements of reference test blocks, calibrated in accordance with ISO 16859-3,
+    to check the overall performance of the instrument. The indirect method may be
+    used on its own for the periodic performance checking in service.NOTE°1 Direct
+    verification of test instruments included in this standard can only be done where
+    applicable reference values are provided by the instrument manufacturer.NOTE°2
+    For testing in directions other than in direction of gravity, the measured hardness
+    number will be biased. For such cases, the correction values shall be provided
+    by the manufacturer.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 16859-2:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 16859-2:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 77.040.10
+    text: Mechanical testing of metals
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16859'
+    partnumber: '2'

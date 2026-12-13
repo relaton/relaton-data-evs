@@ -1,0 +1,91 @@
+---
+id: EVSEN61000492016
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 4-9: Testing and measurement techniques'
+  type: title-main
+- language: en
+  script: Latn
+  content: Impulse magnetic field immunity test
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Part 4-9: Testing and measurement
+    techniques - Impulse magnetic field immunity test'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61000-4-9-2016
+docidentifier:
+- content: EVS-EN 61000-4-9:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61000 specifies the immunity requirements, test methods,
+    and range of recommended test levels for equipment to impulse magnetic disturbances
+    mainly encountered in:– industrial installations,– power plants,– railway installations,–
+    medium voltage and high voltage sub-stations.The applicability of this standard
+    to equipment installed in different locations is determined by the presence of
+    the phenomenon, as specified in 4.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61000-4-9:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61000-4-9:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61000'
+    partnumber: 4-9

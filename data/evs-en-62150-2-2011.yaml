@@ -1,0 +1,93 @@
+---
+id: EVSEN6215022011
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic active components and devices
+  type: title-intro
+- language: en
+  script: Latn
+  content: Test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: ATM-PON transceivers'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic active components and devices - Test and measurement procedures
+    - Part 2: ATM-PON transceivers'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62150-2-2011
+docidentifier:
+- content: EVS-EN 62150-2:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-03-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62150 specifies testing and measuring procedures for fibre
+    optic transceivers for asynchronous-transfer-mode passive optical network (ATM-PON)
+    systems recommended by ITU-T G.983.1. These testing procedures correspond to methods
+    of examining whether the transceivers satisfy the performance specifications defined
+    in IEC 62149-5. On the other hand, the measuring procedures correspond to methods
+    of precise measurement for such transceivers. The receiver sections of these transceivers
+    can handle burst signals. Therefore, some procedures described in this standard
+    correspond to the burst signal transmission.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62150-2:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62150-2:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62150'
+    partnumber: '2'

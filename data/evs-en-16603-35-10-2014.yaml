@@ -1,0 +1,108 @@
+---
+id: EVSEN1660335102014
+schema_version: v1.5.6
+fetched: '2026-12-11'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Compatibility testing for liquid propulsion components, subsystems and
+    systems
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Compatibility testing for liquid propulsion components,
+    subsystems and systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-35-10-2014
+docidentifier:
+- content: EVS-EN 16603-35-10:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ECSS-E-ST-35-10 belongs to the propulsion field of the mechanical discipline,
+    as defined in ECSS-S-ST-00, and concerns itself with compatibility testing of
+    propulsion components, sub-systems and systems. Compatibility encompasses the
+    interaction of two or more materials, solids (e.g. structural materials), liquids
+    (e.g. propellants, simulation and cleaning liquids) or gases (e.g. air, pressurants).
+    In case the interaction has the effect that the properties of the materials change,
+    there is the possibility of a compatibility issue.The standard:  •  identifies
+    materials used in propulsion for which incompatibility can create problems, •  identifies
+    the time scale at which problems can occur. It makes a difference whether a system
+    is only stored or operational for a short period and is to function only during
+    launch (time scale measured in months) and systems that have a long life in orbit
+    (time scale measured in years), •  identifies the liquid propulsion components,
+    subsystems and systems to be subject to compatibility testing, •  identifies,
+    specifies and defines the tests, test conditions and compatibility test procedures
+    to ensure that representative compatibility testing can take place, and •  establishes
+    the test requirements.The standard is applicable to the design and the qualification
+    of liquid propulsion components, sub-systems and systems and can be applied to
+    their development; it also applies to COTS items procured for the propulsion system.From
+    the tests described in this standard the effects of interactions of space propulsion
+    materials and fluids on the components, subsystems and systems can be established.
+    In this way it can be assured that the component, subsystem or system satisfies
+    the requirements.This standard is limited to tests on component-, subsystem- and
+    system-level. Only for those cases where new materials, substances or conditions
+    are involved for which there is no experience or data available, the performance
+    of screening tests is specified.This standard may be tailored for the specific
+    characteristic and constrains of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-ST-35-10C
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-35-10:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 35-10

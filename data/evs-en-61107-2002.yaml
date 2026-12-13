@@ -1,0 +1,72 @@
+---
+id: EVSEN611072002
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control
+  type: title-intro
+- language: en
+  script: Latn
+  content: Direct local data exchange
+  type: title-main
+- language: en
+  script: Latn
+  content: Data exchange for meter reading, tariff and load control - Direct local
+    data exchange
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61107-2002
+docidentifier:
+- content: EVS-EN 61107:2002
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies hardware and protocol specifications for local systems. Deals
+    with direct local systems, in which the hand held unit is connected to one tariff
+    device only at a time.
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61107:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61107:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61107'

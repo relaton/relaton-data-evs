@@ -1,0 +1,96 @@
+---
+id: EVSENIEC6254192020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC Unified Architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 9: Alarms and conditions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC Unified Architecture - Part 9: Alarms and conditions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-9-2020
+docidentifier:
+- content: EVS-EN IEC 62541-9:2020
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 62541-9:2020 specifies the representation of Alarms and Conditions
+    in the OPC Unified Architecture. Included is the Information Model representation
+    of Alarms and Conditions in the OPC UA address space. Other aspects of alarm systems
+    such as alarm philosophy, life cycle, alarm response times, alarm types and many
+    other details are captured in documents such as IEC 62682 and ISA 18.2. The Alarms
+    and Conditions Information Model in this specification is designed in accordance
+    with IEC 62682 and ISA 18.2.This third edition cancels and replaces the second
+    edition published in 2015. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a) added optional engineering units to the definition of RateOfChange
+    alarms;b) to fulfill the IEC 62682 model, the following elements have been added:-
+    AlarmConditionType States: Suppression, Silence, OutOfService, Latched;- AlarmConditionType
+    Properties: OnDelay, OffDelay, FirstInGroup, ReAlarmTime;- New alarm types: DiscrepencyAlarm,
+    DeviationAlarm, InstrumentDiagnosticAlarm, SystemDiagnosticAlarm.c) added Annex
+    that specifies how the concepts of this OPC UA part maps to IEC 62682 and ISA
+    18.2;d) added new ConditionClasses: Safety, HighlyManaged, Statistical, Testing,
+    Training;e) added CertificateExpiration AlarmType;f) added Alarm Metrics model.'
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-9:2020
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-9:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '9'

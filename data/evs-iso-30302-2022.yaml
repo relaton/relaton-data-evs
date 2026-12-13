@@ -1,0 +1,91 @@
+---
+id: EVSISO303022022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information and documentation
+  type: title-intro
+- language: en
+  script: Latn
+  content: Management systems for records
+  type: title-main
+- language: en
+  script: Latn
+  content: Guidelines for implementation (ISO 30302:2022, identical)
+  type: title-part
+- language: en
+  script: Latn
+  content: Information and documentation - Management systems for records - Guidelines
+    for implementation (ISO 30302:2022, identical)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-iso-30302-2022
+docidentifier:
+- content: EVS-ISO 30302:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-09-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document gives guidance for the implementation of an MSR in accordance
+    with ISO 30301. This document is intended to be used in conjunction with ISO 30301.
+    It describes the activities to be undertaken when designing, implementing and
+    monitoring an MSR.This document is intended to be used by any organization, or
+    across organizations, implementing an MSR. It is applicable to all types of organization
+    (e.g. commercial enterprises, government agencies, non-profit organizations) of
+    all sizes. This document is intended to be used by those responsible for leading
+    the implementation and maintenance of the MSR. It can also help top management
+    in making decisions on the establishment, scope and implementation of management
+    systems in their organization.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 30302:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.140.20
+    text: Information sciences
+  - code: 03.100.70
+    text: Management systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '30302'

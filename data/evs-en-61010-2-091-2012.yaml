@@ -1,0 +1,89 @@
+---
+id: EVSEN6101020912012
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Safety requirements for electrical equipment for measurement, control and
+    laboratory use
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 2-091: Particular requirements for cabinet x-ray systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Safety requirements for electrical equipment for measurement, control
+    and laboratory use - Part 2-091: Particular requirements for cabinet x-ray systems'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61010-2-091-2012
+docidentifier:
+- content: EVS-EN 61010-2-091:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61010 specifies particular safety requirements for CABINET
+    X-RAY SYSTEMS. A CABINET X-RAY SYSTEM is a system that contains an X-ray tube
+    installed in a cabinet which, independently of existing architectural structures
+    except the floor on which it may be placed, is intended to contain at least that
+    portion of a material being irradiated, provide radiation attenuation, and exclude
+    personnel from the interior during generation of X-radiation. These CABINET X-RAY
+    SYSTEMS are used in industrial, commercial, and public environments, for example,
+    to inspect materials, to analyze materials, and to screen baggage.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61010-2-091:2012
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61010-2-091:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.080'
+    text: Electrical and electronic testing
+  - code: 71.040.10
+    text: Chemical laboratories. Laboratory equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61010'
+    partnumber: 2-091

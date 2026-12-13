@@ -1,0 +1,90 @@
+---
+id: EVSEN605121042004
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Connectors for electronic equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Tests and measurements
+  type: title-main
+- language: en
+  script: Latn
+  content: " Part 10-4: Impact tests (free components), static load tests (fixed components), endurance tests and overload tests -- Test 10d: Electrical overload (connectors)"
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Connectors for electronic equipment - Tests and measurements -  Part 10-4:
+    Impact tests (free components), static load tests (fixed components), endurance
+    tests and overload tests -- Test 10d: Electrical overload (connectors)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60512-10-4-2004
+docidentifier:
+- content: EVS-EN 60512-10-4:2004
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2004-07-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Draws up a standard method to assess the performance of mated contact pairs
+    of connectors with an electrical overload current flowing through them for a limited
+    period of time between 100 ms and 20 s. Is applicable to the electrical overload
+    test of mated contact pairs of connectors.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60512-10-4:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60512-10-4:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 31.220.10
+    text: Plug-and-socket devices. Connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60512'
+    partnumber: 10-4

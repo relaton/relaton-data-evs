@@ -1,0 +1,105 @@
+---
+id: EVSENIEC625411002026
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: OPC unified architecture
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 100: Devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'OPC unified architecture - Part 100: Devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62541-100-2026
+docidentifier:
+- content: EVS-EN IEC 62541-100:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-02-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62541-100:2025 defines the information model associated with Devices.
+    This document describes three models which build upon each other as follows:•
+    The (base) Device Model is intended to provide a unified view of devices and their
+    hardware and software parts irrespective of the underlying device protocols.•
+    The Device Communication Model adds Network and Connection information elements
+    so that communication topologies can be created.• The Device Integration Host
+    Model finally adds additional elements and rules required for host systems to
+    manage integration for a complete system. It enables reflecting the topology of
+    the automation system with the devices as well as the connecting communication
+    networks.This document also defines AddIns that can be used for the models in
+    this document but also for models in other information models. They are:• Locking
+    model – a generic AddIn to control concurrent access,• Software update model –
+    an AddIn to manage software in a Device.This second edition cancels and replaces
+    the first edition published in 2015. This edition constitutes a technical revision.This
+    edition includes the following significant technical changes with respect to the
+    previous edition:a a ComponentType that can be used to model any HW or SW element
+    of a device has been defined and a SoftwareType has been added as subtype of ComponentType;b
+    the new OPC UA interface concept and defined interfaces for Nameplate, DeviceHealth,
+    and SupportInfo has been added.c) a new model for Software Update (Firmware Update)
+    has been added;d) a new entry point for documents where each document is represented
+    by a FileType instance has been specified;e) a model that provides information
+    about the lifetime, related limits and semantic of the lifetime of things like
+    tools, material or machines has been added.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62541-100:2025
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62541-100:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62541'
+    partnumber: '100'

@@ -1,0 +1,103 @@
+---
+id: EVSENISO5201012017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Energy performance of buildings
+  type: title-intro
+- language: en
+  script: Latn
+  content: External climatic conditions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Conversion of climatic data for energy calculations (ISO 52010-1:2017)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Energy performance of buildings - External climatic conditions - Part
+    1: Conversion of climatic data for energy calculations (ISO 52010-1:2017)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-52010-1-2017
+docidentifier:
+- content: EVS-EN ISO 52010-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-08-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 52010-1:2017 specifies a calculation procedure for the conversion of
+    climatic data for energy calculations.The main element in ISO 52010-1:2017 is
+    the calculation of solar irradiance on a surface with arbitrary orientation and
+    tilt. A simple method for conversion of solar irradiance to illuminance is also
+    provided.The solar irradiance and illuminance on an arbitrary surface are applicable
+    as input for energy and daylighting calculations, for building elements (such
+    as roofs, facades and windows) and for components of technical building systems
+    (such as thermal solar collectors, PV panels).Other parameters of climatic data
+    needed to assess the thermal and moisture performance of buildings, building elements
+    or technical building systems [like wind, temperature, moisture and long-wave
+    (thermal) radiation] are to be obtained according to the procedures in ISO 15927‑4.
+    These data are listed in ISO 52010-1:2017 as input and passed on as output without
+    any conversion.NOTE 1 The reason for passing these data via ISO 52010-1:2017 is
+    to have one single and consistent source for all EPB standards and to enable any
+    conversion or other treatment if needed for specific application.NOTE 2 Table
+    1 in the Introduction shows the relative position of ISO 52010-1:2017 within the
+    set of EPB standards in the context of the modular structure as set out in ISO
+    52000-1.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 52010-1:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 52010-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.120.10
+    text: Thermal insulation of buildings
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '52010'
+    partnumber: '1'

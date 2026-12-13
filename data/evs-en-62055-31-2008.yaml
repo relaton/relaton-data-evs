@@ -1,0 +1,92 @@
+---
+id: EVSEN62055312008
+schema_version: v1.5.6
+fetched: '2026-12-10'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Payment systems -- Part 31: Particular requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: Static payment meters for active energy (classes 1 and 2)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electricity metering - Payment systems -- Part 31: Particular requirements
+    - Static payment meters for active energy (classes 1 and 2)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62055-31-2008
+docidentifier:
+- content: EVS-EN 62055-31:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 62055 applies to newly manufactured, static watt-hour
+    payment meters of accuracy classes 1 and 2 for direct connection, for the measurement
+    of alternating current electrical energy consumption of a frequency in the range
+    45 Hz to 65 Hz that include a load switch for the purpose of interruption or restoration
+    of the electricity supply to the load in accordance with the current value of
+    the available credit maintained in the payment meter. It does not apply to static
+    watt-hour  payment meters where the voltage across the connection terminals exceeds
+    600 V (line-to-line voltage for meters for polyphase systems). It applies to payment
+    meters for indoor application only, where the payment meter shall be mounted as
+    for normal service (i.e. together with a specified matching socket where applicable).
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62055-31:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62055-31:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62055'
+    partnumber: '31'

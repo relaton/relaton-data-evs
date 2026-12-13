@@ -1,0 +1,102 @@
+---
+id: EVSEN6213512015
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Resistance welding equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Safety requirements for design, manufacture and installation'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Resistance welding equipment - Part 1: Safety requirements for design,
+    manufacture and installation'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62135-1-2015
+docidentifier:
+- content: EVS-EN 62135-1:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2015-08-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62135-1:2015(E) applies to equipment for resistance welding and allied
+    processes and includes single and multiple welding stations which may be manually
+    or automatically loaded and/or started. This second edition cancels and replaces
+    the first edition published in 2008. This edition constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition:- creepage distances for pollution degree 4 are no longer
+    valid (see Table 2);- insulation requirements for Class II equipment are defined
+    (see Table 3);- dielectric test voltage interpolation restriction lower limit
+    is changed to 220 V and interpolation for control and welding circuit is clarified
+    (see Table 4);- maximum temperature for insulation systems are reviewed in accordance
+    with current edition of IEC 60085 (see Table 7);- marking of terminals is defined
+    (see 10.3);- table for nominal voltages of supply networks is changed adopting
+    Table B.2 of IEC 60664-1:2007 in place of the Table B.1 values referenced in the
+    previous edition to provide for equipment to be connected to both earthed and
+    unearthed systems. The change impacts the creepage and clearance distance requirements
+    for some supply voltage ratings (see Annex A);- touch current in fault condition
+    are measurement procedures are clarified (see 6.4.4 and Annex C);- welding circuit
+    touch current is defined (see 6.2.6);- touch current in normal condition are clarified
+    and moved in protection against electric shock in normal service (see 6.3.7);-
+    heating test conditions are clarified (see 7.1.1);- external surface temperature
+    rise limitation is changed (see 7.3.2).
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62135-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62135-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.160'
+    text: Welding, brazing and soldering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62135'
+    partnumber: '1'

@@ -1,0 +1,129 @@
+---
+id: EVSENIEC6193612021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power installations exceeding 1 kV AC and 1,5 kV DC
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: AC (IEC 61936-1:2021)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power installations exceeding 1 kV AC and 1,5 kV DC - Part 1: AC (IEC
+    61936-1:2021)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61936-1-2021
+docidentifier:
+- content: EVS-EN IEC 61936-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-11-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61936 provides requirements for the design and the erection
+    of electrical powerinstallations in systems with nominal voltages exceeding 1
+    kV AC and nominal frequency up toand including 60 Hz, so as to provide safety
+    and proper functioning for the use intended.For the purpose of interpreting this
+    document, an electrical power installation is considered tobe one of the following:a)
+    substation, including substation for railway power supply;b) electrical power
+    installations on mast, pole and tower, switchgear and/or transformerslocated outside
+    a closed electrical operating area;c) one (or more) power station(s) located on
+    a single site, the electrical power installationincludes generators and transformers
+    with all associated switchgear and all electricalauxiliary systems. Connections
+    between generating stations located on different sites areexcluded;d) the electrical
+    system of a factory, industrial plant or other industrial, agricultural, commercialor
+    public premises;e) electrical power installations on offshore facilities for the
+    purpose of generation,transmission, distribution and/or storage of electricity;f)
+    transition towers/poles (between overhead lines and underground lines).The electrical
+    power installation includes, among others, the following equipment:– rotating
+    electrical machines;– switchgear;– transformers and reactors;– converters;– cables;–
+    wiring systems;– batteries;– capacitors;– earthing systems;– buildings and fences
+    which are part of a closed electrical operating area;– associated protection,
+    control and auxiliary systems;– large air core reactor.NOTE 1 In general, equipment
+    standards take precedence over the requirements of this document.This document
+    does not apply to the design and erection of any of the following:– overhead and
+    underground lines between separate electrical power installations;– electrified
+    railway tracks and rolling stock;– mining equipment and installations;– fluorescent
+    lamp installations;– installations on ships according to IEC 60092 (all parts)
+    and offshore units according toIEC 61892 (all parts), which are used in the offshore
+    petroleum industry for drilling,processing and storage purposes;– electrostatic
+    equipment (e.g. electrostatic precipitators, spray-painting units);– test sites;–
+    medical equipment, e.g. medical X-ray equipment.This document does not apply to
+    the design of prefabricated, type-tested switchgear and highvoltage/low voltage
+    prefabricated substation, for which separate IEC standards exist.NOTE 2 The scope
+    of this document does not include the requirements for carrying out live working
+    on electricalpower installations.NOTE 3 The scope of this document considers safety
+    requirements for HV installations and the influences of HVinstallations on LV
+    installations. For electrical installations up to 1 kV, IEC 60364 (all parts)
+    applies.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61936-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61936-1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-EN IEC 61936-1:2021/AC:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EVS-EN IEC 61936-1:2021/AC2:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.080.01
+    text: Electrical insulation in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61936'
+    partnumber: '1'

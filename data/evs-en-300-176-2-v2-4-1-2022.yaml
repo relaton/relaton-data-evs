@@ -1,0 +1,95 @@
+---
+id: EVSEN3001762V2412022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nTest specification;\r\nPart 2: Audio and speech"
+  type: title-main
+- language: en
+  script: Latn
+  content: "Digital Enhanced Cordless Telecommunications (DECT);\r\nTest specification;\r\nPart 2: Audio and speech"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-300-176-2-v2-4-1-2022
+docidentifier:
+- content: EVS-EN 300 176-2 V2.4.1:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'The present document specifies the tests applicable to all Digital Enhanced
+    Cordless Telecommunications (DECT) equipment accessing any DECT frequency band
+    (including applicable IMT-2000 frequency bands) and the tests applicable to DECT
+    speech and audio transmission using any of the codecs and any of the audio specifications
+    described in ETSI EN 300 175-8.The aims of the present document are to ensure:•
+    efficient use of frequency spectrum;• no harm done to any connected network and
+    its services;• no harm done to other radio networks and services;• no harm done
+    to other DECT equipment or its services;• interworking of terminal equipment via
+    any public telecommunications network, including the ISDN/PSTN network and the
+    Internet.Through testing those provisions of ETSI EN 300 175-1 to ETSI EN 300
+    175-8 which are relevant to these aims. The tests of ETSI EN 300 176 are split
+    into two parts:• part 1 covers testing of radio frequency parameters, security
+    elements and those DECT protocols that facilitate the radio frequency tests and
+    efficient use of frequency spectrum;• part 2 (the present document) describes
+    testing of speech and audio requirements between network interface and DECT PT,
+    or between a DECT CI air interface and alternatively a DECT PT or FT. The present
+    document is not applicable to terminal equipment specially designed for the disabled
+    (e.g. with amplification of received speech as an aid for the hard of hearing).DECT
+    terminal equipment consists of the following elements: a) Fixed Part (FP);b) Portable
+    Part (PP);c) Cordless Terminal Adapter (CTA);d) Wireless Relay Station (WRS) (FP
+    and PP combined).The present document is structured to allow tests of either:a)
+    the FP and PP together; orb) the FP and PP as separate items.Where the DECT FP
+    is connected to a PSTN, and there are any peculiarities in the requirements for
+    voice telephony, these will be accommodated within the FP.'
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ETSI EN 300 176-2 V2.4.1
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33'
+    text: Telecommunications. Audio and video engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: 300 176
+    partnumber: '2'

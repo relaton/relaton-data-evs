@@ -1,0 +1,81 @@
+---
+id: EVSEN6026912007
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Low-voltage fuses -- Part 1: General requirements'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Low-voltage fuses -- Part 1: General requirements'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60269-1-2007
+docidentifier:
+- content: EVS-EN 60269-1:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60269 is applicable to fuses incorporating enclosed current-limiting
+    fuse-links with rated breaking capacities of not less than 6 kA, intended for
+    protecting power-frequency a.c. circuits of nominal voltages not exceeding 1 000
+    V or d.c. circuits of nominal voltages not exceeding 1 500 V. Subsequent parts
+    of this standard, referred to herein, cover supplementary requirements for such
+    fuses intended for specific conditions of use or applications. Fuse-links intended
+    to be included in fuse-switch combinations according to IEC 60947-3 should also
+    comply with the following requirements.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60269-1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60269-1:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60269'
+    partnumber: '1'

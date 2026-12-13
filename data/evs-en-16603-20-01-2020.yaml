@@ -1,0 +1,96 @@
+---
+id: EVSEN1660320012020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Space engineering
+  type: title-intro
+- language: en
+  script: Latn
+  content: Multipactor, design and test
+  type: title-main
+- language: en
+  script: Latn
+  content: Space engineering - Multipactor, design and test
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16603-20-01-2020
+docidentifier:
+- content: EVS-EN 16603-20-01:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard defines the requirements and recommendations for the design
+    and test of RF components and equipment to achieve acceptable performance with
+    respect to multipactor-free operation in service in space. The standard includes:-  verification
+    planning requirements,-  definition of a route to conform to the requirements,-  design
+    and test margin requirements,-  design and test requirements, and-  informative
+    annexes that provide guidelines on the design and test processes.This standard
+    is intended to result in the effective design and verification of the multipactor
+    performance of the equipment and consequently in a high confidence in achieving
+    successful product operation.This standard covers multipactor events occurring
+    in all classes of RF satellite components and equipment at all frequency bands
+    of interest. Operation in single carrier CW and pulse modulated mode are included,
+    as well as multi-carrier operations. A detailed clause on secondary emission yield
+    is also included.This standard does not include breakdown processes caused by
+    collisional processes, such as plasma formation.This standard is applicable to
+    all space missions.This standard may be tailored for the specific characteristic
+    and constrains of a space project in conformance with ECSS-S-ST-00.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ECSS-E-20-01A Rev.1
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16603-20-01:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '49.140'
+    text: Space systems and operations
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16603'
+    partnumber: 20-01

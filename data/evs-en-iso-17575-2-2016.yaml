@@ -1,0 +1,95 @@
+---
+id: EVSENISO1757522016
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electronic fee collection
+  type: title-intro
+- language: en
+  script: Latn
+  content: Application interface definition for autonomous systems
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Communication and connection to the lower layers (ISO 17575-2:2016)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electronic fee collection - Application interface definition for autonomous
+    systems - Part 2: Communication and connection to the lower layers (ISO 17575-2:2016)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-17575-2-2016
+docidentifier:
+- content: EVS-EN ISO 17575-2:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 17575-2:2016 defines how to convey all or parts of the data element
+    structure defined in other parts of ISO 17575 over any communication stack and
+    media suitable for this application. It is applicable only to mobile communication
+    links (although wired links, i.e. back office connections, can use the same methodology).To
+    establish a link to a sequence of service calls initializing the communication
+    channel, addressing the reception of the message and forwarding the payload are
+    required. The definition provided in this part of ISO 17575 includes the required
+    communication medium independent services, represented by an abstract application
+    programming interface (API).The communication interface is implemented as an API
+    in the programming environment of choice for the Front End (FE) system. The specification
+    of the Back End (BE) API is outside the scope of this part of ISO 17575.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 17575-2:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 17575-2:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 03.220.20
+    text: Road transport
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '17575'
+    partnumber: '2'

@@ -1,0 +1,99 @@
+---
+id: EVSENISO1316422020
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Radon-222
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Test method using gamma-ray spectrometry (ISO 13164-2:2013)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Water quality - Radon-222 - Part 2: Test method using gamma-ray spectrometry
+    (ISO 13164-2:2013)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-13164-2-2020
+docidentifier:
+- content: EVS-EN ISO 13164-2:2020
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2020-03-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: ISO 13164-2:2013 specifies a test method for the determination of radon-222
+    activity concentration in a sample of water following the measurement of its short-lived
+    decay products by direct gamma-spectrometry of the water sample.The radon-222
+    activity concentrations, which can be measured by this test method utilizing currently
+    available gamma-ray instruments, range from a few becquerels per litre to several
+    hundred thousand becquerels per litre for a 1 l test sample.This test method can
+    be used successfully with drinking water samples. The laboratory is responsible
+    for ensuring the validity of this test method for water samples of untested matrices.An
+    annex gives indications on the necessary counting conditions to meet the required
+    sensitivity for drinking water monitoring.
+copyright:
+- from: '2020'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 13164-2:2013
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 13164-2:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  - code: '13.280'
+    text: Radiation protection
+  - code: '17.240'
+    text: Radiation measurements
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '13164'
+    partnumber: '2'

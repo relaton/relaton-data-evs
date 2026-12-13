@@ -1,0 +1,87 @@
+---
+id: EVSEN6003442008
+schema_version: v1.5.6
+fetched: '2026-12-09'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines -- Part 4: Methods for determining synchronous
+    machine quantities from tests'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines -- Part 4: Methods for determining synchronous
+    machine quantities from tests'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-4-2008
+docidentifier:
+- content: EVS-EN 60034-4:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60034 applies to three-phase synchronous machines of 1
+    kVA rating and larger with rated frequency of not greater than 500 Hz and not
+    less than 10 Hz. Most of the methods are intended to be used for machines having
+    an excitation winding with slip-rings and brushes for their supply. Synchronous
+    machines with brushless excitation require special effort for some of the tests.
+    For machines with permanent magnet excitation, there is a limited applicability
+    of the described tests, and special precautions have to be taken against irreversible
+    demagnetization. Excluded are axial-field machines and special synchronous machines
+    such as inductor type machines and transversal flux machines. It is not intended
+    that this standard be interpreted as requiring any or all of the tests described
+    therein on any given machine. The particular tests to be carried out shall be
+    subject to agreement between manufacturer and customer.
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-4:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-4:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.160'
+    text: Rotating machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '4'

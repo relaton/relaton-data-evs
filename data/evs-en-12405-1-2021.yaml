@@ -1,0 +1,102 @@
+---
+id: EVSEN1240512021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Gas meters
+  type: title-intro
+- language: en
+  script: Latn
+  content: Conversion devices
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Volume conversion'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Gas meters - Conversion devices - Part 1: Volume conversion'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-12405-1-2021
+docidentifier:
+- content: EVS-EN 12405-1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-10-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies the requirements and tests for the construction,
+    performance, safety and conformityof gas-volume electronic conversion devices
+    associated to gas meters, used to measure volumes of fuel gasesof the 1st and
+    2nd families according to EN 437.This document is intended for type testing, the
+    detailed relevant provisions of which are given in Annex A.Only three kinds of
+    conversion are treated in this document:— conversion as a function of temperature
+    only (called T conversion);— conversion as a function of the pressure and of the
+    temperature with constant compression factor (calledPT conversion);— conversion
+    as a function of the pressure, the temperature and taking into account the compression
+    factor(called PTZ conversion).This document is not relevant to temperature conversion
+    integrated into gas meters which only indicate theconverted volume.Gas-volume
+    conversion devices consist of a calculator and a temperature transducer or a calculator,
+    atemperature transducer and a pressure transducer locally installed.For application
+    of this document, a conversion device may be, as a choice of the manufacturer,
+    considered asa complete instrument (Type 1) or made of separate elements (Type
+    2), according to the definitions given in3.1.20.1 and 3.1.20.2.In this last case,
+    the provisions concerning pressure transducers, temperature sensors and temperaturetransducers
+    are given in Annexes B, C and D respectively.Any conversion device can provide
+    an error curve correction for a gas meter.NOTE When rendering an account to an
+    end user the readings from the conversion device can be used in conjunctionwith
+    the readings from a gas meter conforming to EN 1359, EN 12480, or EN 12261, as
+    appropriate, or to any otherappropriate and relevant international or national
+    standard for gas meters, without prejudice of national regulations.
+copyright:
+- from: '2021'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 12405-1:2021
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 91.140.40
+    text: Gas supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '12405'
+    partnumber: '1'

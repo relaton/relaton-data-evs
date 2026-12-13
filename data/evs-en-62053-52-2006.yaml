@@ -1,0 +1,88 @@
+---
+id: EVSEN62053522006
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electricity metering equipment (AC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Particular requirements Part 52: Symbols'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electricity metering equipment (AC) - Particular requirements Part 52:
+    Symbols'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62053-52-2006
+docidentifier:
+- content: EVS-EN 62053-52:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: applies to letter and graphical symbols intended for marking on and identifying
+    the function of electromechanical or static a.c. electricity meters and their
+    auxiliary devices.The symbols specified in this standard shall be marked on the
+    name-plate, dial plate, external labels or accessories, or shown on the display
+    of the meter as appropriate.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62053-52:2005
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62053-52:2005
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.220.20
+    text: Measurement of electrical and magnetic quantities
+  - code: 91.140.50
+    text: Electricity supply systems
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62053'
+    partnumber: '52'

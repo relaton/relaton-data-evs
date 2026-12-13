@@ -1,0 +1,87 @@
+---
+id: EVSHD3514S22003
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Rigid precision coaxial lines and their associated  precision connectors;
+    Part 4: 21 mm rigid precision  coaxial line and associated hermaphroditic  precision
+    coaxial connector; Characteristic  impedance 50 ohms (type 9/21); Characteristic  impedance
+    75 ohms (type 6/21)'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Rigid precision coaxial lines and their associated  precision connectors;
+    Part 4: 21 mm rigid precision  coaxial line and associated hermaphroditic  precision
+    coaxial connector; Characteristic  impedance 50 ohms (type 9/21); Characteristic  impedance
+    75 ohms (type 6/21)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-hd-351-4-s2-2003
+docidentifier:
+- content: EVS-HD 351.4 S2:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-02-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Describes the mechanical, electrical and environmental specifications of
+    the 21 mm pecision connector, the reflection coefficient and attenuation of which
+    have to be measured up to 6 GHz.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60457-4:1978
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: HD 351.4 S2:1984
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.10
+    text: Coaxial cables. Waveguides
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '351'
+    partnumber: '4'

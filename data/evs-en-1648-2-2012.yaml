@@ -1,0 +1,88 @@
+---
+id: EVSEN164822012
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leisure accommodation vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: 12 V direct current extra low voltage electrical installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Motor caravans'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Leisure accommodation vehicles - 12 V direct current extra low voltage
+    electrical installations - Part 2: Motor caravans'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-1648-2-2012
+docidentifier:
+- content: EVS-EN 1648-2:2012
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This European Standard specifies safety, health and functional requirements
+    for 12 V direct current (DC) extra low voltage (ELV) electrical installations
+    for habitation aspects of motor caravans. It applies only to installations which
+    are electrically connected with the electrical installation of the base vehicle
+    or which can be electrically connected with it by means of change-over devices.
+    This European Standard also specifies the ELV output requirements of low voltage
+    (LV) equipment that may be used to provide an ELV supply but it does not specify
+    safety, technical and functional requirements for LV appliances and installations.
+    Requirements for LV installations are specified in HD 60364-7-721 [2].
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 1648-2:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 43.040.10
+    text: Electrical and electronic equipment
+  - code: '43.100'
+    text: Passenger cars. Caravans and light trailers
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '1648'
+    partnumber: '2'

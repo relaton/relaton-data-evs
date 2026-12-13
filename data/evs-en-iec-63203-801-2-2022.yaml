@@ -1,0 +1,95 @@
+---
+id: EVSENIEC6320380122022
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wearable electronic devices and technologies
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 801-2: Smart Body Area Network (SmartBAN)'
+  type: title-main
+- language: en
+  script: Latn
+  content: Low Complexity Medium Access Control (MAC) for SmartBAN
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wearable electronic devices and technologies - Part 801-2: Smart Body
+    Area Network (SmartBAN) - Low Complexity Medium Access Control (MAC) for SmartBAN'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63203-801-2-2022
+docidentifier:
+- content: EVS-EN IEC 63203-801-2:2022
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2022-12-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 63203-801 specifies low complexity Medium Access Control
+    (MAC) for SmartBAN.As the use of wearables and connected body sensor devices grows
+    rapidly in the Internet of Things (IoT), Wireless Body Area Networks (BAN) facilitate
+    the sharing of data in smart environments such as smart homes, smart life etc.
+    In specific areas of digital healthcare, wireless connectivity between the edge
+    computing device or hub coordinator and the sensing nodes requires a standardized
+    communication interface and protocols.The present document describes the MAC specifications:-
+    Channel Structure,- MAC Frame Formats,- MAC functions.
+copyright:
+- from: '2022'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63203-801-2:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63203-801-2:2022
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.100.01
+    text: Open systems interconnection in general
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63203'
+    partnumber: '801'

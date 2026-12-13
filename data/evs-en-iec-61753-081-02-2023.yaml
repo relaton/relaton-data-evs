@@ -1,0 +1,100 @@
+---
+id: EVSENIEC61753081022023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Performance standard
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 081-02: Non-connectorized single-mode fibre optic middle-scale 1
+    x N DWDM devices for category C -- Controlled environments'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Performance
+    standard - Part 081-02: Non-connectorized single-mode fibre optic middle-scale
+    1 x N DWDM devices for category C -- Controlled environments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61753-081-02-2023
+docidentifier:
+- content: EVS-EN IEC 61753-081-02:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-12-29'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61753-081-02:2023 contains the minimum initial test and measurement
+    requirements and severities which a fibre optic middle-scale 1 × N (16 ≤ N ≤ 64)
+    DWDM (dense wavelength division multiplexing) arrayed waveguide grating device
+    with channel spacing of 50 GHz, 100 GHz or 200 GHz satisfies in order to be categorized
+    as meeting the requirements of category C (controlled environment). The requirements
+    are given for the DWDM devices with Gaussian passband profile and flat-top passband
+    profile. The requirements exclude the devices with dynamic electrical temperature
+    control. This first edition cancels and replaces IEC 61753-081-2 published in
+    2014. This edition constitutes a technical revision. This edition includes the
+    following significant technical changes with respect to IEC 61753-081-2:2014:a)
+    change of test conditions harmonizing with IEC 61753-1:2018;b) harmonization of
+    the measurement uncertainties in Table 2 to Table 4 with IEC 61753-081-03 and
+    IEC 61753-081-06.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61753-081-02:2023
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61753-081-02:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.10
+    text: Fibres and cables
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61753'
+    partnumber: '081'

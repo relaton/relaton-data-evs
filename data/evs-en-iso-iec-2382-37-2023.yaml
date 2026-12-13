@@ -1,0 +1,94 @@
+---
+id: EVSENISOIEC2382372023
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology
+  type: title-intro
+- language: en
+  script: Latn
+  content: Vocabulary
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 37: Biometrics (ISO/IEC 2382-37:2022)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Information technology - Vocabulary - Part 37: Biometrics (ISO/IEC 2382-37:2022)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-iec-2382-37-2023
+docidentifier:
+- content: EVS-EN ISO/IEC 2382-37:2023
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2023-10-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document establishes a systematic description of the concepts in the
+    field of biometrics pertainingto recognition of human beings. This document also
+    reconciles variant terms in use in pre-existingInternational Standards on biometrics
+    against the preferred terms, thereby clarifying the use of termsin this field.This
+    document does not cover concepts (represented by terms) from information technology,
+    patternrecognition, biology, mathematics, etc. Biometrics uses such fields of
+    knowledge as a basis.In principle, mode-specific terms are outside of scope of
+    this document.
+copyright:
+- from: '2023'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO/IEC 2382-37:2022
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO/IEC 2382-37:2023
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 01.040.35
+    text: Information technology (Vocabularies)
+  - code: '35.020'
+    text: Information technology (IT) in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '2382'
+    partnumber: '37'

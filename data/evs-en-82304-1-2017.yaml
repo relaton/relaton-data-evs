@@ -1,0 +1,81 @@
+---
+id: EVSEN8230412017
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Health Software
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General requirements for product safety'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Health Software - Part 1: General requirements for product safety'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-82304-1-2017
+docidentifier:
+- content: EVS-EN 82304-1:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-09-18'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: "EN 82304-1 applies to the safety and security of health software products designed to operate on general computing platforms and intended to be placed on the market without dedicated hardware. It is intended for manufacturers and it covers the entire lifecycle including design, development, validation, installation, maintenance, and disposal of health software products.\r\nFor health software that can contribute to a hazardous situation, risk control is needed to prevent harm or reduce the likelihood of harm occurring. Testing of the finished product is not, by itself, adequate to address the safety of health software. Therefore, requirements for the processes by which the health software is developed are necessary.\r\nEN 82304-1 also applies to health software products like medical apps or health apps intended to be used in combination with mobile computing platforms.\r\nThe international standard has been approved in Europe as EN 82304-1:2017 without any changes."
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 82304-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 82304-1:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.80
+    text: IT applications in health care technology
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '82304'
+    partnumber: '1'

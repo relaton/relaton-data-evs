@@ -1,0 +1,150 @@
+---
+id: EVSENISO112022010A12021
+schema_version: v1.5.6
+fetched: '2026-12-08'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Acoustics
+  type: title-intro
+- language: en
+  script: Latn
+  content: Noise emitted by machinery and equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Determination of emission sound pressure levels at a work station and at
+    other specified positions applying approximate environmental corrections (ISO
+    11202:2010 + ISO 11202:2010/Amd 1:2020)
+  type: title-part
+- language: en
+  script: Latn
+  content: Acoustics - Noise emitted by machinery and equipment - Determination of
+    emission sound pressure levels at a work station and at other specified positions
+    applying approximate environmental corrections (ISO 11202:2010 + ISO 11202:2010/Amd
+    1:2020)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11202-2010-a1-2021-consolidated
+docidentifier:
+- content: EVS-EN ISO 11202:2010+A1:2021
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2021-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 1.1 GeneralThis International Standard specifies a method for determining
+    the emission sound pressure levels ofmachinery or equipment, at a work station
+    and at other specified positions nearby, in situ. A work station isoccupied by
+    an operator and may be located in open space, in the room where the source under
+    test operates,in a cab fixed to the source under test, or in an enclosure remote
+    from the source under test. One or morespecified positions may be located in the
+    vicinity of a work station, or in the vicinity of an attended orunattended machine.
+    Such positions are sometimes referred to as bystander positions.Emission sound
+    pressure levels are determined as A-weighted levels. Additionally, levels in frequency
+    bandsand C-weighted peak emission sound pressure levels can be determined in accordance
+    with this InternationalStandard, if required.NOTE 1 The contents of the series
+    ISO 11200[15] to ISO 11205[19] are summarized in ISO 11200[15].Methods are given
+    for determining a local environmental correction (subject to a specified limiting
+    maximumvalue) to be applied to the measured sound pressure levels in order to
+    eliminate the influence of reflectingsurfaces other than the plane on which the
+    source under test is placed. This correction is based on theequivalent sound absorption
+    area of the test room and on radiation characteristics (source location ordirectivity
+    at the work station).With the method specified in this International Standard,
+    results of accuracy grade 2 (engineering grade) oraccuracy grade 3 (survey grade)
+    are obtained. Corrections are applied for background noise and, asdescribed above,
+    for the acoustic environment. Instructions are given for the mounting and operation
+    of thesource under test and for the choice of microphone positions for the work
+    station and for other specifiedpositions. One purpose of the measurements is to
+    permit comparison of the performance of different units of agiven family of machines,
+    under defined environmental conditions and standardized mounting and operatingconditions.NOTE
+    2 The data obtained can also be used for the declaration and verification of emission
+    sound pressure levels asspecified in ISO 4871[9].1.2 Types of noise and noise
+    sourcesThe method specified in this International Standard is suitable for all
+    types of noise (steady, non-steady,fluctuating, isolated bursts of sound energy,
+    etc.) defined in ISO 12001.The method specified in this International Standard
+    is applicable to all types and sizes of noise sources.NOTE Throughout this International
+    Standard the words “machine” and “source under test” are used to representeither
+    a machine or a piece of equipment.1.3 Test environmentThe type of test environment
+    influences the accuracy of the determination of emission sound pressure levels.For
+    this International Standard, any room meeting prescribed requirements is applicable.
+    These requirementson the room are less strict than those of ISO 11201[16], in
+    particular regarding the acoustical quality of theenvironment.1.4 Work station
+    and other specified positionsThis International Standard is applicable to work
+    stations and other specified positions where emission soundpressure levels are
+    to be determined.Appropriate positions where measurements may be made include
+    the following:a) work station located in the vicinity of the source under test;
+    this is the case for many industrial machinesand domestic appliances;b) work station
+    within a cab which is an integral part of the source under test; this is the case
+    for manyindustrial trucks and earth-moving machines;c) work station within a partial
+    or total enclosure (or behind a screen) supplied by the manufacturer as anintegral
+    part of the source under test;d) work station partially or totally enclosed by
+    the source under test — this situation may be encounteredwith some large industrial
+    machines;e) bystander positions occupied by individuals not responsible for the
+    operation of the source under test, butwho may be in its immediate vicinity, either
+    occasionally or continuously;f) other specified positions, not necessarily work
+    stations or bystander positions.The work station may also lie on a specified path
+    along which an operator moves (see 10.4).
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11202:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11202:2010
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11202:2010/A1:2021
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11202:2010/Amd 1:2020
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 17.140.20
+    text: Noise emitted by machines and equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11202'
