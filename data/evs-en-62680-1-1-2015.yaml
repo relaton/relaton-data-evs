@@ -1,0 +1,96 @@
+---
+id: EVSEN62680112015
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Universal Serial Bus interfaces for data and power
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 1-1: Universal Serial Bus interfaces'
+  type: title-main
+- language: en
+  script: Latn
+  content: Common components -- USB Battery Charging Specification, Revision 1.2 (TA
+    14)
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Universal Serial Bus interfaces for data and power - Part 1-1: Universal
+    Serial Bus interfaces - Common components -- USB Battery Charging Specification,
+    Revision 1.2 (TA 14)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62680-1-1-2015
+docidentifier:
+- content: EVS-EN 62680-1-1:2015
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-01-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62680-1-1:2015(E) contains specifications that define limits as well
+    as detection, control and reporting mechanisms to permit devices to draw current
+    in excess of the USB 2.0 specification for charging and/or powering up from dedicated
+    chargers, hosts, hubs and charging downstream ports. These mechanisms are backward
+    compatible with USB 2.0 compliant hosts and peripherals.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62680-1-1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62680-1-1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.220'
+    text: Galvanic cells and batteries
+  - code: '33.120'
+    text: Components and accessories for telecommunications equipment
+  - code: '35.200'
+    text: Interface and interconnection equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62680'
+    partnumber: 1-1

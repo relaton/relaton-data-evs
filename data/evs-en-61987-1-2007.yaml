@@ -1,0 +1,88 @@
+---
+id: EVSEN6198712007
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial-process measurement and control
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Data structures and elements in process equipment catalogues -- Part 1:
+    Measuring equipment with analogue and digital output'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Industrial-process measurement and control - Data structures and elements
+    in process equipment catalogues -- Part 1: Measuring equipment with analogue and
+    digital output'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61987-1-2007
+docidentifier:
+- content: EVS-EN 61987-1:2007
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61987 defines a generic structure in which product features
+    of industrialprocess measurement and control equipment with analogue or digital
+    output should be arranged, in order to facilitate the understanding of product
+    descriptions when they are transferred from one party to another. It applies to
+    the production of catalogues of process measuring equipment supplied by the manufacturer
+    of the product and helps the user to formulate his requirements.
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61987-1:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61987-1:2007
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61987'
+    partnumber: '1'

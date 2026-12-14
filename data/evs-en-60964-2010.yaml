@@ -1,0 +1,87 @@
+---
+id: EVSEN609642010
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants – Control rooms
+  type: title-intro
+- language: en
+  script: Latn
+  content: Design
+  type: title-main
+- language: en
+  script: Latn
+  content: Nuclear power plants – Control rooms - Design
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60964-2010
+docidentifier:
+- content: EVS-EN 60964:2010
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard establishes requirements for the human-machine
+    interface in the main control rooms of nuclear power plants. The standard also
+    establishes requirements for the selection of functions, design consideration
+    and organization of the human-machine interface and procedures which shall be
+    used systematically to verify and validate the functional design. These requirements
+    reflect the application of human factors engineering principles as they apply
+    to the human-machine interface during normal and abnormal plant conditions. This
+    standard does not cover special purpose or normally unattended control points,
+    such as those provided for shutdown operations from outside the main control room
+    or for radioactive waste handling, or emergency response facilities. Detailed
+    equipment design is outside the scope of this standard.
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60964:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60964:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60964'

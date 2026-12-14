@@ -1,0 +1,91 @@
+---
+id: EVSEN621162011
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Test procedure of islanding prevention measures for utility-interconnected
+    photovoltaic inverters
+  type: title-main
+- language: en
+  script: Latn
+  content: Test procedure of islanding prevention measures for utility-interconnected
+    photovoltaic inverters
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62116-2011
+docidentifier:
+- content: EVS-EN 62116:2011
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The purpose of this European Standard is to provide a test procedure to
+    evaluate the performance of islanding prevention measures used with utility-interconnected
+    PV systems. This standard does not specify settings parameters (voltage and frequency
+    trip magnitude and trip time) nor pass/fail criteria, because the EN 50438 and/or
+    National standards and/or grid codes should be taken into account for this purpose.
+    This standard describes a guideline for testing the performance of automatic islanding
+    prevention measures installed in or with single or multi-phase utility interactive
+    PV inverters connected to the utility grid. The test procedure and criteria described
+    are minimum requirements that will allow repeatability. Additional requirements
+    or more stringent criteria may be specified if demonstrable risk can be shown.
+    Inverters and other devices meeting the requirements of this standard are considered
+    non-islanding as defined in CLC/TS 61836. This standard may be applied to other
+    types of utility-interconnected systems (e.g. inverterbased microturbine and fuel
+    cells, induction and synchronous machines). However, technical review may be necessary
+    for other than inverter-based PV systems. Alternative testing procedures to evaluate
+    the performance of islanding prevention may be allowed by national standards and/or
+    grid codes.
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62116:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62116:2011
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62116'

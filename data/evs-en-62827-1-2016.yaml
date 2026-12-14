@@ -1,0 +1,92 @@
+---
+id: EVSEN6282712016
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Wireless Power Transfer
+  type: title-intro
+- language: en
+  script: Latn
+  content: Management
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Common Components'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Wireless Power Transfer - Management - Part 1: Common Components'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62827-1-2016
+docidentifier:
+- content: EVS-EN 62827-1:2016
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2016-12-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62827-1:2016 specifies common components of management for multiple
+    sources and devices in a wireless power transfer system, and justifies various
+    functions for wireless power transfer. This part of IEC 62827 defines the reference
+    models for possible configurations of a wireless power transfer system. The models
+    are specified in additional parts in more detail. This standard is applied to
+    a wireless power transfer system for audio, video and multimedia equipment.
+copyright:
+- from: '2016'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62827-1:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62827-1:2016
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 35.240.99
+    text: IT applications in other fields
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62827'
+    partnumber: '1'

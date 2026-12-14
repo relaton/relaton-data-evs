@@ -1,0 +1,85 @@
+---
+id: EVSEN60034142004
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Rotating electrical machines
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 14: Mechanical vibration of certain machines with shaft heights 56
+    mm and higher -- Measurement, evaluation and limits of vibration severity'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Rotating electrical machines - Part 14: Mechanical vibration of certain
+    machines with shaft heights 56 mm and higher -- Measurement, evaluation and limits
+    of vibration severity'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60034-14-2004
+docidentifier:
+- content: EVS-EN 60034-14:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Specifies the factory acceptance vibration test procedures and vibration
+    limits for certain electrical machines under specified conditions, when uncoupled
+    from any load or prime mover. Is applicable to d.c. and three-phase a.c. machines,
+    with shaft heights 56 mm and higher and a rated output up to 50 MW, at operational
+    speeds up to 15 000  per minute.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60034-14:2003
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60034-14:2004
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.160.01
+    text: Rotating machinery in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60034'
+    partnumber: '14'

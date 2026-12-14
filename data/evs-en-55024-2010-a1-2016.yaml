@@ -1,0 +1,82 @@
+---
+id: EVSEN550242010A12016
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Information technology equipment
+  type: title-intro
+- language: en
+  script: Latn
+  content: Immunity characteristics
+  type: title-main
+- language: en
+  script: Latn
+  content: Limits and methods of measurement
+  type: title-part
+- language: en
+  script: Latn
+  content: Information technology equipment - Immunity characteristics - Limits and
+    methods of measurement
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-55024-2010-a1-2016
+docidentifier:
+- content: EVS-EN 55024:2010/A1:2016
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Amendment for EN 55024:2010
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: CISPR 24:2010/A1:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 55024:2010/A1:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '55024'

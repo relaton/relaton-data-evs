@@ -1,0 +1,79 @@
+---
+id: EVSEN7992000
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Bar coding
+  type: title-intro
+- language: en
+  script: Latn
+  content: Symbology specifications
+  type: title-main
+- language: en
+  script: Latn
+  content: '"Code 128"'
+  type: title-part
+- language: en
+  script: Latn
+  content: Bar coding - Symbology specifications - "Code 128"
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-799-2000
+docidentifier:
+- content: EVS-EN 799:2000
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard - specifies the requirements for the bar code symbology known
+    as "Code 128"; - specifies "Code 128" symbology characteristics, data character
+    encodation, dimensions, tolerances, decoding algorithms and application-defined
+    parameters; - defines a subset of "Code 128" assigned to EAN International.
+copyright:
+- from: '2000'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 799:1995
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.040.50
+    text: Automatic identification and data capture techniques
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '799'

@@ -1,0 +1,80 @@
+---
+id: EVSEN6180452015
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Function blocks (FB) for process control and EDDL
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 5: EDDL Builtin library'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Function blocks (FB) for process control and EDDL - Part 5: EDDL Builtin
+    library'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61804-5-2015
+docidentifier:
+- content: EVS-EN 61804-5:2015
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61804 specifies the EDDL Builtin library and provides
+    the profiles of the various fieldbuses.
+copyright:
+- from: '2015'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61804-5:2015
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61804-5:2015
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61804'
+    partnumber: '5'

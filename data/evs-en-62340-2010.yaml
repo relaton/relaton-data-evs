@@ -1,0 +1,118 @@
+---
+id: EVSEN623402010
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Nuclear power plants
+  type: title-intro
+- language: en
+  script: Latn
+  content: Instrumentation and control systems important to safety
+  type: title-main
+- language: en
+  script: Latn
+  content: Requirements for coping with Common Cause Failure (CCF)
+  type: title-part
+- language: en
+  script: Latn
+  content: Nuclear power plants - Instrumentation and control systems important to
+    safety - Requirements for coping with Common Cause Failure (CCF)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62340-2010
+docidentifier:
+- content: EVS-EN 62340:2010
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-09-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'I&C systems important to safety may be designed using conventional hard-wired
+    equipment, computer-based equipment or by using a combination of both types of
+    equipment. This International Standard provides requirements and recommendations1
+    for the overall architecture of I&C systems, which may contain either or both
+    technologies. The scope of this standard is: a) to give requirements related to
+    the avoidance of CCF of I&C systems that perform category A functions; b) to additionally
+    require the implementation of independent I&C systems to overcome CCF, while the
+    likelihood of CCF is reduced by strictly applying the overall safety principles
+    of IEC SC 45A (notably IEC 61226, IEC 61513, IEC 60880 and IEC 60709); c) to give
+    an overview of the complete scope of requirements relevant to CCF, but not to
+    overlap with fields already addressed in other standards. These are referenced.  This
+    standard emphasises the need for the complete and precise specification of the
+    safety functions, based on the analysis of design basis accidents and consideration
+    of the main plant safety goals. This specification is the pre-requisite for generating
+    a comprehensive set of detailed requirements for the design of I&C systems to
+    overcome CCF. This standard provides principles and requirements to overcome CCF
+    by means which ensure independence2: a) between I&C systems performing diverse
+    safety functions within category A which contribute to the same safety target;
+    b) between I&C systems performing different functions from different categories
+    if e.g. a category B function is claimed as back-up of a category A function and;
+    c) between redundant channels of the same I&C system. The implementation of these
+    requirements leads to various types of defence against initiating CCF events.
+    Means to achieve protection against CCF are discussed in this standard in relation
+    to: a) susceptibility to internal plant hazards and external hazards; b) propagation
+    of physical effects in the hardware (e.g. high voltages); and c) avoidance of
+    specific faults and vulnerabilities within the I&C systems notably: 1) propagation
+    of functional failure in I&C systems or between different I&C systems (e.g. by
+    means of communication, fault or error on shared resources),2) existence of common
+    faults introduced during design or during system operation (e.g. maintenance induced
+    faults), 3) insufficient system validation so that the system behaviour in response
+    to input signal transients does not adequately correspond to the intended safety
+    functions, 4) insufficient qualification of the required properties of hardware,
+    insufficient verification of software components, or insufficient verification
+    of compatibility between replaced and existing system components.'
+copyright:
+- from: '2010'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62340:2007
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62340:2010
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 27.120.20
+    text: Nuclear power plants. Safety
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62340'

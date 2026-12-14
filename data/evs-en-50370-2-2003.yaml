@@ -1,0 +1,102 @@
+---
+id: EVSEN5037022003
+schema_version: v1.5.6
+fetched: '2026-12-14'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electromagnetic compatibility (EMC)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Product family standard for machine tools
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Immunity'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Electromagnetic compatibility (EMC) - Product family standard for machine
+    tools - Part 2: Immunity'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50370-2-2003
+docidentifier:
+- content: EVS-EN 50370-2:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-04-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard deals with the electromagnetic immunity of machine tools
+    designed exclusively for industrial and similar purposes that use electricity,
+    the rated voltage of the machine tool not exceeding 1 000 V a.c. or 1 500 V d.c.
+    between lines. Machine tools may incorporate motors, heating elements or their
+    combination, may contain electric or electronic circuitry, and may be powered
+    by the mains, or any other electrical power source. This immunity standard may
+    also be used for assessment of equipment used in other environments, which require
+    less stringent immunity levels (residential, light industry ) than the industrial
+    environment. This standard is not intended for the EMC conformity assessment of
+    modules to be placed on the marke tseparately.This standard is not intended for
+    complying with Machinery Directive 98/37/EC. Hence safetyconsiderations are not
+    covered by this standard. This standard does not cover fixed installations as
+    defined in the Guide to the Application of Directive 89/336/EEC, published by
+    the European Commission. This standard does not apply to apparatus intended to
+    be used in locations where special electromagneticconditions prevail, such as
+    the presence of high electromagnetic fields (e.g. in the vicinity of a broadcasttransmitting
+    station) or where high pulses occur on the power network (e.g. in a power generator
+    station). In these instances special mitigation measures may have to be employed.
+    Immunity requirements in the frequency range 0 Hz to 400 GHz are covered. No measurements
+    need to be performed at frequencies where no
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50370-2:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.080.01
+    text: Machine tools in general
+  - code: 33.100.20
+    text: Immunity
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50370'
+    partnumber: '2'
