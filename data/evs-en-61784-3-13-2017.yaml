@@ -1,0 +1,96 @@
+---
+id: EVSEN617843132017
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: Profiles
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-13: Functional safety fieldbuses -- Additional specifications for
+    CPF 13'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - Profiles - Part 3-13: Functional safety
+    fieldbuses -- Additional specifications for CPF 13'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61784-3-13-2017
+docidentifier:
+- content: EVS-EN 61784-3-13:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 61784-3-13:2016 specifies a safety communication layer (services and
+    protocol) based on CPF 13 of IEC 61784-2 and IEC 61158 Type 13. It identifies
+    the principles for functional safety communications defined in IEC 61784-3 that
+    are relevant for this safety communication layer. This safety communication layer
+    is intended for implementation in safety devices only. This second edition cancels
+    and replaces the first edition published in 2010. This edition constitutes a technical
+    revision. The main changes with respect to the previous edition are listed below:-
+    change of trade name to openSAFETY;- addition of Slim Safety PDU;- addition of
+    SOD CRC;- addition of SSDO block transfer services;- addition of connection valid
+    bit to SPDO;- addition of number of retries for reset guarding;- addition of user
+    parameters that are writeable at any time;- corrections and editorial improvements.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61784-3-13:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61784-3-13:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61784'
+    partnumber: 3-13

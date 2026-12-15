@@ -1,0 +1,85 @@
+---
+id: EVSEN629252017
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Concentrator photovoltaic (CPV) modules
+  type: title-intro
+- language: en
+  script: Latn
+  content: Thermal cycling test to differentiate increased thermal fatigue durability
+  type: title-main
+- language: en
+  script: Latn
+  content: Concentrator photovoltaic (CPV) modules - Thermal cycling test to differentiate
+    increased thermal fatigue durability
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62925-2017
+docidentifier:
+- content: EVS-EN 62925:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-16'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62108:2016 defines a test sequence that will quickly uncover CPV module
+    failures that have been associated with field exposure to thermal cycling for
+    many years. This document was specifically developed to relate to thermal fatigue
+    failure of the HCPV die-attach, however, it also applies, to some extent, to all
+    thermal fatigue related failure mechanisms for the assemblies submitted to test.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62925:2016
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62925:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62925'

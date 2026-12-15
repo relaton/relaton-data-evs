@@ -1,0 +1,100 @@
+---
+id: EVSENIEC6196712019
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Integrated circuits
+  type: title-intro
+- language: en
+  script: Latn
+  content: Measurement of electromagnetic emissions
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: General conditions and definitions'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Integrated circuits - Measurement of electromagnetic emissions - Part
+    1: General conditions and definitions'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-61967-1-2019
+docidentifier:
+- content: EVS-EN IEC 61967-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-03-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 61967 provides general information and definitions on
+    the measurement of conducted and radiated electromagnetic disturbances from integrated
+    circuits. It also provides a description of measurement conditions, test equipment
+    and set-up as well as the test procedures and content of the test reports. Test
+    method comparison tables are included in Annex A to assist in selecting the appropriate
+    measurement method(s).The object of this document is to describe general conditions
+    in order to establish a uniform testing environment and to obtain a quantitative
+    measure of RF disturbances from integrated circuits (IC). Critical parameters
+    that are expected to influence the test results are described. Deviations from
+    this document are noted explicitly in the individual test report. The measurement
+    results can be used for comparison or other purposes.Measurement of the voltage
+    and current of conducted RF emissions or radiated RF disturbances, coming from
+    an integrated circuit under controlled conditions, yields information about the
+    potential for RF disturbances in an application of the integrated circuit.The
+    applicable frequency range is described in each part of IEC 61967.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61967-1:2018
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 61967-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '31.200'
+    text: Integrated circuits. Microelectronics
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61967'
+    partnumber: '1'

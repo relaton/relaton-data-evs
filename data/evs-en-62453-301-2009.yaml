@@ -1,0 +1,96 @@
+---
+id: EVSEN624533012009
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Field device tool (FDT) interface specification
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 301: Communication profile integration -- IEC 61784 CPF 1'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Field device tool (FDT) interface specification - Part 301: Communication
+    profile integration -- IEC 61784 CPF 1'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62453-301-2009
+docidentifier:
+- content: EVS-EN 62453-301:2009
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2010-01-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Communication Profile Family 1 (commonly known as FOUNDATION™ Fieldbus1)
+    defines communication profiles based on IEC 61158-2, Type 1, IEC 61158-3-1, IEC
+    61158-4-1, IEC 61158-5-5, IEC 61158-5-9, IEC 61158-6-5, and IEC 61158-6-9. The
+    basic profiles CP 1/1 (FF H1) and CP 1/2 (FF HSE) are defined in IEC 61784-1.
+    This part of IEC 62453 provides information for integrating the FOUNDATION™ Fieldbus
+    (FF) protocol into the FDT standard (IEC 62453-2).  The standard describes communication
+    definitions, protocol specific extensions and the means for block (e.g. transducer,
+    resource or function blocks) representation.  The new protocol specific definitions
+    are based on FF-specifications for H1 and HSE protocols. Furthermore, the definitions
+    contain information that is needed by systems to configure FF devices.  The scope
+    is limited to FOUNDATION™ Fieldbus device and system specific definitions.
+copyright:
+- from: '2009'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62453-301:2009
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62453-301:2009
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 25.040.40
+    text: Industrial process measurement and control
+  - code: 35.100.05
+    text: Multilayer applications
+  - code: '35.110'
+    text: Networking
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62453'
+    partnumber: '301'

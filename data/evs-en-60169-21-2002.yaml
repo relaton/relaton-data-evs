@@ -1,0 +1,89 @@
+---
+id: EVSEN60169212002
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Radio-frequency connectors
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 21: Two types of radio-frequency connectors with inner diameter of
+    outer conductor 9,5 mm (0,374 in) with different versions of screw coupling --
+    Characteristic impedance 50 ohms (types SC-A and SC-B)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Radio-frequency connectors - Part 21: Two types of radio-frequency connectors
+    with inner diameter of outer conductor 9,5 mm (0,374 in) with different versions
+    of screw coupling -- Characteristic impedance 50 ohms (types SC-A and SC-B)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60169-21-2002
+docidentifier:
+- content: EVS-EN 60169-21:2002
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-01-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This specification standardizes the interface and ratings of two versions
+    of a medium size r.f. connector for use with flexible and semi-rigid cables.The
+    connectors are recommended to be utilized in medium power and low reflection applications
+    up to 11 GHz.The dielectric filled interface is especially beneficial in applications
+    involving severe environmental exposure.
+copyright:
+- from: '2002'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60169-21:1985 + A1:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60169-21:1997
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.120.30
+    text: RF connectors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60169'
+    partnumber: '21'

@@ -1,0 +1,91 @@
+---
+id: EVSENIEC602551812019
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Measuring relays and protection equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 181: Functional requirements for frequency protection'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Measuring relays and protection equipment - Part 181: Functional requirements
+    for frequency protection'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60255-181-2019
+docidentifier:
+- content: EVS-EN IEC 60255-181:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-05-02'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60255 specifies the minimum requirements for functional
+    and performance evaluation of frequency protection. This document also defines
+    how to document and publish performance test results.This document covers the
+    functions based on frequency measurement or rate of change of frequency measurements.
+    This document also covers frequency protection where additional blocking elements
+    are used.This document defines the influencing factors that affect the accuracy
+    under steady state conditions and performance characteristics during dynamic conditions.
+    The test methodologies for verifying performance characteristics and accuracy
+    are also included in thisdocument.The frequency functions covered by this document
+    are shown in Table 1.
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60255-181:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60255-181:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.70
+    text: Relays
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60255'
+    partnumber: '181'

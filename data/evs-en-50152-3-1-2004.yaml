@@ -1,0 +1,87 @@
+---
+id: EVSEN50152312004
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Particular requirements for a.c.switchgear -- Part 3-1: Measurement, control
+    and protection devices for specific use in a.c. traction'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Fixed installations - Particular requirements for
+    a.c.switchgear -- Part 3-1: Measurement, control and protection devices for specific
+    use in a.c. traction'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50152-3-1-2004
+docidentifier:
+- content: EVS-EN 50152-3-1:2004
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: EN 50152-3-1 provides assistance, guidance and requirements in the design
+    of protection, control and measuring systems in a.c. installations at traction
+    voltages (see EN 50163) intended to provide a power supply to traction systems.
+    This application guide identifies the characteristics and parameters of equipment
+    used in the measurement, control and protection of a.c. traction systems. Guidance
+    is given in the correct use of protection.
+copyright:
+- from: '2004'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50152-3-1:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.130.01
+    text: Switchgear and controlgear in general
+  - code: '29.280'
+    text: Electric traction equipment
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50152'
+    partnumber: 3-1

@@ -1,0 +1,95 @@
+---
+id: EVSEN6243972012
+schema_version: v1.5.6
+fetched: '2026-12-15'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Industrial communication networks
+  type: title-intro
+- language: en
+  script: Latn
+  content: High availability automation networks
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Ring-based Redundancy Protocol (RRP)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Industrial communication networks - High availability automation networks
+    - Part 7: Ring-based Redundancy Protocol (RRP)'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62439-7-2012
+docidentifier:
+- content: EVS-EN 62439-7:2012
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2012-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: The IEC 62439 series of standards is applicable to high-availability automation
+    networks based on the ISO/IEC 8802-3:2000 (Ethernet) technology. This part of
+    the IEC 62439 series specifies a redundancy protocol that is based on a ring topology,
+    in which the redundancy protocol is executed at the end nodes, as opposed to being
+    built into the switches. Each node detects link failure and link establishment
+    using mediasensing technologies, and shares the link information with the other
+    nodes, to guarantee fast connectivity recovery times. The nodes have equal RRP
+    network management functions.
+copyright:
+- from: '2012'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62439-7:2011
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62439-7:2012
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '25.040'
+    text: Industrial automation systems
+  - code: '35.040'
+    text: Information coding
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62439'
+    partnumber: '7'
