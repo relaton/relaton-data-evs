@@ -1,0 +1,91 @@
+---
+id: EVSEN6235172017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Power systems management and associated information exchange
+  type: title-intro
+- language: en
+  script: Latn
+  content: Data and communications security
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 7: Network and system management (NSM) data object models'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Power systems management and associated information exchange - Data and
+    communications security - Part 7: Network and system management (NSM) data object
+    models'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62351-7-2017
+docidentifier:
+- content: EVS-EN 62351-7:2017
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard defines network and system management (NSM)
+    data object models that are specific to power system operations. These NSM data
+    objects will be used to monitor the health of networks and systems, to detect
+    possible security intrusions, and to manage the performance and reliability of
+    the information infrastructure. The goal is to define a set of Abstract Objects
+    that will allow the remote monitoring of the health and condition of IEDs (Intelligent
+    Electronic Devices), RTUs (Remote Terminal Units), DER (Distributed Energy Resources)
+    systems and other systems that are important to the power system operations.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62351-7:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62351-7:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62351'
+    partnumber: '7'

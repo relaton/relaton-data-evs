@@ -1,0 +1,100 @@
+---
+id: EVSENIEC634072026
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Conductive charging of electric vehicles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Contact interface for automated connection device (ACD)
+  type: title-main
+- language: en
+  script: Latn
+  content: Conductive charging of electric vehicles - Contact interface for automated
+    connection device (ACD)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-63407-2026
+docidentifier:
+- content: EVS-EN IEC 63407:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document is applicable to automatic couplers, consisting of an automated
+    connection device (ACD) and an ACD counterpart, of standardized configuration,
+    intended for use in electric vehicle conductive charging systems which incorporate
+    control means, with rated operating voltage up to 1 500 V DC. This document applies
+    to high power DC interfaces intended for use in isolated conductive charging systems,
+    for circuits specified in IEC 61851-23-1. The requirements of this document apply
+    only to automatic couplers defined in Annex A, Annex B, Annex C and Annex D of
+    this document. The ACDs covered by this document are used only in charging mode 4,
+    according to case D (IEC 61851-23-1:2026, 3.1.201) or case E (IEC 61851-23-1:2026, 3.1.202).
+    This document describes the requirements for automatic couplers in regard of safety,
+    function and testing. This document describes basic parameters that can be standardized
+    for different automatic couplers. Automatic couplers following these standardized
+    parameters will have the benefit of being compatible, even if they are based on
+    different technologies. This document does not apply to solutions based on a vehicle
+    connector described in IEC 62196-3 or in IEC TS 63379 driven by an automatic mechanism,
+    as, for instance, a robotic arm. This document does not apply to ACD systems described
+    in IEC TS 61851-26.This document does not cover all safety aspects related to
+    maintenance.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 63407:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 63407:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.30
+    text: Plugs, socket-outlets, couplers
+  - code: '43.120'
+    text: Electric road vehicles
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '63407'

@@ -1,0 +1,88 @@
+---
+id: EVSEN629272017
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for static synchronous compensator
+    (STATCOM)
+  type: title-intro
+- language: en
+  script: Latn
+  content: Electrical Testing
+  type: title-main
+- language: en
+  script: Latn
+  content: Voltage sourced converter (VSC) valves for static synchronous compensator
+    (STATCOM) - Electrical Testing
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62927-2017
+docidentifier:
+- content: EVS-EN 62927:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-11-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62927:2017 applies to self-commutated valves, for use in voltage sourced
+    converter (VSC) for static synchronous compensator (STATCOM). It is restricted
+    to electrical type and production tests.The tests specified in this document are
+    based on air insulated valves. For other types of valves, the test requirements
+    and acceptance criteria are agreed between the purchaser and the supplier.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62927:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62927:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '29.200'
+    text: Rectifiers. Converters. Stabilized power supply
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62927'

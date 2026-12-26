@@ -1,0 +1,89 @@
+---
+id: EVSEN290082011
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Glass bottles
+  type: title-intro
+- language: en
+  script: Latn
+  content: Verticality
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method (ISO 9008:1991)
+  type: title-part
+- language: en
+  script: Latn
+  content: Glass bottles - Verticality - Test method (ISO 9008:1991)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-29008-2011
+docidentifier:
+- content: EVS-EN 29008:2011
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2011-04-05'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a test method for determination of
+    the verticality of glass bottles. NOTE 1 Deviation from the vertical axis may
+    Cause difficulties on fast-filling lines. This test method determines not only
+    the deviation of the whole body from the vertical, but also the combined effect
+    of various deformations which may also be present, e.g. the deviation of the neck
+    from vertical, offset finish and ovality of the finish (ring).
+copyright:
+- from: '2011'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 9008:1991
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 29008:1994
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '55.100'
+    text: Bottles. Pots. Jars
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '29008'

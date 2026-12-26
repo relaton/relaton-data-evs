@@ -1,0 +1,98 @@
+---
+id: EVSENISO1901412026
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Earth-moving machinery
+  type: title-intro
+- language: en
+  script: Latn
+  content: Functional safety - Part 1: Methodology to determine safety-related parts
+    of the control system and performance requirements (ISO 19014-1:2026)
+  type: title-main
+- language: en
+  script: Latn
+  content: Earth-moving machinery - Functional safety - Part 1: Methodology to determine
+    safety-related parts of the control system and performance requirements (ISO 19014-1:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-19014-1-2026
+docidentifier:
+- content: EVS-EN ISO 19014-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-15'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies a methodology for the determination of performance
+    levels required for earth-moving machinery as defined in ISO 6165:2022.NOTE 1 For
+    controls determined to be safety-related, the characteristics for architecture,
+    hardware, software, environmental requirements, and performance are covered by
+    other parts in the ISO 19014 series.NOTE 2 The ISO 19014 series covers the significant
+    hazards caused by the failure of a safety control system and excludes hazards
+    arising from the equipment itself (for example, electric shock or fire).To cover
+    all the relevant safety requirements for the products in its scope, this document
+    is used in combination with ISO 19014-2:2026, ISO 19014-3:2026, ISO 19014-4:2026,
+    and ISO 19014-5:2026.This document does not apply to other controls that are not
+    safety control systems (SCS) and that do not mitigate a hazard or perform a control
+    function, and where the operator would be aware of a failure (e.g. windscreen
+    wipers, head lights, cab light).NOTE 3 A list of safety control systems is included
+    in Annex B.NOTE 4 Audible warnings are excluded from the requirements of diagnostic
+    coverage.This document is not applicable to earth-moving machinery manufactured
+    before the date of its publication.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 19014-1:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 19014-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '53.100'
+    text: Earth-moving machinery
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '19014'
+    partnumber: '1'

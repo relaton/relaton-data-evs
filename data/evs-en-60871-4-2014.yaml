@@ -1,0 +1,96 @@
+---
+id: EVSEN6087142014
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shunt capacitors for AC power systems having a rated voltage above 1 000
+    V
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 4: Internal fuses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Shunt capacitors for AC power systems having a rated voltage above 1 000
+    V - Part 4: Internal fuses'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60871-4-2014
+docidentifier:
+- content: EVS-EN 60871-4:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 60871-4:2014 applies to internal fuses which are designed to isolate
+    faulty capacitor elements, in order to allow operation of the remaining parts
+    of that capacitor unit and the bank in which the capacitor unit is connected.
+    Such fuses are not a substitute for a switching device such as a circuit-breaker,
+    or for external protection of the capacitor bank or any part thereof. The object
+    of this part of IEC 60871 is to formulate requirements regarding performance and
+    testing and to provide a guide for coordination of fuse protection. This second
+    edition cancels and replaces the first edition published in 1996. This edition
+    constitutes a technical revision. This edition includes the following significant
+    technical changes with respect to the previous edition: The disconnecting requirements
+    have been modified. Keywords: internal fuses, faulty capacitor elements, fuse
+    protection'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60871-4:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60871-4:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.240.99
+    text: Other equipment related to power transmission and distribution networks
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60871'
+    partnumber: '4'

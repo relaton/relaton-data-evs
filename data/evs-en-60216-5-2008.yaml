@@ -1,0 +1,94 @@
+---
+id: EVSEN6021652008
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Electrical insulating materials
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Thermal endurance properties -- Part 5: Determination of relative thermal
+    endurance index (RTE) of an insulating material'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Electrical insulating materials - Thermal endurance properties -- Part
+    5: Determination of relative thermal endurance index (RTE) of an insulating material'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60216-5-2008
+docidentifier:
+- content: EVS-EN 60216-5:2008
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 60216 specifies the experimental and calculation procedures
+    to be used for deriving the relative thermal endurance index of a material from
+    experimental data obtained in accordance with the instructions of IEC 60216-1
+    and IEC 60216-2. The calculation procedures are supplementary to those of IEC
+    60216-3. Guidance is also given for assessment of thermal ageing after a single
+    fixed time and temperature, without extrapolation. The experimental data may in
+    principle be obtained using destructive, non-destructive or proof tests, although
+    destructive tests have been much more extensively employed. Data obtained from
+    non-destructive or proof tests may be “censored”, in that measurement of times
+    taken to reach the endpoint may have been terminated at some point after the median
+    time but before all specimens have reached end-point (see IEC 60216-1).
+copyright:
+- from: '2008'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60216-5:2008
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60216-5:2008
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '19.020'
+    text: Test conditions and procedures in general
+  - code: '29.020'
+    text: Electrical engineering in general
+  - code: 29.035.01
+    text: Insulating materials in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60216'
+    partnumber: '5'

@@ -1,0 +1,84 @@
+---
+id: EVSEN619705012006
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) Part
+    501: Common Information Model Resource Description Framework (CIM RDF) schema'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Energy management system application program interface (EMS-API) Part
+    501: Common Information Model Resource Description Framework (CIM RDF) schema'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61970-501-2006
+docidentifier:
+- content: EVS-EN 61970-501:2006
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2006-10-06'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This International Standard specifies a Component Interface Specification
+    (CIS) for energy management systems application program interfaces. This part
+    of IEC 61970 specifies the format and rules for producing a machine readable form
+    of the Common Information Model (CIM) as specified in the IEC 61970-301 standard.
+    It describes a CIM vocabulary to support the data access facility and associated
+    CIM semantics.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61970-501:2006
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61970-501:2006
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '33.200'
+    text: Telecontrol. Telemetering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61970'
+    partnumber: '501'

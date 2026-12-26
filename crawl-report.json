@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "records_seen": 33659,
+    "records_enumerated": 33659,
+    "records_skipped": 30815,
+    "records_fetched": 2842,
+    "records_unchanged": 0,
+    "records_written": 2842,
+    "records_failed": 2,
+    "records_unindexed": 2,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {
+    "UpstreamError": 2
+  },
+  "lists": {
+    "failed": [
+      {
+        "id": "evs-en-16603-50-14-2014",
+        "url": "https://www.evs.ee/en/evs-en-16603-50-14-2014",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-16603-50-14-2014"
+      },
+      {
+        "id": "evs-en-iso-12967-3-2020",
+        "url": "https://www.evs.ee/en/evs-en-iso-12967-3-2020",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-iso-12967-3-2020"
+      }
+    ],
+    "unindexed": [
+      {
+        "file": "data/evs-en-300-113-2-v1-2-1-2003.yaml",
+        "id": "EVS-EN 300 113 -2 V1.2.1:2003",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'kuni', 'to', 'ED', 'ed.', ':', 'AMD', 'AC'] at line 1 char 16."
+      },
+      {
+        "file": "data/evs-en-301-841-2-v1-1-12004.yaml",
+        "id": "EVS-EN 301 841-2 V1.1.12004",
+        "error": "Failed to match: expected one of [[\\x30-\\x39], ':', ' ', '+', '/'] at line 1 char 22."
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T20:06:50+00:00",
+  "finished_at": "2026-12-26T01:08:07+00:00",
+  "duration_seconds": 18076.855,
+  "version": 1,
+  "dataset": "evs",
+  "repository": "relaton/relaton-data-evs",
+  "run_id": "51840785622",
+  "source_revision": "6549fa5299e42b2d8849ec729ae6996731868c64",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 33477,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 33477,
+    "slept": 11588.884,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

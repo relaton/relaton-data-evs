@@ -1,0 +1,85 @@
+---
+id: EVSEN50065222003
+schema_version: v1.5.6
+fetched: '2026-12-25'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz Part 2-2: Immunity requirements for mains communications equipment
+    and systems operating in the range of frequencies 95 kHz to 148,5 kHz and intended
+    for use in industrial environments'
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Signalling on low-voltage electrical installations in the frequency range
+    3 kHz to 148,5 kHz Part 2-2: Immunity requirements for mains communications equipment
+    and systems operating in the range of frequencies 95 kHz to 148,5 kHz and intended
+    for use in industrial environments'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50065-2-2-2003
+docidentifier:
+- content: EVS-EN 50065-2-2:2003
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2003-06-01'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This standard applies to electrical equipment using signals in the frequency
+    range 95 kHz to 148,5 kHz to transmit or receive information on low voltage electrical
+    systems, in industrial environments. In the case of equipment which includes functions
+    other than the transmission or reception of information on low voltage electrical
+    supplies, this standard applies only to that part of the equipment intended for
+    such transmission or reception of information
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50065-2-2:2003
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.040.30
+    text: Switching and signalling systems
+  - code: 33.100.01
+    text: Electromagnetic compatibility in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50065'
+    partnumber: 2-2

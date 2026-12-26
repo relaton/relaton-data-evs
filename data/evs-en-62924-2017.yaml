@@ -1,0 +1,89 @@
+---
+id: EVSEN629242017
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Fixed installations
+  type: title-main
+- language: en
+  script: Latn
+  content: Stationary energy storage system for DC traction systems
+  type: title-part
+- language: en
+  script: Latn
+  content: Railway applications - Fixed installations - Stationary energy storage
+    system for DC traction systems
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-62924-2017
+docidentifier:
+- content: EVS-EN 62924:2017
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2017-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: IEC 62924:2017 specifies the requirements and test methods for a stationary
+    energy storage system to be introduced as a trackside installation and used in
+    a power supply network of a DC electrified railway. This system can take electrical
+    energy from the DC power supply network, store the energy, and supply the energy
+    back to the DC power supply network when necessary.
+copyright:
+- from: '2017'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62924:2017
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 62924:2017
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62924'

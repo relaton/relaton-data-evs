@@ -1,7 +1,7 @@
 ---
 id: EVSEN6066912001IS12009
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-25'
 type: standard
 title:
 - language: en
@@ -39,6 +39,16 @@ abstract:
 - language: en
   script: Latn
   content: Corrigendum to EVS-EN 60669-1:2001/.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
 relation:
 - type: adoptedFrom
   bibitem:
@@ -57,3 +67,5 @@ ext:
   structuredidentifier:
   - agency:
     - EVS
+    docnumber: '60669'
+    partnumber: '1'
