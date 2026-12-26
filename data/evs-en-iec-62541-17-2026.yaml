@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC62541172026
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -54,8 +54,8 @@ abstract:
     might also define AliasNames for Nodes in other Servers that do not support AliasNames.
     A GDS may be constructed that would automatically aggregate all AliasNames that
     are defined on any Server that has registered with the GDS. In this case the GDS
-    also provides the lookup mechanism for Clients at a well-known endpoint and address.The
-    GDS functionality for AliasNames is formally defined in Annex B.
+    also provides the lookup mechanism for Clients at a well-known endpoint and address.
+    The GDS functionality for AliasNames is formally defined in Annex B.
 copyright:
 - from: '2026'
   owner:

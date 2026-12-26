@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC61158642019
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -47,26 +47,26 @@ abstract:
   script: Latn
   content: The fieldbus application layer (FAL) provides user programs with a means
     to access the fieldbus communication environment. In this respect, the FAL can
-    be viewed as a “window between corresponding application programs.”This part of
-    IEC 61158 provides common elements for basic time-critical and non-time-critical
+    be viewed as a “window between corresponding application programs.” This part
+    of IEC 61158 provides common elements for basic time-critical and non-time-critical
     messaging communications between application programs in an automation environment
     and material specific to Type 4 fieldbus. The term “time-critical” is used to
     represent the presence of a time-window, within which one or more specified actions
     are required to be completed with some defined level of certainty. Failure to
     complete specified actions within the time window risks failure of the applications
     requesting the actions, with attendant risk to equipment, plant and possibly human
-    life.This International Standard specifies interactions between remote applications
+    life. This International Standard specifies interactions between remote applications
     and defines the externally visible behavior provided by the Type 4 fieldbus application
-    layer in terms ofa) the formal abstract syntax defining the application layer
-    protocol data units conveyed between communicating application entities;b) the
+    layer in terms of a) the formal abstract syntax defining the application layer
+    protocol data units conveyed between communicating application entities; b) the
     transfer syntax defining encoding rules that are applied to the application layer
-    protocol data units;c) the application context state machine defining the application
-    service behavior visiblebetween communicating application entities;d) the application
+    protocol data units; c) the application context state machine defining the application
+    service behavior visible between communicating application entities; d) the application
     relationship state machines defining the communication behavior visible between
-    communicating application entities.The purpose of this document is to define the
-    protocol provided to1) define the wire-representation of the service primitives
-    defined in IEC 61158-5-4, and2) define the externally visible behavior associated
-    with their transfer.This document specifies the protocol of the Type 4 fieldbus
+    communicating application entities. The purpose of this document is to define
+    the protocol provided to 1) define the wire-representation of the service primitives
+    defined in IEC 61158-5-4, and 2) define the externally visible behavior associated
+    with their transfer. This document specifies the protocol of the Type 4 fieldbus
     application layer, in conformance with the OSI Basic Reference Model (ISO/IEC
     7498-1) and the OSI application layer structure (ISO/IEC 9545).
 copyright:

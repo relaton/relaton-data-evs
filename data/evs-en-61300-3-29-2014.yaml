@@ -1,0 +1,101 @@
+---
+id: EVSEN613003292014
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Fibre optic interconnecting devices and passive components
+  type: title-intro
+- language: en
+  script: Latn
+  content: Basic test and measurement procedures
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3-29: Examinations and measurements -- Spectral transfer characteristics
+    of DWDM devices'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Fibre optic interconnecting devices and passive components - Basic test
+    and measurement procedures - Part 3-29: Examinations and measurements -- Spectral
+    transfer characteristics of DWDM devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61300-3-29-2014
+docidentifier:
+- content: EVS-EN 61300-3-29:2014
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2014-08-04'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'IEC 61300-3-29:2014 identifies two basic measurement methods for characterizing
+    the spectral transfer functions of DWDM devices. The transfer functions are the
+    functions of transmittance dependent of wavelengths. In this standard, optical
+    attenuations are also used. The transfer functions can be used to produce measurements
+    of insertion loss (IL), polarization dependent loss (PDL), isolation, centre wavelength,
+    bandwidth (BW) and other optical performances. This second edition cancels and
+    replaces the first edition published in 2005. It constitutes a technical revision.
+    This edition includes the following significant technical changes with respect
+    to the previous edition: - terms and definitions have been added and reconsidered
+    in order to be harmonized with IEC 62074-1; - characterizations of the device
+    under test have been reviewed; - details to be specified have been reconsidered.
+    Keywords: spectral transfer functions of DWDM devices, measurements of insertion
+    loss (IL), polarization dependent loss (PDL), isolation, centre wavelength, bandwidth
+    (BW).'
+copyright:
+- from: '2014'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61300-3-29:2014
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61300-3-29:2014
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 33.180.20
+    text: Fibre optic interconnecting devices
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61300'
+    partnumber: 3-29

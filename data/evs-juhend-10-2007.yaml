@@ -1,7 +1,7 @@
 ---
 id: EVSJUHEND102007
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -46,11 +46,21 @@ abstract:
     liiniprotokolli kasutava helistaja numbri kuvamise teenuse esituse CLIP (Calling
     Line Identification Presentation) üldkasutatavas kommuteeritavas telefonivõrgus
     (ÜKTV). Juhendi alusel valitakse suvandeid kasutamaks ETSI standardeid [3–5] Eesti
-    telefonivõrkudes enamkasutavate telefonijaamade puhul.Juhend on jaotatud kaheks
+    telefonivõrkudes enamkasutavate telefonijaamade puhul. Juhend on jaotatud kaheks
     osaks, esimeses osas määratletakse protokollistik juhuks, kui kasutajaterminal
     (telefoniaparaat) on rahuseisundis (toru hargil, on hook). Teises osas määratletakse
     protokollistik juhuks, kui kasutajaterminal on hõiveseisundis (toru võetud, off
     hook).
+copyright:
+- from: '2007'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
 place:
 - city: Tallinn
 ext:
@@ -67,3 +77,4 @@ ext:
   structuredidentifier:
   - agency:
     - EVS
+    docnumber: '10'

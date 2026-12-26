@@ -1,7 +1,7 @@
 ---
 id: EVSEN1553112022
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -49,30 +49,30 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 1.1  Interfaces specified by this document1.1.1  Business ContextReal-time
+  content: '1.1  Interfaces specified by this document 1.1.1  Business Context Real-time
     information may be exchanged between a number of different organisations, or between
     different systems belonging to the same organisation. Key interfaces include the
-    following:-  Between public transport vehicle control centres - generally, for
-    fleet and network management.-  Between a control centre and an information provision
+    following: -  Between public transport vehicle control centres - generally, for
+    fleet and network management. -  Between a control centre and an information provision
     system - generally, to provide operational information for presentation to the
-    public.-  Between information provision systems - generally, sharing information
-    to ensure that publicly available information is complete and comprehensive.-  Between
+    public. -  Between information provision systems - generally, sharing information
+    to ensure that publicly available information is complete and comprehensive. -  Between
     information provision systems - and data aggregation systems that collect and
     integrate data from many different sources and different types of data supplier
-    and then distribute it onwards.-  Between information provision systems and passenger
-    information devices such as mobile phones, web browsers, etc.Annex B describes
-    the business context for SIRI in more detail.SIRI is intended for wide scale,
+    and then distribute it onwards. -  Between information provision systems and passenger
+    information devices such as mobile phones, web browsers, etc. Annex B describes
+    the business context for SIRI in more detail. SIRI is intended for wide scale,
     distributed deployment by a wide variety of installations. In such circumstances
     it is often not practical to upgrade all the systems at the same time. SIRI therefore
     includes a formal versioning system that allows for the concurrent operation of
-    different levels at the same time and a disciplined upgrade process.In this general
+    different levels at the same time and a disciplined upgrade process. In this general
     framework, SIRI defines a specific set of concrete functional services. The services
     separate the communication protocols from the message content (‘functional services’).
     This allows the same functional content to be exchanged using different transport
-    mechanisms, and different patterns of exchange. Figure 1 below shows this diagrammatically.1.1.2  SIRI
-    CommunicationsSIRI provides a coherent set of functional services for exchanging
-    data for different aspects of PT operation. A common data model, based on Transmodel
-    6.0, is used across all services.
+    mechanisms, and different patterns of exchange. Figure 1 below shows this diagrammatically.
+    1.1.2  SIRI Communications SIRI provides a coherent set of functional services
+    for exchanging data for different aspects of PT operation. A common data model,
+    based on Transmodel 6.0, is used across all services.'
 copyright:
 - from: '2022'
   owner:

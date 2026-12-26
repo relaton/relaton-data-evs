@@ -1,12 +1,12 @@
 {
   "counts": {
-    "records_seen": 33659,
-    "records_enumerated": 33659,
-    "records_skipped": 30815,
-    "records_fetched": 2842,
+    "records_seen": 33966,
+    "records_enumerated": 33966,
+    "records_skipped": 21235,
+    "records_fetched": 12731,
     "records_unchanged": 0,
-    "records_written": 2842,
-    "records_failed": 2,
+    "records_written": 12731,
+    "records_failed": 0,
     "records_unindexed": 2,
     "records_pruned": 0,
     "prune_refused": 0,
@@ -15,26 +15,9 @@
     "files_written": 0
   },
   "timings": {},
-  "upstream_errors": {
-    "UpstreamError": 2
-  },
+  "upstream_errors": {},
   "lists": {
-    "failed": [
-      {
-        "id": "evs-en-16603-50-14-2014",
-        "url": "https://www.evs.ee/en/evs-en-16603-50-14-2014",
-        "phase": "fetch",
-        "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-16603-50-14-2014"
-      },
-      {
-        "id": "evs-en-iso-12967-3-2020",
-        "url": "https://www.evs.ee/en/evs-en-iso-12967-3-2020",
-        "phase": "fetch",
-        "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-iso-12967-3-2020"
-      }
-    ],
+    "failed": [],
     "unindexed": [
       {
         "file": "data/evs-en-300-113-2-v1-2-1-2003.yaml",
@@ -51,14 +34,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-25T20:06:50+00:00",
-  "finished_at": "2026-12-26T01:08:07+00:00",
-  "duration_seconds": 18076.855,
+  "started_at": "2026-12-26T19:09:02+00:00",
+  "finished_at": "2026-12-26T23:47:05+00:00",
+  "duration_seconds": 16683.728,
   "version": 1,
   "dataset": "evs",
   "repository": "relaton/relaton-data-evs",
-  "run_id": "51840785622",
-  "source_revision": "6549fa5299e42b2d8849ec729ae6996731868c64",
+  "run_id": "51994319072",
+  "source_revision": "837df4913e088cffdd4892f3646dc4962c733007",
   "options": {
     "output": ".",
     "limit": null,
@@ -77,14 +60,14 @@
     "positionals": []
   },
   "http": {
-    "requests": 33477,
+    "requests": 31459,
     "retries": 0,
     "throttled": 0
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 33477,
-    "slept": 11588.884,
+    "requests": 31459,
+    "slept": 14206.884,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false

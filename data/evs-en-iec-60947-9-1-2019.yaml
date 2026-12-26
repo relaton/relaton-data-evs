@@ -1,0 +1,99 @@
+---
+id: EVSENIEC60947912019
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Low-voltage switchgear and controlgear
+  type: title-intro
+- language: en
+  script: Latn
+  content: 'Part 9-1: Active arc-fault mitigation systems'
+  type: title-main
+- language: en
+  script: Latn
+  content: Arc quenching devices
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Low-voltage switchgear and controlgear - Part 9-1: Active arc-fault mitigation
+    systems - Arc quenching devices'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-60947-9-1-2019
+docidentifier:
+- content: EVS-EN IEC 60947-9-1:2019
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2019-06-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This part of IEC 60947 covers low-voltage arc quenching devices, hereinafter
+    referred to as AQDs, which are intended to eliminate arc-faults in low-voltage
+    assemblies (typically lowvoltage switchgear and controlgear assemblies in accordance
+    with the IEC 61439 series), by creating a lower impedance current path, to cause
+    the arcing current to transfer to the new current path. This new current path
+    is maintained until a short-circuit protection device (SCPD) interrupts the short-circuit
+    current. AQDs are installed in low-voltage assemblies, connected to the main circuit,
+    preferably as close as possible to all primary power sources. Their rated voltage
+    does not exceed 1 000 V AC or 1 500 V DC. This document does not cover: • sensors
+    intended to detect arc-faults; • devices intended to trigger the functioning of
+    the arc quenching device; • devices intended to interrupt arc-fault current; •
+    special requirements for AQDs for use in explosive atmospheres (e.g. ATEX).'
+copyright:
+- from: '2019'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 60947-9-1:2019
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 60947-9-1:2019
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.40
+    text: Switches
+  - code: 29.130.20
+    text: Low voltage switchgear and controlgear
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60947'
+    partnumber: '9'

@@ -1,7 +1,7 @@
 ---
 id: EVSENISO1916822022
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -51,13 +51,13 @@ abstract:
   content: 'This document specifies an extension to the Geospatial API for Features —
     Part 1: Core standard that defines the behaviour of a server that supports the
     ability to present geometry valued properties in a response document in one from
-    a list of supported Coordinates Reference Systems (CRS).Each supported CRS is
-    specified by reference using a uniform resource identifier (URI).This document
-    specifies:—    how, for each offered feature collection, a server advertises the
-    list of supported CRS identifiers;—    how the coordinates of geometry valued
-    feature properties can be accessed in one of the supported CRSs;—    how features
+    a list of supported Coordinates Reference Systems (CRS). Each supported CRS is
+    specified by reference using a uniform resource identifier (URI). This document
+    specifies: —    how, for each offered feature collection, a server advertises
+    the list of supported CRS identifiers; —    how the coordinates of geometry valued
+    feature properties can be accessed in one of the supported CRSs; —    how features
     can be accessed from the server using a bounding box specified in one of the supported
-    CRSs; and—    how a server can declare the CRS used to present feature resources.'
+    CRSs; and —    how a server can declare the CRS used to present feature resources.'
 copyright:
 - from: '2022'
   owner:

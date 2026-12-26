@@ -1,7 +1,7 @@
 ---
 id: EVSIEC60605322006
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -44,6 +44,16 @@ abstract:
   script: Latn
   content: Applies to equipment for stationary use in weatherprotected locations and
     in temperate climates. Contains preferred test conditions given in IEC 605-1.
+copyright:
+- from: '2006'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
 relation:
 - type: adoptedFrom
   bibitem:
@@ -66,3 +76,5 @@ ext:
   structuredidentifier:
   - agency:
     - EVS
+    docnumber: '60605'
+    partnumber: 3-2

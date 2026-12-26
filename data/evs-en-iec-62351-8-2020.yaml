@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC6235182020
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -49,14 +49,14 @@ abstract:
     power system management. RBAC assigns human users, automated systems, and software
     applications (collectively called "subjects" in this document) to specified "roles",
     and restricts their access to only those resources, which the security policies
-    identify as necessary for their roles.As electric power systems become more automated
+    identify as necessary for their roles. As electric power systems become more automated
     and cyber security concerns become more prominent, it is becoming increasingly
     critical to ensure that access to data (read, write, control, etc.) is restricted.
     As in many aspects of security, RBAC is not just a technology; it is a way of
     running a business. RBAC is not a new concept; in fact, it is used by many operating
     systems to control access to system resources. Specifically, RBAC provides an
     alternative to the all-or-nothing super-user model in which all subjects have
-    access to all data, including control commands.RBAC is a primary method to meet
+    access to all data, including control commands. RBAC is a primary method to meet
     the security principle of least privilege, which states that no subject should
     be authorized more permissions than necessary for performing that subject’s task.
     With RBAC, authorization is separated from authentication. RBAC enables an organization
@@ -68,17 +68,17 @@ abstract:
     RBAC can protect sensitive system operations from inadvertent (or deliberate)
     actions by unauthorized users. Clearly RBAC is not confined to human users though;
     it applies equally well to automated systems and software applications, i.e.,
-    software parts operating independent of user interactions.The following interactions
-    are in scope:– local (direct wired) access to the object by a human user; by a
-    local and automated computer agent, or built-in HMI or panel;– remote (via dial-up
-    or wireless media) access to the object by a human user;– remote (via dial-up
-    or wireless media) access to the object by a remote automated computer agent,
-    e.g. another object at another substation, a distributed energy resource at an
-    end-user’s facility, or a control centre application.While this document defines
-    a set of mandatory roles to be supported, the exchange format for defined specific
-    or custom roles is also in scope of this document.Out of scope for this document
-    are all topics which are not directly related to the definition of roles and access
-    tokens for local and remote access, especially administrative or organizational
+    software parts operating independent of user interactions. The following interactions
+    are in scope: – local (direct wired) access to the object by a human user; by
+    a local and automated computer agent, or built-in HMI or panel; – remote (via
+    dial-up or wireless media) access to the object by a human user; – remote (via
+    dial-up or wireless media) access to the object by a remote automated computer
+    agent, e.g. another object at another substation, a distributed energy resource
+    at an end-user’s facility, or a control centre application. While this document
+    defines a set of mandatory roles to be supported, the exchange format for defined
+    specific or custom roles is also in scope of this document. Out of scope for this
+    document are all topics which are not directly related to the definition of roles
+    and access tokens for local and remote access, especially administrative or organizational
     tasks'
 copyright:
 - from: '2020'

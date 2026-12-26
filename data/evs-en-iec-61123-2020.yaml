@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC611232020
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -43,7 +43,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: IEC 61123:2019 is intended to define a procedure to verify if a reliability
+  content: 'IEC 61123:2019 is intended to define a procedure to verify if a reliability
     of an item/system complies with the stated requirements. The requirement is assumed
     to be specified as the percentage of success (success ratio) or the percentage
     of failures (failure ratio). This document can be used where a number of items
@@ -58,19 +58,19 @@ abstract:
     IEC 61124 applies. This second edition cancels and replaces the first edition
     published in 1991. This edition constitutes a technical revision. This edition
     includes the following significant technical changes with respect to the previous
-    edition:The sequential probability ratio test (SPRT) [1, 2][1] has been significantly
+    edition: The sequential probability ratio test (SPRT) [1, 2][1] has been significantly
     developed in recent years [3, 4, 5]. This edition contains shorter and accurate
     tests, a wide range of test plans, and significant additional characteristic data,
-    as follows:the tests are significantly truncated (the maximum trial numbers are
+    as follows: the tests are significantly truncated (the maximum trial numbers are
     low) without substantially increasing the expected number of trials to decision
-    (ENT);the true producer’s and consumer’s risks (α', β') are given and very close
-    to the nominal (α, β);the range of the test parameters is wide (failure ratio,
-    risks and discrimination ratio);the test plans include various risk ratios (not
-    restricted to equal risks only);the values of ENT are accurate and given in the
-    relevant region (for practical use);guidelines for extension of the test sets
-    (interpolation and extrapolation) are included.In Annex C, the use of the cumulative
-    binomial distribution function of Excel that simplifies the procedure of designing
-    has been added (Clause C.3).
+    (ENT); the true producer’s and consumer’s risks (α'', β'') are given and very
+    close to the nominal (α, β); the range of the test parameters is wide (failure
+    ratio, risks and discrimination ratio); the test plans include various risk ratios
+    (not restricted to equal risks only); the values of ENT are accurate and given
+    in the relevant region (for practical use); guidelines for extension of the test
+    sets (interpolation and extrapolation) are included. In Annex C, the use of the
+    cumulative binomial distribution function of Excel that simplifies the procedure
+    of designing has been added (Clause C.3).'
 copyright:
 - from: '2020'
   owner:

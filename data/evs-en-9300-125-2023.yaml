@@ -1,7 +1,7 @@
 ---
 id: EVSEN93001252023
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -51,21 +51,22 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 1.1 IntroductionThis document defines the requirements for the long-term
+  content: '1.1 Introduction This document defines the requirements for the long-term
     digital preservation of the presentation of Product and Manufacturing Information
     (PMI) with their possible links to the 3D explicit shape and geometry of CAD assembly
     structure. The goal is to preserve this 3D information, without loss, with respect
     to the geometry produced by the original CAD system, following the principles
-    laid down in EN 9300 003 “Fundamentals and Concepts”.This will allow the retrieval
-    of the assembly structure including the placement information.This standard extends
-    EN 9300-115 “Explicit CAD Assembly Structure” by including assembly level PMI.PMI
-    for the assembly structure can be recorded in the same file as the geometry, can
-    be in a nested assembly structure or the PMI will be contained in its own separate
-    file (Side-Car).The PMI elements shall be presented on the graphic level only
-    (i.e. polyline, tessellated).1.2 Out of scopeThe following is outside the scope:-
-    The archiving of assembly Form Features.- Semantic PMI representation is out of
-    scope for this document.- The geometry defined at assembly level is out of scope
-    for this document.(This document covers PMI at the assembly level only.)
+    laid down in EN 9300 003 “Fundamentals and Concepts”. This will allow the retrieval
+    of the assembly structure including the placement information. This standard extends
+    EN 9300-115 “Explicit CAD Assembly Structure” by including assembly level PMI.
+    PMI for the assembly structure can be recorded in the same file as the geometry,
+    can be in a nested assembly structure or the PMI will be contained in its own
+    separate file (Side-Car). The PMI elements shall be presented on the graphic level
+    only (i.e. polyline, tessellated). 1.2 Out of scope The following is outside the
+    scope: - The archiving of assembly Form Features. - Semantic PMI representation
+    is out of scope for this document. - The geometry defined at assembly level is
+    out of scope for this document. (This document covers PMI at the assembly level
+    only.)'
 copyright:
 - from: '2023'
   owner:

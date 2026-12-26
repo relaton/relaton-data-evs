@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC627691002023
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -50,11 +50,11 @@ abstract:
     using this profile. Annex C specifies what PSD need to be defined per protocol
     so that FDI® Device Packages, FDI® Communication Packages for Gateways and FDI®
     Communication Servers, FDI® Communication Server, Gateways and Devices supporting
-    such a protocol can work together in a host not aware about this specific protocol.NOTE
-    A host not using FDI® Communication Server but a proprietary mechanism for communication
-    needs to define its own means to deal with this profile to support several protocols
-    without changing its implementation. This is specific to the proprietary way how
-    the communication driver is bound to the host.
+    such a protocol can work together in a host not aware about this specific protocol.
+    NOTE A host not using FDI® Communication Server but a proprietary mechanism for
+    communication needs to define its own means to deal with this profile to support
+    several protocols without changing its implementation. This is specific to the
+    proprietary way how the communication driver is bound to the host.
 copyright:
 - from: '2023'
   owner:

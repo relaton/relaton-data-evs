@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC611586102023
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -57,20 +57,21 @@ abstract:
     represent the presence of a time window, within which one or more specified actions
     are required to be completed with a defined level of certainty. Failure to complete
     specified actions within the time window risks failure of the applications requesting
-    the actions, with attendant risk to equipment, plant and possibly human life.This
-    document defines in an abstract way the externally visible behavior provided by
-    the Type 10 fieldbus application layer in terms of: • the abstract syntax defining
+    the actions, with attendant risk to equipment, plant and possibly human life.
+    This document defines in an abstract way the externally visible behavior provided
+    by the Type 10 fieldbus application layer in terms of: • the abstract syntax defining
     the application layer protocol data units conveyed between communicating application
-    entities,• the transfer syntax defining the application layer protocol data units
-    conveyed between communicating application entities,• the application context
+    entities, • the transfer syntax defining the application layer protocol data units
+    conveyed between communicating application entities, • the application context
     state machine defining the application service behavior visible between communicating
-    application entities, and• the application relationship state machines defining
-    the communication behavior visible between communicating application entities.The
-    purpose of this document is to define the protocol provided to: • define the wire-representation
-    of the service primitives defined in IEC 61158-5-10 and• define the externally
-    visible behavior associated with their transfer.This document specifies the protocol
-    of the Type 10 fieldbus application layer, in conformance with the OSI Basic Reference
-    Model (ISO/IEC 7498-1) and the OSI Application Layer Structure (ISO/IEC 9545).'
+    application entities, and • the application relationship state machines defining
+    the communication behavior visible between communicating application entities.
+    The purpose of this document is to define the protocol provided to: • define the
+    wire-representation of the service primitives defined in IEC 61158-5-10 and •
+    define the externally visible behavior associated with their transfer. This document
+    specifies the protocol of the Type 10 fieldbus application layer, in conformance
+    with the OSI Basic Reference Model (ISO/IEC 7498-1) and the OSI Application Layer
+    Structure (ISO/IEC 9545).'
 copyright:
 - from: '2023'
   owner:

@@ -1,7 +1,7 @@
 ---
 id: EVSEN3001757V2712018
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -41,7 +41,7 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The present document is one of the parts of the specification of the Digital
+  content: 'The present document is one of the parts of the specification of the Digital
     Enhanced Cordless Telecommunications (DECT) Common Interface (CI). The present
     document specifies the security architecture, the types of cryptographic algorithms
     required, the way in which they are to be used, and the requirements for integrating
@@ -52,8 +52,8 @@ abstract:
     are to be used to provide the services, and the cryptographic parameters, keys
     and processes which are associated with these mechanisms. The security processes
     specified in the present document are each based on one of three cryptographic
-    algorithms:• an authentication algorithm;• a key stream generator for MAC layer
-    encryption; and• a key stream generator plus a Message Authentication Code generator
+    algorithms: • an authentication algorithm; • a key stream generator for MAC layer
+    encryption; and • a key stream generator plus a Message Authentication Code generator
     for CCM authenticated encryption. The architecture is, however, algorithm independent,
     and either the DECT standard algorithms, or appropriate proprietary algorithms,
     or indeed a combination of both can, in principle, be employed. The use of the
@@ -77,7 +77,7 @@ abstract:
     includes New Generation DECT, a further development of the DECT standard introducing
     wideband speech, improved data services, new slot types and other technical enhancements.
     The present document also includes DECT Ultra Low Energy (ULE), a low rate data
-    technology based on DECT intended for M2M applications with ultra low power consumption.
+    technology based on DECT intended for M2M applications with ultra low power consumption.'
 copyright:
 - from: '2018'
   owner:

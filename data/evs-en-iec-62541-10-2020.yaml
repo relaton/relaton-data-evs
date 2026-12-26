@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC62541102020
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -48,14 +48,14 @@ abstract:
     used to manage Programs are specified in IEC 62541 4. This third edition cancels
     and replaces the second edition published in 2015. This edition includes several
     clarifications and in addition the following significant technical changes with
-    respect to the previous edition:a) Changed ProgramType to ProgramStateMachineType.
+    respect to the previous edition: a) Changed ProgramType to ProgramStateMachineType.
     This is in line with the NodeSet (and thus implementations). In ProgramDiagnosticDataType:
     changed the definition of lastInputArguments and lastOutputArguments and added
     two additional fields for the argument values. Also changed StatusResult into
-    StatusCode. Created new version of the type to ProgramDiagnostic2DataType.b) Changed
-    Optional modelling rule to OptionalPlaceHolder for Program control Methods. Following
-    the clarification in IEC 62541-3, this now allows subtypes (or instances) to add
-    arguments.'
+    StatusCode. Created new version of the type to ProgramDiagnostic2DataType. b)
+    Changed Optional modelling rule to OptionalPlaceHolder for Program control Methods.
+    Following the clarification in IEC 62541-3, this now allows subtypes (or instances)
+    to add arguments.'
 copyright:
 - from: '2020'
   owner:

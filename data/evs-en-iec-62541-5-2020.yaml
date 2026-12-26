@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC6254152020
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -46,19 +46,19 @@ abstract:
     diagnostics or as entry points to server-specific Nodes. Thus, the Information
     Model defines the AddressSpace of an empty OPC UA Server. However, it is not expected
     that all Servers will provide all of these Nodes. This third edition cancels and
-    replaces the second edition published in 2015.This edition constitutes a technical
+    replaces the second edition published in 2015. This edition constitutes a technical
     revision. This edition includes the following significant technical changes with
-    respect to the previous edition:a) Added Annex F on User Authentication. Describes
-    the Role Information Model that also allows configuration of Roles.b) Added new
+    respect to the previous edition: a) Added Annex F on User Authentication. Describes
+    the Role Information Model that also allows configuration of Roles. b) Added new
     data types: "Union", "Decimal", "OptionSet", "DateString", "TimeString", "DurationString",
-    NormalizedString", "DecimalString", and "AudioDataType".c) Added Method to request
-    a state change in a Server.d) Added Method to set Subscription to persistent mode.e)
-    Added Method to request resending of data from a Subscription. f) Added concept
-    allowing to temporarily create a file to write to or read from a server in C.4.g)
-    Added new Variable type to support Selection Lists.h) Added optional properties
-    to FiniteStateMachineType to expose currently available states and transitions.i)
-    Added UrisVersion Property to ServerType. This version information can be used
-    for session-less service invocation.'
+    NormalizedString", "DecimalString", and "AudioDataType". c) Added Method to request
+    a state change in a Server. d) Added Method to set Subscription to persistent
+    mode. e) Added Method to request resending of data from a Subscription. f) Added
+    concept allowing to temporarily create a file to write to or read from a server
+    in C.4. g) Added new Variable type to support Selection Lists. h) Added optional
+    properties to FiniteStateMachineType to expose currently available states and
+    transitions. i) Added UrisVersion Property to ServerType. This version information
+    can be used for session-less service invocation.'
 copyright:
 - from: '2020'
   owner:

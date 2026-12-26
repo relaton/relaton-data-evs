@@ -1,7 +1,7 @@
 ---
 id: EVSISO285002024
 schema_version: v1.5.6
-fetched: '2026-12-09'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -39,17 +39,17 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This document specifies the WARC file format:— to store both the payload
-    content and control information from mainstream Internet applicationlayer protocols,
-    such as the HTTP, DNS, and FTP;— to store arbitrary metadata linked to other stored
-    data (e.g. subject classifier, discovered language,encoding);— to support data
-    compression and maintain data record integrity;— to store all control information
-    from the harvesting protocol (e.g. request headers), not just responseinformation;—
-    to store the results of data transformations linked to other stored data;— to
-    store a duplicate detection event linked to other stored data (to reduce storage
-    in the presence ofidentical or substantially similar resources);— to be extended
-    without disruption to existing functionality;— to support handling of overly long
-    records by truncation or segmentation, where desired.
+  content: 'This document specifies the WARC file format: — to store both the payload
+    content and control information from mainstream Internet application layer protocols,
+    such as the HTTP, DNS, and FTP; — to store arbitrary metadata linked to other
+    stored data (e.g. subject classifier, discovered language, encoding); — to support
+    data compression and maintain data record integrity; — to store all control information
+    from the harvesting protocol (e.g. request headers), not just response information;
+    — to store the results of data transformations linked to other stored data; —
+    to store a duplicate detection event linked to other stored data (to reduce storage
+    in the presence of identical or substantially similar resources); — to be extended
+    without disruption to existing functionality; — to support handling of overly
+    long records by truncation or segmentation, where desired.'
 copyright:
 - from: '2024'
   owner:

@@ -1,0 +1,87 @@
+---
+id: EVSEN6093132001
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Shunt-power capacitors of the non-self-healing type for a.c. systems having
+    a rated voltage up to and including 1 Kv
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 3: Internal fuses'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Shunt-power capacitors of the non-self-healing type for a.c. systems having
+    a rated voltage up to and including 1 Kv - Part 3: Internal fuses'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-60931-3-2001
+docidentifier:
+- content: EVS-EN 60931-3:2001
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This part of IEC 931 applies to internal fuses which are designed to isolate
+    faulty capacitor elements or a capacitor unit, in order to allow operation of
+    the remaining parts of that capacitor unit and the bank in which the capacitor
+    unit is connected. Such fuses are not a substitute for a switching device such
+    as a circuit-breaker, or for external protection of the capacitor bank or any
+    part thereof.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 931-3:1996
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 60931-3:1996
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 29.120.50
+    text: Fuses and other overcurrent protection devices
+  - code: 31.060.70
+    text: Power capacitors
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '60931'
+    partnumber: '3'

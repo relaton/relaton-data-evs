@@ -1,0 +1,87 @@
+---
+id: EVSEN5030622003
+schema_version: v1.5.6
+fetched: '2026-12-26'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Railway applications
+  type: title-intro
+- language: en
+  script: Latn
+  content: Railway rolling stock cables having special fire performance
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Thin wall -- Part 2: Single core cables'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Railway applications - Railway rolling stock cables having special fire
+    performance - Thin wall -- Part 2: Single core cables'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-50306-2-2003
+docidentifier:
+- content: EVS-EN 50306-2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'EN 50306-2 specifies requirements for, and constructions and dimensions
+    of, single core cables, rated 300 V to earth, of the following type: Unscreened
+    (0,5 mm 2 to 2,5 mm 2 single core) All cables have stranded tinned copper conductors
+    and thin wall thickness, halogen-free insulation. They are for use in railway
+    rolling stock as fixed wiring, or wiring where limited flexing in operation is
+    encountered. The requirements provide for a continuous operational life at 105
+    °C, and a maximum temperature for short-circuit conditions of 160 °C based on
+    a duration of 5 seconds.'
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 50306-2:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.220.40
+    text: Ignitability and burning behaviour of materials and products
+  - code: 45.060.01
+    text: Railway rolling stock in general
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '50306'
+    partnumber: '2'

@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC6197060022021
 schema_version: v1.5.6
-fetched: '2026-12-09'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -54,7 +54,7 @@ abstract:
     only in cases where they are identical. If the referenced profile is not yet published,
     this document includes the profile definition and related constraints’ definitions.
     In the case where a CGMES profile makes restriction on the referenced profile,
-    the restriction is defined in this document.The equipment boundary profile (EQBD)
+    the restriction is defined in this document. The equipment boundary profile (EQBD)
     is the only profile that is not part of IEC 61970-450-series and IEC 61968-13
     profiles. This profile is deprecated as modifications have been made to align
     between EQBP and the equipment profile (EQ). Although the updated EQBD is addressing
@@ -63,7 +63,7 @@ abstract:
     would need to be exchanged. For instance, system integrity protection schemes,
     that can be shared by multiple utility would require another way of boundary handling.
     In this document EQBD is included in CGMES only to create better backwards compatibility
-    with previous version of the CGMES.The machine-readable documentation that supports
+    with previous version of the CGMES. The machine-readable documentation that supports
     model driven development of the profiles defined in this part are generated as
     Resource Description Framework Schema (RDFS) according to IEC 61970-501:2006 (with
     some extension) and IEC 61970-501:ED2 when published.

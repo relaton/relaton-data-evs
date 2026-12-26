@@ -1,21 +1,21 @@
 ---
 id: EVSEN28612000
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
   script: Latn
   content: Simple unfired pressure vessels designed to contain air or nitrogen
-  type: title-intro
-- language: en
-  script: Latn
-  content: 'Part  1: Pressure vessels for general purposes'
   type: title-main
 - language: en
   script: Latn
+  content: 'Part 1: Pressure vessels for general purposes'
+  type: title-part
+- language: en
+  script: Latn
   content: 'Simple unfired pressure vessels designed to contain air or nitrogen -
-    Part  1: Pressure vessels for general purposes'
+    Part 1: Pressure vessels for general purposes'
   type: main
 source:
 - type: src
@@ -24,9 +24,6 @@ docidentifier:
 - content: EVS-EN 286-1:2000
   type: EVS
   primary: true
-date:
-- type: published
-  at: '2000-11-01'
 contributor:
 - role:
   - type: publisher

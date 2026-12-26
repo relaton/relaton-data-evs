@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC62541152025
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -47,21 +47,21 @@ abstract:
     a protocol) for the exchange of SafetyData using IEC 62541 mechanisms. It identifies
     the principles for functional safety communications defined in IEC 61784‑3 that
     are relevant for this safety communication layer. This safety communication layer
-    is intended for implementation in safety devices only.NOTE 1 This document targets
+    is intended for implementation in safety devices only. NOTE 1 This document targets
     controller-to-controller communication. However, easy expandability to other use-cases
     (e.g. OPC UA field level communication) has already been considered in the design
-    of this document.NOTE 2 This document does not cover electrical safety and intrinsic
+    of this document. NOTE 2 This document does not cover electrical safety and intrinsic
     safety aspects. Electrical safety relates to hazards such as electrical shock.
-    Intrinsic safety relates to hazards associated with potentially explosive atmospheres.This
-    document defines mechanisms for the transmission of safety-relevant messages among
-    participants within a network using OPC UA technology in accordance with the requirements
-    of the IEC 61508 series and IEC 61784-3 for functional safety. These mechanisms
-    can be used in various industrial applications such as process control, manufacturing,
-    automation, and machinery.This document provides guidelines for both developers
-    and assessors of compliant devices and systems.NOTE 3 The resulting SIL claim
-    of a system depends on the implementation of this document within the system –
-    implementation of this document in a standard device is not sufficient to qualify
-    it as a safety device.
+    Intrinsic safety relates to hazards associated with potentially explosive atmospheres.
+    This document defines mechanisms for the transmission of safety-relevant messages
+    among participants within a network using OPC UA technology in accordance with
+    the requirements of the IEC 61508 series and IEC 61784-3 for functional safety.
+    These mechanisms can be used in various industrial applications such as process
+    control, manufacturing, automation, and machinery. This document provides guidelines
+    for both developers and assessors of compliant devices and systems. NOTE 3 The
+    resulting SIL claim of a system depends on the implementation of this document
+    within the system – implementation of this document in a standard device is not
+    sufficient to qualify it as a safety device.
 copyright:
 - from: '2025'
   owner:

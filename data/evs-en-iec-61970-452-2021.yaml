@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC619704522021
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -47,8 +47,8 @@ abstract:
   content: This document is one of the IEC 61970-450 to 499 series that, taken as
     a whole, defines at an abstract level the content and exchange mechanisms used
     for data transmitted between control centres and/or control centre components,
-    such as power systems applications.The purpose of this document is to define the
-    subset of classes, class attributes, and roles from the CIM necessary to execute
+    such as power systems applications. The purpose of this document is to define
+    the subset of classes, class attributes, and roles from the CIM necessary to execute
     state estimation and power flow applications. The North American Electric Reliability
     Council (NERC) Data Exchange Working Group (DEWG) Common Power System Modelling
     group (CPSM) produced the original data requirements, which are shown in Annex
@@ -58,13 +58,14 @@ abstract:
     to facilitate a model exchange that includes parameters common to breaker-oriented
     applications. Where necessary this document establishes conventions, shown in
     Clause 6, with which an XML data file must comply in order to be considered valid
-    for exchange of models.This document is intended for two distinct audiences, data
-    producers and data recipients, and may be read from two perspectives.From the
-    standpoint of model export software used by a data producer, the document describes
-    a minimum subset of CIM classes, attributes, and associations which must be present
-    in an XML formatted data file for model exchange. This standard does not dictate
-    how the network is modelled, however. It only dictates what classes, attributes,
-    and associations are to be used to describe the source model as it exists.
+    for exchange of models. This document is intended for two distinct audiences,
+    data producers and data recipients, and may be read from two perspectives. From
+    the standpoint of model export software used by a data producer, the document
+    describes a minimum subset of CIM classes, attributes, and associations which
+    must be present in an XML formatted data file for model exchange. This standard
+    does not dictate how the network is modelled, however. It only dictates what classes,
+    attributes, and associations are to be used to describe the source model as it
+    exists.
 copyright:
 - from: '2021'
   owner:

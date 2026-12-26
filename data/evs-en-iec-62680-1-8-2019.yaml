@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC62680182019
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -52,11 +52,11 @@ abstract:
     in composite devices. All audio signals inside an audio function start at an Input
     Terminal, pass through some Units, and leave the function through an Output Terminal.
     Units can manipulate the signal in various ways. Terminals represent the connections
-    of the function to the outside world.As part of the Terminal descriptor, the wTerminalType
-    field specifies the vendor’s suggested use of the Terminal. For example, a pair
-    of speakers is a more suitable target for music output than a telephone line.
-    This feature allows a vendor to ensure that applications use the device in a consistent
-    and meaningful way.
+    of the function to the outside world. As part of the Terminal descriptor, the
+    wTerminalType field specifies the vendor’s suggested use of the Terminal. For
+    example, a pair of speakers is a more suitable target for music output than a
+    telephone line. This feature allows a vendor to ensure that applications use the
+    device in a consistent and meaningful way.
 copyright:
 - from: '2019'
   owner:

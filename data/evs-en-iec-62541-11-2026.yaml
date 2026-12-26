@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC62541112026
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -53,19 +53,19 @@ abstract:
     specified in IEC 62541‑4. This document includes functionality to compute and
     return Aggregates like minimum, maximum, average etc. The Information Model and
     the concrete working of Aggregates are defined in IEC 62541‑13. Conventions for
-    Historical Access Clients are informatively provided in Annex A.This fourth edition
+    Historical Access Clients are informatively provided in Annex A. This fourth edition
     cancels and replaces the third edition published in 2020. This edition constitutes
-    a technical revision.This edition includes the following significant technical
-    changes with respect to the previous edition:a) a functionality has been added
-    to support retrieving of modified events;b) an Event has been added to indicate
-    when a backfill occurred;c) a new ReferenceType that can be used to indicate an
-    external node has been defined;d) the text has been improved to better explain
-    the concept of annotation and remove conflicting explanations;e) a default historian
-    configuration (and where to find it) has been defined;f) HistoricalEventConfigurationType,
+    a technical revision. This edition includes the following significant technical
+    changes with respect to the previous edition: a) a functionality has been added
+    to support retrieving of modified events; b) an Event has been added to indicate
+    when a backfill occurred; c) a new ReferenceType that can be used to indicate
+    an external node has been defined; d) the text has been improved to better explain
+    the concept of annotation and remove conflicting explanations; e) a default historian
+    configuration (and where to find it) has been defined; f) HistoricalEventConfigurationType,
     which provides general configuration information about the historical Event storage,
-    has been added;g) the text has been updated and optional fields have been added
+    has been added; g) the text has been updated and optional fields have been added
     to HA configuration object to allow configuration to be defined for periodic data
-    collection, not just for exception-based collection;h) an ObjectType that can
+    collection, not just for exception-based collection; h) an ObjectType that can
     be used for external event collection has been provided as well as an example
     how historians can be configured.'
 copyright:

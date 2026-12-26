@@ -1,7 +1,7 @@
 ---
 id: EVSETS30083612001
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-26'
 type: standard
 title:
 - language: en
@@ -53,9 +53,19 @@ abstract:
     300 652 [1]. HIPERLAN is confined to the lowest two Open Systems Interconnection
     (OSI) layers, namely the physical layer and the data link layer. Functions of
     higher layers are required for operation and interworking of a complete system
-    and are outside the scope of HIPERLAN.This ETS applies only to Units Under Test
+    and are outside the scope of HIPERLAN. This ETS applies only to Units Under Test
     (UUT) operating in the band 5,15 GHz to 5,30 GHz. The use of the band 17,1 GHz
     to 17,3 GHz is covered by other HIPERLAN standards.
+copyright:
+- from: '2001'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
 relation:
 - type: adoptedFrom
   bibitem:
@@ -74,3 +84,5 @@ ext:
   structuredidentifier:
   - agency:
     - EVS
+    docnumber: 300 836
+    partnumber: '1'
