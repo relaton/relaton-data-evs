@@ -1,7 +1,7 @@
 ---
 id: EVSEN1660350532015
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -50,9 +50,9 @@ abstract:
   content: There is a number of communication protocols that can be used in conjunction
     with the SpaceWire Standard (ECSS-E-ST-50-12), to provide a comprehensive set
     of services for onboard user applications. To distinguish between the various
-    protocols a protocol identifier is used, as specified in ECSS-E-ST-50-51.This
+    protocols a protocol identifier is used, as specified in ECSS-E-ST-50-51. This
     Standard specifies the CCSDS packet transfer protocol, which is one of these protocols
-    that works over SpaceWire.The aim of the CCSDS Packet Transfer Protocol is to
+    that works over SpaceWire. The aim of the CCSDS Packet Transfer Protocol is to
     transfer CCSDS Packets across a SpaceWire network. It does this by encapsulating
     the CCSDS Packet in a SpaceWire packet, transferring it across the SpaceWire network
     and then extracting the CCSDS Packet at the target. This standard may be tailored

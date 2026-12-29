@@ -1,7 +1,7 @@
 ---
 id: EVSEN300392124V1412016
 schema_version: v1.5.6
-fetched: '2026-12-10'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -41,31 +41,31 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The present document specifies the stage 3 description of the Supplementary
-    Services CFU Call ForwardingUnconditional, CFB Call Forwarding on Busy, CFNRy
-    Call Forwarding on No Reply and CFNRc Call Forwarding onNot Reachable for the
-    Terrestrial Trunked Radio (TETRA).SS-CFU, SS-CFB, SS-CFNRy and SS-CFNRc are supplementary
-    services which allow a served user to have a TETRAnetwork send all or specific
-    incoming calls addressed to the served user's TETRA number to another number.Man-Machine
-    Interface and charging principles are outside the scope of the present document.The
-    present document is applicable to Voice plus Data individual call or group call;
-    some parts of the present documentare applicable to SDS (Short Data Service);
-    more specifically to the following entities:- the MS of either the calling user
-    or the called user during an individual call or a group call;- the originating
-    Switching and Management Infrastructure (SwMI) in an individual call or a group
-    call;- the group controlling SwMI for a group call;- the terminating SwMI in an
-    individual call;- the interworking SwMI for an individual call.The present document
-    is based on the latest version of ECMA-174 [i.1]. Contrary to ECMA-174 [i.1],
-    the presentdocument does not define Call Deflection supplementary service and
-    the present document distinguishes between thecase of No Reply and the case of
-    Not Reachable. Moreover, the present document defines the protocol in cases of
-    groupcalls and of mobility not covered by ECMA-174 [i.1].The present document
-    also specifies additional signalling protocol requirements for the support of
-    interactions at the ISIreference point, other supplementary services and ANFs.
-    The present document is applicable to SwMIs that caninterconnect to form a TETRA
-    network.
+  content: 'The present document specifies the stage 3 description of the Supplementary
+    Services CFU Call Forwarding Unconditional, CFB Call Forwarding on Busy, CFNRy
+    Call Forwarding on No Reply and CFNRc Call Forwarding on Not Reachable for the
+    Terrestrial Trunked Radio (TETRA). SS-CFU, SS-CFB, SS-CFNRy and SS-CFNRc are supplementary
+    services which allow a served user to have a TETRA network send all or specific
+    incoming calls addressed to the served user''s TETRA number to another number.
+    Man-Machine Interface and charging principles are outside the scope of the present
+    document. The present document is applicable to Voice plus Data individual call
+    or group call; some parts of the present document are applicable to SDS (Short
+    Data Service); more specifically to the following entities: - the MS of either
+    the calling user or the called user during an individual call or a group call;
+    - the originating Switching and Management Infrastructure (SwMI) in an individual
+    call or a group call; - the group controlling SwMI for a group call; - the terminating
+    SwMI in an individual call; - the interworking SwMI for an individual call. The
+    present document is based on the latest version of ECMA-174 [i.1]. Contrary to
+    ECMA-174 [i.1], the present document does not define Call Deflection supplementary
+    service and the present document distinguishes between the case of No Reply and
+    the case of Not Reachable. Moreover, the present document defines the protocol
+    in cases of group calls and of mobility not covered by ECMA-174 [i.1]. The present
+    document also specifies additional signalling protocol requirements for the support
+    of interactions at the ISI reference point, other supplementary services and ANFs.
+    The present document is applicable to SwMIs that can interconnect to form a TETRA
+    network.'
 copyright:
-- from: '2017'
+- from: '2016'
   owner:
   - organization:
       uri:
@@ -92,3 +92,5 @@ ext:
   structuredidentifier:
   - agency:
     - EVS
+    docnumber: 300 392
+    partnumber: 12-4

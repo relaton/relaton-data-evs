@@ -1,7 +1,7 @@
 ---
 id: EVSEN41921222017
 schema_version: v1.5.6
-fetched: '2026-12-11'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -45,22 +45,22 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This part specifies mechanisms for SEs to be used as qualified signature
-    creation devices covering:•  Signature creation and mobile signature creation•  User
-    verification•  Password based authenticationThe specified mechanisms are suitable
-    for other purposes like services in the context of EU Regulation 910/2014 of the
-    European Parliament and the Council of 23 July 2014 on electronic identification
-    and trust services for electronic transactions in the internal market and repealing
-    Directive 1999/93/EC.The particular case of seal is also covered by the specification.
-    The differences between seal and signature are exposed in Annex B. Annex B also
-    explains how the mechanisms for SEs as qualified signature creation devices can
-    be used for SEs as qualified seal creation devices.Mobile signature is an alternative
-    to the classical signature case which is performed by a secure element. Mobile
-    signature is encouraged by the large widespread of mobile devices and the qualification
-    authorized by the eIDAS Regulation. The particular case of remote signature (or
-    server signing) is covered by this specification in Annex C.In the rest of this
-    document, except Annex B, there will be no particular notion of a seal since it
-    technically compares to the signature.
+  content: 'This part specifies mechanisms for SEs to be used as qualified signature
+    creation devices covering: •  Signature creation and mobile signature creation
+    •  User verification •  Password based authentication The specified mechanisms
+    are suitable for other purposes like services in the context of EU Regulation
+    910/2014 of the European Parliament and the Council of 23 July 2014 on electronic
+    identification and trust services for electronic transactions in the internal
+    market and repealing Directive 1999/93/EC. The particular case of seal is also
+    covered by the specification. The differences between seal and signature are exposed
+    in Annex B. Annex B also explains how the mechanisms for SEs as qualified signature
+    creation devices can be used for SEs as qualified seal creation devices. Mobile
+    signature is an alternative to the classical signature case which is performed
+    by a secure element. Mobile signature is encouraged by the large widespread of
+    mobile devices and the qualification authorized by the eIDAS Regulation. The particular
+    case of remote signature (or server signing) is covered by this specification
+    in Annex C. In the rest of this document, except Annex B, there will be no particular
+    notion of a seal since it technically compares to the signature.'
 copyright:
 - from: '2017'
   owner:

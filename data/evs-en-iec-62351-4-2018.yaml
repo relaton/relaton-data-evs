@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC6235142018
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -48,10 +48,10 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 1.1 GeneralThis part of IEC 62351 extends the scope of IEC TS 62351-4:2007
+  content: 1.1 General This part of IEC 62351 extends the scope of IEC TS 62351-4:2007
     [1]1 by specifying a compatibility mode that provides interoperation with implementation
     based on IEC TS 62351- 4:2007 and by specifying extended capabilities referred
-    to as native mode.This part of IEC 62351 specifies security requirements both
+    to as native mode. This part of IEC 62351 specifies security requirements both
     at the transport layer and at the application layer. While IEC TS 62351-4:2007
     primarily provided some limited support at the application layer for authentication
     during handshake for the Manufacturing Message Specification (MMS) based applications,
@@ -62,11 +62,11 @@ abstract:
     While IEC TS 62351-4:2007 only provides support for systems based on the MMS,
     i.e. systems using an Open Systems Interworking (OSI) protocol stack, this document
     also provides support for application protocols using other protocol stacks, e.g.
-    an Internet protocol suite (see 4.1).This support is extended to protect application
+    an Internet protocol suite (see 4.1). This support is extended to protect application
     protocols using XML encoding. This extended security at the application layer
-    is referred to as E2E-security.In addition to E2E security, this part of IEC 62351
-    also provides mapping to environmental protocols carrying the security related
-    information. Only OSI and XMPP environments are currently considered.It is intended
+    is referred to as E2E-security. In addition to E2E security, this part of IEC
+    62351 also provides mapping to environmental protocols carrying the security related
+    information. Only OSI and XMPP environments are currently considered. It is intended
     that this part of IEC 62351 be referenced as a normative part of standards that
     have a need for using application protocols, e.g., MMS, in a secure manner. It
     is anticipated that there are implementations, in particular Inter-Control Centre
@@ -74,16 +74,16 @@ abstract:
     62351- 4:2007 specifications of the T-profile and the A-security-profile. The
     specifications from IEC TS 62351-4:2007 are therefore included in this part of
     IEC 62351. Implementations supporting these specifications will interwork with
-    implementation based on IEC TS 62351-4:2007.NOTE The A-security-profile is in
-    the strict sense not a profile, but the term is here kept for historical reasons.This
-    document represents a set of mandatory and optional security specifications to
-    be implemented to protect application protocols.The initial audience for this
+    implementation based on IEC TS 62351-4:2007. NOTE The A-security-profile is in
+    the strict sense not a profile, but the term is here kept for historical reasons.
+    This document represents a set of mandatory and optional security specifications
+    to be implemented to protect application protocols. The initial audience for this
     document is the members of the working groups developing or making use of protocols.
     For the measures described in this part of IEC 62351 to take effect, they shall
-    be accepted and referenced by the specifications for the protocols themselves.The
-    subsequent audience for this document is the developers of products that implement
+    be accepted and referenced by the specifications for the protocols themselves.
+    The subsequent audience for this document is the developers of products that implement
     these protocols and the end user that want to specify requirements for its own
-    environment.Portions of this document may also be of use to managers and executives
+    environment. Portions of this document may also be of use to managers and executives
     in order to understand the purpose and requirements of the work.
 copyright:
 - from: '2018'

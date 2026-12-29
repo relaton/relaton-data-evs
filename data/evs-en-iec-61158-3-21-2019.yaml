@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC611583212019
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -48,22 +48,22 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This part of IEC 61158 provides the common elements for basic time-critical
+  content: 'This part of IEC 61158 provides the common elements for basic time-critical
     messaging communications between devices in an automation environment. The term
     “time-critical” in this context means the prioritized full-duplex collision-free
     time-deterministic communication, of which one or more specified actions are required
     to be completed with some defined level of certainty. Failure to complete specified
     actions within the required time risks the failure of the applications requesting
-    the actions, with attendant risk to equipment, plant, and possiblyhuman life.This
-    International Standard defines in an abstract way the externally visible service
-    provided by the Type 21 data-link layer in terms of:a) the primitive actions and
-    events of the service;b) the parameters associated with each primitive action
-    and event, and the form that they take; andc) the interrelationships between these
-    actions and events, and their valid sequences.The purpose of this document is
-    to define the services provided to:• The Type 21 application layer at the boundary
-    between the application and DLLs of the fieldbus reference model;• Systems management
-    at the boundary between the DLL and the systems management of the fieldbus reference
-    model.
+    the actions, with attendant risk to equipment, plant, and possibly human life.
+    This International Standard defines in an abstract way the externally visible
+    service provided by the Type 21 data-link layer in terms of: a) the primitive
+    actions and events of the service; b) the parameters associated with each primitive
+    action and event, and the form that they take; and c) the interrelationships between
+    these actions and events, and their valid sequences. The purpose of this document
+    is to define the services provided to: • The Type 21 application layer at the
+    boundary between the application and DLLs of the fieldbus reference model; • Systems
+    management at the boundary between the DLL and the systems management of the fieldbus
+    reference model.'
 copyright:
 - from: '2019'
   owner:

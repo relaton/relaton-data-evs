@@ -1,7 +1,7 @@
 ---
 id: EVSEN6243342016
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -45,9 +45,9 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: IEC 62433-4:2016 specifies a flow for deriving a macro-model to allow the
-    simulation of the conducted immunity levels of an integrated circuit (IC). This
-    model is commonly called Integrated Circuit Immunity Model - Conducted Immunity,
+  content: 'IEC 62433-4:2016 specifies a flow for deriving a macro-model to allow
+    the simulation of the conducted immunity levels of an integrated circuit (IC).
+    This model is commonly called Integrated Circuit Immunity Model - Conducted Immunity,
     ICIM-CI. It is intended to be used for predicting the levels of immunity to conducted
     RF disturbances applied on IC pins. In order to evaluate the immunity threshold
     of an electronic device, this macro-model will be inserted in an electrical circuit
@@ -55,10 +55,10 @@ abstract:
     ICs (input/output, digital core and supply). This macro-model does not take into
     account the non-linear effects of the IC. The added value of ICIM-CI is that it
     could also be used for immunity prediction at board and system level through simulations.
-    This part of IEC 62433 has two main parts:- the electrical description of ICIM-CI
-    macro-model elements;- a universal data exchange format called CIML based on XML.
-    This format allows ICIM-CI to be encoded in a more useable and generic form for
-    immunity simulation.
+    This part of IEC 62433 has two main parts: - the electrical description of ICIM-CI
+    macro-model elements; - a universal data exchange format called CIML based on
+    XML. This format allows ICIM-CI to be encoded in a more useable and generic form
+    for immunity simulation.'
 copyright:
 - from: '2016'
   owner:

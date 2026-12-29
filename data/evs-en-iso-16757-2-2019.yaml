@@ -1,7 +1,7 @@
 ---
 id: EVSENISO1675722019
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -46,24 +46,24 @@ abstract:
   script: Latn
   content: ISO 16757-1:2016 describes the modelling of building services product geometry.
     The description is optimized for the interchange of product catalogue data and
-    includes- shapes for representing the product itself,- symbolic shapes for the
-    visualization of the product's function in schematic diagrams,- spaces for functional
-    requirements,- surfaces for visualization, and- ports to represent connectivity
-    between different objects.The shape and space geometry is expressed as Constructive
+    includes - shapes for representing the product itself, - symbolic shapes for the
+    visualization of the product's function in schematic diagrams, - spaces for functional
+    requirements, - surfaces for visualization, and - ports to represent connectivity
+    between different objects. The shape and space geometry is expressed as Constructive
     Solid Geometry (CSG) based on geometric primitives concatenated to boundary representations
     by Boolean operations. ISO 16757-2:2016 uses the applicable primitives from ISO
     10303-42 and from ISO 16739 and adds primitives which are required for the special
     geometry of building services products. For symbolic shapes, line elements are
-    also used.ISO 16757-2:2016 neither describes the inner structure and internal
+    also used. ISO 16757-2:2016 neither describes the inner structure and internal
     functionality of the product nor the manufacturing information because this is
-    typically not published within a product catalogue.Building services products
+    typically not published within a product catalogue. Building services products
     can have millions of variant dimensions. To avoid the exchange of millions of
     geometries, a parametric model is introduced which allows the derivation of variant-specific
     geometries from the generic model. This is necessary to reduce the data to be
     exchanged in a catalogue to a manageable size. The parametric model will result
-    in smaller data files, which can be easier transmitted during data exchanges.The
-    geometry model used does not contain any drawing information such as views, line
-    styles or hatching.
+    in smaller data files, which can be easier transmitted during data exchanges.
+    The geometry model used does not contain any drawing information such as views,
+    line styles or hatching.
 copyright:
 - from: '2019'
   owner:

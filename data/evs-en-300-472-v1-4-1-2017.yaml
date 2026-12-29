@@ -1,7 +1,7 @@
 ---
 id: EVSEN300472V1412017
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -41,19 +41,19 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The present document specifies the method by which ITU-R System B Teletext
+  content: 'The present document specifies the method by which ITU-R System B Teletext
     (Recommendation ITU-R BT.653 [3]), also known as EBU Teletext (see ETSI EN 300
     706 [4]), may be carried in DVB bitstreams. This transport mechanism is intended
-    to satisfy the following requirements:• to support the transcoding of the Teletext
-    data into the Vertical Blanking Interval (VBI) of analogue video.The transcoded
-    signal should be compatible with existing TV receivers with Teletext decoders;•
-    the maximum data rate for each Teletext service is equivalent to 16 lines per
-    field so that the service is alwayssuitable for transcoding into the VBI;• the
+    to satisfy the following requirements: • to support the transcoding of the Teletext
+    data into the Vertical Blanking Interval (VBI) of analogue video. The transcoded
+    signal should be compatible with existing TV receivers with Teletext decoders;
+    • the maximum data rate for each Teletext service is equivalent to 16 lines per
+    field so that the service is always suitable for transcoding into the VBI; • the
     transmission mechanism should be capable of transmitting subtitles with accurate
-    timing with respect tothe video (i.e. to within or near frame accuracy).A more
+    timing with respect to the video (i.e. to within or near frame accuracy). A more
     general data transport mechanism for conveying new types of data services is outside
     the scope of the present document, but the transport syntax specified here can
-    also be adapted for other data.
+    also be adapted for other data.'
 copyright:
 - from: '2017'
   owner:

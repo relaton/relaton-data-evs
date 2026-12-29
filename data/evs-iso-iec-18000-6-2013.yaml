@@ -1,7 +1,7 @@
 ---
 id: EVSISOIEC1800062013
 schema_version: v1.5.6
-fetched: '2026-12-12'
+fetched: '2026-12-29'
 type: standard
 title:
 - language: en
@@ -53,7 +53,7 @@ abstract:
     duty cycle, data coding, bit rate, bit rate accuracy, bit transmission order,
     and, where appropriate, operating channels, frequency hop rate, hop sequence,
     spreading sequence, and chip rate. It further defines the communications protocol
-    used in the air interface.This part of ISO/IEC 18000, together with ISO/IEC 18000-61,
+    used in the air interface. This part of ISO/IEC 18000, together with ISO/IEC 18000-61,
     ISO/IEC 18000-62, ISO/IEC 18000-63 and ISO/IEC 18000-64 specifies the physical
     and logical requirements for a passive-backscatter, Interrogator-Talks-First (ITF)
     or tag-only-talks-after-listening (TOTAL) RFID system. The system comprises Interrogators,
@@ -65,19 +65,19 @@ abstract:
     signal only after being directed to do so by an Interrogator, or TOTAL, meaning
     that a tag modulates its antenna reflection coefficient with an information signal
     upon entering an Interrogator's field after first listening for Interrogator modulation
-    in order to determine if the system is ITF or not.This part of ISO/IEC 18000 contains
-    one mode with four types. The detailed technical differences between the four
-    types are shown in the associated parameter tables.Types A, B and C are ITF. Type
-    A uses Pulse-Interval Encoding (PIE) in the forward link and an adaptive ALOHA
-    collision-arbitration algorithm. Type B uses Manchester in the forward link and
-    an adaptive binary-tree collision-arbitration algorithm. Type C uses PIE in the
-    forward link and a random slotted collision-arbitration algorithm.Type D is TOTAL
-    based on Pulse Position Encoding or Miller M=2 encoded subcarrier.This part of
-    ISO/IEC 18000, together with ISO/IEC 18000-61, ISO/IEC 18000-62, ISO/IEC 18000-63
-    and ISO/IEC 18000-64 specifies- physical interactions (the signalling layer of
-    the communication link) between Interrogators and tags,- Interrogator and tag
-    operating procedures and commands,- the collision arbitration scheme used to identify
-    a specific tag in a multiple-tag environment.
+    in order to determine if the system is ITF or not. This part of ISO/IEC 18000
+    contains one mode with four types. The detailed technical differences between
+    the four types are shown in the associated parameter tables. Types A, B and C
+    are ITF. Type A uses Pulse-Interval Encoding (PIE) in the forward link and an
+    adaptive ALOHA collision-arbitration algorithm. Type B uses Manchester in the
+    forward link and an adaptive binary-tree collision-arbitration algorithm. Type
+    C uses PIE in the forward link and a random slotted collision-arbitration algorithm.
+    Type D is TOTAL based on Pulse Position Encoding or Miller M=2 encoded subcarrier.
+    This part of ISO/IEC 18000, together with ISO/IEC 18000-61, ISO/IEC 18000-62,
+    ISO/IEC 18000-63 and ISO/IEC 18000-64 specifies - physical interactions (the signalling
+    layer of the communication link) between Interrogators and tags, - Interrogator
+    and tag operating procedures and commands, - the collision arbitration scheme
+    used to identify a specific tag in a multiple-tag environment.
 copyright:
 - from: '2013'
   owner:
