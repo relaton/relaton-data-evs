@@ -1,11 +1,11 @@
 {
   "counts": {
-    "records_seen": 33880,
-    "records_enumerated": 33880,
-    "records_skipped": 31660,
-    "records_fetched": 2220,
+    "records_seen": 33894,
+    "records_enumerated": 33894,
+    "records_skipped": 33597,
+    "records_fetched": 297,
     "records_unchanged": 0,
-    "records_written": 2220,
+    "records_written": 297,
     "records_failed": 0,
     "records_unindexed": 2,
     "records_pruned": 0,
@@ -34,14 +34,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-29T00:02:37+00:00",
-  "finished_at": "2026-12-29T03:08:05+00:00",
-  "duration_seconds": 11127.954,
+  "started_at": "2026-12-29T21:34:38+00:00",
+  "finished_at": "2026-12-30T00:40:51+00:00",
+  "duration_seconds": 11172.545,
   "version": 1,
   "dataset": "evs",
   "repository": "relaton/relaton-data-evs",
-  "run_id": "52412567265",
-  "source_revision": "9c9323d44c7fdaf290925ba678a7734d8f94c432",
+  "run_id": "52618148993",
+  "source_revision": "e8a4188a24b25d87862274d90a0d056e98aed9b9",
   "options": {
     "output": ".",
     "limit": null,
@@ -60,14 +60,14 @@
     "positionals": []
   },
   "http": {
-    "requests": 20917,
+    "requests": 19015,
     "retries": 0,
     "throttled": 0
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 20917,
-    "slept": 9972.799,
+    "requests": 19015,
+    "slept": 7585.401,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
