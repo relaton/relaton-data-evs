@@ -1,7 +1,7 @@
 ---
 id: EVSENIEC623255032018
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-30'
 type: standard
 title:
 - language: en
@@ -44,22 +44,22 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: IEC 62325-503:2018 specifies a standard for a communication platform which
+  content: 'IEC 62325-503:2018 specifies a standard for a communication platform which
     every Transmission System Operator (TSO) in Europe can use to exchange reliably
     and securely documents for the energy market. Consequently a European market participant
     (TSO, regional supervision centre, distribution utility, power exchange, etc.)
     could benefit from a single, common, harmonised and secure platform for message
     exchange with other participants; thus, reducing the cost of building different
     information technology (IT) platforms to interface with all the parties involved.
-    This edition cancels and replaces IEC TS 62325-503 published in 2014.This edition
+    This edition cancels and replaces IEC TS 62325-503 published in 2014. This edition
     includes the following significant technical changes with respect to the previous
-    edition:a) Use of ISO/IEC 19464:2014, Advanced Message Queuing Protocol (AMQP)
-    v1.0 specification;b) Splitting of the node described in the IEC TS 62325-503:2014
-    into a broker that implements the messaging function and a directory;c) Increase
+    edition: a) Use of ISO/IEC 19464:2014, Advanced Message Queuing Protocol (AMQP)
+    v1.0 specification; b) Splitting of the node described in the IEC TS 62325-503:2014
+    into a broker that implements the messaging function and a directory; c) Increase
     of operability and resilience of the communication system with the ability for
-    an endpoint to send and receive messages through several brokers;d) Benefits of
-    standardisation, performance and scalability of the AMQP protocol for transferring
-    messages.
+    an endpoint to send and receive messages through several brokers; d) Benefits
+    of standardisation, performance and scalability of the AMQP protocol for transferring
+    messages.'
 copyright:
 - from: '2018'
   owner:
