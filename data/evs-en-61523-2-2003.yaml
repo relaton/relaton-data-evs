@@ -1,0 +1,85 @@
+---
+id: EVSEN6152322003
+schema_version: v1.5.6
+fetched: '2027-01-01'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Delay and power calculation standards
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 2: Pre-layout delay calculation specification for CMOS ASIC libraries'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Delay and power calculation standards - Part 2: Pre-layout delay calculation
+    specification for CMOS ASIC libraries'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-61523-2-2003
+docidentifier:
+- content: EVS-EN 61523-2:2003
+  type: EVS
+  primary: true
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Applies to CMOS ASIC libraries which contain cell based primitives and
+    memories to be used during the pre-layout design phase of logic simulation, timing
+    verification and logic synthesis.The delay calculation method addressed in this
+    standard consists of 1) estimation of wire capacitance 2 ) Delay calculation method
+    based on tablelook-up. With use of DCL and SDF, this delay calculation method
+    helps the user have a unified timing model for various EDA tools in the pre-layout
+    design phase.
+copyright:
+- from: '2003'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 61523-2:2002
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 61523-2:2002
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.50
+    text: IT applications in industry
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '61523'
+    partnumber: '2'

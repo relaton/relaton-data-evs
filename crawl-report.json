@@ -1,12 +1,12 @@
 {
   "counts": {
-    "records_seen": 33939,
-    "records_enumerated": 33939,
-    "records_skipped": 33433,
-    "records_fetched": 506,
+    "records_seen": 33708,
+    "records_enumerated": 33708,
+    "records_skipped": 33544,
+    "records_fetched": 159,
     "records_unchanged": 0,
-    "records_written": 506,
-    "records_failed": 0,
+    "records_written": 159,
+    "records_failed": 5,
     "records_unindexed": 2,
     "records_pruned": 0,
     "prune_refused": 0,
@@ -15,9 +15,47 @@
     "files_written": 0
   },
   "timings": {},
-  "upstream_errors": {},
+  "upstream_errors": {
+    "UpstreamError": 5
+  },
   "lists": {
-    "failed": [],
+    "failed": [
+      {
+        "id": "evs-en-300-674-2001",
+        "url": "https://www.evs.ee/en/evs-en-300-674-2001",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-300-674-2001"
+      },
+      {
+        "id": "evs-en-13191-1-2000",
+        "url": "https://www.evs.ee/en/evs-en-13191-1-2000",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-13191-1-2000"
+      },
+      {
+        "id": "evs-en-60249-2-3-2002-a3-2003",
+        "url": "https://www.evs.ee/en/evs-en-60249-2-3-2002-a3-2003",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-60249-2-3-2002-a3-2003"
+      },
+      {
+        "id": "evs-en-61557-10-2013",
+        "url": "https://www.evs.ee/en/evs-en-61557-10-2013",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-61557-10-2013"
+      },
+      {
+        "id": "evs-en-61558-2-12-2011",
+        "url": "https://www.evs.ee/en/evs-en-61558-2-12-2011",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-61558-2-12-2011"
+      }
+    ],
     "unindexed": [
       {
         "file": "data/evs-en-300-113-2-v1-2-1-2003.yaml",
@@ -34,14 +72,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-30T20:54:20+00:00",
-  "finished_at": "2026-12-30T23:43:33+00:00",
-  "duration_seconds": 10152.236,
+  "started_at": "2026-12-31T21:03:24+00:00",
+  "finished_at": "2027-01-01T00:45:55+00:00",
+  "duration_seconds": 13350.647,
   "version": 1,
   "dataset": "evs",
   "repository": "relaton/relaton-data-evs",
-  "run_id": "52837702676",
-  "source_revision": "0855c5b82c8150ec09aa24e3348364b9918a4892",
+  "run_id": "53037705593",
+  "source_revision": "edacd99c191d4bbe06618128327805525396e6e2",
   "options": {
     "output": ".",
     "limit": null,
@@ -60,14 +98,14 @@
     "positionals": []
   },
   "http": {
-    "requests": 19271,
+    "requests": 18664,
     "retries": 0,
     "throttled": 0
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 19271,
-    "slept": 5864.338,
+    "requests": 18664,
+    "slept": 3711.426,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
