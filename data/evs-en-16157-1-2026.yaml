@@ -1,0 +1,96 @@
+---
+id: EVSEN1615712026
+schema_version: v1.5.6
+fetched: '2027-01-01'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intelligent transport systems
+  type: title-intro
+- language: en
+  script: Latn
+  content: DATEX II data exchange specifications for traffic management and information
+  type: title-main
+- language: en
+  script: Latn
+  content: 'Part 1: Context and framework'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Intelligent transport systems - DATEX II data exchange specifications
+    for traffic management and information - Part 1: Context and framework'
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-16157-1-2026
+docidentifier:
+- content: EVS-EN 16157-1:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies and defines components required to support the
+    exchange and shared use of data and information in the field of traffic and travel.
+    The components include the framework and context for the modelling approach, data
+    content, data structure and relationships. This document is applicable to: •  Traffic
+    and travel information which is of relevance to road networks (non-urban and urban),
+    •  Public transport information that is of direct relevance to the use of a road
+    network (e.g. road link via train or ferry service). •  Traffic and travel information
+    in the case of Cooperative intelligent transport systems (C-ITS). This document
+    establishes specifications for data content to be exchanged between any two instances
+    of the following actors: •  Traffic Information Centres (TICs), •  Traffic Control
+    Centres (TCCs), •  Service Providers (SPs), Use of this document may be applicable
+    for use by other actors. This part of EN 16157 specifies the DATEX II framework
+    of all parts of this European Standard, the context of use and the modelling approach
+    taken and used throughout these European Standards. This approach is described
+    using formal methods and provides the mandatory reference framework for all other
+    parts'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN 16157-1:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 35.240.60
+    text: IT applications in transport
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '16157'
+    partnumber: '1'

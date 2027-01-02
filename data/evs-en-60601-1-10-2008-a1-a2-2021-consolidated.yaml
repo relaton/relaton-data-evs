@@ -1,7 +1,7 @@
 ---
 id: EVSEN606011102008A1A22021
 schema_version: v1.5.6
-fetched: '2026-12-26'
+fetched: '2027-01-01'
 type: standard
 title:
 - language: en
@@ -10,16 +10,19 @@ title:
   type: title-intro
 - language: en
   script: Latn
-  content: "Part 1-10: General requirements for basic safety and essential performance\r\n-
-    Collateral Standard: Requirements for the development of physiologic closed-loop
-    controllers (IEC 60601-1-10:2007 + IEC 60601-1-10:2007/A1:2013 + IEC 60601-1-10:2007/A2:2020)"
+  content: 'Part 1-10: General requirements for basic safety and essential performance'
   type: title-main
 - language: en
   script: Latn
-  content: "Medical electrical equipment - Part 1-10: General requirements for basic
-    safety and essential performance\r\n- Collateral Standard: Requirements for the
-    development of physiologic closed-loop controllers (IEC 60601-1-10:2007 + IEC
-    60601-1-10:2007/A1:2013 + IEC 60601-1-10:2007/A2:2020)"
+  content: 'Collateral Standard: Requirements for the development of physiologic closed-loop
+    controllers (IEC 60601-1-10:2007 + IEC 60601-1-10:2007/A1:2013 + IEC 60601-1-10:2007/A2:2020)'
+  type: title-part
+- language: en
+  script: Latn
+  content: 'Medical electrical equipment - Part 1-10: General requirements for basic
+    safety and essential performance - Collateral Standard: Requirements for the development
+    of physiologic closed-loop controllers (IEC 60601-1-10:2007 + IEC 60601-1-10:2007/A1:2013
+    + IEC 60601-1-10:2007/A2:2020)'
   type: main
 source:
 - type: src
@@ -48,24 +51,24 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This International Standard applies to the BASIC SAFETY and ESSENTIAL PERFORMANCE
-    of MEDICALELECTRICAL EQUIPMENT and MEDICAL ELECTRICAL SYSTEMS, hereafter referred
-    to as ME EQUIPMENTand ME SYSTEMS.This collateral standard specifies requirements
-    for the development (analysis, design,VERIFICATION and VALIDATION) of a PHYSIOLOGIC
-    CLOSED-LOOP CONTROLLER (PCLC) as part of aPHYSIOLOGIC CLOSED-LOOP CONTROL SYSTEM
-    (PCLCS) to control at least one PATIENT VARIABLE(i.e. a PHYSIOLOGIC VARIABLE)
-    in ME EQUIPMENT and ME SYSTEMS.EXAMPLE A PATIENT VARIABLE can be a measure of
-    body chemistry (e.g. electrolytes or blood glucose value), aphysical property
-    (e.g. body temperature, electrophysiologic characteristic, hemodynamic quantity),
-    or apharmaceutical concentration.This collateral standard applies to various types
-    of PCLC, e.g. linear and non-linear, adaptive,fuzzy, neural networks.This collateral
-    standard does not specify:− additional mechanical requirements; or− additional
-    electrical requirements.This collateral standard applies to a closed-loop controller
-    (see Figure 1) that sets theCONTROLLER OUTPUT VARIABLE in order to adjust (i.e.,
-    change or maintain) the measuredPHYSIOLOGIC VARIABLE by relating it to the REFERENCE
-    VARIABLE.A closed-loop controller that maintains a physical or chemical VARIABLE,
-    using feedback that isnot measured from a PATIENT, is outside the scope of this
-    standard.
+  content: 'This International Standard applies to the BASIC SAFETY and ESSENTIAL
+    PERFORMANCE of MEDICAL ELECTRICAL EQUIPMENT and MEDICAL ELECTRICAL SYSTEMS, hereafter
+    referred to as ME EQUIPMENT and ME SYSTEMS. This collateral standard specifies
+    requirements for the development (analysis, design, VERIFICATION and VALIDATION)
+    of a PHYSIOLOGIC CLOSED-LOOP CONTROLLER (PCLC) as part of a PHYSIOLOGIC CLOSED-LOOP
+    CONTROL SYSTEM (PCLCS) to control at least one PATIENT VARIABLE (i.e. a PHYSIOLOGIC
+    VARIABLE) in ME EQUIPMENT and ME SYSTEMS. EXAMPLE A PATIENT VARIABLE can be a
+    measure of body chemistry (e.g. electrolytes or blood glucose value), a physical
+    property (e.g. body temperature, electrophysiologic characteristic, hemodynamic
+    quantity), or a pharmaceutical concentration. This collateral standard applies
+    to various types of PCLC, e.g. linear and non-linear, adaptive, fuzzy, neural
+    networks. This collateral standard does not specify: − additional mechanical requirements;
+    or − additional electrical requirements. This collateral standard applies to a
+    closed-loop controller (see Figure 1) that sets the CONTROLLER OUTPUT VARIABLE
+    in order to adjust (i.e., change or maintain) the measured PHYSIOLOGIC VARIABLE
+    by relating it to the REFERENCE VARIABLE. A closed-loop controller that maintains
+    a physical or chemical VARIABLE, using feedback that is not measured from a PATIENT,
+    is outside the scope of this standard.'
 copyright:
 - from: '2008'
   owner:

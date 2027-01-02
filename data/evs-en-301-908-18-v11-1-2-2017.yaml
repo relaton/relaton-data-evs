@@ -1,20 +1,20 @@
 ---
 id: EVSEN30190818V11122017
 schema_version: v1.5.6
-fetched: '2026-12-25'
+fetched: '2027-01-01'
 type: standard
 title:
 - language: en
   script: Latn
-  content: "IMT cellular networks;\r\nHarmonised Standard covering the essential requirements\r\nof
-    article 3.2 of Directive 2014/53/EU;\r\nPart 18: E-UTRA, UTRA and GSM/EDGE\r\nMulti-Standard
-    Radio (MSR) Base Station (BS)"
+  content: 'IMT cellular networks; Harmonised Standard covering the essential requirements
+    of article 3.2 of Directive 2014/53/EU; Part 18: E-UTRA, UTRA and GSM/EDGE Multi-Standard
+    Radio (MSR) Base Station (BS)'
   type: title-main
 - language: en
   script: Latn
-  content: "IMT cellular networks;\r\nHarmonised Standard covering the essential requirements\r\nof
-    article 3.2 of Directive 2014/53/EU;\r\nPart 18: E-UTRA, UTRA and GSM/EDGE\r\nMulti-Standard
-    Radio (MSR) Base Station (BS)"
+  content: 'IMT cellular networks; Harmonised Standard covering the essential requirements
+    of article 3.2 of Directive 2014/53/EU; Part 18: E-UTRA, UTRA and GSM/EDGE Multi-Standard
+    Radio (MSR) Base Station (BS)'
   type: main
 source:
 - type: src
@@ -43,35 +43,36 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'The present document applies to the following equipment types:1) Multi-Standard
-    Radio capable Base stations (E-UTRA, UTRA, GSM/EDGE).These radio equipment types
+  content: 'The present document applies to the following equipment types: 1) Multi-Standard
+    Radio capable Base stations (E-UTRA, UTRA, GSM/EDGE). These radio equipment types
     are capable of operating in all or any part of the frequency bands given in table
-    1-1.Table 1-1: Base station operating bandsBanddesignation andBand CategoryDirection
-    of transmission MSR Base Station operating bands1 (BC1) Transmit 2 110 MHz to
-    2 170 MHzReceive 1 920 MHz to 1 980 MHz3 (BC2) Transmit 1 805 MHz to 1 880 MHzReceive
-    1 710 MHz to 1 785 MHz7 (BC1) Transmit 2 620 MHz to 2 690 MHzReceive 2 500 MHz
-    to 2 570 MHz8 (BC2) Transmit 925 MHz to 960 MHzReceive 880 MHz to 915 MHz20 (BC1)
-    Transmit 791 MHz to 821 MHzReceive 832 MHz to 862 MHz22 (BC1) Transmit 3 510 MHz
-    to 3 590 MHzReceive 3 410 MHz to 3 490 MHz28 (BC1) Transmit 758 MHz to 803 MHzReceive
-    703 MHz to 748 MHz32 (BC1)(note 1)(note 2)Transmit 1 452 MHz to 1 496 MHzReceive
-    N/A33 (BC3) Transmit and Receive 1 900 MHz to 1 920 MHz34 (BC3) Transmit and Receive
-    2 010 MHz to 2 025 MHz38 (BC3) Transmit and Receive 2 570 MHz to 2 620 MHz40 (BC3)
-    Transmit and Receive 2 300 MHz to 2 400 MHz42 (BC3) Transmit and Receive 3 400
-    MHz to 3 600 MHz43 (BC3) Transmit and Receive 3 600 MHz to 3 800 MHzNOTE 1: Restricted
-    to E-UTRA operation when carrier aggregation is configured. The downlink operatingband
+    1-1. Table 1-1: Base station operating bands Band designation and Band Category
+    Direction of transmission MSR Base Station operating bands 1 (BC1) Transmit 2
+    110 MHz to 2 170 MHz Receive 1 920 MHz to 1 980 MHz 3 (BC2) Transmit 1 805 MHz
+    to 1 880 MHz Receive 1 710 MHz to 1 785 MHz 7 (BC1) Transmit 2 620 MHz to 2 690
+    MHz Receive 2 500 MHz to 2 570 MHz 8 (BC2) Transmit 925 MHz to 960 MHz Receive
+    880 MHz to 915 MHz 20 (BC1) Transmit 791 MHz to 821 MHz Receive 832 MHz to 862
+    MHz 22 (BC1) Transmit 3 510 MHz to 3 590 MHz Receive 3 410 MHz to 3 490 MHz 28
+    (BC1) Transmit 758 MHz to 803 MHz Receive 703 MHz to 748 MHz 32 (BC1) (note 1)
+    (note 2) Transmit 1 452 MHz to 1 496 MHz Receive N/A 33 (BC3) Transmit and Receive
+    1 900 MHz to 1 920 MHz 34 (BC3) Transmit and Receive 2 010 MHz to 2 025 MHz 38
+    (BC3) Transmit and Receive 2 570 MHz to 2 620 MHz 40 (BC3) Transmit and Receive
+    2 300 MHz to 2 400 MHz 42 (BC3) Transmit and Receive 3 400 MHz to 3 600 MHz 43
+    (BC3) Transmit and Receive 3 600 MHz to 3 800 MHz NOTE 1: Restricted to E-UTRA
+    operation when carrier aggregation is configured. The downlink operating band
     is paired with the uplink operating band (external) of the carrier aggregation
-    configurationthat is supporting the configured Pcell. Restricted to UTRA operation
-    when dual band isconfigured (e.g. DB-DC-HSDPA or dual band 4C-HSDPA). The down
-    link frequency(ies) of thisband are paired with the uplink frequency(ies) of the
-    other FDD band (external) of the dual bandconfiguration.NOTE 2: Radio equipment
-    in band 32 is only allowed to operate between 1 452 MHz and 1 492 MHz.NOTE: For
+    configuration that is supporting the configured Pcell. Restricted to UTRA operation
+    when dual band is configured (e.g. DB-DC-HSDPA or dual band 4C-HSDPA). The down
+    link frequency(ies) of this band are paired with the uplink frequency(ies) of
+    the other FDD band (external) of the dual band configuration. NOTE 2: Radio equipment
+    in band 32 is only allowed to operate between 1 452 MHz and 1 492 MHz. NOTE: For
     BS capable of multi-band operation, the supported operating bands may belong to
-    different BandCategories.The present document covers requirements for multi-RAT
-    capable E-UTRA, UTRA and GSM/EDGE MSR BaseStations for 3GPP™ Release 9, 10 and
-    11. This includes the requirements for E UTRA Base Station operating bandsand
-    E-UTRA CA operating bands from 3GPP Release 12.The present document covers the
-    essential requirements of article 3.2 of Directive 2014/53/EU [i.1] under theconditions
-    identified in annex A.'
+    different Band Categories. The present document covers requirements for multi-RAT
+    capable E-UTRA, UTRA and GSM/EDGE MSR Base Stations for 3GPP™ Release 9, 10 and
+    11. This includes the requirements for E UTRA Base Station operating bands and
+    E-UTRA CA operating bands from 3GPP Release 12. The present document covers the
+    essential requirements of article 3.2 of Directive 2014/53/EU [i.1] under the
+    conditions identified in annex A.'
 copyright:
 - from: '2017'
   owner:

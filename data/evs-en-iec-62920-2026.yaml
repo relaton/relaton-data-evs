@@ -1,0 +1,101 @@
+---
+id: EVSENIEC629202026
+schema_version: v1.5.6
+fetched: '2027-01-01'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Photovoltaic power generating systems - EMC requirements and test methods
+    for power conversion equipment
+  type: title-main
+- language: en
+  script: Latn
+  content: Photovoltaic power generating systems - EMC requirements and test methods
+    for power conversion equipment
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iec-62920-2026
+docidentifier:
+- content: EVS-EN IEC 62920:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: This document specifies electromagnetic compatibility (EMC) requirements
+    for power conversion equipment (PCE) (e.g. DC to DC, DC to AC and AC to DC) for
+    use in photovoltaic (PV) power systems with or without electrical energy storage
+    devices. PCE covered by this document can be grid-interactive, which is termed
+    as a grid connected power converter (GCPC), or stand-alone. It can be supplied
+    by single or multiple photovoltaic modules grouped in various array configurations.
+    The PCE can be intended for use in conjunction with batteries or other forms of
+    energy storage and therefore a uni- or bidirectional. This document covers not
+    only PCE connected to a public low voltage AC mains network or other low voltage
+    AC mains installation, but also PCE connected to a medium or high voltage AC network
+    with or without step-down power transformers. Requirements for the PCE connected
+    to a medium or high voltage AC network are specified in this document. However,
+    some requirements relevant to grid interconnection are addressed with other standards
+    specifying power quality or their own grid codes in some countries. This document
+    provides test methods and test conditions for PCE at a test site, but not for
+    photovoltaic modules and other balance of system components. PCE which incorporates
+    either radio transmit or receive, or both functions, as wireless communication
+    functions, is included in the scope of this document as PCE with radio functionality.
+    However, the emission requirements in this document are not intended to be applicable
+    to the intentional transmissions from a radio transmitter as defined by the ITU
+    including their spurious emissions. When compliance with EMC requirements at the
+    test site cannot be shown due to technical reasons of the test site, PCE can be
+    assessed in situ. However, only high frequency emission requirements for in situ
+    assessment are specified in CISPR 11.
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: IEC 62920:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN IEC 62920:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: '27.160'
+    text: Solar energy engineering
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '62920'

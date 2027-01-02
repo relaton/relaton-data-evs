@@ -1,0 +1,102 @@
+---
+id: EVSENISO117042026
+schema_version: v1.5.6
+fetched: '2027-01-02'
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Water quality
+  type: title-intro
+- language: en
+  script: Latn
+  content: Gross alpha and gross beta activity
+  type: title-main
+- language: en
+  script: Latn
+  content: Test method using liquid scintillation counting (ISO 11704:2026)
+  type: title-part
+- language: en
+  script: Latn
+  content: Water quality - Gross alpha and gross beta activity - Test method using
+    liquid scintillation counting (ISO 11704:2026)
+  type: main
+source:
+- type: src
+  content: https://www.evs.ee/en/evs-en-iso-11704-2026
+docidentifier:
+- content: EVS-EN ISO 11704:2026
+  type: EVS
+  primary: true
+date:
+- type: published
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    uri:
+    - content: https://www.evs.ee
+    name:
+    - content: Eesti Standardimis- ja Akrediteerimiskeskus
+    abbreviation:
+      content: EVS
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'This document specifies a method to measure gross alpha and gross beta
+    activity concentrations for alpha- and beta-emitting radionuclides using liquid
+    scintillation counting (LSC). The method described in this document is applicable
+    to all types of waters with a dry residue of less than 5 g·l-1. This document
+    is applicable to test samples of non-saline waters following proper sampling,
+    handling and preparation. As mentioned in the introduction, the gross alpha and
+    gross beta index is not expected to be as accurate nor as precise as specific
+    radionuclide analysis after radiochemical separations: it is a screening analysis
+    to ensure reference levels of specific alpha and beta emitters have not been exceeded.
+    The method described in this document covers only non-volatile radionuclides below 80 °C.
+    NOTE            Some gaseous or volatile radionuclides (e.g. radon and radioiodine)
+    can be lost during the source preparation. The method described in this document
+    is applicable to test samples of drinking water, rain water, surface and ground
+    water as well as cooling water, industrial water, domestic and industrial waste
+    water after proper sampling and test sample preparation. The method described
+    in this document can be used in the event of an emergency situation because the
+    results can be obtained in less than 4 h by directly measuring water test samples
+    without any treatment.'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: https://www.evs.ee
+      name:
+      - content: Eesti Standardimis- ja Akrediteerimiskeskus
+      abbreviation:
+        content: EVS
+relation:
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: ISO 11704:2026
+- type: adoptedFrom
+  bibitem:
+    type: standard
+    formattedref:
+      content: EN ISO 11704:2026
+place:
+- city: Tallinn
+ext:
+  doctype:
+    content: standard
+  flavor: evs
+  ics:
+  - code: 13.060.60
+    text: Examination of physical properties of water
+  structuredidentifier:
+  - agency:
+    - EVS
+    docnumber: '11704'

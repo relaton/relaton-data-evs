@@ -1,12 +1,12 @@
 {
   "counts": {
-    "records_seen": 33708,
-    "records_enumerated": 33708,
-    "records_skipped": 33544,
-    "records_fetched": 159,
+    "records_seen": 31224,
+    "records_enumerated": 31224,
+    "records_skipped": 30127,
+    "records_fetched": 1091,
     "records_unchanged": 0,
-    "records_written": 159,
-    "records_failed": 5,
+    "records_written": 1091,
+    "records_failed": 6,
     "records_unindexed": 2,
     "records_pruned": 0,
     "prune_refused": 0,
@@ -16,44 +16,51 @@
   },
   "timings": {},
   "upstream_errors": {
-    "UpstreamError": 5
+    "UpstreamError": 6
   },
   "lists": {
     "failed": [
       {
-        "id": "evs-en-300-674-2001",
-        "url": "https://www.evs.ee/en/evs-en-300-674-2001",
+        "id": "evs-en-62305-3-2011",
+        "url": "https://www.evs.ee/en/evs-en-62305-3-2011",
         "phase": "fetch",
         "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-300-674-2001"
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-62305-3-2011"
       },
       {
-        "id": "evs-en-13191-1-2000",
-        "url": "https://www.evs.ee/en/evs-en-13191-1-2000",
+        "id": "evs-en-iec-62282-3-201-2025",
+        "url": "https://www.evs.ee/en/evs-en-iec-62282-3-201-2025",
         "phase": "fetch",
         "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-13191-1-2000"
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-iec-62282-3-201-2025"
       },
       {
-        "id": "evs-en-60249-2-3-2002-a3-2003",
-        "url": "https://www.evs.ee/en/evs-en-60249-2-3-2002-a3-2003",
+        "id": "evs-en-iso-2417-2025",
+        "url": "https://www.evs.ee/en/evs-en-iso-2417-2025",
         "phase": "fetch",
         "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-60249-2-3-2002-a3-2003"
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-iso-2417-2025"
       },
       {
-        "id": "evs-en-61557-10-2013",
-        "url": "https://www.evs.ee/en/evs-en-61557-10-2013",
+        "id": "evs-en-14056-1-2025",
+        "url": "https://www.evs.ee/en/evs-en-14056-1-2025",
         "phase": "fetch",
         "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-61557-10-2013"
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-14056-1-2025"
       },
       {
-        "id": "evs-en-61558-2-12-2011",
-        "url": "https://www.evs.ee/en/evs-en-61558-2-12-2011",
+        "id": "evs-en-12272-3-2025",
+        "url": "https://www.evs.ee/en/evs-en-12272-3-2025",
         "phase": "fetch",
         "error": "UpstreamError",
-        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-61558-2-12-2011"
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-12272-3-2025"
+      },
+      {
+        "id": "evs-en-12272-1-2025",
+        "url": "https://www.evs.ee/en/evs-en-12272-1-2025",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "HTTP 403 for https://www.evs.ee/en/evs-en-12272-1-2025"
       }
     ],
     "unindexed": [
@@ -72,14 +79,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-31T21:03:24+00:00",
-  "finished_at": "2027-01-01T00:45:55+00:00",
-  "duration_seconds": 13350.647,
+  "started_at": "2027-01-01T21:28:28+00:00",
+  "finished_at": "2027-01-02T01:59:42+00:00",
+  "duration_seconds": 16273.672,
   "version": 1,
   "dataset": "evs",
   "repository": "relaton/relaton-data-evs",
-  "run_id": "53037705593",
-  "source_revision": "edacd99c191d4bbe06618128327805525396e6e2",
+  "run_id": "53202200780",
+  "source_revision": "dff64729c4bb11b3e464f385af85aa866bf245df",
   "options": {
     "output": ".",
     "limit": null,
@@ -98,14 +105,14 @@
     "positionals": []
   },
   "http": {
-    "requests": 18664,
+    "requests": 29714,
     "retries": 0,
     "throttled": 0
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 18664,
-    "slept": 3711.426,
+    "requests": 29714,
+    "slept": 8182.316,
     "throttle_rounds": 0,
     "throttled": 0,
     "gave_up": false
